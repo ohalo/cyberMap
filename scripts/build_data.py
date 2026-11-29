@@ -264,7 +264,8 @@ CM_HEX = ('<svg viewBox="0 0 32 32" aria-hidden="true">'
 
 def unified_nav() -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
-             ('/data/', '开放数据'), ('/tools/', '自研工具'), ('/about/', '关于')]
+             ('/data/', '开放数据'), ('/recipes/', '配方库'),
+             ('/compare/', '对比矩阵'), ('/tools/', '自研工具'), ('/about/', '关于')]
     parts = []
     for href, label in links:
         cls = ' class="is-active"' if href == '/data/' else ''
@@ -411,6 +412,12 @@ def render_html(payload: dict) -> str:
         <h3>对比矩阵</h3>
         <p>同分类同方向的同类项目自动聚组，并排看 stars、24h/7d 涨星、推送与健康态。</p>
         <div class="path">/compare/</div>
+      </a>
+      <a class="card" href="/recipes/">
+        <div class="ext">HTML · text/html</div>
+        <h3>情景配方库</h3>
+        <p>按具体场景把站内项目串成 2-4 步方案，每步给出角色、理由与可点击的验证证据。</p>
+        <div class="path">/recipes/</div>
       </a>"""
 
     field_rows = [

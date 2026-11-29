@@ -1,0 +1,150 @@
+# cyberMap · AI 工具情景配方库（人工审核的种子数据）
+#
+# 每条配方 = 一个具体场景 + 2~4 个站内已有项目，按 step 顺序串联。
+# 规则（build_recipes.py 会强制校验）：
+#   1. 每个 url 必须能在 webstack.yml 的全站站点集中按规范化 URL 命中，否则该步降级为「未收录」提示；
+#   2. 只用站内已有条目，不在这里新增站点、不写 stars / 健康态等会过期的数据；
+#   3. 名称、描述、分类、stars、健康态全部由生成器从 sites.json 同源数据读取；
+#   4. 修改本文件后运行：python scripts/build_recipes.py --repo <repo>。
+version: 1
+recipes:
+  - id: private-kb
+    title: 本地私有知识库
+    scene: 把 PDF、网页和笔记变成只在本机回答、且每句话都能追溯到原文的问答库
+    tags: [本地优先, RAG, 文档]
+    steps:
+      - url: https://github.com/ollama/ollama
+        role: 本地推理底座
+        why: 先在本机跑起模型，文档与提问都不出网。
+      - url: https://github.com/docling-project/docling
+        role: 文档解析
+        why: 把 PDF / Office 等复杂版式转成结构清晰的文本，减少后续检索噪声。
+      - url: https://github.com/MODSetter/SurfSense
+        role: 检索问答
+        why: 在离线环境里对本地资料做带引用的问答，答案能回到原文核对。
+
+  - id: governed-bi
+    title: 业务指标问答不跑偏
+    scene: 让业务同事用自然语言查数，同时锁住「收入」这类指标的统一口径
+    tags: [数据, 语义层, Text-to-SQL]
+    steps:
+      - url: https://github.com/NVIDIA/auto-ontology
+        role: 口径目录
+        why: 先从元数据与业务术语生成可人工认证的语义目录，明确每个指标的定义。
+      - url: https://github.com/Canner/WrenAI
+        role: 受治理查询
+        why: 在语义层上把自然语言转成受控 SQL，避免模型自由发挥写出错误口径。
+      - url: https://github.com/miurla/morphic
+        role: 答案界面
+        why: 用生成式界面把查询结果与依据一起呈现，便于追问和复核。
+
+  - id: web-agent
+    title: 让智能体替你操作网页
+    scene: 把重复的网页填写、抓取与回归检查交给浏览器智能体
+    tags: [智能体, 浏览器, 自动化]
+    steps:
+      - url: https://github.com/vercel-labs/agent-browser
+        role: 无障碍树快照
+        why: 先把页面压成带引用编号的无障碍树，显著降低 agent 的 token 消耗与误点率。
+      - url: https://github.com/browser-use/browser-use
+        role: 通用浏览器代理
+        why: 用成熟的 Python 代理库串起多步点击、填写和结果断言。
+      - url: https://github.com/ChromeDevTools/chrome-devtools-mcp
+        role: 开发调试通道
+        why: 需要看网络请求与控制台时，再通过 MCP 接上真实 DevTools。
+
+  - id: short-video
+    title: 短视频批量生产线
+    scene: 从一个选题到多条带配音、字幕和不同开头的视频变体
+    tags: [视频, 内容生产, 配音]
+    steps:
+      - url: https://github.com/harry0703/MoneyPrinterTurbo
+        role: 选题成片
+        why: 按关键词一键产出带字幕的初版短视频，先解决「有没有」。
+      - url: https://elevenlabs.io
+        role: 多语种配音
+        why: 用自然语音替换机械配音，快速试不同语种与语气。
+      - url: https://www.capcut.com
+        role: 人工精修
+        why: 最后在剪辑器里校对节奏与画面，避免全自动产出不可用。
+      - url: https://github.com/hypit-ai/hypit
+        role: 变体放大
+        why: 对跑通的版本一次生成换词、换素材的多个变体做 A/B 测试。
+
+  - id: solo-ops
+    title: 一人公司自动化中台
+    scene: 把表单、客服、内容分发和内部 Agent 串成一套可观测的流程
+    tags: [工作流, 自动化, 低代码]
+    steps:
+      - url: https://n8n.io
+        role: 流程编排
+        why: 用可自托管的编排器连起 SaaS 与内部接口，掌握数据与执行日志。
+      - url: https://github.com/Activepieces/activepieces
+        role: 模板与片段
+        why: 复用现成自动化模板，减少从零搭连接器的时间。
+      - url: https://dify.ai
+        role: Agent 应用
+        why: 把需要判断的环节封装成带知识库的 Agent，交给流程调用。
+
+  - id: learn-agent
+    title: 从零学会做智能体
+    scene: 先搭认知框架，再读工程文档，最后落到可维护的类型化实现
+    tags: [教程, 学习路线, Agent]
+    steps:
+      - url: https://github.com/datawhalechina/hello-agents
+        role: 系统入门
+        why: 先用中文教程建立智能体原理与整体地图，避免一上来陷进框架细节。
+      - url: https://python.langchain.com
+        role: 工程概念
+        why: 对照官方文档理解链、工具调用与检索的抽象边界。
+      - url: https://github.com/pydantic/pydantic-ai
+        role: 类型化落地
+        why: 用类型约束把原型收敛成可测试、可维护的实现。
+
+  - id: local-llm-stack
+    title: 本地模型三件套
+    scene: 在一台机器上完成模型运行、对话界面和客观评测
+    tags: [本地推理, 评测, 自托管]
+    steps:
+      - url: https://github.com/ollama/ollama
+        role: 模型运行
+        why: 一条命令拉起本地模型，统一各类开源权重的运行方式。
+      - url: https://github.com/open-webui/open-webui
+        role: 对话界面
+        why: 给本地模型配一个可用、可分享的 Web UI，方便非命令行同事试用。
+      - url: https://github.com/open-compass/opencompass
+        role: 能力评测
+        why: 换模型或换量化版本后先跑一次评测，用数据决定要不要切换。
+
+  - id: image-pipeline
+    title: 商品图精修流水线
+    scene: 从抠图、风格重绘到高清放大，做出可上架的一组商品视觉
+    tags: [图像, 设计, 电商]
+    steps:
+      - url: https://segment-anything.com/
+        role: 主体分割
+        why: 先用通用分割模型抠出干净主体，保留边缘细节。
+      - url: https://www.remove.bg
+        role: 背景清理
+        why: 对批量小图用在线工具快速去底，省掉手工抠图。
+      - url: https://www.recraft.ai
+        role: 风格生成
+        why: 在统一风格约束下生成场景图与延展版式，保持品牌一致性。
+      - url: https://www.upscayl.org
+        role: 本地放大
+        why: 最后在本地放大到上架分辨率，避免云端上传原图。
+
+  - id: report-deck
+    title: 一份能交差的汇报
+    scene: 从零散文字到图表、配图和校对完成的一页页演示稿
+    tags: [办公, PPT, 写作]
+    steps:
+      - url: https://github.com/hugohe3/ppt-master
+        role: 大纲成稿
+        why: 先把要点变成结构完整的初版演示稿，跳过空白页阶段。
+      - url: https://www.napkin.ai
+        role: 示意图
+        why: 把流程与概念文字转成示意图，减少自己画框线的时间。
+      - url: https://www.grammarly.com
+        role: 文字校对
+        why: 对外发送前统一语气与拼写，降低低级错误。

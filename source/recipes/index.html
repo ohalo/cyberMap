@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 工具情景配方库 · cyberMap</title>
+<meta name="description" content="cyberMap 情景配方库：把全站 AI 工具按具体场景串成 2-4 步可执行方案，每步给出角色、理由与站内验证证据。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/recipes/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-style:normal;font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+ --online:#16a34a;--idle:#d97706;--down:#dc2626;
+}
+body.night{
+ /* 设计稿 05 号板：VOID/SURFACE/EDGE/NEON-C/NEON-M/ONLINE/IDLE/TEXT */
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+ --online:#39ff88;--idle:#ffb020;--down:#ff5c5c;
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:780px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.rail{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 34px}
+.rail a{padding:5px 11px;border-radius:8px;border:1px solid var(--border2);
+ background:var(--solid);font-size:12px;color:var(--soft)}
+.rail a:hover{color:var(--accent);border-color:var(--accent)}
+.rcp{background:var(--surface);border:1px solid var(--border);border-radius:14px;
+ box-shadow:var(--shadow);margin:0 0 30px;overflow:hidden}
+.rcp-head{padding:18px 20px 14px;border-bottom:1px solid var(--border)}
+.rcp-head h2{margin:0 0 6px;font-size:19px;font-weight:600}
+.rcp-head .scene{margin:0;color:var(--soft);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chips span{font-size:11px;color:var(--accent);background:var(--chip);padding:2px 9px;border-radius:14px}
+.steps{list-style:none;margin:0;padding:6px 20px 18px}
+.step{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid var(--border)}
+.step:last-child{border-bottom:0}
+.step .no{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+ border:1px solid var(--accent);color:var(--accent);font-size:12px;font-weight:700;
+ font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.step .role{font-size:14px;font-weight:600;margin-bottom:4px}
+.step .why{margin:0 0 8px;color:var(--soft);font-size:13px}
+.step .site{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;
+ padding:7px 11px;border:1px solid var(--border2);border-radius:9px;background:var(--solid);font-size:12px}
+.step .site:hover{border-color:var(--accent)}
+.step .site b{color:var(--accent)}
+.step .meta{color:var(--muted);font-size:11px}
+.step .desc{color:var(--muted);font-size:11px;max-width:520px}
+.badge{display:inline-block;padding:1px 7px;border-radius:10px;font-size:10px;margin-left:6px;
+ border:1px solid var(--border2);color:var(--muted)}
+.badge.ok{color:var(--online)} .badge.down{color:var(--down)} .badge.un{color:var(--idle)}
+.foot{padding:30px 0 50px;color:var(--muted);font-size:12px;border-top:1px solid var(--border)}
+@media(max-width:720px){.step{grid-template-columns:28px 1fr;gap:10px}.hero{padding-top:38px}}
+/* ---- 设计稿 05 号板：配方库赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-rcp-design-only{display:none!important}
+body.night .dy-rcp-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{display:inline-flex;border-radius:2px;border-color:#12303f;
+ background:rgba(11,18,27,.86);font-family:"CM Mono","JetBrains Mono",monospace;
+ font-size:11px;letter-spacing:.05em}
+body.night .btn:hover{color:var(--accent2);border-color:var(--accent2)}
+body.night .wrap{max-width:1180px}
+body.night .tag{border-radius:2px;font-family:"CM Mono","JetBrains Mono",monospace;
+ font-size:10px;letter-spacing:.1em;color:var(--accent)}
+body.night .hero h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(30px,3.4vw,44px);letter-spacing:-.02em}
+body.night .hero p{font-size:13px;color:var(--muted)}
+body.night .rail a{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:"CM Mono","JetBrains Mono",monospace;font-size:11px;letter-spacing:.04em}
+body.night .rcp{border-radius:3px;border-color:#12303f}
+body.night .rcp-head h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600;letter-spacing:.02em}
+body.night .chips span{border-radius:2px;font-family:"CM Mono","JetBrains Mono",monospace;font-size:10px;letter-spacing:.08em}
+body.night .step .no{border-radius:2px;font-family:"CM Mono","JetBrains Mono",monospace}
+body.night .step .role{font-family:"CM Chakra","Chakra Petch",sans-serif}
+body.night .step .site{border-radius:2px;border-color:#12303f;background:#0b121b}
+body.night .step .site b{font-family:"CM Chakra","Chakra Petch",sans-serif}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css">
+</head>
+<body>
+<div class="dy-rcp-design-only cm-u-hud cm-u-only" id="dyRcpHud"><b>SECTION 06 // RECIPE LIBRARY</b><span class="cm-u-hud-right">9 RECIPES · 29 STEPS</span></div>
+<header class="top cm-u-nav">
+  <div class="brand">cyberMap / recipes</div>
+  <a class="brand cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i> MAP</b></a>
+  <nav class="cm-u-links cm-u-only" aria-label="全站导航"><a href="/">首页</a><a href="/daily/">每日速递</a><a href="/rank/">插件榜</a><a href="/data/">开放数据</a><a href="/recipes/" class="is-active">配方库</a><a href="/compare/">对比矩阵</a><a href="/tools/">自研工具</a><a href="/about/">关于</a></nav>
+  <div class="spacer"></div>
+  <span class="cm-u-util">
+  <a class="btn" href="/data/">开放数据</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+  </span>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="tag">Recipe library · 人工审核 · 随每日收录自动重建</div>
+    <h1>AI 工具情景配方库</h1>
+    <p>工具清单回答「有什么」，配方回答「怎么做」。这里收录 9 条具体场景，每条给出 2-4 步站内项目组合、每步的角色与选择理由。项目名、stars、健康态与收录日期全部来自站内既有验证证据，零额外探测。</p>
+    <nav class="rail" aria-label="配方导航"><a href="#rcp-00">本地私有知识库</a><a href="#rcp-01">业务指标问答不跑偏</a><a href="#rcp-02">让智能体替你操作网页</a><a href="#rcp-03">短视频批量生产线</a><a href="#rcp-04">一人公司自动化中台</a><a href="#rcp-05">从零学会做智能体</a><a href="#rcp-06">本地模型三件套</a><a href="#rcp-07">商品图精修流水线</a><a href="#rcp-08">一份能交差的汇报</a></nav>
+  </section>
+  <section class="rcp" id="rcp-00">
+    <div class="rcp-head">
+      <h2>本地私有知识库</h2>
+      <p class="scene">把 PDF、网页和笔记变成只在本机回答、且每句话都能追溯到原文的问答库</p>
+      <div class="chips"><span>本地优先</span><span>RAG</span><span>文档</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">本地推理底座</div>
+            <p class="why">先在本机跑起模型，文档与提问都不出网。</p>
+            <a class="site" href="https://github.com/ollama/ollama" target="_blank" rel="noopener">
+              <b>ollama/ollama</b><span class="badge un">未复检</span>
+              <span class="meta">★186,843 · 推理与训练框架</span>
+            </a>
+            <div class="desc">在本地一键运行与管理开源大模型的工具，支持多平台。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">文档解析</div>
+            <p class="why">把 PDF / Office 等复杂版式转成结构清晰的文本，减少后续检索噪声。</p>
+            <a class="site" href="https://github.com/docling-project/docling" target="_blank" rel="noopener">
+              <b>docling-project/docling</b><span class="badge ok">在线</span>
+              <span class="meta">★70,798 · RAG 与知识库 · 收录 2026-11-20</span>
+            </a>
+            <div class="desc">开源文档解析库，把 PDF、Word、HTML 等转为 Markdown/JSON 结构化数据，为生成式 AI 与 RAG 流程准备输入。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">检索问答</div>
+            <p class="why">在离线环境里对本地资料做带引用的问答，答案能回到原文核对。</p>
+            <a class="site" href="https://github.com/MODSetter/SurfSense" target="_blank" rel="noopener">
+              <b>MODSetter/SurfSense</b>
+              <span class="meta">★17,208 · RAG 与知识库 · 收录 2026-11-29</span>
+            </a>
+            <div class="desc">可离线私有部署的文档 AI 研究工具，连接本地文件与外部数据源，提供带引用的检索问答。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-01">
+    <div class="rcp-head">
+      <h2>业务指标问答不跑偏</h2>
+      <p class="scene">让业务同事用自然语言查数，同时锁住「收入」这类指标的统一口径</p>
+      <div class="chips"><span>数据</span><span>语义层</span><span>Text-to-SQL</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">口径目录</div>
+            <p class="why">先从元数据与业务术语生成可人工认证的语义目录，明确每个指标的定义。</p>
+            <a class="site" href="https://github.com/NVIDIA/auto-ontology" target="_blank" rel="noopener">
+              <b>NVIDIA/auto-ontology</b><span class="badge ok">在线</span>
+              <span class="meta">★13,318 · GitHub 项目 · 收录 2026-11-17</span>
+            </a>
+            <div class="desc">英伟达开源的Python框架，为数据构建语义图谱推理层，实现确定性查询生成与可解释的LLM智能体分析。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">受治理查询</div>
+            <p class="why">在语义层上把自然语言转成受控 SQL，避免模型自由发挥写出错误口径。</p>
+            <a class="site" href="https://github.com/Canner/WrenAI" target="_blank" rel="noopener">
+              <b>Canner/WrenAI</b>
+              <span class="meta">★18,425 · 办公与效率 · 收录 2026-11-29</span>
+            </a>
+            <div class="desc">开源生成式 BI 语义层，把自然语言问题转成受治理的 SQL，生成可信图表与看板。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">答案界面</div>
+            <p class="why">用生成式界面把查询结果与依据一起呈现，便于追问和复核。</p>
+            <a class="site" href="https://github.com/miurla/morphic" target="_blank" rel="noopener">
+              <b>miurla/morphic</b>
+              <span class="meta">★9,372 · 对话与搜索 · 收录 2026-11-29</span>
+            </a>
+            <div class="desc">AI 驱动的搜索引擎，检索后以生成式界面呈现带引用的答案，支持接入本地模型。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-02">
+    <div class="rcp-head">
+      <h2>让智能体替你操作网页</h2>
+      <p class="scene">把重复的网页填写、抓取与回归检查交给浏览器智能体</p>
+      <div class="chips"><span>智能体</span><span>浏览器</span><span>自动化</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">无障碍树快照</div>
+            <p class="why">先把页面压成带引用编号的无障碍树，显著降低 agent 的 token 消耗与误点率。</p>
+            <a class="site" href="https://github.com/vercel-labs/agent-browser" target="_blank" rel="noopener">
+              <b>vercel-labs/agent-browser</b><span class="badge ok">在线</span>
+              <span class="meta">★52,030 · 智能体框架 · 收录 2026-11-17</span>
+            </a>
+            <div class="desc">Vercel开源的Rust浏览器自动化CLI，以无障碍树读取页面并让AI智能体逐步操作网页元素，失败即报错。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">通用浏览器代理</div>
+            <p class="why">用成熟的 Python 代理库串起多步点击、填写和结果断言。</p>
+            <a class="site" href="https://github.com/browser-use/browser-use" target="_blank" rel="noopener">
+              <b>browser-use/browser-use</b><span class="badge un">未复检</span>
+              <span class="meta">★120,878 · 智能体框架 · 收录 2026-11-13</span>
+            </a>
+            <div class="desc">开源浏览器智能体框架，让大模型在真实浏览器中自动点击、输入并完成任务，兼容任意 LLM。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">开发调试通道</div>
+            <p class="why">需要看网络请求与控制台时，再通过 MCP 接上真实 DevTools。</p>
+            <a class="site" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">
+              <b>ChromeDevTools/chrome-devtools-mcp</b><span class="badge ok">在线</span>
+              <span class="meta">★58,699 · 智能体框架 · 收录 2026-11-22</span>
+            </a>
+            <div class="desc">把 Chrome 开发者工具通过 MCP 暴露给编码智能体，支持页面调试、检查与交互自动化。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-03">
+    <div class="rcp-head">
+      <h2>短视频批量生产线</h2>
+      <p class="scene">从一个选题到多条带配音、字幕和不同开头的视频变体</p>
+      <div class="chips"><span>视频</span><span>内容生产</span><span>配音</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">选题成片</div>
+            <p class="why">按关键词一键产出带字幕的初版短视频，先解决「有没有」。</p>
+            <a class="site" href="https://github.com/harry0703/MoneyPrinterTurbo" target="_blank" rel="noopener">
+              <b>harry0703/MoneyPrinterTurbo</b><span class="badge ok">在线</span>
+              <span class="meta">★143,590 · 视频与音频 · 收录 2026-11-15</span>
+            </a>
+            <div class="desc">基于 AI 大模型自动生成文案、配音与字幕，一键合成高清短视频的开源工作流工具。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">多语种配音</div>
+            <p class="why">用自然语音替换机械配音，快速试不同语种与语气。</p>
+            <a class="site" href="https://elevenlabs.io" target="_blank" rel="noopener">
+              <b>ElevenLabs</b><span class="badge ok">在线</span>
+              <span class="meta">视频与音频</span>
+            </a>
+            <div class="desc">AI 语音合成与声音克隆平台，支持多语言配音。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">人工精修</div>
+            <p class="why">最后在剪辑器里校对节奏与画面，避免全自动产出不可用。</p>
+            <a class="site" href="https://www.capcut.com" target="_blank" rel="noopener">
+              <b>CapCut</b><span class="badge ok">在线</span>
+              <span class="meta">视频与音频</span>
+            </a>
+            <div class="desc">剪映国际版视频编辑器，内置字幕、抠像等 AI 功能。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">04</span>
+          <div>
+            <div class="role">变体放大</div>
+            <p class="why">对跑通的版本一次生成换词、换素材的多个变体做 A/B 测试。</p>
+            <a class="site" href="https://github.com/hypit-ai/hypit" target="_blank" rel="noopener">
+              <b>hypit-ai/hypit</b>
+              <span class="meta">★31,797 · 视频与音频 · 收录 2026-11-29</span>
+            </a>
+            <div class="desc">用 AI 智能体复刻爆款视频的开源工作流，一次生成换脸、换词与素材替换的多个变体。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-04">
+    <div class="rcp-head">
+      <h2>一人公司自动化中台</h2>
+      <p class="scene">把表单、客服、内容分发和内部 Agent 串成一套可观测的流程</p>
+      <div class="chips"><span>工作流</span><span>自动化</span><span>低代码</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">流程编排</div>
+            <p class="why">用可自托管的编排器连起 SaaS 与内部接口，掌握数据与执行日志。</p>
+            <a class="site" href="https://n8n.io" target="_blank" rel="noopener">
+              <b>n8n</b><span class="badge ok">在线</span>
+              <span class="meta">智能体与自动化</span>
+            </a>
+            <div class="desc">开源工作流自动化平台，内置 AI 节点与自托管智能体。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">模板与片段</div>
+            <p class="why">复用现成自动化模板，减少从零搭连接器的时间。</p>
+            <a class="site" href="https://github.com/Activepieces/activepieces" target="_blank" rel="noopener">
+              <b>Activepieces/activepieces</b><span class="badge ok">在线</span>
+              <span class="meta">★25,626 · 智能体与自动化 · 收录 2026-11-20</span>
+            </a>
+            <div class="desc">开源自动化平台，用可视化流程连接 AI 智能体与数百款应用，支持自托管，用于搭建客服、运营等自动化工作流。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">Agent 应用</div>
+            <p class="why">把需要判断的环节封装成带知识库的 Agent，交给流程调用。</p>
+            <a class="site" href="https://dify.ai" target="_blank" rel="noopener">
+              <b>Dify</b><span class="badge ok">在线</span>
+              <span class="meta">智能体与自动化</span>
+            </a>
+            <div class="desc">开源 LLM 应用开发平台，可视化编排智能体与知识库。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-05">
+    <div class="rcp-head">
+      <h2>从零学会做智能体</h2>
+      <p class="scene">先搭认知框架，再读工程文档，最后落到可维护的类型化实现</p>
+      <div class="chips"><span>教程</span><span>学习路线</span><span>Agent</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">系统入门</div>
+            <p class="why">先用中文教程建立智能体原理与整体地图，避免一上来陷进框架细节。</p>
+            <a class="site" href="https://github.com/datawhalechina/hello-agents" target="_blank" rel="noopener">
+              <b>datawhalechina/hello-agents</b>
+              <span class="meta">★88,152 · 提示词与教程 · 收录 2026-11-29</span>
+            </a>
+            <div class="desc">Datawhale 开源智能体教程，从原理到实践系统讲解如何从头构建 AI 智能体。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">工程概念</div>
+            <p class="why">对照官方文档理解链、工具调用与检索的抽象边界。</p>
+            <a class="site" href="https://python.langchain.com" target="_blank" rel="noopener">
+              <b>LangChain 文档</b><span class="badge ok">在线</span>
+              <span class="meta">提示词与教程</span>
+            </a>
+            <div class="desc">LangChain Python 版官方文档与开发教程。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">类型化落地</div>
+            <p class="why">用类型约束把原型收敛成可测试、可维护的实现。</p>
+            <a class="site" href="https://github.com/pydantic/pydantic-ai" target="_blank" rel="noopener">
+              <b>pydantic/pydantic-ai</b><span class="badge ok">在线</span>
+              <span class="meta">★21,357 · 智能体框架 · 收录 2026-11-24</span>
+            </a>
+            <div class="desc">Pydantic 官方 AI Agent 开发框架，端到端类型安全，支持实时语音、图像生成、嵌入与多模型接入。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-06">
+    <div class="rcp-head">
+      <h2>本地模型三件套</h2>
+      <p class="scene">在一台机器上完成模型运行、对话界面和客观评测</p>
+      <div class="chips"><span>本地推理</span><span>评测</span><span>自托管</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">模型运行</div>
+            <p class="why">一条命令拉起本地模型，统一各类开源权重的运行方式。</p>
+            <a class="site" href="https://github.com/ollama/ollama" target="_blank" rel="noopener">
+              <b>ollama/ollama</b><span class="badge un">未复检</span>
+              <span class="meta">★186,843 · 推理与训练框架</span>
+            </a>
+            <div class="desc">在本地一键运行与管理开源大模型的工具，支持多平台。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">对话界面</div>
+            <p class="why">给本地模型配一个可用、可分享的 Web UI，方便非命令行同事试用。</p>
+            <a class="site" href="https://github.com/open-webui/open-webui" target="_blank" rel="noopener">
+              <b>open-webui/open-webui</b><span class="badge un">未复检</span>
+              <span class="meta">★158,529 · GitHub 项目</span>
+            </a>
+            <div class="desc">自托管的 AI 对话 Web 界面，可对接 Ollama 与多种 API。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">能力评测</div>
+            <p class="why">换模型或换量化版本后先跑一次评测，用数据决定要不要切换。</p>
+            <a class="site" href="https://github.com/open-compass/opencompass" target="_blank" rel="noopener">
+              <b>open-compass/opencompass</b>
+              <span class="meta">★7,644 · GitHub 项目 · 收录 2026-11-26</span>
+            </a>
+            <div class="desc">开源大模型评测平台，覆盖推理、代码、安全与长上下文等基准，支持主流商业与开源模型。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-07">
+    <div class="rcp-head">
+      <h2>商品图精修流水线</h2>
+      <p class="scene">从抠图、风格重绘到高清放大，做出可上架的一组商品视觉</p>
+      <div class="chips"><span>图像</span><span>设计</span><span>电商</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">主体分割</div>
+            <p class="why">先用通用分割模型抠出干净主体，保留边缘细节。</p>
+            <a class="site" href="https://segment-anything.com/" target="_blank" rel="noopener">
+              <b>Segment Anything | Meta AI</b><span class="badge un">未复检</span>
+              <span class="meta">图像与设计</span>
+            </a>
+            <div class="desc">Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">背景清理</div>
+            <p class="why">对批量小图用在线工具快速去底，省掉手工抠图。</p>
+            <a class="site" href="https://www.remove.bg" target="_blank" rel="noopener">
+              <b>Remove.bg</b><span class="badge ok">在线</span>
+              <span class="meta">图像与设计</span>
+            </a>
+            <div class="desc">AI 一键去除图片背景的在线工具，支持批量处理。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">风格生成</div>
+            <p class="why">在统一风格约束下生成场景图与延展版式，保持品牌一致性。</p>
+            <a class="site" href="https://www.recraft.ai" target="_blank" rel="noopener">
+              <b>Recraft</b><span class="badge un">未复检</span>
+              <span class="meta">图像与设计</span>
+            </a>
+            <div class="desc">可生成矢量图与品牌设计素材的 AI 设计工具。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">04</span>
+          <div>
+            <div class="role">本地放大</div>
+            <p class="why">最后在本地放大到上架分辨率，避免云端上传原图。</p>
+            <a class="site" href="https://www.upscayl.org" target="_blank" rel="noopener">
+              <b>Upscayl</b><span class="badge un">未复检</span>
+              <span class="meta">图像与设计</span>
+            </a>
+            <div class="desc">开源 AI 图像超分辨率工具，可在本地离线放大图片。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="rcp" id="rcp-08">
+    <div class="rcp-head">
+      <h2>一份能交差的汇报</h2>
+      <p class="scene">从零散文字到图表、配图和校对完成的一页页演示稿</p>
+      <div class="chips"><span>办公</span><span>PPT</span><span>写作</span></div>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="no">01</span>
+          <div>
+            <div class="role">大纲成稿</div>
+            <p class="why">先把要点变成结构完整的初版演示稿，跳过空白页阶段。</p>
+            <a class="site" href="https://github.com/hugohe3/ppt-master" target="_blank" rel="noopener">
+              <b>hugohe3/ppt-master</b><span class="badge ok">在线</span>
+              <span class="meta">★77,962 · 办公与效率 · 收录 2026-11-18</span>
+            </a>
+            <div class="desc">把文档或主题自动生成原生 PowerPoint 的开源工具，支持形状、图表、动画与模板套用。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">02</span>
+          <div>
+            <div class="role">示意图</div>
+            <p class="why">把流程与概念文字转成示意图，减少自己画框线的时间。</p>
+            <a class="site" href="https://www.napkin.ai" target="_blank" rel="noopener">
+              <b>Napkin AI</b><span class="badge ok">在线</span>
+              <span class="meta">办公与效率</span>
+            </a>
+            <div class="desc">把文字自动转成图表、流程图与信息图的 AI 工具。</div>
+          </div>
+        </li>
+        <li class="step">
+          <span class="no">03</span>
+          <div>
+            <div class="role">文字校对</div>
+            <p class="why">对外发送前统一语气与拼写，降低低级错误。</p>
+            <a class="site" href="https://www.grammarly.com" target="_blank" rel="noopener">
+              <b>Grammarly</b><span class="badge ok">在线</span>
+              <span class="meta">办公与效率</span>
+            </a>
+            <div class="desc">AI 英文写作校对工具，检查语法、语气与表达清晰度。</div>
+          </div>
+        </li>
+    </ol>
+  </section>
+  <section class="foot">
+    配方步骤由人工审核的 source/_data/recipes.yml 定义 · 只引用站内已收录项目，未命中则整条跳过 · stars 以 api.github.com 实探证据为准 · 健康态来自站点存活复检。
+  </section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';
+    apply();
+  });
+})();
+</script>
+</body>
+</html>

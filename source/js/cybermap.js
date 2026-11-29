@@ -207,7 +207,7 @@
   /* ---- 设计稿 01 号板：顶栏导航 ----
      原主题顶栏在赛博态只露出右侧几个胶囊，左侧被原侧栏占住；02 号板里
      分类导航由 .cm-matrix-rail 承担，所以这里把顶栏补成设计稿的
-     cyber MAP + 五个页面入口。原 switch-mode 节点不移动，经典态零改动。 */
+     cyber MAP + 全站页面入口（含配方库与对比矩阵）。原 switch-mode 节点不移动，经典态零改动。 */
   function injectDesignNav() {
     /* 首页/分类页用 .user-info-menu；文章/关于页用 .navbar-inner（horizontal-menu）。
        两套顶栏都注入同一份设计导航，避免文章页赛博态仍是原主题浅色栏。 */
@@ -223,7 +223,8 @@
     var here = (location.pathname || '/').replace(/\/+$/, '') || '/';
     var LINKS = [
       ['/', '首页'], ['/daily/', '每日速递'], ['/rank/', '插件榜'],
-      ['/data/', '开放数据'], ['/tools/', '自研工具'], ['/about/', '关于']
+      ['/data/', '开放数据'], ['/recipes/', '配方库'],
+      ['/compare/', '对比矩阵'], ['/tools/', '自研工具'], ['/about/', '关于']
     ];
     var brand = el('li', 'cm-site-brand cm-design-only',
       '<a href="/" aria-label="cyberMap 首页">' +

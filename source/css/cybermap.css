@@ -2599,6 +2599,9 @@ body.night .cm-site-links a.is-active::after {
 .user-info-navbar .user-info-menu > li.cm-site-brand,
 .user-info-navbar .user-info-menu > li.cm-site-links { margin-right: 0 !important; }
 body.night .user-info-navbar .user-info-menu > li.switch-mode { margin-left: auto !important; }
+@media (max-width: 1199px) {
+  body.night .user-info-navbar .user-info-menu > li.cm-site-links { gap: 14px; }
+}
 @media (max-width: 991px) {
   body.night .user-info-navbar .user-info-menu { gap: 16px; padding: 0 14px; overflow-x: auto; }
   body.night .cm-site-links { gap: 14px; }
