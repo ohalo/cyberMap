@@ -7,6 +7,7 @@
   <body>
     <outline text="AI 工具箱">
       <outline text="对话与搜索" title="对话与搜索">
+        <outline type="link" text="miurla/morphic" title="miurla/morphic" url="https://github.com/miurla/morphic" htmlUrl="https://github.com/miurla/morphic" description="AI 驱动的搜索引擎，检索后以生成式界面呈现带引用的答案，支持接入本地模型。" />
         <outline type="link" text="Denizen Blu One" title="Denizen Blu One" url="https://denizenblu.com" htmlUrl="https://denizenblu.com" description="提供多模型统一订阅与 OpenAI 兼容 API 的在线 AI 服务，按年计费、不按 token 收费。" />
         <outline type="link" text="GlobalGPT" title="GlobalGPT" url="https://glbgpt.com" htmlUrl="https://glbgpt.com" description="聚合 ChatGPT、Claude、Gemini 及图像视频模型的一站式订阅平台，用一个账号访问多款主流 AI 服务。" />
         <outline type="link" text="magpie" title="magpie" url="https://usemagpie.ai" htmlUrl="https://usemagpie.ai" description="本地 AI 模型网关，统一接入 DeepSeek、Claude、Kimi 等模型订阅，供各类编码智能体按需切换。" />
@@ -45,6 +46,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="hypit-ai/hypit" title="hypit-ai/hypit" url="https://github.com/hypit-ai/hypit" htmlUrl="https://github.com/hypit-ai/hypit" description="用 AI 智能体复刻爆款视频的开源工作流，一次生成换脸、换词与素材替换的多个变体。" />
         <outline type="link" text="Viggle" title="Viggle" url="https://viggle.ai" htmlUrl="https://viggle.ai" description="Viggle 的 AI 视频与 3D 创作平台，支持视频改写、3D 场景与角色动作生成。" />
         <outline type="link" text="calesthio/OpenMontage" title="calesthio/OpenMontage" url="https://github.com/calesthio/OpenMontage" htmlUrl="https://github.com/calesthio/OpenMontage" description="开源智能体视频制作系统，从脚本自动生成素材、配音与剪辑，内置十二条流水线和数百项技能。" />
         <outline type="link" text="debpalash/VoiceStudio" title="debpalash/VoiceStudio" url="https://github.com/debpalash/VoiceStudio" htmlUrl="https://github.com/debpalash/VoiceStudio" description="完全本地运行的开源配音工作室，支持声音克隆、音色设计、视频配音与转写，覆盖六百余种语言。" />
@@ -67,6 +69,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="OpenHands/OpenHands" title="OpenHands/OpenHands" url="https://github.com/OpenHands/OpenHands" htmlUrl="https://github.com/OpenHands/OpenHands" description="开源 AI 软件开发智能体平台，在沙箱中自主完成代码编写、运行、调试与任务协作。" />
         <outline type="link" text="mdiri-ai/SoduWork" title="mdiri-ai/SoduWork" url="https://github.com/mdiri-ai/SoduWork" htmlUrl="https://github.com/mdiri-ai/SoduWork" description="多智能体开发工作台：以请求单与验收标准为核心，不同 AI 模型分别执行与交叉审查，人类最终签核。" />
         <outline type="link" text="pierridotite/mobile-agent-testers" title="pierridotite/mobile-agent-testers" url="https://github.com/pierridotite/mobile-agent-testers" htmlUrl="https://github.com/pierridotite/mobile-agent-testers" description="用编码智能体在 iOS 模拟器与安卓仿真器上并行测试移动应用，自动发现流程、翻译与无障碍缺陷。" />
         <outline type="link" text="github/gh-aw" title="github/gh-aw" url="https://github.com/github/gh-aw" htmlUrl="https://github.com/github/gh-aw" description="GitHub 官方智能体工作流工具，用 Markdown 描述 CI 任务并编译成含推理步骤的 Actions。" />
@@ -95,6 +98,7 @@
         <outline type="link" text="Hocoos" title="Hocoos" url="http://Hocoos.com" htmlUrl="http://Hocoos.com" description="这是一个AI网站生成工具,可以自动设计和生成网站。" />
       </outline>
       <outline text="办公与效率" title="办公与效率">
+        <outline type="link" text="Canner/WrenAI" title="Canner/WrenAI" url="https://github.com/Canner/WrenAI" htmlUrl="https://github.com/Canner/WrenAI" description="开源生成式 BI 语义层，把自然语言问题转成受治理的 SQL，生成可信图表与看板。" />
         <outline type="link" text="OLVA" title="OLVA" url="https://olva.ai" htmlUrl="https://olva.ai" description="无需以机器人身份入会的实时 AI 会议助手，提供多语转写、实时问答、对话辅导与可搜索的会议记忆。" />
         <outline type="link" text="SoftSync AI" title="SoftSync AI" url="https://softsync.ai" htmlUrl="https://softsync.ai" description="面向初创团队的 AI CRM，整合线索、会议纪要、邮件跟进与报表，支持 MCP 与 API 接入。" />
         <outline type="link" text="dream-num/univer" title="dream-num/univer" url="https://github.com/dream-num/univer" htmlUrl="https://github.com/dream-num/univer" description="AI 办公 SDK，为应用嵌入文档编辑、表格计算与多人协作能力，构建自研 AI Office。" />
@@ -117,6 +121,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="assafelovic/gpt-researcher" title="assafelovic/gpt-researcher" url="https://github.com/assafelovic/gpt-researcher" htmlUrl="https://github.com/assafelovic/gpt-researcher" description="自主研究智能体，用任意大模型对网页与本地资料做深度检索并输出带引用的报告。" />
         <outline type="link" text="iflytek/astron-rpa" title="iflytek/astron-rpa" url="https://github.com/iflytek/astron-rpa" htmlUrl="https://github.com/iflytek/astron-rpa" description="科大讯飞开源的 Agent-ready RPA 套件，把遗留系统的 GUI 操作封装成可供智能体调用的自动化动作。" />
         <outline type="link" text="HKUDS/CLI-Anything" title="HKUDS/CLI-Anything" url="https://github.com/HKUDS/CLI-Anything" htmlUrl="https://github.com/HKUDS/CLI-Anything" description="让所有软件智能体原生的工具集，把现有 CLI 软件包装成智能体可直接调用的接口，配套 CLI-Hub 目录。" />
         <outline type="link" text="Activepieces/activepieces" title="Activepieces/activepieces" url="https://github.com/Activepieces/activepieces" htmlUrl="https://github.com/Activepieces/activepieces" description="开源自动化平台，用可视化流程连接 AI 智能体与数百款应用，支持自托管，用于搭建客服、运营等自动化工作流。" />
@@ -222,6 +227,9 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="MODSetter/SurfSense" title="MODSetter/SurfSense" url="https://github.com/MODSetter/SurfSense" htmlUrl="https://github.com/MODSetter/SurfSense" description="可离线私有部署的文档 AI 研究工具，连接本地文件与外部数据源，提供带引用的检索问答。" />
+        <outline type="link" text="arc53/DocsGPT" title="arc53/DocsGPT" url="https://github.com/arc53/DocsGPT" htmlUrl="https://github.com/arc53/DocsGPT" description="私有化 AI 平台，提供文档分析、企业搜索、深度研究与智能体构建，支持多模型接入。" />
+        <outline type="link" text="VectifyAI/PageIndex" title="VectifyAI/PageIndex" url="https://github.com/VectifyAI/PageIndex" htmlUrl="https://github.com/VectifyAI/PageIndex" description="无向量数据库的 RAG 文档索引框架，用推理式树索引与检索替代分块和嵌入。" />
         <outline type="link" text="volcengine/OpenViking" title="volcengine/OpenViking" url="https://github.com/volcengine/OpenViking" htmlUrl="https://github.com/volcengine/OpenViking" description="火山引擎开源的自演进上下文数据库，统一智能体记忆、RAG 检索与技能管理。" />
         <outline type="link" text="alibaba/zvec" title="alibaba/zvec" url="https://github.com/alibaba/zvec" htmlUrl="https://github.com/alibaba/zvec" description="阿里开源的轻量级进程内向量数据库，C++ 实现，直接嵌入应用即可做高速向量检索，面向 RAG 与边缘场景。" />
         <outline type="link" text="yjid/kensaku" title="yjid/kensaku" url="https://github.com/yjid/kensaku" htmlUrl="https://github.com/yjid/kensaku" description="开源本地文件检索工具，索引文档、代码和截图文字，支持 OCR 与语义搜索，可经只读 MCP 供智能体调用。" />
@@ -240,6 +248,7 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="Leonxlnx/taste-skill" title="Leonxlnx/taste-skill" url="https://github.com/Leonxlnx/taste-skill" htmlUrl="https://github.com/Leonxlnx/taste-skill" description="面向编码智能体的技能集，用艺术指导、参考图与浏览器实测改善生成界面的视觉质量。" />
         <outline type="link" text="NVIDIA/OpenShell" title="NVIDIA/OpenShell" url="https://github.com/NVIDIA/OpenShell" htmlUrl="https://github.com/NVIDIA/OpenShell" description="NVIDIA 开源的智能体安全运行时，用内核级沙箱与外部策略监督隔离智能体执行，保护凭据与出站流量。" />
         <outline type="link" text="AgnesAI-Labs/agnes-harness" title="AgnesAI-Labs/agnes-harness" url="https://github.com/AgnesAI-Labs/agnes-harness" htmlUrl="https://github.com/AgnesAI-Labs/agnes-harness" description="双系统智能体运行底座：9B 小模型负责工具选择等高频决策，大模型负责意图拆解与异常兜底。" />
         <outline type="link" text="vercel-labs/ui" title="vercel-labs/ui" url="https://github.com/vercel-labs/ui" htmlUrl="https://github.com/vercel-labs/ui" description="Vercel Labs 开源的智能体界面行为库，把键盘导航、焦点与弹层交互拆成跨框架可组合能力。" />
@@ -285,6 +294,7 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="datawhalechina/hello-agents" title="datawhalechina/hello-agents" url="https://github.com/datawhalechina/hello-agents" htmlUrl="https://github.com/datawhalechina/hello-agents" description="Datawhale 开源智能体教程，从原理到实践系统讲解如何从头构建 AI 智能体。" />
         <outline type="link" text="rasbt/LLMs-from-scratch" title="rasbt/LLMs-from-scratch" url="https://github.com/rasbt/LLMs-from-scratch" htmlUrl="https://github.com/rasbt/LLMs-from-scratch" description="从零用 PyTorch 实现类 ChatGPT 大模型的渐进式教程，覆盖注意力机制、微调与指令对齐。" />
         <outline type="link" text="词图PromptTool - AI绘画资料管理网站" title="词图PromptTool - AI绘画资料管理网站" url="https://www.prompttool.com/NovelAI" htmlUrl="https://www.prompttool.com/NovelAI" description="词图PromptTool - AI绘画资料管理网站" />
         <outline type="link" text="Prompt Engineering Guide" title="Prompt Engineering Guide" url="https://www.promptingguide.ai" htmlUrl="https://www.promptingguide.ai" description="系统化提示词工程教程，覆盖技巧、模型与应用场景。" />

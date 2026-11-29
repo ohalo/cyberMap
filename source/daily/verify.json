@@ -393,6 +393,25 @@
         }
       ],
       "review": 1
+    },
+    "2026-11-29": {
+      "added": 10,
+      "checked": 15,
+      "fail": 2,
+      "pass": 13,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/lfnovo/open-notebook",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/experientiallabs/experiential",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -744,6 +763,24 @@
       "title": "GitHub - anthropics/skills: Public repository for Agent Skills · GitHub",
       "verdict": "pass"
     },
+    "github.com/arc53/docsgpt": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "gpt",
+        "llm"
+      ],
+      "checked_at": "2026-11-29T10:28:26+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-28T19:45:56Z",
+      "stars": 18391,
+      "title": "GitHub - arc53/DocsGPT: Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API con",
+      "verdict": "pass"
+    },
     "github.com/ashhart/tensorfold": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -758,6 +795,23 @@
       "pushed_at": "2026-11-20T02:51:05Z",
       "stars": 2346,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/assafelovic/gpt-researcher": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "gpt",
+        "llm"
+      ],
+      "checked_at": "2026-11-29T10:28:27+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-28T18:34:39Z",
+      "stars": 30974,
+      "title": "GitHub - assafelovic/gpt-researcher: An autonomous agent that conducts deep research on any data using any LLM providers · GitHub",
       "verdict": "pass"
     },
     "github.com/autonomous-ai/openharness": {
@@ -907,6 +961,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/canner/wrenai": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "llm",
+        "text[- ]to[- ]"
+      ],
+      "checked_at": "2026-11-29T10:28:25+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-11-27T11:25:14Z",
+      "stars": 18425,
+      "title": "GitHub - Canner/WrenAI: GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted d",
+      "verdict": "pass"
+    },
     "github.com/chesterra/cccc": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -1048,6 +1120,23 @@
       "pushed_at": "2026-11-14T17:28:43Z",
       "stars": 103314,
       "title": "GitHub - D4Vinci/Scrapling: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy, join here: https://discord.gg/",
+      "verdict": "pass"
+    },
+    "github.com/datawhalechina/hello-agents": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "agent",
+        "llm",
+        "rag\\b",
+        "智能体"
+      ],
+      "checked_at": "2026-11-29T10:28:33+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-11-13T12:20:01Z",
+      "stars": 88152,
+      "title": "GitHub - datawhalechina/hello-agents: 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 · GitHub",
       "verdict": "pass"
     },
     "github.com/debpalash/voicestudio": {
@@ -1528,6 +1617,22 @@
       "title": "GitHub - HKUDS/CLI-Anything: &quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/ · GitHub",
       "verdict": "pass"
     },
+    "github.com/hkuds/deeptutor": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "rag\\b"
+      ],
+      "checked_at": "2026-11-29T10:28:31+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-28T18:01:23Z",
+      "stars": 64041,
+      "title": "GitHub - HKUDS/DeepTutor: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/hkuds/nanobot": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1607,6 +1712,23 @@
       "title": "GitHub - hugohe3/ppt-master: AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand",
       "verdict": "pass"
     },
+    "github.com/hypit-ai/hypit": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "llm"
+      ],
+      "checked_at": "2026-11-29T10:28:35+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-11-25T09:43:23Z",
+      "stars": 31797,
+      "title": "GitHub - hypit-ai/hypit: Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and ge",
+      "verdict": "pass"
+    },
     "github.com/iflytek/astron-rpa": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1684,6 +1806,20 @@
       "pushed_at": "2026-11-20T06:15:53Z",
       "stars": 489,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/jakubkrehel/skills": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "agent"
+      ],
+      "checked_at": "2026-11-29T10:28:36+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-19T04:11:32Z",
+      "stars": 12978,
+      "title": "GitHub - jakubkrehel/skills: A collection of agent skills that help you build great interfaces. · GitHub",
       "verdict": "pass"
     },
     "github.com/jesdga95/basalt": {
@@ -1887,6 +2023,22 @@
       "title": "GitHub - langflow-ai/langflow: Langflow is a powerful tool for building and deploying AI-powered agents and workflows. · GitHub",
       "verdict": "pass"
     },
+    "github.com/leonxlnx/taste-skill": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-11-29T10:28:34+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-26T23:58:12Z",
+      "stars": 122677,
+      "title": "GitHub - Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages · GitHub",
+      "verdict": "pass"
+    },
     "github.com/mastra-ai/mastra": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2043,6 +2195,22 @@
       "title": "GitHub - MiniMax-AI/MiniMax-MCP: Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation A",
       "verdict": "pass"
     },
+    "github.com/miurla/morphic": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "generative",
+        "ollama"
+      ],
+      "checked_at": "2026-11-29T10:28:24+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-28T02:08:32Z",
+      "stars": 9372,
+      "title": "GitHub - miurla/morphic: An AI-powered search engine with a generative UI · GitHub",
+      "verdict": "pass"
+    },
     "github.com/modelflare-ai/anymodelbot": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -2059,6 +2227,21 @@
       "pushed_at": "2026-11-22T18:58:42Z",
       "stars": 4975,
       "title": "GitHub - modelflare-ai/AnyModelBot: 🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepS",
+      "verdict": "pass"
+    },
+    "github.com/modsetter/surfsense": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "llm"
+      ],
+      "checked_at": "2026-11-29T10:28:23+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-26T23:30:34Z",
+      "stars": 17208,
+      "title": "GitHub - MODSetter/SurfSense: Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg",
       "verdict": "pass"
     },
     "github.com/mvanhorn/cli-printing-press": {
@@ -2358,6 +2541,26 @@
       "title": "GitHub - open-webui/open-webui: User-friendly AI Interface (Supports Ollama, OpenAI API, ...) · GitHub",
       "verdict": "pass"
     },
+    "github.com/openhands/openhands": {
+      "ai_hits": 7,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt",
+        "llm",
+        "openai"
+      ],
+      "checked_at": "2026-11-29T10:28:37+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-29T00:38:36Z",
+      "stars": 94519,
+      "title": "GitHub - OpenHands/OpenHands: 🙌 OpenHands: AI-Driven Development · GitHub",
+      "verdict": "pass"
+    },
     "github.com/openobserve/openobserve": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -2515,6 +2718,23 @@
       "pushed_at": "2026-11-24T01:58:28Z",
       "stars": 21357,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/quivrhq/quivr": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "chatgpt",
+        "gpt",
+        "llm"
+      ],
+      "checked_at": "2026-11-29T10:28:29+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-29T01:12:07Z",
+      "stars": 39666,
+      "title": "GitHub - The-Vibe-Company/quivr: An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for f",
       "verdict": "pass"
     },
     "github.com/rasbt/llms-from-scratch": {
@@ -2967,6 +3187,23 @@
       "pushed_at": "2026-11-19T22:32:56Z",
       "stars": 15767,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/vectifyai/pageindex": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-11-29T10:28:30+08:00",
+      "date": "2026-11-29",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-28T21:19:30Z",
+      "stars": 40833,
+      "title": "GitHub - VectifyAI/PageIndex: 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG · GitHub",
       "verdict": "pass"
     },
     "github.com/vercel-labs/agent-browser": {
@@ -3470,13 +3707,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 134,
-    "checked": 252,
-    "days": 16,
-    "fail": 24,
-    "pass": 202,
+    "added": 144,
+    "checked": 267,
+    "days": 17,
+    "fail": 26,
+    "pass": 215,
     "review": 26,
-    "verified_sites": 194
+    "verified_sites": 207
   },
   "warnings": []
 }
