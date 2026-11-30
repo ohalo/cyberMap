@@ -106,6 +106,7 @@
               '<a href="/rank/">AI 插件榜</a>' +
               '<a href="/daily/">每日速递</a>' +
               '<a href="/tools/">自研小工具</a>' +
+              '<a href="/learn/">AI 学习中心</a>' +
               '<a href="/daily/feed.xml">RSS 订阅</a></div>' +
             '<div class="cm-footer-col"><h5>更多</h5>' +
               '<a href="/about/">关于本站</a>' +
@@ -225,7 +226,7 @@
       ['/', '首页'], ['/daily/', '每日速递'], ['/rank/', '插件榜'],
       ['/data/', '开放数据'], ['/recipes/', '配方库'],
       ['/compare/', '对比矩阵'], ['/picker/', '选型罗盘'],
-      ['/tools/', '自研工具'], ['/about/', '关于']
+      ['/tools/', '自研工具'], ['/learn/', '学习中心'], ['/about/', '关于']
     ];
     var brand = el('li', 'cm-site-brand cm-design-only',
       '<a href="/" aria-label="cyberMap 首页">' +

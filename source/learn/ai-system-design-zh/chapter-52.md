@@ -1,0 +1,70 @@
+## AI 系统设计核心概念术语表
+
+- **[AI 系统设计](./chapter-02.md)：**AI 系统设计是一门学科，围绕 AI 模型（尤其是 LLM）设计完整的系统，使其能够快速、低成本、可靠、安全且可衡量地服务真实用户。
+- **[Token](https://outcomeschool.com/blog/bpe-in-llms)：**Token 是 LLM 读取和写入的一小段文本。在英文中，一个 Token 大约相当于 4 个字符。
+- **[推理](https://outcomeschool.com/blog/llm-inference-optimization)：**推理是使用训练好的模型为新输入产生输出的过程。
+- **推理服务器：**推理服务器是一种特殊的服务器，它把 LLM 加载到 GPU 内存中并响应预测请求。
+- **[vLLM](https://outcomeschool.com/blog/how-does-vllm-work)：**vLLM 是一个用于服务 LLM 的高吞吐量引擎，通过非常高效地管理 KV 缓存内存，在一块 GPU 上尽可能多地处理请求。
+- **[SGLang](https://outcomeschool.com/blog/how-does-sglang-work)：**SGLang 是一个快速的 LLM 服务引擎，尤其擅长多轮对话、结构化输出和 RAG，因为它会在多个请求之间复用共享前缀的 KV 缓存。
+- **[TensorRT-LLM](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)：**TensorRT-LLM 是 NVIDIA 自家的引擎，在运行大语言模型时能从 NVIDIA GPU 中压榨出尽可能高的速度。
+- **[LPU](https://outcomeschool.com/blog/how-does-an-lpu-work)：**LPU 是一种为单一任务打造的芯片，即运行已经训练好的大语言模型，并尽可能快地生成文本。
+- **首 Token 延迟（TTFT）：**首 Token 延迟是从发送提示词到收到第一个 Token 之间的时间。
+- **每 Token 输出时间（TPOT）：**每 Token 输出时间是生成第一个之后的每个输出 Token 所花费的时间。
+- **[预填充（Prefill）](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization)：**预填充是模型在一次传递中读取并处理整个输入提示词、并产生第一个输出 Token 的阶段。
+- **[解码（Decode）](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization)：**解码是模型逐个生成输出 Token 的阶段，并复用预填充准备好的 KV 缓存。
+- **[预填充-解码分离](https://outcomeschool.com/blog/prefill-decode-disaggregation)：**预填充-解码分离是把预填充阶段和解码阶段运行在不同 GPU 上的技术，这样它们就不会争抢同一硬件。
+- **张量并行：**张量并行是把一个模型的权重矩阵拆分到多个 GPU 上，这样一个放不进单块 GPU 的模型也能运行。
+- **[KV 缓存](https://outcomeschool.com/blog/kv-cache-in-llms)：**KV 缓存是所有先前 Token 的键（Key）和值（Value）的存储结果，计算一次后在后续每一步都复用，因此模型不必重复同样的工作。
+- **[分页注意力](https://outcomeschool.com/blog/paged-attention-in-llms)：**分页注意力是一种通过把 KV 缓存内存切分成称为「页」的固定大小小块，从而更高效地管理它的技术。
+- **[KV 缓存压缩](https://outcomeschool.com/blog/kv-cache-compression)：**KV 缓存压缩是一系列技术，在基本保持模型输出质量不变的前提下缩小 KV 缓存。
+- **[提示词缓存](https://outcomeschool.com/blog/how-does-prompt-caching-work)：**提示词缓存是一种技术，模型会保存它对提示词中重复部分已经完成的计算，以便下次复用这些结果。
+- **[语义缓存](https://outcomeschool.com/blog/how-does-semantic-caching-work)：**语义缓存是一种按照含义而非确切文字来匹配问题的缓存。
+- **[嵌入缓存](https://outcomeschool.com/blog/how-does-an-embedding-cache-work)：**嵌入缓存把一段文本的嵌入存储在一个由文本本身加上模型名称和版本构成的键下，这样我们永远不会重复计算同一个嵌入。
+- **[LLM 路由](https://outcomeschool.com/blog/llm-routing)：**LLM 路由是为每个用户查询选择合适的 LLM 的做法，而不是把所有查询都发送到同一个 LLM。
+- **[嵌入](https://outcomeschool.com/blog/what-are-embeddings)：**嵌入是一串数字，它捕捉一段文本的含义，使相似的内容彼此接近。
+- **[向量数据库](https://outcomeschool.com/blog/how-does-a-vector-database-work)：**向量数据库是专门用于存储嵌入、并非常快速地找到与给定查询最相似的嵌入的数据库。
+- **[近似最近邻（ANN）搜索](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work)：**近似最近邻搜索无需将查询与每个已存储的向量逐一比较，就能找到几乎肯定与查询最接近的向量。
+- **[RAG（检索增强生成）](https://outcomeschool.com/blog/how-does-hyde-work)：**RAG 是一种让 AI 模型使用我们自己的文档来回答的方式，而不只是使用它已经知道的内容。
+- **[分块](https://outcomeschool.com/blog/chunking-strategies-for-rag)：**分块是我们从较大的文档中切出的一小段文本。
+- **[混合搜索](https://outcomeschool.com/blog/how-does-hybrid-search-work)：**混合搜索是一种把关键词搜索和语义搜索结合起来、并将两者结果合并为最终一个排序列表的技术。
+- **[HyDE](https://outcomeschool.com/blog/how-does-hyde-work)：**HyDE 是一种技术：先让模型为问题写一个假答案，然后用这个假答案而不是原问题去搜索。
+- **[重排序器](https://outcomeschool.com/blog/how-does-a-reranker-work)：**重排序器是一个接收文档列表并重新排序的模型，把与给定问题最相关的文档放在最前面。
+- **[ColBERT](https://outcomeschool.com/blog/decoding-colbert)：**ColBERT 是一种检索方法，它为每个 Token 保留一个向量，并通过低成本的后期交互步骤来匹配查询和文档。
+- **[智能体式 RAG](https://outcomeschool.com/blog/agentic-rag)：**智能体式 RAG 是由 AI 智能体驱动检索过程的系统。
+- **[GraphRAG](https://outcomeschool.com/blog/graphrag)：**GraphRAG 是建立在知识图谱之上的 RAG，因此我们检索的是关系，而不只是分块。
+- **[无向量 RAG](https://outcomeschool.com/blog/vectorless-rag)：**无向量 RAG 是不使用嵌入或向量数据库的检索方式，由 LLM 浏览文档结构来找到答案。
+- **[上下文工程](https://outcomeschool.com/blog/context-engineering)：**上下文工程是设计、组织和管理进入 LLM 上下文窗口的一切内容的实践，使模型能够可靠地完成任务。
+- **[上下文压缩整理](https://outcomeschool.com/blog/how-does-context-compaction-work)：**上下文压缩整理是把旧对话压缩成简短摘要的技术，这样重要事实得以保留，同时上下文窗口重新获得空间。
+- **[中间信息丢失](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)：**中间信息丢失是指模型能很好利用长上下文的开头和结尾，却忽略中间内容的行为。
+- **[Token 流式输出](https://outcomeschool.com/blog/how-does-token-streaming-work)：**Token 流式输出是在模型生成每个 Token 后立即发送给用户，而不是等待完整响应。
+- **AI 网关：**AI 网关是专门为 LLM 流量设计的反向代理，是公司中所有 LLM 调用经过的单一入口。
+- **[AI 智能体](https://outcomeschool.com/blog/ai-agent)：**AI 智能体 = LLM + 指令 + 工具 + 记忆 + 一个持续运行直到达成目标的循环。
+- **[AI 智能体循环](https://outcomeschool.com/blog/ai-agent-loop)：**AI 智能体循环是智能体不断重复的「思考、行动、观察」循环，直到任务完成。
+- **[运行框架](https://outcomeschool.com/blog/harness-engineering-in-ai)：**运行框架是围绕 LLM 的代码，负责运行智能体循环、调用工具和管理上下文。
+- **[AI 编排](https://outcomeschool.com/blog/ai-orchestration)：**AI 编排是协调多个 AI 组件（如 LLM、工具、数据源和智能体）共同完成复杂任务的过程。
+- **[循环工程](https://outcomeschool.com/blog/what-is-loop-engineering)：**循环工程是设计 AI 智能体所运行的重复循环的实践，使智能体在任务上持续取得实质进展，并在恰当的时机以恰当的结果停下。
+- **[图工程](https://outcomeschool.com/blog/what-is-graph-engineering)：**图工程是把 AI 系统设计成图的实践，其中工作的每一步都是一个节点，从一步到另一步的每条路径都是一条边。
+- **[函数调用](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)：**函数调用是一种让 LLM 使用外部工具、API 和函数来完成任务的方式。它也被称为工具调用。
+- **[MCP（模型上下文协议）](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)：**MCP 是一个开放标准，为 AI 应用连接外部工具和数据定义了一种通用方式。
+- **[智能体技能](https://outcomeschool.com/blog/what-are-agent-skills)：**智能体技能是一个包含指令的文件夹，可选地还包含脚本和参考文件，AI 智能体只在任务确实需要时才会自行加载它。
+- **[AI 智能体记忆](https://outcomeschool.com/blog/ai-agent-memory)：**AI 智能体记忆是让无状态的 LLM 表现得像能跨轮次、会话和用户记住内容的系统。
+- **[多智能体系统](https://outcomeschool.com/blog/multi-agent-systems)：**多智能体系统是一组由 LLM 驱动的智能体，每个都有自己的角色，共同完成一项共享任务。
+- **[AI 子智能体](https://outcomeschool.com/blog/ai-subagents)：**AI 子智能体是一个更小、更专业的智能体，在主智能体之下工作，处理更大任务中的特定部分。
+- **A2A（Agent2Agent 协议）：**A2A 是一个开放标准，让一个智能体与另一个智能体对话，即使它们由不同团队或供应商构建。
+- **[语音 AI 智能体](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent)：**语音 AI 智能体是一个我们可以用语音与之交谈的软件程序，它也会用语音回复我们，就像和真人打电话一样。
+- **[LLM 护栏](https://outcomeschool.com/blog/how-do-llm-guardrails-work)：**LLM 护栏是围绕 LLM 的安全检查，用于控制输入和输出。
+- **[提示词注入](https://outcomeschool.com/blog/prompt-injection-in-llms)：**提示词注入是一种攻击，攻击者把自己的指令塞进 AI 应用发送给模型的文本中，使模型遵循攻击者的指令而不是开发者的指令。
+- **[LLM 水印](https://outcomeschool.com/blog/how-does-llm-watermarking-work)：**LLM 水印是模型悄悄留在它所写文本中的隐藏信号，持有密钥的检测器之后可以找到它。
+- **[AI 智能体可观测性](https://outcomeschool.com/blog/ai-agent-observability)：**AI 智能体可观测性是逐步记录并理解 AI 智能体内部所做一切的实践，让我们能看到它为何会有那样的行为。
+- **[LLM 评估](https://outcomeschool.com/blog/llm-evaluation)：**LLM 评估是衡量大语言模型在我们期望它完成的任务上表现如何的过程。
+- **[LLM 作为裁判](https://outcomeschool.com/blog/llm-as-a-judge)：**LLM 作为裁判是一种用一个大语言模型来评估另一个大语言模型输出的技术。
+- **[连续批处理](https://outcomeschool.com/blog/continuous-batching-in-llms)：**连续批处理是一种批处理方式：任何请求一完成，服务器就立即用队列中等待的新请求替换它。
+- **[投机解码](https://outcomeschool.com/blog/speculative-decoding)：**投机解码是一种技术：先快速猜测接下来的几个 Token，然后让大模型在一次运行中验证所有这些猜测。
+- **[模型量化](https://outcomeschool.com/blog/how-does-model-quantization-work)：**模型量化是以更低精度存储和计算模型数值的过程，从而让模型占用更少内存、运行更快。
+- **[知识蒸馏](https://outcomeschool.com/blog/how-does-knowledge-distillation-work)：**知识蒸馏训练一个小的学生模型去模仿一个大的教师模型。
+- **[Flash Attention](https://outcomeschool.com/blog/decoding-flash-attention)：**Flash Attention 是同样的注意力计算，只是在 GPU 上以更聪明的方式计算，从不把完整的注意力矩阵写入慢速内存。
+- **[混合专家（MoE）](https://outcomeschool.com/blog/mixture-of-experts)：**混合专家 = 许多小型专家网络 + 一个为每个 Token 选择使用哪些专家的路由器。
+- **[分组查询注意力（GQA）](https://outcomeschool.com/blog/grouped-query-attention)：**分组查询注意力通过让各组注意力头共享键和值，以小得多的 KV 缓存获得接近多头注意力的质量。
+- **[LoRA](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)：**LoRA 冻结原始模型权重，只训练少量额外的适配器权重，从而使微调成本低得多。
+
+<a id="ai-system-design-faqs"></a>

@@ -11,6 +11,7 @@
 - **`/weekly/` 每周收录周报**：按 ISO 周聚合本周新增、验证漏斗、活跃项目 Top10 与方向分布，独立 RSS。
 - **`/data/` 开放数据层**：全站导航的机器可读目录（`sites.json`）、OPML 订阅与文档页。
 - **`/rank/` 排行榜**：AI 插件与 Agent Harness 榜单，由独立流水线每日维护（本仓库的每日收录流程不改动 `source/rank/**`）。
+- **`/learn/` AI 学习中心**：独立学习板块，静态镜像三门课件——`hello-agents`（中文智能体教程）、`ai-system-design-zh`（AI 系统设计中文版）、`ai-system-design-en`（英文原版）。均为 docsify 站点，`_config.yml` 中 `learn/**` 配为 `skip_render`，原样发布。
 - **`/en/` 英文首页**：由 `scripts/build_en_site.py` 从导航数据与人工翻译表生成。
 - **双主题**：经典态与赛博态（cookie `night=1`），赛博视觉令牌与设计节点见 `source/css/cybermap.css`、`source/js/cybermap.js`。
 
@@ -34,4 +35,4 @@ npm run build       # hexo generate，产物在 public/
 
 - 线上由 Vercel 监听 `main` 推送自动构建，`push 成功 = 触发上线`。
 - 受本机沙箱限制，提交走用户级 CLI 的对象级 plumbing 模式（不读写 `.git/index`），不要手动 `git pull/add/commit`。
-- `source/rank/**`、`source/daily/**`、`source/data/**`、`source/weekly/**`、`robots.txt`、`sitemap.xml` 在 `_config.yml` 中配为 `skip_render`，原样发布。
+- `source/rank/**`、`source/daily/**`、`source/data/**`、`source/weekly/**`、`source/learn/**`、`robots.txt`、`sitemap.xml` 在 `_config.yml` 中配为 `skip_render`，原样发布。

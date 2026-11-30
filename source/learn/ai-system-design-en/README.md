@@ -1,0 +1,240 @@
+<p align="center">
+    <img alt="AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step" src="./assets/banner.png">
+</p>
+
+# AI System Design
+
+> Full English guide. 54 chapters. Use the sidebar to browse or the search box to find a topic.
+
+**AI System Design - A complete guide to learn AI System Design step by step - from LLM inference, GPUs, KV Cache, and caching to RAG, Vector Databases, AI Agents, MCP, Multi-Agent Systems, Voice AI, Guardrails, Evaluation, Observability, Cost Optimization, and a step-by-step framework to crack any AI System Design interview. Everything in one place, explained in simple words, with detailed blogs for every deep dive.**
+
+> This AI System Design guide is helpful for anyone who wants to become:
+>
+> - AI Engineer
+> - Gen AI Engineer
+> - LLM Engineer
+> - Agentic AI Engineer
+> - AI Agent Engineer
+> - Forward Deployed Engineer
+> - AI Solutions Architect
+> - AI Platform Engineer
+> - Applied AI Engineer
+> - Machine Learning Engineer
+> - MLOps Engineer
+> - LLMOps Engineer
+> - Backend Engineer building AI products
+
+---
+
+### Prepared and maintained by the **Founder** of [Outcome School](https://outcomeschool.com): Amit Shekhar
+
+### Follow Amit Shekhar
+
+- [X/Twitter](https://twitter.com/amitiitbhu)
+- [LinkedIn](https://www.linkedin.com/in/amit-shekhar-iitbhu)
+- [GitHub](https://github.com/amitshekhariitbhu)
+
+### Follow Outcome School
+
+- [YouTube](https://youtube.com/@OutcomeSchool)
+- [X/Twitter](https://x.com/outcome_school)
+- [LinkedIn](https://www.linkedin.com/company/outcomeschool)
+- [GitHub](https://github.com/OutcomeSchool)
+
+## I teach at Outcome School
+
+- [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
+
+---
+
+> **Note: AI System Design is moving very fast, so this guide will continue to grow as I write more blogs on new topics. Bookmark it and come back whenever you want a refresher. Keep learning.**
+
+---
+
+## Table of Contents
+
+- [About This AI System Design Guide](./chapter-01.md)
+- [What is AI System Design?](./chapter-02.md)
+- [Who is This AI System Design Guide For?](./chapter-03.md)
+- [What Will We Learn in This AI System Design Guide?](./chapter-04.md)
+- [How to Use This AI System Design Guide](./chapter-05.md)
+- [AI System Design Learning Path](./chapter-06.md)
+- [Why study AI System Design?](./chapter-07.md)
+- [How is AI System Design different from regular System Design?](./chapter-08.md)
+- [LLM Recap](./chapter-09.md)
+- [The Big Picture](./chapter-10.md)
+- [Inference Server](./chapter-11.md)
+  - [Choosing an Inference Engine](./chapter-11.md)
+- [AI Hardware: GPU, TPU, and LPU](./chapter-12.md)
+- [Tokens, Latency, and Throughput](./chapter-13.md)
+  - [Time to First Token (TTFT)](./chapter-13.md)
+  - [Tokens per Second (TPS)](./chapter-13.md)
+  - [Throughput](./chapter-13.md)
+  - [Cost per Token](./chapter-13.md)
+- [Prefill and Decode: The Two Phases of LLM Inference](./chapter-14.md)
+  - [Prefill](./chapter-14.md)
+  - [Decode](./chapter-14.md)
+  - [Chunked Prefill](./chapter-14.md)
+  - [Prefill-Decode Disaggregation](./chapter-14.md)
+- [Scaling AI Systems](./chapter-15.md)
+  - [Vertical Scaling](./chapter-15.md)
+  - [Horizontal Scaling](./chapter-15.md)
+  - [Tensor Parallelism](./chapter-15.md)
+  - [Pipeline Parallelism](./chapter-15.md)
+  - [How to choose](./chapter-15.md)
+- [Auto Scaling for AI](./chapter-16.md)
+- [Back-of-the-envelope Estimation for AI](./chapter-17.md)
+  - [Token Estimation](./chapter-17.md)
+  - [GPU Estimation](./chapter-17.md)
+  - [Cost Estimation](./chapter-17.md)
+- [Load Balancing for LLM Servers](./chapter-18.md)
+  - [Least Outstanding Tokens](./chapter-18.md)
+  - [Prefix-Aware Routing](./chapter-18.md)
+  - [Sticky Sessions](./chapter-18.md)
+- [Caching in AI](./chapter-19.md)
+  - [KV Cache](./chapter-19.md)
+  - [KV Cache Compression](./chapter-19.md)
+  - [Prompt Cache](./chapter-19.md)
+  - [Semantic Cache](./chapter-19.md)
+  - [Embedding Cache](./chapter-19.md)
+- [LLM Routing (Model Routing)](./chapter-20.md)
+- [Vector Database](./chapter-21.md)
+  - [Vector Index Types](./chapter-21.md)
+- [RAG (Retrieval Augmented Generation)](./chapter-22.md)
+  - [Document Parsing and Ingestion](./chapter-22.md)
+  - [Chunking Strategies](./chapter-22.md)
+  - [Hybrid Search](./chapter-22.md)
+  - [Query Transformation with HyDE](./chapter-22.md)
+  - [Reranking](./chapter-22.md)
+  - [ColBERT and Late Interaction](./chapter-22.md)
+  - [Agentic RAG](./chapter-22.md)
+  - [GraphRAG](./chapter-22.md)
+  - [Vectorless RAG](./chapter-22.md)
+- [Context Window Management](./chapter-23.md)
+  - [Context Rot, Lost in the Middle, and RoPE Decay](./chapter-23.md)
+  - [Context Engineering](./chapter-23.md)
+  - [Truncation](./chapter-23.md)
+  - [Summarization](./chapter-23.md)
+  - [Sliding Window](./chapter-23.md)
+  - [Compaction](./chapter-23.md)
+  - [Hierarchical Memory](./chapter-23.md)
+- [Streaming Responses](./chapter-24.md)
+  - [Server-Sent Events (SSE)](./chapter-24.md)
+  - [WebSockets](./chapter-24.md)
+- [Async Processing for Long AI Tasks](./chapter-25.md)
+- [Message Queues in AI Systems](./chapter-26.md)
+- [Rate Limiting in AI](./chapter-27.md)
+  - [Tokens Per Minute (TPM)](./chapter-27.md)
+  - [Requests Per Minute (RPM)](./chapter-27.md)
+  - [Concurrent Requests](./chapter-27.md)
+  - [Cost-Based Rate Limiting](./chapter-27.md)
+- [AI Gateway](./chapter-28.md)
+- [Embeddings Pipeline](./chapter-29.md)
+  - [Choosing an Embedding Model](./chapter-29.md)
+  - [Matryoshka Embeddings](./chapter-29.md)
+- [AI Agents and Agentic Systems](./chapter-30.md)
+  - [The Five Core Parts](./chapter-30.md)
+  - [How an AI Agent Works End to End](./chapter-30.md)
+  - [Types of AI Agents](./chapter-30.md)
+  - [Computer Use and Browser Agents](./chapter-30.md)
+  - [Common Failure Modes](./chapter-30.md)
+  - [AI Orchestration vs AI Agents](./chapter-30.md)
+  - [Loop Engineering](./chapter-30.md)
+  - [Graph Engineering](./chapter-30.md)
+- [Tool Calling](./chapter-31.md)
+- [Model Context Protocol (MCP)](./chapter-32.md)
+  - [How MCP works](./chapter-32.md)
+  - [Why MCP matters for AI System Design](./chapter-32.md)
+  - [When to use MCP](./chapter-32.md)
+  - [When MCP is overkill](./chapter-32.md)
+- [Agent Skills](./chapter-33.md)
+- [Structured Output](./chapter-34.md)
+- [Memory for AI Agents](./chapter-35.md)
+  - [The Memory Stack](./chapter-35.md)
+  - [The Four Core Operations](./chapter-35.md)
+  - [How Memory Flows at Runtime](./chapter-35.md)
+  - [What to Store and What Not to Store](./chapter-35.md)
+- [Multi-Agent Systems](./chapter-36.md)
+  - [The Three Pillars](./chapter-36.md)
+  - [Common Agent Roles](./chapter-36.md)
+  - [A Concrete Example: Customer Support](./chapter-36.md)
+  - [Coordination Patterns](./chapter-36.md)
+  - [AI SubAgents](./chapter-36.md)
+  - [Trade-offs](./chapter-36.md)
+  - [A2A (Agent2Agent Protocol)](./chapter-36.md)
+  - [How A2A works](./chapter-36.md)
+  - [How MCP and A2A fit together](./chapter-36.md)
+- [Multimodal Systems](./chapter-37.md)
+  - [Storage](./chapter-37.md)
+  - [Pre-processing Pipeline](./chapter-37.md)
+  - [Token Cost](./chapter-37.md)
+  - [Output Modalities](./chapter-37.md)
+  - [Latency](./chapter-37.md)
+  - [Voice and Realtime APIs](./chapter-37.md)
+  - [Edge AI and On-Device Inference](./chapter-37.md)
+- [Guardrails and Safety](./chapter-38.md)
+  - [Input Guardrails](./chapter-38.md)
+  - [Output Guardrails](./chapter-38.md)
+  - [Prompt Injection](./chapter-38.md)
+  - [AI Red Teaming](./chapter-38.md)
+  - [LLM Watermarking](./chapter-38.md)
+- [Data Privacy and Compliance](./chapter-39.md)
+  - [PII Redaction](./chapter-39.md)
+  - [Data Residency](./chapter-39.md)
+  - [No-Train and BAA Clauses](./chapter-39.md)
+  - [Voice and Multimodal Privacy](./chapter-39.md)
+  - [Audit Logs](./chapter-39.md)
+- [Observability in AI Systems](./chapter-40.md)
+- [Evaluation Pipeline](./chapter-41.md)
+  - [LLM as a Judge](./chapter-41.md)
+  - [Evaluating AI Agents](./chapter-41.md)
+- [Prompt Management](./chapter-42.md)
+  - [Programmatic Prompting with DSPy](./chapter-42.md)
+- [Cost Optimization](./chapter-43.md)
+  - [1. Use a cheaper model when possible](./chapter-43.md)
+  - [2. Use prompt caching](./chapter-43.md)
+  - [3. Use semantic cache](./chapter-43.md)
+  - [4. Shorter outputs](./chapter-43.md)
+  - [5. Self-host smaller models](./chapter-43.md)
+  - [6. Batch inference](./chapter-43.md)
+  - [7. Better retrieval (for RAG)](./chapter-43.md)
+- [Multi-Tenancy](./chapter-44.md)
+- [Fine-Tuning Infrastructure](./chapter-45.md)
+  - [Training Cluster](./chapter-45.md)
+  - [Training Data Pipeline](./chapter-45.md)
+  - [Experiment Tracking](./chapter-45.md)
+  - [Model Registry](./chapter-45.md)
+  - [Evaluation](./chapter-45.md)
+- [Inference Optimization](./chapter-46.md)
+  - [Quantization](./chapter-46.md)
+  - [Continuous Batching](./chapter-46.md)
+  - [Speculative Decoding](./chapter-46.md)
+  - [Test-time Compute (Inference-time Scaling)](./chapter-46.md)
+  - [Flash Attention](./chapter-46.md)
+  - [Mixture of Experts (MoE)](./chapter-46.md)
+  - [Model Distillation](./chapter-46.md)
+  - [Grouped Query Attention (GQA)](./chapter-46.md)
+- [Fault Tolerance](./chapter-47.md)
+  - [Timeouts](./chapter-47.md)
+  - [Retries with Backoff](./chapter-47.md)
+  - [Fallback Models](./chapter-47.md)
+  - [Graceful Degradation](./chapter-47.md)
+  - [Output Validation](./chapter-47.md)
+- [How to Solve Any AI System Design Problem](./chapter-48.md)
+  - [Step 1: Requirements](./chapter-48.md)
+  - [Step 2: AI Objective](./chapter-48.md)
+  - [Step 3: Data Preparation](./chapter-48.md)
+  - [Step 4: Architecture Design](./chapter-48.md)
+  - [Step 5: Model Selection and Prompting](./chapter-48.md)
+  - [Step 6: Evaluation](./chapter-48.md)
+  - [Step 7: Deployment and Serving](./chapter-48.md)
+  - [Step 8: Monitoring](./chapter-48.md)
+- [Real-World AI System Case Studies](./chapter-49.md)
+  - [Case Study 1: How Claude Code Works](./chapter-49.md)
+  - [Case Study 2: How Cursor Works](./chapter-49.md)
+  - [Case Study 3: Design a Real-Time Voice AI Agent](./chapter-49.md)
+- [AI System Design Interview Questions](./chapter-50.md)
+- [Quick Summary](./chapter-51.md)
+- [AI System Design Key Concepts Glossary](./chapter-52.md)
+- [AI System Design FAQs](./chapter-53.md)
+- [License](./chapter-54.md)

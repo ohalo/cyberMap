@@ -54,7 +54,7 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     """收集 URL 清单。返回 (url 记录, 警告, 分类计数)。"""
     urls: list[dict] = []
     warnings: list[str] = []
-    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "tools": 0, "feed": 0, "rank": 0, "rank_detail": 0}
+    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0}
 
     def add(path: str, src: Path, priority: str, freq: str, kind: str):
         if not src.is_file():
@@ -86,6 +86,11 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     # 自研小工具：列表页 + 每个工具的详情页（静态手写，不随每日流水线重建）
     add("/tools/", repo / "source/tools/index.html", "0.7", "monthly", "tools")
     add("/tools/syscontrol/", repo / "source/tools/syscontrol/index.html", "0.7", "monthly", "tools")
+    # AI 学习中心：落地页 + 三门 docsify 课件入口
+    add("/learn/", repo / "source/learn/index.html", "0.8", "monthly", "learn")
+    for course in ("hello-agents", "ai-system-design-zh", "ai-system-design-en"):
+        add("/learn/" + course + "/", repo / "source/learn" / course / "index.html",
+            "0.7", "monthly", "learn")
     # RSS：全量流 + 三个分类流 + 项目动态流。feed.xml 是主订阅源，
     # 分类流按 lastmod 更新，feed-updates.xml 汇总已收录项目的最近动态。
     # feed-learn.xml 是学习与资源流；周报独立流在 /weekly/feed.xml。

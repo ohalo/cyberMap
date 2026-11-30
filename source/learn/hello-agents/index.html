@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Hello-Agents · AI 智能体教程</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="description" content="Hello-Agents：从零构建 AI 智能体的中文开源教程，覆盖语言模型基础、经典范式、记忆检索、上下文工程、通信协议与综合案例。">
+  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    /* 深色模式：沿用 hello-agents 的思路 */
+    :root {
+      --theme-color: #42b983;
+      --dark-bg: #1a1a1a;
+      --dark-text: #c8c8c8;
+      --dark-sidebar: #151515;
+      --dark-code-bg: #2b2b2b;
+      --dark-border: #333;
+    }
+
+    body.dark-mode { background: var(--dark-bg); color: var(--dark-text); }
+    body.dark-mode .sidebar { background: var(--dark-sidebar); color: var(--dark-text); border-right: 1px solid var(--dark-border); }
+    body.dark-mode .sidebar-nav li a { color: #9a9a9a; }
+    body.dark-mode .sidebar-nav li.active > a { color: var(--theme-color); border-right: 2px solid var(--theme-color); }
+    body.dark-mode .markdown-section { color: var(--dark-text); }
+    body.dark-mode .markdown-section h1,
+    body.dark-mode .markdown-section h2,
+    body.dark-mode .markdown-section h3,
+    body.dark-mode .markdown-section h4 { color: #e8e8e8; border-bottom-color: var(--dark-border); }
+    body.dark-mode .markdown-section p,
+    body.dark-mode .markdown-section li { color: var(--dark-text); }
+    body.dark-mode .markdown-section code { background: var(--dark-code-bg); color: #f08d49; }
+    body.dark-mode .markdown-section pre { background: var(--dark-code-bg) !important; }
+    body.dark-mode .markdown-section table th,
+    body.dark-mode .markdown-section table td { border-color: var(--dark-border); }
+    body.dark-mode .markdown-section blockquote { border-left-color: var(--theme-color); color: #a8a8a8; }
+    body.dark-mode .markdown-section a { color: var(--theme-color); }
+    body.dark-mode .app-name-link { color: var(--theme-color) !important; }
+
+    .sidebar-toggle-btn {
+      padding: 10px 14px;
+      margin: 0 0 12px;
+      text-align: center;
+      font-size: 13px;
+      color: #fff;
+      background: var(--theme-color);
+      border-radius: 4px;
+      cursor: pointer;
+      user-select: none;
+      transition: background .2s;
+    }
+    .sidebar-toggle-btn:hover { background: #33a06f; }
+
+    /* 首页卡片 */
+    .hero-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 28px 0; }
+    .hero-card { border: 1px solid #e6e6e6; border-radius: 8px; padding: 16px 18px; background: #fafafa; }
+    .hero-card h3 { margin-top: 0; font-size: 1.05em; }
+    body.dark-mode .hero-card { background: #232323; border-color: var(--dark-border); }
+    body.dark-mode .hero-card h3 { color: #e8e8e8; }
+  </style>
+</head>
+
+<body>
+  <div id="app"></div>
+
+  <script>
+    window.$docsify = {
+      name: 'Hello-Agents',
+      nameLink: '#/',
+      repo: 'https://github.com/datawhalechina/hello-agents',
+      loadSidebar: true,
+      subMaxLevel: 3,
+      maxLevel: 4,
+      auto2top: true,
+      homepage: 'README.md',
+      search: {
+        paths: 'auto',
+        placeholder: '搜索章节 / 关键词',
+        noData: '没有找到结果',
+        depth: 3
+      },
+      pagination: {
+        previousText: '上一章',
+        nextText: '下一章',
+        crossChapter: false
+      },
+      copyCode: {
+        buttonText: '复制',
+        successText: '已复制'
+      },
+      plugins: [
+        // 深色模式开关，仿 hello-agents
+        function (hook) {
+          hook.doneEach(function () {
+            var sidebar = document.querySelector('.sidebar-nav');
+            if (!sidebar || document.querySelector('.sidebar-toggle-btn')) return;
+            var btn = document.createElement('div');
+            btn.className = 'sidebar-toggle-btn';
+            var saved = localStorage.getItem('ai-system-design-theme');
+            if (saved === 'dark') {
+              document.body.classList.add('dark-mode');
+              btn.textContent = '☀️ 切换到浅色';
+            } else {
+              btn.textContent = '🌙 切换到深色';
+            }
+            btn.onclick = function () {
+              var dark = document.body.classList.toggle('dark-mode');
+              localStorage.setItem('ai-system-design-theme', dark ? 'dark' : 'light');
+              btn.textContent = dark ? '☀️ 切换到浅色' : '🌙 切换到深色';
+            };
+            sidebar.insertBefore(btn, sidebar.firstChild);
+          });
+        }
+      ]
+    };
+  </script>
+
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code@2/dist/docsify-copy-code.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
+</body>
+
+</html>

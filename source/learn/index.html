@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 学习中心 · cyberMap</title>
+<meta name="description" content="cyberMap AI 学习中心：在线阅读 Hello-Agents 中文教程、AI System Design 中文版与英文版课件，覆盖大模型、RAG、智能体、推理系统与面试框架。">
+<meta name="keywords" content="AI 学习,AI 教程,AI 课件,Hello Agents,AI System Design,大模型,智能体,RAG,cyberMap">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/learn/">
+<link rel="icon" href="/favicon.ico">
+<script>document.cookie.indexOf('night=1')>-1&&document.documentElement.classList.add('night');</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#f4f7fc;--surface:rgba(255,255,255,.88);--solid:#fff;
+  --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.16);
+  --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+  --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+  --glow-a:rgba(56,189,248,.18);--glow-b:rgba(167,139,250,.16);
+  --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+  --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+  --border:#12303f;--border2:#1d4a5e;
+  --text:#e6f5ff;--soft:#a8c4d4;--muted:#7d9cae;
+  --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.10);
+  --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+  --shadow:0 8px 28px rgba(0,0,0,.42);
+}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.65;
+  font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 600px at 6% -8%,var(--glow-a),transparent 62%),
+    radial-gradient(760px 540px at 96% 2%,var(--glow-b),transparent 60%);
+  background-attachment:fixed}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.topbar{position:sticky;top:0;z-index:20;background:var(--surface);
+  border-bottom:1px solid var(--border);backdrop-filter:blur(14px)}
+.topbar-inner{max-width:1120px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:17px;color:var(--text);letter-spacing:-.02em}
+.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
+.navlinks a{color:var(--soft);font-size:13px;font-weight:500}
+.navlinks a:hover{color:var(--accent);text-decoration:none}
+.switch{border:1px solid var(--border2);background:var(--solid);color:var(--soft);
+  border-radius:999px;padding:6px 13px;font-size:12px;cursor:pointer;font-family:inherit}
+.switch:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:52px 0 26px}
+.eyebrow{font-size:11px;letter-spacing:.2em;color:var(--accent2);font-weight:700;text-transform:uppercase}
+.hero h1{margin:8px 0 12px;font-size:34px;line-height:1.25;letter-spacing:-.03em}
+.hero p{margin:0;color:var(--soft);max-width:760px;font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:24px 0 46px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;
+  padding:18px 20px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:26px;line-height:1.2;font-weight:700}
+.stat span{font-size:12px;color:var(--muted)}
+.sec{margin:0 0 46px}
+.sec h2{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+.sec .hint{color:var(--muted);font-size:13px;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--surface);
+  border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.badge{align-self:flex-start;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;
+  background:var(--chip);color:var(--accent);letter-spacing:.04em}
+.card h3{margin:14px 0 8px;font-size:18px}
+.card p{margin:0;color:var(--soft);font-size:13px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 20px}
+.chips span{font-size:11px;color:var(--muted);border:1px solid var(--border2);
+  border-radius:6px;padding:2px 7px}
+.enter{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:9px 14px;border-radius:10px;background:var(--accent);color:#fff;
+  font-size:13px;font-weight:600}
+.enter:hover{text-decoration:none;filter:brightness(1.08)}
+.src{display:block;margin-top:10px;font-size:11px;color:var(--muted)}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.topic{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
+.topic h4{margin:0 0 8px;font-size:14px}
+.topic p{margin:0;color:var(--soft);font-size:12px}
+.foot{padding:26px 0 50px;border-top:1px solid var(--border);color:var(--muted);font-size:12px}
+@media(max-width:860px){.grid,.topics{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.stats{grid-template-columns:1fr}.hero h1{font-size:27px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/">cyber<span>Map</span> · 学习中心</a>
+    <nav class="navlinks">
+      <a href="/">站点首页</a>
+      <a href="/daily/">每日速递</a>
+      <a href="/rank/">插件榜</a>
+      <a href="/data/">开放数据</a>
+      <a href="/about/">关于</a>
+    </nav>
+    <button class="switch" id="themeSwitch" type="button">切换赛博 / 经典</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">LEARNING HUB · AI COURSEWARE</div>
+    <h1>AI 学习中心</h1>
+    <p>把值得反复读的 AI 课件放在一处：从智能体入门到生产级系统设计，中英双语，在线直接阅读。所有课程均以 docsify 渲染，支持目录导航、全文搜索与深色模式。</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><b>3</b><span>套在线课件</span></div>
+    <div class="stat"><b>124+</b><span>章节内容</span></div>
+    <div class="stat"><b>中 / EN</b><span>双语覆盖</span></div>
+  </section>
+
+  <section class="sec">
+    <h2>课程列表</h2>
+    <p class="hint">点击课程卡片进入阅读，源码仓库可随时对照原文。</p>
+    <div class="grid">
+      <article class="card">
+        <span class="badge">中文 · 入门到实战</span>
+        <h3>Hello-Agents</h3>
+        <p>Datawhale 开源的 AI 智能体教程。从智能体发展史、大模型基础，到经典范式、记忆检索、上下文工程、通信协议，再到综合案例与毕业设计。</p>
+        <div class="chips"><span>16 章</span><span>智能体范式</span><span>RAG</span><span>上下文工程</span><span>A2A / MCP</span></div>
+        <a class="enter" href="/learn/hello-agents/#/">开始阅读 →</a>
+        <a class="src" href="https://github.com/datawhalechina/hello-agents" target="_blank" rel="noopener">源码：datawhalechina/hello-agents</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">中文 · 系统设计</span>
+        <h3>AI System Design 中文版</h3>
+        <p>面向工程师与面试的完整系统设计指南：GPU 与推理引擎、预填充与解码、KV 缓存、RAG、AI 智能体、MCP、多智能体、护栏、评估、成本优化与面试框架。</p>
+        <div class="chips"><span>54 章</span><span>LLM 推理</span><span>KV Cache</span><span>RAG</span><span>Multi-Agent</span><span>面试题</span></div>
+        <a class="enter" href="/learn/ai-system-design-zh/#/">开始阅读 →</a>
+        <a class="src" href="https://github.com/ohalo/ai-system-design" target="_blank" rel="noopener">源码：ohalo/ai-system-design</a>
+      </article>
+
+      <article class="card">
+        <span class="badge">English · System Design</span>
+        <h3>AI System Design (EN)</h3>
+        <p>The original English guide behind the Chinese translation. Same 54 chapters, same structure — useful for checking terminology, reading source links, or using as an English technical reading course.</p>
+        <div class="chips"><span>54 chapters</span><span>Inference</span><span>Caching</span><span>Agents</span><span>Evals</span></div>
+        <a class="enter" href="/learn/ai-system-design-en/#/">Start reading →</a>
+        <a class="src" href="https://github.com/ohalo/ai-system-design" target="_blank" rel="noopener">Source: ohalo/ai-system-design</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>知识地图</h2>
+    <p class="hint">三门课件按主题互相补足，可以按下面这条路线系统性地学。</p>
+    <div class="topics">
+      <div class="topic"><h4>01 · 基础认知</h4><p>Hello-Agents 前 3 章：智能体是什么、发展史、大语言模型基础。</p></div>
+      <div class="topic"><h4>02 · 系统底层</h4><p>AI System Design：GPU、推理服务器、Token/延迟/吞吐、预填充与解码、扩展与估算。</p></div>
+      <div class="topic"><h4>03 · 检索与上下文</h4><p>向量数据库、RAG、分块与重排序、上下文窗口管理与嵌入流水线。</p></div>
+      <div class="topic"><h4>04 · 智能体工程</h4><p>Hello-Agents 框架实践 + AI System Design 的工具调用、MCP、记忆、多智能体与 A2A。</p></div>
+      <div class="topic"><h4>05 · 生产化</h4><p>护栏、隐私合规、可观测性、评估、成本优化、多租户、容错与推理优化。</p></div>
+      <div class="topic"><h4>06 · 实战与面试</h4><p>真实案例研究、八步解题框架、常见面试题与术语表。</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">课程内容版权归各原作者所有；本站仅做静态镜像与中文译本展示。 · <a href="/">返回 cyberMap</a></div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('themeSwitch');
+  if(!btn)return;
+  function sync(){
+    var night=document.cookie.indexOf('night=1')>-1;
+    document.documentElement.classList.toggle('night',night);
+    btn.textContent=night?'切换经典模式':'切换赛博模式';
+  }
+  btn.addEventListener('click',function(){
+    var night=document.cookie.indexOf('night=1')>-1;
+    document.cookie='night='+(night?'0':'1')+';path=/;max-age=31536000';
+    sync();
+  });
+  sync();
+})();
+</script>
+</body>
+</html>
