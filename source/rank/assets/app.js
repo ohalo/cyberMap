@@ -198,7 +198,7 @@
     'body.night .cm-rank-cyber-hud b{color:var(--cm-accent);font-weight:700}' +
     'body.night .cm-rank-cyber-hud .cm-rank-cyber-right{margin-left:auto}' +
     'body.night .cm-rank-cyber-clock{font-family:"CM Orbitron",sans-serif;color:var(--cm-accent);font-weight:900}' +
-    'body.night.rank-embedded .cm-rank-bar{top:28px}' +
+    'body.night.rank-embedded .cm-rank-bar{top:32px}' +
     'body.night.rank-embedded .wrap{max-width:1180px;margin:0 auto;padding-top:26px}' +
     'body.night.rank-embedded .site-head{display:block;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--cm-border)}' +
     'body.night.rank-embedded .site-head h1{font-family:"CM Chakra","Chakra Petch",sans-serif;font-size:clamp(30px,3.4vw,44px);font-weight:900;letter-spacing:-.02em;color:var(--cm-text)}' +
@@ -239,7 +239,7 @@
 
   /* 全站统一顶栏：榜单业务栏补上首页同款品牌 + 六个入口，样式只作用于赛博态 */
   var unifiedCss = '' +
-    'body.night .cm-rank-bar{position:sticky;top:28px;z-index:89;gap:32px;height:52px;padding:0 34px;' +
+    'body.night .cm-rank-bar{position:sticky;top:32px;z-index:89;gap:32px;height:52px;padding:0 34px;' +
       'background:rgba(11,18,27,.92);border-bottom:1px solid #12303f;' +
       '-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}' +
     'body.night .cm-rank-bar .cm-rank-home{display:none!important}' +
@@ -256,14 +256,15 @@
       'border:1px solid #12303f;border-radius:2px;background:rgba(11,18,27,.86);color:#8ba0bd}' +
     '@media(max-width:991px){body.night .cm-rank-bar{gap:16px;padding:0 14px;overflow-x:auto}}';
 
-  var UNIFIED_BRAND = '<a class="cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">' +
+  var UNIFIED_BRAND = '<a class="cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">' +
     '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" ' +
     'fill="none" stroke="currentColor" stroke-width="2"/>' +
     '<path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg>' +
-    '<b><i>cyber</i> MAP</b></a>';
-  var UNIFIED_LINKS = '<nav class="cm-u-links cm-u-only" aria-label="全站导航">' +
+    '<b><i>cyber</i><em> MAP</em></b></a>';
+  var UNIFIED_LINKS = '<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航">' +
     '<a href="/">首页</a><a href="/daily/">每日速递</a><a class="is-active" href="/rank/">插件榜</a>' +
-    '<a href="/data/">开放数据</a><a href="/tools/">自研工具</a><a href="/about/">关于</a></nav>';
+    '<a href="/data/">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a>' +
+    '<a href="/picker/">选型罗盘</a><a href="/tools/">自研工具</a><a href="/about/">关于</a></nav>';
 
   function injectUnifiedHeader() {
     if (!document.getElementById('cm-u-header-css')) {
@@ -273,8 +274,15 @@
       l.href = '/css/cm-unified-header.css';
       document.head.appendChild(l);
     }
+    if (!document.getElementById('cm-u-header-js')) {
+      var j = document.createElement('script');
+      j.id = 'cm-u-header-js';
+      j.src = '/js/cm-unified-header.js';
+      document.head.appendChild(j);
+    }
     var bar = document.querySelector('.cm-rank-bar');
     if (!bar || bar.querySelector('.cm-u-brand')) return;
+    bar.classList.add('navbar', 'user-info-navbar', 'cm-u-nav');
     var home = bar.querySelector('.cm-rank-home');
     if (home) home.insertAdjacentHTML('afterend', UNIFIED_BRAND + UNIFIED_LINKS);
     var side = bar.querySelector('.cm-rank-side');
@@ -310,11 +318,14 @@
     if (document.querySelector('.cm-rank-cyber-hud')) return;
     var body = document.body;
 
-    var hud = node('<div class="cm-rank-cyber-hud cm-rank-cyber-node cm-u-hud">' +
-      '<b>SECTION 04 // PLUGIN LEADERBOARD</b>' +
-      '<span class="cm-rank-cyber-right">DATA UPDATED ' +
-      '<span class="cm-rank-cyber-date">—</span> · DAILY · ' +
-      '<span class="cm-rank-cyber-clock">--:--:--</span></span></div>');
+    var hud = node('<div class="cm-hudbar cm-design-only cm-rank-cyber-hud cm-rank-cyber-node cm-u-hud">' +
+      '<span class="cm-hudbar-dot" aria-hidden="true"></span>' +
+      '<span class="cm-hudbar-status">SYSTEM ONLINE</span>' +
+      '<span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.11</span>' +
+      '<span class="cm-hudbar-metrics">LAT 27.4ms · DATA UPDATED ' +
+      '<span class="cm-rank-cyber-date">—</span> · DAILY</span>' +
+      '<span class="cm-hudbar-clock cm-rank-cyber-clock">--:--:--</span>' +
+      '<span class="cm-hudbar-tz">UTC+8</span></div>');
     body.insertBefore(hud, body.firstChild);
 
     var head = document.querySelector('.site-head');

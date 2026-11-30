@@ -66,6 +66,8 @@ custom:
     |- # 以下内容插入到<head></head>标签内，可设置多行，注意每行开头至少四个空格
     <!-- cyberMap 重设计样式：主题目录是 submodule，所有自定义样式从这里注入 -->
     <link rel="stylesheet" href="/css/cybermap.css">
+    <!-- 全站顶栏统一：首页与各独立页共用同一套 .cm-hudbar / .navbar.user-info-navbar 契约 -->
+    <link rel="stylesheet" href="/css/cm-unified-header.css">
     <!-- 默认外观：首次访问（无 night cookie）直接进入赛博模式 CYBER；
          night=1 赛博 / night=0 经典，主题 footer.js 读 cookie 恢复 body.night，
          顶栏「经典 / 赛博」切换由 cybermap.js 写入 max-age 长期记住，

@@ -1,22 +1,29 @@
 /* ==========================================================================
    cyberMap · 赛博模式全局顶栏统一组件（SECTION 05 设计语言）
    --------------------------------------------------------------------------
-   基准 = 首页 injectDesignNav() 的 cyber MAP + 六个全站入口。
-   只作用于 body.night；经典态零改动。各独立页引入本文件后，把原有顶栏
-   容器加上 .cm-u-nav、原 HUD 加上 .cm-u-hud，再放入 .cm-u-brand /
-   .cm-u-links / .cm-u-util 三段结构即可获得与首页一致的菜单栏。
+   唯一基准 = 首页 injectDesignNav() 的 cyber MAP + 九个全站入口 + 01 号板
+   32px HUD 状态条。所有页面（首页 / 分类 / 文章 / 关于 / daily / weekly /
+   data / compare / recipes / picker / tools / rank）共用下面两套类名：
+
+     .cm-hudbar.cm-design-only          32px 顶部状态条
+     nav.navbar.user-info-navbar       52px 主菜单栏
+       ├ .cm-site-brand                品牌
+       ├ .cm-site-links                全站入口
+       └ .cm-u-util / .switch-mode     功能与切换器
+
+   经典态零改动：所有新增节点都带 .cm-design-only，浅色模式彻底隐藏。
+   CSS 顺序：先旧版兼容契约，后首页同款基准（后者覆盖前者，保证全站一致）。
    ========================================================================== */
 @font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}
 
-/* 仅赛博态显示的新增节点（经典态彻底隐藏） */
+/* ==========================================================================
+   零、旧版 cm-u-* 兼容契约（仅供尚未迁移的页面兜底，视觉以下方基准为准）
+   ========================================================================== */
 .cm-u-only{display:none!important}
 body.night .cm-u-only{display:flex!important}
-/* 功能按钮外层包装：经典态透明，赛博态才成为右侧 util 组 */
 .cm-u-util{display:contents}
-
-/* ---- 28px HUD 细条：各页 SECTION 编号不同，但排版与 token 一致 ---- */
 body.night .cm-u-hud{
   position:sticky;top:0;z-index:90;
   display:flex!important;align-items:center;gap:12px;height:28px;
@@ -32,8 +39,6 @@ body.night .cm-u-hud::before{
 body.night .cm-u-hud b{color:#00e5ff;font-weight:700}
 body.night .cm-u-hud .cm-u-hud-right{margin-left:auto;overflow:hidden;text-overflow:ellipsis}
 body.night .cm-u-hud .cm-u-hud-clock{font-family:"CM Orbitron",sans-serif;color:#00e5ff;font-weight:900}
-
-/* ---- 52px 主导航：品牌 + 六个全站入口 + 功能/切换器 ---- */
 body.night .cm-u-nav{
   position:sticky;top:28px;z-index:89;
   display:flex!important;align-items:center;gap:32px;height:52px;
@@ -66,27 +71,122 @@ body.night .cm-u-links a.is-active::after{
   content:"";position:absolute;left:0;right:0;bottom:-17px;height:2px;
   background:#00e5ff;box-shadow:0 0 10px #00e5ff;
 }
-body.night .cm-u-util{
-  display:flex;align-items:center;gap:8px;margin-left:auto;flex:none;
+
+/* ==========================================================================
+   一、首页同款顶栏（所有页面统一使用，唯一视觉基准；放在最后以覆盖旧契约）
+   ========================================================================== */
+/* 设计 token：独立页未引入 cybermap.css，这里给出 05 号板同款值 */
+body.night{
+  --cm-neon-c:#00e5ff;--cm-neon-m:#ff2ea6;--cm-online:#39ff88;
+  --cm-text:#e6f5ff;--cm-text-muted:#8ba0bd;--cm-text-faint:#5d7391;
+  --cm-border:#12303f;--cm-topbar:rgba(11,18,27,.92);
+  --cm-font-display:"CM Orbitron",sans-serif;
+  --cm-font-ui:"CM Chakra","Chakra Petch",sans-serif;
+  --cm-font-mono:"CM Mono",ui-monospace,monospace;
 }
+/* 经典态：赛博专用节点彻底隐藏 */
+.cm-hudbar.cm-design-only,
+.cm-site-brand.cm-design-only,
+.cm-site-links.cm-design-only{display:none!important}
+
+/* ---- 32px HUD 状态条 ---- */
+body.night .cm-hudbar{
+  display:flex!important;position:sticky;top:0;z-index:70;
+  height:32px;align-items:center;gap:22px;padding:0 24px;
+  background:#07121c;border-bottom:1px solid var(--cm-border);
+  font-family:var(--cm-font-mono);font-size:10px;letter-spacing:.04em;
+  color:var(--cm-text-muted);white-space:nowrap;overflow:hidden;
+}
+body.night .cm-hudbar.cm-design-only{display:flex!important}
+body.night .cm-hudbar-dot{
+  flex:0 0 auto;width:7px;height:7px;border-radius:50%;
+  background:var(--cm-online);box-shadow:0 0 8px var(--cm-online);
+}
+body.night .cm-hudbar-status{color:var(--cm-online);font-weight:700}
+body.night .cm-hudbar-version{color:var(--cm-text-faint)}
+body.night .cm-hudbar-metrics{margin-left:auto;color:var(--cm-text-faint)}
+body.night .cm-hudbar-clock{
+  font-family:var(--cm-font-display);font-size:13px;font-weight:700;
+  color:var(--cm-neon-c);
+}
+body.night .cm-hudbar-tz{color:var(--cm-text-faint);font-size:9px}
+
+/* ---- 52px 主导航：品牌 + 全站入口 + 功能/切换器 ---- */
+body.night .navbar.user-info-navbar{
+  position:sticky!important;top:32px!important;z-index:60;
+  left:0!important;width:auto!important;
+  display:block!important;min-height:52px!important;height:52px!important;
+  margin:0!important;padding:0 34px!important;
+  background:var(--cm-topbar)!important;
+  border-bottom:1px solid var(--cm-border)!important;
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+}
+body.night .navbar.user-info-navbar .user-info-menu{
+  display:flex!important;align-items:center;gap:32px;
+  height:52px!important;min-height:52px!important;
+  margin:0!important;padding:0!important;
+  list-style:none;float:none!important;width:100%;
+}
+/* 独立页沿用 cm-u-nav 的扁平结构（brand/links/util 直接是 nav 子元素），
+   没有 .user-info-menu 包装层，这里让 nav 自身承担 flex 布局。 */
+body.night .navbar.user-info-navbar.cm-u-nav{
+  display:flex!important;align-items:center;gap:32px;
+}
+body.night .cm-site-brand,
+body.night .cm-site-brand.cm-design-only{display:inline-flex!important;align-items:center;flex:none}
+body.night .cm-site-brand > a{
+  display:inline-flex;align-items:center;gap:8px;
+  color:var(--cm-neon-c);text-decoration:none;
+}
+body.night .cm-site-brand svg{width:24px;height:24px;flex:0 0 auto}
+body.night .cm-site-brand b{
+  font-family:var(--cm-font-display);font-size:17px;font-weight:900;
+  letter-spacing:.04em;color:var(--cm-text);white-space:nowrap;
+}
+body.night .cm-site-brand b i{font-style:normal;color:var(--cm-neon-c)}
+body.night .cm-site-brand b em{font-style:normal;color:var(--cm-text)}
+body.night .cm-site-links,
+body.night .cm-site-links.cm-design-only{
+  display:flex!important;align-items:center;gap:28px;flex:0 1 auto;min-width:0;
+}
+body.night .cm-site-links a{
+  position:relative;display:inline-block;flex:none;
+  font-family:var(--cm-font-ui);font-size:12px;font-weight:600;
+  color:var(--cm-text-muted);text-decoration:none;white-space:nowrap;
+  transition:color .2s cubic-bezier(.16,1,.3,1);
+}
+body.night .cm-site-links a:hover,
+body.night .cm-site-links a.is-active{color:var(--cm-neon-c)}
+body.night .cm-site-links a.is-active::after{
+  content:"";position:absolute;left:0;right:0;bottom:-17px;height:2px;
+  background:var(--cm-neon-c);box-shadow:0 0 10px var(--cm-neon-c);
+}
+/* 功能组永远贴最右，菜单不足时不挤压 */
+body.night .navbar.user-info-navbar .cm-u-util,
+body.night .navbar.user-info-navbar .switch-mode{margin-left:auto!important;flex:none}
 body.night .cm-u-util a,
 body.night .cm-u-util button{
   display:inline-flex;align-items:center;gap:6px;
-  padding:5px 10px;border:1px solid #12303f;border-radius:2px;
-  background:rgba(11,18,27,.86);color:#8ba0bd;cursor:pointer;
-  font-family:"CM Mono",monospace;font-size:10.5px;letter-spacing:.04em;
+  padding:5px 10px;border:1px solid var(--cm-border);border-radius:2px;
+  background:rgba(11,18,27,.86);color:var(--cm-text-muted);cursor:pointer;
+  font-family:var(--cm-font-mono);font-size:10.5px;letter-spacing:.04em;
   text-decoration:none!important;line-height:1.4;
   transition:color .2s cubic-bezier(.16,1,.3,1),border-color .2s;
 }
 body.night .cm-u-util a:hover,
-body.night .cm-u-util button:hover{color:#ff2ea6;border-color:#ff2ea6}
+body.night .cm-u-util button:hover{color:var(--cm-neon-m);border-color:var(--cm-neon-m)}
 body.night .cm-u-util svg{width:14px;height:14px;flex:none;fill:currentColor}
-body.night .cm-u-util .is-active{color:#00e5ff;border-color:#00e5ff}
 
-/* 窄屏：菜单可横向滚动，切换器始终可见 */
+/* ---- 窄屏 ---- */
+@media (max-width:1199px){
+  body.night .cm-site-links{gap:14px}
+}
 @media (max-width:991px){
-  body.night .cm-u-nav{gap:16px;padding:0 14px;overflow-x:auto}
-  body.night .cm-u-links{gap:14px}
-  body.night .cm-u-links a{font-size:11px}
+  body.night .cm-hudbar-version,
+  body.night .cm-hudbar-metrics{display:none}
+  body.night .navbar.user-info-navbar{padding:0 14px!important;overflow-x:auto}
+  body.night .navbar.user-info-navbar .user-info-menu{gap:16px;padding:0 14px!important;overflow-x:auto}
+  body.night .cm-site-links{gap:14px}
+  body.night .cm-site-links a{font-size:11px}
   body.night .cm-u-util{position:sticky;right:0;background:rgba(11,18,27,.96)}
 }

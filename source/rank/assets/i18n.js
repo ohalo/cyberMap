@@ -138,7 +138,7 @@
     'body.night .cm-rank-detail-hud .cm-rd-right{margin-left:auto}' +
     'body.night .cm-rank-detail-hud .cm-rd-clock{' +
       'font-family:"CM Orbitron",sans-serif;font-weight:900;color:var(--cm-accent)}' +
-    'body.night.rank-embedded .cm-rank-bar{top:28px}';
+    'body.night.rank-embedded .cm-rank-bar{top:32px}';
 
   function injectStyle() {
     var s = document.createElement('style');
@@ -160,9 +160,14 @@
   function inject() {
     if (!document.body || document.querySelector('.cm-rank-detail-hud')) return;
     var isH = location.pathname.indexOf('/harness/') >= 0;
-    var hud = node('<div class="cm-rank-detail-hud">' +
-      '<b>SECTION 04 // ' + (isH ? 'HARNESS LEADERBOARD' : 'PLUGIN LEADERBOARD') + '</b>' +
-      '<span class="cm-rd-right">DATA DETAIL · LIVE <span class="cm-rd-clock">--:--:--</span></span></div>');
+    var hud = node('<div class="cm-hudbar cm-design-only cm-rank-detail-hud">' +
+      '<span class="cm-hudbar-dot" aria-hidden="true"></span>' +
+      '<span class="cm-hudbar-status">SYSTEM ONLINE</span>' +
+      '<span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.11</span>' +
+      '<span class="cm-hudbar-metrics">LAT 27.4ms · DATA DETAIL · LIVE · ' +
+        (isH ? 'HARNESS LEADERBOARD' : 'PLUGIN LEADERBOARD') + '</span>' +
+      '<span class="cm-hudbar-clock cm-rd-clock">--:--:--</span>' +
+      '<span class="cm-hudbar-tz">UTC+8</span></div>');
     document.body.insertBefore(hud, document.body.firstChild);
     tick();
     setInterval(tick, 1000);
@@ -196,7 +201,7 @@
     'body.night .cm-rank-cyber-hud::before,body.night .cm-rank-detail-hud::before{' +
       'background:#39ff88;box-shadow:0 0 8px #39ff88}' +
     'body.night .cm-rank-cyber-hud b,body.night .cm-rank-detail-hud b{color:#00e5ff}' +
-    'body.night .cm-rank-bar{position:sticky;top:28px;z-index:89;gap:28px;height:52px;padding:0 34px;' +
+    'body.night .cm-rank-bar{position:sticky;top:32px;z-index:89;gap:28px;height:52px;padding:0 34px;' +
       'background:rgba(11,18,27,.92);border-bottom:1px solid #12303f;' +
       '-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}' +
     'body.night .cm-rank-bar .cm-rank-home{display:none!important}' +
@@ -216,13 +221,15 @@
       'background:rgba(11,18,27,.86);color:#8ba0bd}' +
     '@media(max-width:991px){body.night .cm-rank-bar{gap:16px;padding:0 14px;overflow-x:auto}}';
 
-  var UNIFIED = '<a class="cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">' +
+  var UNIFIED = '<a class="cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">' +
     '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" ' +
     'fill="none" stroke="currentColor" stroke-width="2"/>' +
     '<path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg>' +
-    '<b><i>cyber</i> MAP</b></a><nav class="cm-u-links cm-u-only" aria-label="全站导航">' +
+    '<b><i>cyber</i><em> MAP</em></b></a>' +
+    '<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航">' +
     '<a href="/">首页</a><a href="/daily/">每日速递</a><a class="is-active" href="/rank/">插件榜</a>' +
-    '<a href="/data/">开放数据</a><a href="/tools/">自研工具</a><a href="/about/">关于</a></nav>';
+    '<a href="/data/">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a>' +
+    '<a href="/picker/">选型罗盘</a><a href="/tools/">自研工具</a><a href="/about/">关于</a></nav>';
 
   function boot() {
     var s = document.createElement('style');
@@ -236,8 +243,15 @@
       l.href = '/css/cm-unified-header.css';
       document.head.appendChild(l);
     }
+    if (!document.getElementById('cm-u-header-js')) {
+      var j = document.createElement('script');
+      j.id = 'cm-u-header-js';
+      j.src = '/js/cm-unified-header.js';
+      document.head.appendChild(j);
+    }
     var bar = document.querySelector('.cm-rank-bar');
     if (!bar || bar.querySelector('.cm-u-brand')) return;
+    bar.classList.add('navbar', 'user-info-navbar', 'cm-u-nav');
     var home = bar.querySelector('.cm-rank-home');
     if (home) home.insertAdjacentHTML('afterend', UNIFIED);
     var side = bar.querySelector('.cm-rank-side');

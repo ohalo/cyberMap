@@ -78,9 +78,9 @@ def unified_nav() -> tuple[str, str]:
         # 周报属于每日速递系列，赛博态高亮「每日速递」
         cls = ' class="is-active"' if href == '/daily/' else ''
         parts.append(f'<a href="{href}"{cls}>{label}</a>')
-    brand = ('<a class="cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">'
-             + CM_HEX + '<b><i>cyber</i> MAP</b></a>')
-    nav = '<nav class="cm-u-links cm-u-only" aria-label="全站导航">' + ''.join(parts) + '</nav>'
+    brand = ('<a class="cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">'
+             + CM_HEX + '<b><i>cyber</i><em> MAP</em></b></a>')
+    nav = '<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航">' + ''.join(parts) + '</nav>'
     return brand, nav
 
 
@@ -289,9 +289,9 @@ def render_html(weeks, verify: dict, updates: dict, site_url: str, today: date) 
 <meta name="description" content="cyberMap 每周 AI 站点收录摘要：本周新增、验证漏斗、最活跃项目与方向分布。">
 <link rel="alternate" type="application/rss+xml" title="cyberMap 周报" href="/weekly/feed.xml">
 <script>document.cookie.indexOf('night=1')>-1&&document.documentElement.classList.add('night');</script>
-<style>{CSS}</style><link rel="stylesheet" href="/css/cm-unified-header.css"></head><body>
-<div class="cm-u-hud cm-u-only"><b>SECTION 03B // WEEKLY DIGEST</b><span class="cm-u-hud-right">ISO WEEK · AUTO AGGREGATED · {esc(site_url)}</span></div>
-<header class="cm-u-nav cm-u-only">
+<style>{CSS}</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script></head><body>
+<div class="cm-hudbar cm-design-only cm-u-hud cm-u-only"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.11</span><span class="cm-hudbar-metrics">LAT 27.4ms · ISO WEEK · AUTO AGGREGATED · SYNC {esc(site_url)}</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="navbar user-info-navbar cm-u-nav cm-u-only">
 {UNIFIED_BRAND}
 {UNIFIED_LINKS}
 <span class="cm-u-util"><a href="/weekly/feed.xml">RSS</a><button type="button" onclick="t()">切换主题</button></span>

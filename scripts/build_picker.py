@@ -277,9 +277,9 @@ def unified_nav(active: str = "/picker/") -> tuple[str, str]:
     for href, label in links:
         cls = ' class="is-active"' if href == active else ''
         parts.append(f'<a href="{href}"{cls}>{label}</a>')
-    brand = ('<a class="brand cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">'
-             + CM_HEX + '<b><i>cyber</i> MAP</b></a>')
-    nav = '<nav class="cm-u-links cm-u-only" aria-label="全站导航">' + ''.join(parts) + '</nav>'
+    brand = ('<a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">'
+             + CM_HEX + '<b><i>cyber</i><em> MAP</em></b></a>')
+    nav = '<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航">' + ''.join(parts) + '</nav>'
     return brand, nav
 
 
@@ -440,11 +440,11 @@ def render_html(sites: list[dict], combos: dict, stats: dict) -> str:
 <link rel="canonical" href="{SITE_URL}/picker/">
 <style>@font-face{{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-style:normal;font-weight:400 900;font-display:swap}}@font-face{{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}}@font-face{{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}}</style>
 <script>try{{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}}catch(e){{}}</script>
-<style>{PAGE_CSS}</style><link rel="stylesheet" href="/css/cm-unified-header.css">
+<style>{PAGE_CSS}</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
 </head>
 <body>
-<div class="dy-pck-design-only cm-u-hud cm-u-only" id="dyPckHud"><b>SECTION 07 // SELECTION COMPASS</b><span class="cm-u-hud-right">{stats['sites']} NODES · {stats['combos']} ROUTES</span></div>
-<header class="top cm-u-nav">
+<div class="cm-hudbar cm-design-only dy-pck-design-only cm-u-hud cm-u-only" id="dyPckHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.11</span><span class="cm-hudbar-metrics">LAT 27.4ms · SECTION 07 // SELECTION COMPASS · {stats['sites']} NODES · {stats['combos']} ROUTES</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
   <div class="brand">cyberMap / picker</div>
   {UNIFIED_BRAND}
   {UNIFIED_LINKS}
