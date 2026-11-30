@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Code 全流程指南</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --primary: #5B4CF5;
+      --primary-light: #EEF0FF;
+      --primary-dark: #3B2FD8;
+      --accent: #F97316;
+      --accent-light: #FFF4EC;
+      --success: #22C55E;
+      --success-light: #DCFCE7;
+      --warning: #EAB308;
+      --warning-light: #FEF9C3;
+      --info: #0EA5E9;
+      --info-light: #E0F2FE;
+      --bg: #F8F9FC;
+      --surface: #FFFFFF;
+      --border: #E5E7EB;
+      --text: #1F2937;
+      --text-muted: #6B7280;
+      --text-light: #9CA3AF;
+      --radius: 12px;
+      --shadow: 0 2px 12px rgba(0,0,0,0.07);
+      --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ── Header ── */
+    .header {
+      background: linear-gradient(135deg, #5B4CF5 0%, #7C3AED 50%, #A855F7 100%);
+      color: #fff;
+      padding: 48px 24px 56px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .header-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 4px 16px;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+      margin-bottom: 16px;
+    }
+    .header h1 {
+      font-size: clamp(24px, 4vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .header p {
+      font-size: 16px;
+      opacity: 0.85;
+      max-width: 600px;
+      margin: 0 auto 24px;
+    }
+    .header-tags {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .header-tag {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 13px;
+    }
+
+    /* ── Nav ── */
+    .nav-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .nav {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav-btn {
+      flex-shrink: 0;
+      padding: 14px 16px;
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 14px;
+      color: var(--text-muted);
+      border-bottom: 2px solid transparent;
+      transition: all 0.2s;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+    .nav-btn:hover { color: var(--primary); }
+    .nav-btn.active { color: var(--primary); border-bottom-color: var(--primary); }
+
+    /* ── Layout ── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+
+    .section { display: none; }
+    .section.active { display: block; }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-title .icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    /* ── Grid ── */
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+
+    /* ── Workflow Steps ── */
+    .workflow {
+      display: flex;
+      gap: 0;
+      margin: 24px 0;
+      overflow-x: auto;
+      padding-bottom: 8px;
+    }
+    .workflow-step {
+      flex: 1;
+      min-width: 160px;
+      text-align: center;
+      position: relative;
+      cursor: pointer;
+    }
+    .workflow-step:not(:last-child)::after {
+      content: '→';
+      position: absolute;
+      right: -12px;
+      top: 24px;
+      font-size: 20px;
+      color: var(--text-light);
+      z-index: 1;
+    }
+    .step-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      margin: 0 auto 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .workflow-step:hover .step-circle {
+      transform: scale(1.1);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    }
+    .step-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .step-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* ── Tables ── */
+    .table-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 12px 16px;
+      text-align: left;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    td { padding: 12px 16px; border-top: 1px solid var(--border); vertical-align: top; }
+    tr:hover td { background: #FAFBFF; }
+
+    /* ── Code blocks ── */
+    .code-block {
+      background: #1E1E2E;
+      color: #CDD6F4;
+      border-radius: 10px;
+      padding: 20px;
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.7;
+      overflow-x: auto;
+      position: relative;
+    }
+    .code-block .comment { color: #6C7086; }
+    .code-block .keyword { color: #CBA6F7; }
+    .code-block .string { color: #A6E3A1; }
+    .code-block .bracket { color: #89DCEB; }
+    .copy-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: #CDD6F4;
+      border-radius: 6px;
+      padding: 4px 10px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .copy-btn:hover { background: rgba(255,255,255,0.2); }
+    .copy-btn.copied { color: #A6E3A1; }
+
+    /* ── Tags / Badges ── */
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-primary { background: var(--primary-light); color: var(--primary); }
+    .badge-success { background: var(--success-light); color: #15803D; }
+    .badge-warning { background: var(--warning-light); color: #92400E; }
+    .badge-info { background: var(--info-light); color: #0369A1; }
+    .badge-accent { background: var(--accent-light); color: #C2410C; }
+
+    /* ── Checklist ── */
+    .checklist { list-style: none; }
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+    .checklist li:last-child { border-bottom: none; }
+    .check-box {
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--border);
+      border-radius: 5px;
+      flex-shrink: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+      margin-top: 1px;
+    }
+    .check-box.checked {
+      background: var(--success);
+      border-color: var(--success);
+      color: white;
+    }
+    .checklist li.checked-item > span { text-decoration: line-through; color: var(--text-muted); }
+
+    /* ── Tip boxes ── */
+    .tip {
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+    }
+    .tip-icon { font-size: 20px; flex-shrink: 0; }
+    .tip-primary { background: var(--primary-light); border-left: 4px solid var(--primary); }
+    .tip-success { background: var(--success-light); border-left: 4px solid var(--success); }
+    .tip-warning { background: var(--warning-light); border-left: 4px solid var(--warning); }
+    .tip-info { background: var(--info-light); border-left: 4px solid var(--info); }
+
+    /* ── Phrase cards ── */
+    .phrase-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+    .phrase-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      transition: box-shadow 0.2s, border-color 0.2s;
+      cursor: default;
+    }
+    .phrase-card:hover { box-shadow: var(--shadow); border-color: var(--primary); }
+    .phrase-text {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+      font-size: 13px;
+      color: var(--primary-dark);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .phrase-desc { font-size: 13px; color: var(--text-muted); }
+
+    /* ── Progress bar ── */
+    .progress-bar {
+      height: 8px;
+      background: var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: 4px;
+      transition: width 1s ease;
+    }
+
+    /* ── Stats ── */
+    .stat-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      border-top: 4px solid transparent;
+    }
+    .stat-number {
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-label { font-size: 14px; color: var(--text-muted); }
+
+    /* ── Accordion ── */
+    .accordion { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-bottom: 12px; }
+    .accordion-header {
+      padding: 16px 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 600;
+      font-size: 15px;
+      background: var(--surface);
+      transition: background 0.2s;
+      user-select: none;
+    }
+    .accordion-header:hover { background: var(--bg); }
+    .accordion-header.open { background: var(--primary-light); color: var(--primary-dark); }
+    .accordion-arrow { transition: transform 0.3s; font-size: 12px; }
+    .accordion-header.open .accordion-arrow { transform: rotate(180deg); }
+    .accordion-body {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+    .accordion-body.open { max-height: 2000px; }
+    .accordion-content { padding: 20px; border-top: 1px solid var(--border); }
+
+    /* ── Tabs ── */
+    .tabs { display: flex; gap: 4px; margin-bottom: 20px; border-bottom: 2px solid var(--border); }
+    .tab-btn {
+      padding: 10px 20px;
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      border-bottom: 2px solid transparent;
+      margin-bottom: -2px;
+      transition: all 0.2s;
+    }
+    .tab-btn:hover { color: var(--primary); }
+    .tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* ── Skill cards ── */
+    .skill-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border: 2px solid transparent;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .skill-card:hover { border-color: var(--primary); box-shadow: var(--shadow-lg); }
+    .skill-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      margin-bottom: 16px;
+    }
+    .skill-name { font-size: 17px; font-weight: 700; margin-bottom: 6px; }
+    .skill-desc { font-size: 14px; color: var(--text-muted); margin-bottom: 14px; line-height: 1.6; }
+    .skill-cmd {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-family: monospace;
+      font-size: 13px;
+      color: var(--primary-dark);
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .skill-cmd:hover { background: var(--primary-light); }
+
+    /* ── Chart container ── */
+    .chart-container { position: relative; height: 280px; }
+
+    /* ── Responsive ── */
+    @media (max-width: 640px) {
+      .container { padding: 20px 16px; }
+      .card { padding: 20px; }
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .workflow { gap: 0; }
+      .workflow-step { min-width: 120px; }
+    }
+
+    /* ── Animations ── */
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .section.active { animation: fadeIn 0.35s ease; }
+
+    /* ── Scrollbar ── */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--text-light); }
+
+    /* ── Footer ── */
+    .footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--text-muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+<div style="background:#f0efff;padding:8px 20px;text-align:center;font-size:13px"><a href="/learn/" style="color:#5B4CF5;font-weight:600">← 返回 cyberMap 学习中心</a></div>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-badge">📖 AI 协作写作指南</div>
+  <h1>Claude Code 全流程指南</h1>
+  <p>从材料收集到成品 PPT，掌握 AI 辅助文档写作的完整工作流</p>
+  <div class="header-tags">
+    <span class="header-tag">🤖 Team Agent</span>
+    <span class="header-tag">💡 brainstorming</span>
+    <span class="header-tag">📝 doc-coauthoring</span>
+    <span class="header-tag">📊 PPT 生成</span>
+  </div>
+</div>
+
+<!-- Nav -->
+<div class="nav-wrapper">
+  <nav class="nav">
+    <button class="nav-btn active" onclick="showSection('overview')">概览</button>
+    <button class="nav-btn" onclick="showSection('materials')">材料收集</button>
+    <button class="nav-btn" onclick="showSection('outline')">大纲编写</button>
+    <button class="nav-btn" onclick="showSection('writing')">内容撰写</button>
+    <button class="nav-btn" onclick="showSection('review')">审稿修订</button>
+    <button class="nav-btn" onclick="showSection('ppt')">PPT 生成</button>
+    <button class="nav-btn" onclick="showSection('skills')">Skills 参考</button>
+    <button class="nav-btn" onclick="showSection('checklist')">检查清单</button>
+  </nav>
+</div>
+
+<div class="container">
+
+  <!-- ═══════════════════════════════════════════ OVERVIEW ═══ -->
+  <section id="overview" class="section active">
+
+    <!-- Workflow -->
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#EEF0FF">🗺️</div>
+        完整工作流程
+      </div>
+      <div class="workflow">
+        <div class="workflow-step" onclick="showSection('materials')">
+          <div class="step-circle" style="background:#EEF0FF">📂</div>
+          <div class="step-label">阶段一</div>
+          <div class="step-sub">材料收集</div>
+        </div>
+        <div class="workflow-step" onclick="showSection('outline')">
+          <div class="step-circle" style="background:#FFF4EC">🧠</div>
+          <div class="step-label">阶段二</div>
+          <div class="step-sub">大纲编写</div>
+        </div>
+        <div class="workflow-step" onclick="showSection('writing')">
+          <div class="step-circle" style="background:#DCFCE7">✍️</div>
+          <div class="step-label">阶段三</div>
+          <div class="step-sub">内容撰写</div>
+        </div>
+        <div class="workflow-step" onclick="showSection('review')">
+          <div class="step-circle" style="background:#E0F2FE">🔍</div>
+          <div class="step-label">阶段四</div>
+          <div class="step-sub">审稿修订</div>
+        </div>
+        <div class="workflow-step" onclick="showSection('ppt')">
+          <div class="step-circle" style="background:#FEF9C3">🎨</div>
+          <div class="step-label">进阶</div>
+          <div class="step-sub">PPT 生成</div>
+        </div>
+      </div>
+      <div class="tip tip-primary">
+        <span class="tip-icon">💡</span>
+        <div><strong>核心原则</strong>：能并行就并行，能用专用 Skill 就不手动操作。每次启动文档协作项目时，按四个阶段依次推进。</div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid-4">
+      <div class="stat-card" style="border-top-color: var(--primary)">
+        <div class="stat-number" style="color:var(--primary)">4</div>
+        <div class="stat-label">主要工作阶段</div>
+      </div>
+      <div class="stat-card" style="border-top-color: var(--accent)">
+        <div class="stat-number" style="color:var(--accent)">3</div>
+        <div class="stat-label">核心 Skills</div>
+      </div>
+      <div class="stat-card" style="border-top-color: var(--success)">
+        <div class="stat-number" style="color:var(--success)">3</div>
+        <div class="stat-label">审稿轮次</div>
+      </div>
+      <div class="stat-card" style="border-top-color: var(--info)">
+        <div class="stat-number" style="color:var(--info)">15+</div>
+        <div class="stat-label">关键提示词短语</div>
+      </div>
+    </div>
+
+    <!-- Tools overview -->
+    <div class="card" style="margin-top:24px">
+      <div class="card-title">
+        <div class="icon" style="background:#FFF4EC">🛠️</div>
+        核心工具定位
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>工具/Skill</th><th>定位</th><th>适用阶段</th><th>状态</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Team Agent</strong></td>
+              <td>多个 AI 助手并行协作，适合需要分工的复杂任务</td>
+              <td>材料收集、内容撰写</td>
+              <td><span class="badge badge-success">内置</span></td>
+            </tr>
+            <tr>
+              <td><strong>brainstorming</strong></td>
+              <td>通过对话探索需求、确定方案</td>
+              <td>大纲编写</td>
+              <td><span class="badge badge-info">需安装</span></td>
+            </tr>
+            <tr>
+              <td><strong>doc-coauthoring</strong></td>
+              <td>结构化的文档共创流程</td>
+              <td>大纲编写、审稿修订</td>
+              <td><span class="badge badge-info">需安装</span></td>
+            </tr>
+            <tr>
+              <td><strong>planning-with-files</strong></td>
+              <td>复杂任务的文件化计划</td>
+              <td>全阶段（可选）</td>
+              <td><span class="badge badge-warning">可选</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Chart -->
+    <div class="card" style="margin-top:24px">
+      <div class="card-title">
+        <div class="icon" style="background:#DCFCE7">📊</div>
+        各阶段工作量分布（参考）
+      </div>
+      <div class="chart-container">
+        <canvas id="workloadChart"></canvas>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════ MATERIALS ═══ -->
+  <section id="materials" class="section">
+
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#EEF0FF">📂</div>
+        阶段一：全面的材料收集
+      </div>
+      <p style="color:var(--text-muted);font-size:14px">在正式写作之前，系统化地收集、整理和归档所有相关材料，为后续写作打好基础。</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#EEF0FF;width:30px;height:30px;font-size:15px">📁</div>
+          文件夹结构规范
+        </div>
+        <div class="code-block">
+          <button class="copy-btn" onclick="copyCode(this)">复制</button>
+项目文件夹/<br>
+├── 研究资料/<br>
+│   ├── <span class="string">00_索引与来源.md</span>  <span class="comment"># 材料清单</span><br>
+│   ├── <span class="string">01_[主题]_分析.md</span><br>
+│   ├── <span class="string">02_[主题]_对比.md</span><br>
+│   └── <span class="string">03_[主题]_趋势.md</span><br>
+├── [输出文档]<br>
+└── [参考文件]
+        </div>
+        <div class="tip tip-info" style="margin-top:14px">
+          <span class="tip-icon">ℹ️</span>
+          <div><code>.md</code> 是 Markdown 格式的纯文本文件，可用任何文本编辑器或 VS Code 打开。</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#FFF4EC;width:30px;height:30px;font-size:15px">📌</div>
+          索引文件要求
+        </div>
+        <ul style="list-style:none;font-size:14px">
+          <li style="padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px"><span>✅</span><span>每份材料记录：文件名、内容摘要、原始链接/来源</span></li>
+          <li style="padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px"><span>✅</span><span>网络材料注明搜索日期和关键词</span></li>
+          <li style="padding:8px 0;display:flex;gap:10px"><span>✅</span><span>数据类材料标注原始出处，便于追溯</span></li>
+        </ul>
+        <div class="code-block" style="margin-top:14px;font-size:12px">
+<span class="comment">**外部数据**：</span><br>
+- 来源机构：[机构名称]<br>
+- 数据内容：[具体数据描述]<br>
+- 原始链接：[URL]<br>
+- 搜索日期：[YYYY-MM-DD]<br>
+- 备注：<span class="string">仅供参考</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#DCFCE7;width:30px;height:30px;font-size:15px">⚡</div>
+        使用 Team Agent 并行搜索
+      </div>
+      <p style="font-size:14px;color:var(--text-muted);margin-bottom:16px">当需要大量搜索和整理材料时，让 Claude 以 Team Agent 模式并行工作，效率远高于逐个搜索。</p>
+      <div class="code-block">
+        <button class="copy-btn" onclick="copyCode(this)">复制</button>
+<span class="keyword">使用 team agent 模式</span>，为我搜索整理"<span class="string">[话题]</span>"的资料，<br>
+具体要求是"<span class="string">[你的要求]</span>"，<br>
+检索的内容务必做到<span class="keyword">全面不遗漏</span>，<br>
+收集到的材料分别整理保存，并记录参考资料来源，<br>
+最后将收集到的材料整合为一个文档。
+      </div>
+      <div style="margin-top:16px">
+        <div style="font-size:14px;font-weight:600;margin-bottom:10px">需要补充的关键信息：</div>
+        <div class="phrase-grid">
+          <div class="phrase-card">
+            <div class="phrase-text">话题</div>
+            <div class="phrase-desc">明确搜索主题，越具体越好</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">具体要求</div>
+            <div class="phrase-desc">行业数据、竞品对比、技术方案、落地案例</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">质量要求</div>
+            <div class="phrase-desc">如"搜索中文和英文资料"、"包含近两年的数据"</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">输出要求</div>
+            <div class="phrase-desc">最终整合文档的结构和格式</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#FEF9C3;width:30px;height:30px;font-size:15px">💼</div>
+        范例：收集"企业 AI 应用"主题材料
+      </div>
+      <div class="code-block">
+        <button class="copy-btn" onclick="copyCode(this)">复制</button>
+<span class="keyword">使用 team agent 模式</span>，为我搜索整理<br>
+"<span class="string">企业 AI 应用现状与趋势</span>"的资料，<br>
+具体要求是：检索的内容务必做到全面不遗漏，<br>
+搜索中文和英文资料，<br>
+收集到的材料分别整理保存到 <span class="string">研究资料/</span> 文件夹，<br>
+并记录参考资料来源，<br>
+最后将收集到的材料整合为一个完整的综述文档。
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════ OUTLINE ═══ -->
+  <section id="outline" class="section">
+
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#FFF4EC">🧠</div>
+        阶段二：大纲编写
+      </div>
+      <p style="color:var(--text-muted);font-size:14px">在动手写之前，先通过 brainstorming skill 明确文档的核心定位，再用 doc-coauthoring skill 共创大纲。</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#FFF4EC;width:30px;height:30px;font-size:15px">❓</div>
+          brainstorming：四个关键问题
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="background:var(--bg);border-radius:10px;padding:14px;border-left:4px solid var(--accent)">
+            <div style="font-weight:700;font-size:14px;margin-bottom:4px">1. 目标受众是谁？</div>
+            <div style="font-size:13px;color:var(--text-muted)">决定语言风格和技术深度</div>
+          </div>
+          <div style="background:var(--bg);border-radius:10px;padding:14px;border-left:4px solid var(--primary)">
+            <div style="font-weight:700;font-size:14px;margin-bottom:4px">2. 核心目标是什么？</div>
+            <div style="font-size:13px;color:var(--text-muted)">知识传递、争取立项、方案评审？</div>
+          </div>
+          <div style="background:var(--bg);border-radius:10px;padding:14px;border-left:4px solid var(--success)">
+            <div style="font-weight:700;font-size:14px;margin-bottom:4px">3. 读者看完应该记住什么？</div>
+            <div style="font-size:13px;color:var(--text-muted)">确定 1-3 个核心信息</div>
+          </div>
+          <div style="background:var(--bg);border-radius:10px;padding:14px;border-left:4px solid var(--info)">
+            <div style="font-weight:700;font-size:14px;margin-bottom:4px">4. 读者看完应该做什么？</div>
+            <div style="font-size:13px;color:var(--text-muted)">确定具体的行动项</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#EEF0FF;width:30px;height:30px;font-size:15px">📐</div>
+          结构递进逻辑
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--bg);border-radius:10px">
+            <div style="width:36px;height:36px;background:#FFF4EC;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">1️⃣</div>
+            <div>
+              <div style="font-weight:700;font-size:14px">先讲"为什么"</div>
+              <div style="font-size:13px;color:var(--text-muted)">读者需要先知道这件事跟自己有什么关系</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--bg);border-radius:10px">
+            <div style="width:36px;height:36px;background:#EEF0FF;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">2️⃣</div>
+            <div>
+              <div style="font-weight:700;font-size:14px">再讲"是什么样"</div>
+              <div style="font-size:13px;color:var(--text-muted)">用案例、数据让读者建立具体感知</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px;padding:12px;background:var(--bg);border-radius:10px">
+            <div style="width:36px;height:36px;background:#DCFCE7;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">3️⃣</div>
+            <div>
+              <div style="font-weight:700;font-size:14px">最后讲"怎么做"</div>
+              <div style="font-size:13px;color:var(--text-muted)">读者认同了价值，才会关心行动路径</div>
+            </div>
+          </div>
+        </div>
+        <div class="tip tip-warning" style="margin-top:14px">
+          <span class="tip-icon">⚠️</span>
+          <div>结尾必须有具体的行动项，收口务实、不做宏大承诺。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#DCFCE7;width:30px;height:30px;font-size:15px">🎯</div>
+        受众限定与内容边界
+      </div>
+      <div class="grid-3" style="margin-bottom:16px">
+        <div style="background:var(--bg);border-radius:10px;padding:16px;text-align:center">
+          <div style="font-size:24px;margin-bottom:8px">👥</div>
+          <div style="font-weight:700;font-size:14px;margin-bottom:4px">受众</div>
+          <div style="font-size:13px;color:var(--text-muted)">面向哪一类听众（业务/技术/管理/混合）</div>
+        </div>
+        <div style="background:var(--bg);border-radius:10px;padding:16px;text-align:center">
+          <div style="font-size:24px;margin-bottom:8px">🎯</div>
+          <div style="font-weight:700;font-size:14px;margin-bottom:4px">目标</div>
+          <div style="font-size:13px;color:var(--text-muted)">认知建立、方案说明、行动推动</div>
+        </div>
+        <div style="background:var(--bg);border-radius:10px;padding:16px;text-align:center">
+          <div style="font-size:24px;margin-bottom:8px">🚧</div>
+          <div style="font-weight:700;font-size:14px;margin-bottom:4px">边界</div>
+          <div style="font-size:13px;color:var(--text-muted)">这份材料不解决什么问题</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>策略</th><th>说明</th></tr></thead>
+          <tbody>
+            <tr><td><strong>保留主线</strong></td><td>围绕核心问题组织内容，确保读者能从前到后跟上</td></tr>
+            <tr><td><strong>弱化细节</strong></td><td>对当前目标不必要的深度内容可后置到附录或下一场</td></tr>
+            <tr><td><strong>避免超纲</strong></td><td>删除与本场目标弱相关的信息，控制信息密度</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="code-block" style="margin-top:16px">
+        <button class="copy-btn" onclick="copyCode(this)">复制</button>
+目标受众是 <span class="string">[你的受众类型]</span>，目标是 <span class="string">[本场目标]</span>。<br>
+请围绕主线组织内容，优先保证可理解性和递进关系。<br>
+对超出本场目标的内容做删减或后置，避免信息过载。
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#E0F2FE;width:30px;height:30px;font-size:15px">📋</div>
+        范例：从 brainstorming 到大纲
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--text-muted);margin-bottom:8px">第一步：用 brainstorming 梳理定位</div>
+          <div class="code-block">
+            <button class="copy-btn" onclick="copyCode(this)">复制</button>
+我要写一份关于 <span class="string">XX 技术在 YY 行业应用</span>的内部分享，<br>
+先用 <span class="keyword">brainstorming</span> 帮我梳理定位。
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--text-muted);margin-bottom:8px">第二步：用 doc-coauthoring 细化大纲</div>
+          <div class="code-block">
+            <button class="copy-btn" onclick="copyCode(this)">复制</button>
+用 <span class="keyword">doc-coauthoring</span> 细化这个大纲。
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════ WRITING ═══ -->
+  <section id="writing" class="section">
+
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#DCFCE7">✍️</div>
+        阶段三：内容撰写
+      </div>
+      <p style="color:var(--text-muted);font-size:14px">撰写指令时，使用特定的短语可以让 Claude 切换到不同的工作模式，让输出更全面、质量更高。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#DCFCE7;width:30px;height:30px;font-size:15px">🔑</div>
+        关键提示词短语
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" onclick="showTab(this, 'tab-team')">触发团队协作</button>
+        <button class="tab-btn" onclick="showTab(this, 'tab-search')">全面搜索思考</button>
+        <button class="tab-btn" onclick="showTab(this, 'tab-quality')">提升输出质量</button>
+      </div>
+
+      <div id="tab-team" class="tab-panel active">
+        <div class="phrase-grid">
+          <div class="phrase-card">
+            <div class="phrase-text">"用 team agent 并行完成"</div>
+            <div class="phrase-desc">让 Claude 派出多个 AI 助手分工协作</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"创建一个团队来处理"</div>
+            <div class="phrase-desc">同上，触发并行工作模式</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"分多个方向同时进行"</div>
+            <div class="phrase-desc">暗示需要并行工作</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-search" class="tab-panel">
+        <div class="phrase-grid">
+          <div class="phrase-card">
+            <div class="phrase-text">"尽可能全面地搜索"</div>
+            <div class="phrase-desc">扩大搜索范围，不局限于第一页结果</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"从多个角度分析"</div>
+            <div class="phrase-desc">避免单一视角</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"考虑正反两面"</div>
+            <div class="phrase-desc">防止只呈现有利信息</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"不要遗漏重要的方面"</div>
+            <div class="phrase-desc">提醒 Claude 做完整性自查</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"搜索中文和英文资料"</div>
+            <div class="phrase-desc">扩大语言范围</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-quality" class="tab-panel">
+        <div class="phrase-grid">
+          <div class="phrase-card">
+            <div class="phrase-text">"写完后自查一遍，确保前后一致"</div>
+            <div class="phrase-desc">触发自我审查</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"如果发现材料不足，主动补充搜索"</div>
+            <div class="phrase-desc">允许 Claude 自主补充</div>
+          </div>
+          <div class="phrase-card">
+            <div class="phrase-text">"不确定的数据标注'待确认'"</div>
+            <div class="phrase-desc">避免编造数据</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#EEF0FF;width:30px;height:30px;font-size:15px">📝</div>
+        你需要说清楚的关键信息
+      </div>
+      <div class="grid-2">
+        <div>
+          <ul style="list-style:none;font-size:14px">
+            <li style="padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px"><span style="color:var(--primary)">▸</span><span>每个章节的核心要点</span></li>
+            <li style="padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px"><span style="color:var(--primary)">▸</span><span>参考哪些已收集的材料</span></li>
+            <li style="padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px"><span style="color:var(--primary)">▸</span><span>篇幅要求（大致字数）</span></li>
+          </ul>
+        </div>
+        <div>
+          <ul style="list-style:none;font-size:14px">
+            <li style="padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px"><span style="color:var(--primary)">▸</span><span>语言风格（通俗/专业/平实）</span></li>
+            <li style="padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px"><span style="color:var(--primary)">▸</span><span>数据要标注来源</span></li>
+            <li style="padding:8px 0;display:flex;gap:10px"><span style="color:var(--primary)">▸</span><span>术语要有类比解释</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#FFF4EC;width:30px;height:30px;font-size:15px">💼</div>
+        范例：并行撰写技术分享文稿
+      </div>
+      <div class="code-block">
+        <button class="copy-btn" onclick="copyCode(this)">复制</button>
+用 <span class="keyword">team agent</span> 根据大纲和研究资料，<br>
+<span class="keyword">并行撰写</span>这份技术分享文稿：<br>
+如果发现材料不足，<span class="keyword">主动补充搜索</span>。<br>
+写完后统一风格和术语，<span class="keyword">自查一遍确保前后一致</span>，<br>
+合并为一份完整文档。
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════ REVIEW ═══ -->
+  <section id="review" class="section">
+
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#E0F2FE">🔍</div>
+        阶段四：审稿修订
+      </div>
+      <p style="color:var(--text-muted);font-size:14px">三轮审稿确保文档质量：逻辑数据 → 风格术语 → 读者视角，层层递进，全面覆盖。</p>
+    </div>
+
+    <!-- Three rounds -->
+    <div class="grid-3">
+      <div class="card" style="border-top:4px solid var(--primary)">
+        <div style="font-size:28px;margin-bottom:12px">🔬</div>
+        <div style="font-weight:700;font-size:16px;margin-bottom:8px">第一轮</div>
+        <div style="font-size:14px;color:var(--text-muted);margin-bottom:12px">逻辑通顺性 + 数据一致性</div>
+        <div class="badge badge-primary">doc-coauthoring 逐章审查</div>
+        <div style="margin-top:12px">
+          <div class="progress-bar"><div class="progress-fill" style="width:100%;background:var(--primary)"></div></div>
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--success)">
+        <div style="font-size:28px;margin-bottom:12px">🎨</div>
+        <div style="font-weight:700;font-size:16px;margin-bottom:8px">第二轮</div>
+        <div style="font-size:14px;color:var(--text-muted);margin-bottom:12px">风格一致性 + 术语统一</div>
+        <div class="badge badge-success">全文通读 + 术语表对照</div>
+        <div style="margin-top:12px">
+          <div class="progress-bar"><div class="progress-fill" style="width:100%;background:var(--success)"></div></div>
+        </div>
+      </div>
+      <div class="card" style="border-top:4px solid var(--info)">
+        <div style="font-size:28px;margin-bottom:12px">👥</div>
+        <div style="font-weight:700;font-size:16px;margin-bottom:8px">第三轮</div>
+        <div style="font-size:14px;color:var(--text-muted);margin-bottom:12px">读者视角测试</div>
+        <div class="badge badge-info">模拟目标读者阅读体验</div>
+        <div style="margin-top:12px">
+          <div class="progress-bar"><div class="progress-fill" style="width:100%;background:var(--info)"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#E0F2FE;width:30px;height:30px;font-size:15px">👥</div>
+        第三轮：读者视角测试
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>读者类型</th><th>关注点</th><th>检查项</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><span class="badge badge-primary">非技术背景</span></td>
+              <td>能不能看懂</td>
+              <td>术语是否都有解释</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-accent">业务负责人</span></td>
+              <td>和我有什么关系</td>
+              <td>场景是否贴近实际</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-warning">决策层</span></td>
+              <td>投入产出</td>
+              <td>数据是否经得起追问</td>
+            </tr>
+            <tr>
+              <td><span class="badge badge-success">技术人员</span></td>
+              <td>是否靠谱</td>
+              <td>技术描述是否准确</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Review prompts -->
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#FFF4EC;width:30px;height:30px;font-size:15px">💬</div>
+        三轮审稿提示词
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--primary);margin-bottom:6px">第一轮：逻辑与数据</div>
+          <div class="code-block">
+            <button class="copy-btn" onclick="copyCode(this)">复制</button>
+/<span class="keyword">doc-coauthoring</span> 帮我做第一轮审稿，重点检查逻辑和数据：
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--success);margin-bottom:6px">第二轮：风格与术语</div>
+          <div class="code-block">
+            <button class="copy-btn" onclick="copyCode(this)">复制</button>
+/<span class="keyword">doc-coauthoring</span> 第一轮逻辑问题已修改完毕，<br>
+现在做第二轮审稿，检查风格和术语：
+          </div>
+        </div>
+        <div>
+          <div style="font-size:13px;font-weight:600;color:var(--info);margin-bottom:6px">第三轮：读者视角</div>
+          <div class="code-block">
+            <button class="copy-btn" onclick="copyCode(this)">复制</button>
+/<span class="keyword">doc-coauthoring</span> 前两轮修改已完成，最后一轮，<br>
+请分别模拟以下读者来阅读这份文稿：<br>
+每个视角给出 <span class="string">2-3 个具体问题</span>。
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════ PPT ═══ -->
+  <section id="ppt" class="section">
+
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#FEF9C3">🎨</div>
+        PPT 生成：从草稿到成品
+      </div>
+      <p style="color:var(--text-muted);font-size:14px">完成大纲和内容撰写后，借助 Kimi PPT Agent 将 Markdown 草稿转化为有设计感的成品 PPT。</p>
+    </div>
+
+    <!-- Multi-doc integration -->
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#EEF0FF;width:30px;height:30px;font-size:15px">🔀</div>
+        多文档整合策略
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>策略</th><th>适用场景</th><th>操作要点</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>合二为一</strong></td>
+              <td>多份草稿合并为一个 PPT</td>
+              <td>去重、取最佳表述、统一结构</td>
+            </tr>
+            <tr>
+              <td><strong>提炼精华</strong></td>
+              <td>从长文档中提取 PPT 大纲</td>
+              <td>每页只保留 1 个核心信息</td>
+            </tr>
+            <tr>
+              <td><strong>分版本输出</strong></td>
+              <td>同一主题做业务版和技术版</td>
+              <td>共用案例，各自调整深度和术语</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Kimi steps -->
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#FEF9C3;width:30px;height:30px;font-size:15px">🚀</div>
+        用 Kimi PPT Agent 生成成品
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div style="display:flex;gap:16px;align-items:flex-start">
+          <div style="width:36px;height:36px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:14px;flex-shrink:0">1</div>
+          <div>
+            <div style="font-weight:600;font-size:14px;margin-bottom:4px">提取视觉方案</div>
+            <div style="font-size:13px;color:var(--text-muted)">打开 <a href="https://www.kimi.com/" target="_blank" style="color:var(--primary)">kimi.com</a>，上传公司 PPT 模板，让 Kimi 提取设计规范，保存为 <code>视觉方案.md</code></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start">
+          <div style="width:36px;height:36px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:14px;flex-shrink:0">2</div>
+          <div>
+            <div style="font-weight:600;font-size:14px;margin-bottom:4px">准备两份文件</div>
+            <div style="font-size:13px;color:var(--text-muted)">PPT 草稿（Markdown 大纲/文稿）+ <code>视觉方案.md</code></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start">
+          <div style="width:36px;height:36px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:14px;flex-shrink:0">3</div>
+          <div>
+            <div style="font-weight:600;font-size:14px;margin-bottom:4px">使用 PPT Agent 生成</div>
+            <div style="font-size:13px;color:var(--text-muted)">访问 <a href="https://www.kimi.com/slides" target="_blank" style="color:var(--primary)">kimi.com/slides</a>，选择 <strong>Kimi 2.5 Agent</strong>，上传两份文件，提交生成</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start">
+          <div style="width:36px;height:36px;background:var(--primary);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:14px;flex-shrink:0">4</div>
+          <div>
+            <div style="font-weight:600;font-size:14px;margin-bottom:4px">下载并微调</div>
+            <div style="font-size:13px;color:var(--text-muted)">下载 PPT 文件，人工检查排版和内容，确认无误再使用</div>
+          </div>
+        </div>
+      </div>
+      <div class="tip tip-warning" style="margin-top:16px">
+        <span class="tip-icon">⚠️</span>
+        <div>Kimi PPT Agent 初次使用有三次免费生成机会。生成后建议人工检查一遍排版和内容。</div>
+      </div>
+    </div>
+
+    <!-- Analysis prompt -->
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#DCFCE7;width:30px;height:30px;font-size:15px">🔎</div>
+        范例：从两份草稿整合 PPT 大纲
+      </div>
+      <div class="code-block">
+        <button class="copy-btn" onclick="copyCode(this)">复制</button>
+我有两份 PPT 草稿（<span class="string">业务整合版</span>和<span class="string">技术实现概念版</span>），<br>
+请先分析两份文档的受众、结构、案例重叠情况，<br>
+然后帮我分别输出两个 PPT 大纲：<br>
+每页列出：<span class="keyword">页码、标题、核心信息、支撑要点、内容来源</span>。<br>
+检查两个版本之间：案例是否对齐、术语是否一致、没有内容遗漏。
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════ SKILLS ═══ -->
+  <section id="skills" class="section">
+
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#EEF0FF">⚡</div>
+        Skills 参考手册
+      </div>
+      <p style="color:var(--text-muted);font-size:14px">Claude Code 的 Skills 是可安装的扩展功能，每个 Skill 专注于特定的工作场景。</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#FFF4EC">💡</div>
+        <div class="skill-name">brainstorming</div>
+        <div class="skill-desc">通过结构化对话探索需求、确定方案。帮你在动手写之前理清文档定位、受众和核心信息。</div>
+        <div style="margin-bottom:10px"><span class="badge badge-accent">大纲编写</span></div>
+        <div class="skill-cmd" onclick="copyText('/install-skill brainstorming', this)">/install-skill brainstorming</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#EEF0FF">📝</div>
+        <div class="skill-name">doc-coauthoring</div>
+        <div class="skill-desc">结构化的文档共创流程，包含三个阶段：上下文收集、逐章精炼、读者测试。</div>
+        <div style="margin-bottom:10px"><span class="badge badge-primary">大纲 + 审稿</span></div>
+        <div class="skill-cmd" onclick="copyText('/install-skill doc-coauthoring', this)">/install-skill doc-coauthoring</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon" style="background:#DCFCE7">📋</div>
+        <div class="skill-name">planning-with-files</div>
+        <div class="skill-desc">复杂任务的文件化计划管理，创建 task_plan.md、findings.md 和 progress.md 追踪进度。</div>
+        <div style="margin-bottom:10px"><span class="badge badge-success">全阶段（可选）</span></div>
+        <div class="skill-cmd" onclick="copyText('/install-skill planning-with-files', this)">/install-skill planning-with-files</div>
+      </div>
+    </div>
+
+    <!-- Common pitfalls -->
+    <div class="card" style="margin-top:24px">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#FFF4EC;width:30px;height:30px;font-size:15px">⚠️</div>
+        常见注意事项
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <div class="accordion">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span>❌ 搜索后不保存来源</span>
+            <span class="accordion-arrow">▼</span>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <div class="tip tip-success">
+                <span class="tip-icon">✅</span>
+                <div>每次搜索后要求记录来源 URL 和日期，存入 <code>00_索引与来源.md</code>。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span>❌ 新版本覆盖旧文件</span>
+            <span class="accordion-arrow">▼</span>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <div class="tip tip-success">
+                <span class="tip-icon">✅</span>
+                <div>要求使用版本号命名（如 <code>文稿_v1.md</code>、<code>文稿_v2.md</code>），保留旧版本。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span>❌ 给 Claude 的指令说得太笼统</span>
+            <span class="accordion-arrow">▼</span>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <div class="tip tip-success">
+                <span class="tip-icon">✅</span>
+                <div>说清楚：研究什么方向 + 输出什么格式 + 保存到哪里。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span>❌ 审稿只过一遍</span>
+            <span class="accordion-arrow">▼</span>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <div class="tip tip-success">
+                <span class="tip-icon">✅</span>
+                <div>分三轮：逻辑 → 风格 → 读者视角，每轮侧重点不同。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            <span>❌ 概念堆砌导致听众听不懂</span>
+            <span class="accordion-arrow">▼</span>
+          </div>
+          <div class="accordion-body">
+            <div class="accordion-content">
+              <div class="tip tip-success">
+                <span class="tip-icon">✅</span>
+                <div>明确受众边界，删减超纲内容，术语首次出现时解释。</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════ CHECKLIST ═══ -->
+  <section id="checklist" class="section">
+
+    <div class="card">
+      <div class="card-title">
+        <div class="icon" style="background:#DCFCE7">✅</div>
+        审稿检查清单
+      </div>
+      <p style="color:var(--text-muted);font-size:14px">点击复选框标记已完成的检查项，帮助你系统地完成每一轮审稿。</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#EEF0FF;width:30px;height:30px;font-size:15px">🏗️</div>
+          结构检查
+        </div>
+        <ul class="checklist" id="checklist-structure">
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>文档结构清晰，章节之间有递进关系</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>结尾有具体的行动项</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>各章节篇幅比例合理</span></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#FEF9C3;width:30px;height:30px;font-size:15px">📊</div>
+          数据检查
+        </div>
+        <ul class="checklist" id="checklist-data">
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>所有外部数据标注了来源</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>计算数据可验证、前后一致</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>无过于夸张的数字表达</span></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#FFF4EC;width:30px;height:30px;font-size:15px">🗣️</div>
+          语言检查
+        </div>
+        <ul class="checklist" id="checklist-language">
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>技术术语都有通俗解释</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>全文语气风格一致</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>术语使用前后统一</span></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="font-size:16px">
+          <div class="icon" style="background:#E0F2FE;width:30px;height:30px;font-size:15px">🧩</div>
+          逻辑检查
+        </div>
+        <ul class="checklist" id="checklist-logic">
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>因果链条完整</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>案例细节前后一致</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>无逻辑倒装</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>新术语首次出现时已解释</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>概念出现顺序合理（先解释再使用）</span></li>
+          <li><div class="check-box" onclick="toggleCheck(this)"></div><span>页面之间过渡语自然</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#DCFCE7;width:30px;height:30px;font-size:15px">👁️</div>
+        读者测试
+      </div>
+      <ul class="checklist" id="checklist-reader">
+        <li><div class="check-box" onclick="toggleCheck(this)"></div><span>目标读者能理解全文</span></li>
+        <li><div class="check-box" onclick="toggleCheck(this)"></div><span>场景贴近实际业务</span></li>
+        <li><div class="check-box" onclick="toggleCheck(this)"></div><span>数据经得起追问</span></li>
+      </ul>
+    </div>
+
+    <!-- Progress summary -->
+    <div class="card">
+      <div class="card-title" style="font-size:16px">
+        <div class="icon" style="background:#EEF0FF;width:30px;height:30px;font-size:15px">📈</div>
+        完成进度
+      </div>
+      <div id="progress-summary" style="font-size:14px;color:var(--text-muted);margin-bottom:12px">已完成 0 / 15 项</div>
+      <div class="progress-bar" style="height:12px">
+        <div id="overall-progress" class="progress-fill" style="width:0%;background:linear-gradient(90deg,var(--primary),var(--success))"></div>
+      </div>
+      <div style="margin-top:12px">
+        <button onclick="resetChecklist()" style="padding:8px 16px;border:1px solid var(--border);border-radius:8px;background:var(--bg);cursor:pointer;font-size:13px;color:var(--text-muted)">重置清单</button>
+      </div>
+    </div>
+
+  </section>
+
+</div>
+
+<div class="footer">
+  Claude Code 全流程指南 · 整理自内部培训材料 · 适用于 AI 协作文档写作
+</div>
+
+<script>
+  // ── Section switching ──
+  function showSection(id) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    const idx = ['overview','materials','outline','writing','review','ppt','skills','checklist'].indexOf(id);
+    document.querySelectorAll('.nav-btn')[idx].classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // ── Tab switching ──
+  function showTab(btn, panelId) {
+    const tabs = btn.parentElement;
+    tabs.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const container = tabs.nextElementSibling;
+    let el = container;
+    while (el) {
+      if (el.classList && el.classList.contains('tab-panel')) el.classList.remove('active');
+      el = el.nextElementSibling;
+    }
+    document.getElementById(panelId).classList.add('active');
+  }
+
+  // ── Accordion ──
+  function toggleAccordion(header) {
+    const body = header.nextElementSibling;
+    const isOpen = header.classList.contains('open');
+    header.classList.toggle('open', !isOpen);
+    body.classList.toggle('open', !isOpen);
+  }
+
+  // ── Copy code ──
+  function copyCode(btn) {
+    const block = btn.parentElement;
+    const text = block.innerText.replace('复制\n', '').replace('已复制\n', '');
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = '已复制';
+      btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = '复制'; btn.classList.remove('copied'); }, 2000);
+    });
+  }
+
+  function copyText(text, el) {
+    navigator.clipboard.writeText(text).then(() => {
+      const orig = el.textContent;
+      el.textContent = '已复制！';
+      setTimeout(() => { el.textContent = orig; }, 1500);
+    });
+  }
+
+  // ── Checklist ──
+  function toggleCheck(box) {
+    box.classList.toggle('checked');
+    if (box.classList.contains('checked')) box.innerHTML = '✓';
+    else box.innerHTML = '';
+    const li = box.parentElement;
+    li.classList.toggle('checked-item', box.classList.contains('checked'));
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const total = document.querySelectorAll('.check-box').length;
+    const done = document.querySelectorAll('.check-box.checked').length;
+    document.getElementById('progress-summary').textContent = `已完成 ${done} / ${total} 项`;
+    document.getElementById('overall-progress').style.width = (done / total * 100) + '%';
+  }
+
+  function resetChecklist() {
+    document.querySelectorAll('.check-box').forEach(b => {
+      b.classList.remove('checked');
+      b.innerHTML = '';
+    });
+    document.querySelectorAll('.checklist li').forEach(li => li.classList.remove('checked-item'));
+    updateProgress();
+  }
+
+  // ── Chart ──
+  const ctx = document.getElementById('workloadChart').getContext('2d');
+  new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+      labels: ['材料收集', '大纲编写', '内容撰写', '审稿修订'],
+      datasets: [{
+        data: [30, 20, 35, 15],
+        backgroundColor: ['#5B4CF5', '#F97316', '#22C55E', '#0EA5E9'],
+        borderWidth: 0,
+        hoverOffset: 8
+      }]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: {
+          position: 'right',
+          labels: {
+            padding: 20,
+            font: { size: 13 },
+            usePointStyle: true,
+            pointStyleWidth: 10
+          }
+        },
+        tooltip: {
+          callbacks: {
+            label: ctx => ` ${ctx.label}：${ctx.parsed}%`
+          }
+        }
+      },
+      cutout: '65%'
+    }
+  });
+</script>
+
+</body>
+</html>

@@ -86,9 +86,10 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     # 自研小工具：列表页 + 每个工具的详情页（静态手写，不随每日流水线重建）
     add("/tools/", repo / "source/tools/index.html", "0.7", "monthly", "tools")
     add("/tools/syscontrol/", repo / "source/tools/syscontrol/index.html", "0.7", "monthly", "tools")
-    # AI 学习中心：落地页 + 三门 docsify 课件入口
+    # AI 学习中心：落地页 + 七门课件入口
     add("/learn/", repo / "source/learn/index.html", "0.8", "monthly", "learn")
-    for course in ("hello-agents", "ai-system-design-zh", "ai-system-design-en"):
+    for course in ("hello-agents", "ai-system-design-zh", "ai-system-design-en",
+                   "happy-llm", "llm-universe", "all-in-rag", "claudecode-guide"):
         add("/learn/" + course + "/", repo / "source/learn" / course / "index.html",
             "0.7", "monthly", "learn")
     # RSS：全量流 + 三个分类流 + 项目动态流。feed.xml 是主订阅源，
