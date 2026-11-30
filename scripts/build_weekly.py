@@ -72,7 +72,7 @@ def unified_nav() -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
              ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
-             ('/tools/', '自研工具'), ('/learn/', '学习中心', 'cm-design-only'), ('/about/', '关于')]
+             ('/tools/', '自研工具'), ('/learn/', '学习中心'), ('/about/', '关于')]
     parts = []
     for item in links:
         href, label = item[0], item[1]

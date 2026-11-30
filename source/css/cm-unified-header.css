@@ -151,12 +151,6 @@ body.night .cm-site-links,
 body.night .cm-site-links.cm-design-only{
   display:flex!important;align-items:center;gap:28px;flex:0 1 auto;min-width:0;
 }
-/* 学习中心入口在经典态隐藏（主题栏宽度有限）：主题对 >li>a 有更高特异性的
-   display:inline-flex!important，这里用同级结构 + 标签限定压过它；赛博态恢复显示 */
-.navbar.user-info-navbar .user-info-menu > li > a.cm-design-only{display:none!important}
-.navbar.user-info-navbar nav.cm-site-links > a.cm-design-only{display:none!important}
-body.night .navbar.user-info-navbar .user-info-menu > li > a.cm-design-only{display:inline-block!important}
-body.night .navbar.user-info-navbar nav.cm-site-links > a.cm-design-only{display:inline-block!important}
 body.night .cm-site-links a{
   position:relative;display:inline-block;flex:none;
   font-family:var(--cm-font-ui);font-size:12px;font-weight:600;
