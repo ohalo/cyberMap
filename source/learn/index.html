@@ -82,6 +82,14 @@ a:hover{text-decoration:underline}
 .topic{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px}
 .topic h4{margin:0 0 8px;font-size:14px}
 .topic p{margin:0;color:var(--soft);font-size:12px}
+.contribute{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+  background:var(--surface);border:1px solid var(--border);border-radius:14px;
+  padding:18px 20px;box-shadow:var(--shadow)}
+.contribute p{margin:0;color:var(--soft);font-size:13px;max-width:700px;flex:1;min-width:260px}
+.contribute-links{display:flex;gap:10px;flex-wrap:wrap}
+.contribute-links a{font-size:12px;font-weight:600;border:1px solid var(--border2);
+  border-radius:8px;padding:7px 11px;color:var(--soft)}
+.contribute-links a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
 .foot{padding:26px 0 50px;border-top:1px solid var(--border);color:var(--muted);font-size:12px}
 @media(max-width:860px){.grid,.topics{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.stats{grid-template-columns:1fr}.hero h1{font-size:27px}}
@@ -181,15 +189,18 @@ a:hover{text-decoration:underline}
         <a class="enter" href="/learn/claudecode-guide/">开始阅读 →</a>
         <a class="src" href="https://github.com/ohalo/claudecode-guide" target="_blank" rel="noopener">源码：ohalo/claudecode-guide</a>
       </article>
+    </div>
+  </section>
 
-      <article class="card">
-        <span class="badge">持续更新</span>
-        <h3>更多课程整理中</h3>
-        <p>后续会把更多 AI 方向的开源课件纳入学习中心。如果你有想加的教程，可以直接在站点源码里提 issue 或 PR。</p>
-        <div class="chips"><span>开源课件</span><span>静态镜像</span><span>社区共建</span></div>
-        <a class="enter" href="https://github.com/ohalo/cyberMap" target="_blank" rel="noopener">前往仓库 →</a>
-        <a class="src" href="https://github.com/datawhalechina" target="_blank" rel="noopener">更多来源：datawhalechina</a>
-      </article>
+  <section class="sec">
+    <h2>参与共建</h2>
+    <p class="hint">站点源码与课程来源是两回事：前者用于提 issue / PR，后者是开源课程组织。</p>
+    <div class="contribute">
+      <p>想补充课程或修正内容，请到站点源码仓库提出 issue 或 PR；更多 AI 方向的开源课件可持续关注 datawhalechina——它是托管多个课程仓库的开源组织，不是单个仓库。</p>
+      <div class="contribute-links">
+        <a href="https://github.com/ohalo/cyberMap" target="_blank" rel="noopener">站点源码：ohalo/cyberMap →</a>
+        <a href="https://github.com/datawhalechina" target="_blank" rel="noopener">课程来源：datawhalechina 组织 →</a>
+      </div>
     </div>
   </section>
 
