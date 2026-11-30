@@ -192,7 +192,8 @@ CM_HEX = ('<svg viewBox="0 0 32 32" aria-hidden="true">'
 def unified_nav(active: str = "/compare/") -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
-             ('/compare/', '对比矩阵'), ('/tools/', '自研工具'), ('/about/', '关于')]
+             ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
+             ('/tools/', '自研工具'), ('/about/', '关于')]
     parts = []
     for href, label in links:
         cls = ' class="is-active"' if href == active else ''

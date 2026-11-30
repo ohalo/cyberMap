@@ -265,7 +265,8 @@ CM_HEX = ('<svg viewBox="0 0 32 32" aria-hidden="true">'
 def unified_nav() -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
-             ('/compare/', '对比矩阵'), ('/tools/', '自研工具'), ('/about/', '关于')]
+             ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
+             ('/tools/', '自研工具'), ('/about/', '关于')]
     parts = []
     for href, label in links:
         cls = ' class="is-active"' if href == '/data/' else ''
@@ -418,6 +419,12 @@ def render_html(payload: dict) -> str:
         <h3>情景配方库</h3>
         <p>按具体场景把站内项目串成 2-4 步方案，每步给出角色、理由与可点击的验证证据。</p>
         <div class="path">/recipes/</div>
+      </a>
+      <a class="card" href="/picker/">
+        <div class="ext">HTML · text/html</div>
+        <h3>选型罗盘</h3>
+        <p>4 步问答筛出 2-4 个适合你的已验证项目，每个推荐都写明基于站内证据的理由。</p>
+        <div class="path">/picker/</div>
       </a>"""
 
     field_rows = [
@@ -581,7 +588,7 @@ def validate(payload: dict, json_text: str, opml_text: str, html_text: str) -> l
     if len(groups) != payload["counts"]["groups"]:
         raise ValueError("sites.opml 父分组 outline 数不符")
 
-    for marker in ("/data/sites.json", "/data/sites.opml", "字段表", "调用示例", "数据产物", "对比矩阵", str(total)):
+    for marker in ("/data/sites.json", "/data/sites.opml", "字段表", "调用示例", "数据产物", "对比矩阵", "选型罗盘", str(total)):
         if marker not in html_text:
             raise ValueError(f"index.html 缺少关键内容：{marker}")
     return [f"schema={SCHEMA}", f"sites={total}", f"opml_leaves={len(leaves)}"]

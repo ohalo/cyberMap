@@ -224,7 +224,8 @@
     var LINKS = [
       ['/', '首页'], ['/daily/', '每日速递'], ['/rank/', '插件榜'],
       ['/data/', '开放数据'], ['/recipes/', '配方库'],
-      ['/compare/', '对比矩阵'], ['/tools/', '自研工具'], ['/about/', '关于']
+      ['/compare/', '对比矩阵'], ['/picker/', '选型罗盘'],
+      ['/tools/', '自研工具'], ['/about/', '关于']
     ];
     var brand = el('li', 'cm-site-brand cm-design-only',
       '<a href="/" aria-label="cyberMap 首页">' +
