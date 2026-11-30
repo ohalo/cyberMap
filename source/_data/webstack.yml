@@ -449,6 +449,14 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: zhnt/loushang
+    url: https://github.com/zhnt/loushang
+    img: https://github.com/favicon.ico
+    description: "Python 编写的 AI 原生编码智能体底座，支持多模型编排、有状态会话、工具治理与可追溯交付。 · 2026-11-30 收录"
+  - name: scanaislop/aislop
+    url: https://github.com/scanaislop/aislop
+    img: https://github.com/favicon.ico
+    description: "面向 AI 辅助开发的确定性代码质量扫描器，识别死代码与吞异常等问题，支持本地与 CI 门禁。 · 2026-11-30 收录"
   - name: OpenHands/OpenHands
     url: https://github.com/OpenHands/OpenHands
     img: https://github.com/favicon.ico
@@ -645,6 +653,14 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: avibe-bot/avibe
+    url: https://github.com/avibe-bot/avibe
+    img: https://github.com/favicon.ico
+    description: "本地优先的 Agent OS，提供桌面与移动端应用，内置 AI 伙伴并可直接运行 Claude Code 等编码智能体。 · 2026-11-30 收录"
+  - name: n8n-io/nod
+    url: https://github.com/n8n-io/nod
+    img: https://github.com/favicon.ico
+    description: "n8n 开源的个人智能体，拥有独立电脑环境，可在授权后处理发票、会议准备与试用退订等事务。 · 2026-11-30 收录"
   - name: assafelovic/gpt-researcher
     url: https://github.com/assafelovic/gpt-researcher
     img: https://github.com/favicon.ico
@@ -902,6 +918,14 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: 0xShug0/audio.cpp
+    url: https://github.com/0xShug0/audio.cpp
+    img: https://github.com/favicon.ico
+    description: "基于 ggml 的纯 C++ 本地音频推理引擎，支持语音合成、识别、转换与音乐生成，多后端加速。 · 2026-11-30 收录"
+  - name: shootthesound/Fizgig
+    url: https://github.com/shootthesound/Fizgig
+    img: https://github.com/favicon.ico
+    description: "面向图像、视频与音乐模型的 LoRA 微调工作台，支持多模型训练、显存规划并导出 ComfyUI 适配器。 · 2026-11-30 收录"
   - name: alesha-pro/llm.asm
     url: https://github.com/alesha-pro/llm.asm
     img: https://github.com/favicon.ico
@@ -1037,6 +1061,10 @@ aiFrameworks:
     description: "主流深度学习框架，提供张量计算与自动微分能力。"
 
 studyGPT:
+  - name: amitshekhariitbhu/ai-system-design
+    url: https://github.com/amitshekhariitbhu/ai-system-design
+    img: https://github.com/favicon.ico
+    description: "分步骤讲解 LLM、RAG 与智能体系统设计的教程仓库，覆盖架构权衡与工程落地要点。 · 2026-11-30 收录"
   - name: datawhalechina/hello-agents
     url: https://github.com/datawhalechina/hello-agents
     img: https://github.com/favicon.ico
@@ -1217,6 +1245,10 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: neo4j/neo4j-graphrag-python
+    url: https://github.com/neo4j/neo4j-graphrag-python
+    img: https://github.com/favicon.ico
+    description: "Neo4j 官方 Python GraphRAG 库，用知识图谱组织检索上下文，构建可解释的图增强问答链路。 · 2026-11-30 收录"
   - name: MODSetter/SurfSense
     url: https://github.com/MODSetter/SurfSense
     img: https://github.com/favicon.ico
@@ -1295,6 +1327,14 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: Cotal-AI/Cotal
+    url: https://github.com/Cotal-AI/Cotal
+    img: https://github.com/favicon.ico
+    description: "智能体协作开放标准与 TypeScript 实现，为跨机器智能体提供身份、消息、在场与编排能力。 · 2026-11-30 收录"
+  - name: southleft/figma-console-mcp
+    url: https://github.com/southleft/figma-console-mcp
+    img: https://github.com/favicon.ico
+    description: "把设计系统变成 API 的 MCP 服务，让 AI 智能体读取、创建与调试 Figma 设计内容。 · 2026-11-30 收录"
   - name: Leonxlnx/taste-skill
     url: https://github.com/Leonxlnx/taste-skill
     img: https://github.com/favicon.ico

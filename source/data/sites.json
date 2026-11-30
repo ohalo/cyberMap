@@ -19,7 +19,7 @@
       "name": "视频与音频"
     },
     {
-      "count": 27,
+      "count": 29,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 18,
+      "count": 20,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -49,25 +49,25 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 33,
+      "count": 35,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 19,
+      "count": 20,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 42,
+      "count": 44,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 18,
+      "count": 19,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 276,
-    "sites": 303,
-    "verified": 145
+    "sites": 313,
+    "verified": 155
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 122,
+      "count": 126,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 139,
+      "count": 144,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 38,
+      "count": 39,
       "name": "学习与资源"
     },
     {
@@ -1136,6 +1136,49 @@
     {
       "category": "aiCode",
       "category_name": "编程与开发",
+      "date": "2026-11-30",
+      "description": "Python 编写的 AI 原生编码智能体底座，支持多模型编排、有状态会话、工具治理与可追溯交付。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "zhnt/loushang",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/zhnt/loushang",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-11-30T10:42:21+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 2108
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-11-30",
+      "description": "面向 AI 辅助开发的确定性代码质量扫描器，识别死代码与吞异常等问题，支持本地与 CI 门禁。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "scanaislop/aislop",
+      "tags": [
+        "代码开发",
+        "本地运行"
+      ],
+      "url": "https://github.com/scanaislop/aislop",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-11-30T10:42:23+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 790
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
       "date": "2026-11-29",
       "description": "开源 AI 软件开发智能体平台，在沙箱中自主完成代码编写、运行、调试与任务协作。",
       "group": "AI 工具箱",
@@ -1967,6 +2010,48 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-11-30",
+      "description": "本地优先的 Agent OS，提供桌面与移动端应用，内置 AI 伙伴并可直接运行 Claude Code 等编码智能体。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "avibe-bot/avibe",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/avibe-bot/avibe",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-11-30T10:42:20+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 656
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-11-30",
+      "description": "n8n 开源的个人智能体，拥有独立电脑环境，可在授权后处理发票、会议准备与试用退订等事务。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "n8n-io/nod",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/n8n-io/nod",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-11-30T10:42:34+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 5283
+      }
     },
     {
       "category": "aiAgent",
@@ -3147,6 +3232,51 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-11-30",
+      "description": "基于 ggml 的纯 C++ 本地音频推理引擎，支持语音合成、识别、转换与音乐生成，多后端加速。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "0xShug0/audio.cpp",
+      "tags": [
+        "推理引擎",
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/0xShug0/audio.cpp",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-11-30T10:42:25+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 4516
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-11-30",
+      "description": "面向图像、视频与音乐模型的 LoRA 微调工作台，支持多模型训练、显存规划并导出 ComfyUI 适配器。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "shootthesound/Fizgig",
+      "tags": [
+        "视频图像",
+        "训练微调"
+      ],
+      "url": "https://github.com/shootthesound/Fizgig",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-11-30T10:42:29+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 822
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-11-28",
       "description": "纯 x86-64 汇编极限工程合集：12KB Qwen3 推理引擎、22KB 裸机启动系统与 32KB Mini-GPT 训练器，零依赖。",
       "group": "模型与开源",
@@ -3795,6 +3925,27 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-11-30",
+      "description": "Neo4j 官方 Python GraphRAG 库，用知识图谱组织检索上下文，构建可解释的图增强问答链路。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "neo4j/neo4j-graphrag-python",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/neo4j/neo4j-graphrag-python",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-11-30T10:42:27+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 1344
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-11-29",
       "description": "可离线私有部署的文档 AI 研究工具，连接本地文件与外部数据源，提供带引用的检索问答。",
       "group": "模型与开源",
@@ -4162,6 +4313,48 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-11-30",
+      "description": "智能体协作开放标准与 TypeScript 实现，为跨机器智能体提供身份、消息、在场与编排能力。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Cotal-AI/Cotal",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/Cotal-AI/Cotal",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-11-30T10:42:24+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 414
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-11-30",
+      "description": "把设计系统变成 API 的 MCP 服务，让 AI 智能体读取、创建与调试 Figma 设计内容。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "southleft/figma-console-mcp",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/southleft/figma-console-mcp",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-11-30T10:42:26+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 3473
+      }
     },
     {
       "category": "agentFrameworks",
@@ -5054,6 +5247,27 @@
       ],
       "url": "https://github.com/langgenius/dify",
       "verified": null
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2026-11-30",
+      "description": "分步骤讲解 LLM、RAG 与智能体系统设计的教程仓库，覆盖架构权衡与工程落地要点。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "amitshekhariitbhu/ai-system-design",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/amitshekhariitbhu/ai-system-design",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-11-30T10:42:31+08:00",
+        "date": "2026-11-30",
+        "http_status": 200,
+        "stars": 1115
+      }
     },
     {
       "category": "studyGPT",
