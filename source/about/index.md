@@ -11,6 +11,7 @@ custom:
   head: |-
     <!-- about 页沿用 cyberMap 全部自定义样式（page.custom 覆盖 theme.custom） -->
     <link rel="stylesheet" href="/css/cybermap.css">
+    <link rel="stylesheet" href="/css/cm-unified-header.css">
     <script>
     (function () {
       var p = location.pathname.replace(/index\.html$/, '');
@@ -38,6 +39,7 @@ custom:
     </script>
   body: |-
     <script src="/js/cybermap.js"></script>
+    <script src="/js/cm-unified-header.js"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGLB3LVYFC"></script>
     <script>
     window.dataLayer = window.dataLayer || [];

@@ -229,7 +229,7 @@
     '<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航">' +
     '<a href="/">首页</a><a href="/daily/">每日速递</a><a class="is-active" href="/rank/">插件榜</a>' +
     '<a href="/data/">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a>' +
-    '<a href="/picker/">选型罗盘</a><a href="/tools/">自研工具</a><a href="/about/">关于</a></nav>';
+    '<a href="/picker/">选型罗盘</a><a href="/tools/">自研工具</a><a href="/learn/" class="cm-design-only">学习中心</a><a href="/about/">关于</a></nav>';
 
   function boot() {
     var s = document.createElement('style');

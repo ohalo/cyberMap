@@ -36,6 +36,8 @@ body.night .cm-u-hud::before{
   content:"";width:6px;height:6px;flex:none;border-radius:50%;
   background:#39ff88;box-shadow:0 0 8px #39ff88;
 }
+/* 已迁移到首页同款 HUD 的页面：圆点由 .cm-hudbar-dot 提供，禁掉旧伪元素避免双点 */
+body.night .cm-hudbar.cm-u-hud::before{content:none}
 body.night .cm-u-hud b{color:#00e5ff;font-weight:700}
 body.night .cm-u-hud .cm-u-hud-right{margin-left:auto;overflow:hidden;text-overflow:ellipsis}
 body.night .cm-u-hud .cm-u-hud-clock{font-family:"CM Orbitron",sans-serif;color:#00e5ff;font-weight:900}
@@ -149,6 +151,12 @@ body.night .cm-site-links,
 body.night .cm-site-links.cm-design-only{
   display:flex!important;align-items:center;gap:28px;flex:0 1 auto;min-width:0;
 }
+/* 学习中心入口在经典态隐藏（主题栏宽度有限）：主题对 >li>a 有更高特异性的
+   display:inline-flex!important，这里用同级结构 + 标签限定压过它；赛博态恢复显示 */
+.navbar.user-info-navbar .user-info-menu > li > a.cm-design-only{display:none!important}
+.navbar.user-info-navbar nav.cm-site-links > a.cm-design-only{display:none!important}
+body.night .navbar.user-info-navbar .user-info-menu > li > a.cm-design-only{display:inline-block!important}
+body.night .navbar.user-info-navbar nav.cm-site-links > a.cm-design-only{display:inline-block!important}
 body.night .cm-site-links a{
   position:relative;display:inline-block;flex:none;
   font-family:var(--cm-font-ui);font-size:12px;font-weight:600;
@@ -161,6 +169,11 @@ body.night .cm-site-links a.is-active::after{
   content:"";position:absolute;left:0;right:0;bottom:-17px;height:2px;
   background:var(--cm-neon-c);box-shadow:0 0 10px var(--cm-neon-c);
 }
+/* 关于/文章页：主题 horizontal-menu 的 .cm-horizontal-design-nav 曾给链接加
+   margin-right:28px；挂上统一契约后间距由 .cm-site-links 的 gap 承担，
+   这里清零历史 margin，保证与其他页面逐像素一致。 */
+body.night .cm-horizontal-design-nav .cm-site-links > a{margin-right:0!important;line-height:52px}
+body.night .cm-horizontal-design-nav .cm-site-links > a.is-active::after{bottom:0}
 /* 功能组永远贴最右，菜单不足时不挤压 */
 body.night .navbar.user-info-navbar .cm-u-util,
 body.night .navbar.user-info-navbar .switch-mode{margin-left:auto!important;flex:none}

@@ -106,7 +106,6 @@
               '<a href="/rank/">AI 插件榜</a>' +
               '<a href="/daily/">每日速递</a>' +
               '<a href="/tools/">自研小工具</a>' +
-              '<a href="/learn/">AI 学习中心</a>' +
               '<a href="/daily/feed.xml">RSS 订阅</a></div>' +
             '<div class="cm-footer-col"><h5>更多</h5>' +
               '<a href="/about/">关于本站</a>' +
@@ -219,6 +218,12 @@
         ul = el('ul', 'user-info-menu cm-horizontal-design-nav');
         inner.appendChild(ul);
       }
+      /* 关于/文章页：把主题 horizontal-menu 一并挂上全站统一契约，
+         让它和首页一样走 32px HUD + 52px navbar.user-info-navbar。 */
+      if (ul) {
+        var hNav = document.querySelector('.navbar.horizontal-menu');
+        if (hNav) hNav.classList.add('user-info-navbar', 'cm-u-nav');
+      }
     }
     if (!ul || ul.querySelector('.cm-site-brand')) return;
     var here = (location.pathname || '/').replace(/\/+$/, '') || '/';
@@ -226,7 +231,7 @@
       ['/', '首页'], ['/daily/', '每日速递'], ['/rank/', '插件榜'],
       ['/data/', '开放数据'], ['/recipes/', '配方库'],
       ['/compare/', '对比矩阵'], ['/picker/', '选型罗盘'],
-      ['/tools/', '自研工具'], ['/learn/', '学习中心'], ['/about/', '关于']
+      ['/tools/', '自研工具'], ['/learn/', '学习中心', 'cm-design-only'], ['/about/', '关于']
     ];
     var brand = el('li', 'cm-site-brand cm-design-only',
       '<a href="/" aria-label="cyberMap 首页">' +
@@ -237,7 +242,9 @@
     var links = el('li', 'cm-site-links cm-design-only', LINKS.map(function (pair) {
       var href = pair[0], path = href.replace(/\/+$/, '') || '/';
       var active = path === '/' ? here === '/' : here.indexOf(path) === 0;
-      return '<a href="' + href + '"' + (active ? ' class="is-active"' : '') + '>' +
+      var extra = pair[2] ? ' ' + pair[2] : '';
+      return '<a href="' + href + '"' + (active || extra ? ' class="' +
+        ((active ? 'is-active' : '') + extra).trim() + '"' : '') + '>' +
         pair[1] + '</a>';
     }).join(''));
     ul.insertBefore(brand, ul.firstChild);
@@ -692,7 +699,10 @@
        日期取当天，时钟与 Hero 时钟同源。经典态由 .cm-design-only 隐藏。 */
     (function injectHudBar() {
       if (document.querySelector('.cm-hudbar')) return;
+      /* 关于/文章页 nav 在 .page-container 之外、页面顶部；把 HUD 插到 nav 之前，
+         保证「HUD 在上、菜单在下」与首页及所有独立页一致。 */
       var container = document.querySelector('.page-container') || document.body;
+      var hNav = document.querySelector('.navbar.horizontal-menu');
       var d0 = new Date();
       var syncDate = d0.getFullYear() + '-' + ('0' + (d0.getMonth() + 1)).slice(-2) +
         '-' + ('0' + d0.getDate()).slice(-2);
@@ -704,7 +714,8 @@
           ' · SYNC ' + syncDate + '</span>' +
         '<span class="cm-hudbar-clock">--:--:--</span>' +
         '<span class="cm-hudbar-tz">UTC+8</span>');
-      container.insertBefore(bar, container.firstChild);
+      if (hNav && hNav.parentNode) hNav.parentNode.insertBefore(bar, hNav);
+      else container.insertBefore(bar, container.firstChild);
     })();
 
     /* ---- 4. Hero 品牌区 + 实时统计 + HUD 时钟 ----

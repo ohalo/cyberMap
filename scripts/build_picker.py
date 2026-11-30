@@ -272,11 +272,14 @@ def unified_nav(active: str = "/picker/") -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
              ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
-             ('/tools/', '自研工具'), ('/about/', '关于')]
+             ('/tools/', '自研工具'), ('/learn/', '学习中心', 'cm-design-only'), ('/about/', '关于')]
     parts = []
-    for href, label in links:
-        cls = ' class="is-active"' if href == active else ''
-        parts.append(f'<a href="{href}"{cls}>{label}</a>')
+    for item in links:
+        href, label = item[0], item[1]
+        extra = item[2] if len(item) > 2 else ''
+        _act = href == active
+        cls = ('is-active ' if _act else '') + extra
+        parts.append(f'<a href="{href}" class="{cls.strip()}">{label}</a>' if cls.strip() else f'<a href="{href}">{label}</a>')
     brand = ('<a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页">'
              + CM_HEX + '<b><i>cyber</i><em> MAP</em></b></a>')
     nav = '<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航">' + ''.join(parts) + '</nav>'
