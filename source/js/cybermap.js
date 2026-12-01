@@ -720,7 +720,7 @@
     })();
 
     /* ---- 4. Hero 品牌区 + 实时统计 + HUD 时钟 ----
-       设计稿落地（仅赛博态）：控制台双栏（左 搜索/快捷词/LIVE，右 节点雷达）、
+       设计稿落地（仅赛博态）：控制台双栏（左 快捷词/LIVE，右 节点雷达）、
        四格统计条、Orbitron 数字。经典态由 CSS 把 .cm-console 还原为
        display:contents、隐藏 .cm-design-only，原浅色布局与文案零改动。 */
     var sousuo = main.querySelector('section.sousuo');
@@ -770,11 +770,13 @@
           '<strong>' + pair[0] + '</strong><span>' + pair[1] + '</span>'));
       });
 
-      /* 控制台容器：hero + 原搜索框 + 快捷词 + LIVE + 雷达 + 底部统计条 */
+      /* 控制台容器：hero + 快捷词 + LIVE + 雷达 + 底部统计条
+         主题原生搜索框仍保留在 DOM（search() 依赖其节点、section.sousuo 是注入锚点），
+         但赛博态由 CSS 隐藏；站内检索改由下方 QUICK 快捷词承担 */
       var consoleBox = el('div', 'cm-console');
       consoleBox.appendChild(hero);
       /* LIVE 容器在 DOM 里紧跟 hero（经典态顺序与改造前一致），
-         赛博态再由 grid-row 排到搜索框之后 */
+         赛博态再由 grid-row 排到快捷词之后 */
       var liveTickerBox = el('div', 'cm-ticker', '');
       consoleBox.appendChild(liveTickerBox);
       var searchSection = sousuo.querySelector('.search');

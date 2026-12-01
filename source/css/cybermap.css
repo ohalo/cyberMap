@@ -1822,17 +1822,19 @@ body.night .cm-console > .cyber-hero {
   grid-column: 1; grid-row: 1;
   text-align: left; padding: 18px 0 0;
 }
-body.night .cm-console > .search {
-  grid-column: 1; grid-row: 2; max-width: none;
-}
+/* 赛博态移除主题原生的「外部搜索引擎」搜索框：它跳百度、不是站内检索，
+   且引擎切换面板靠 hover 弹出，在 grid 控制台下鼠标无法命中。
+   站内检索由下方 QUICK 快捷词承担。DOM 保留（section.sousuo 是注入锚点），
+   仅隐藏 UI；下面的网格行号整体上移一行填补空缺。经典态原样保留。 */
+body.night .cm-console > .search { display: none !important; }
 body.night .cm-console > .cm-quick {
-  grid-column: 1; grid-row: 3; display: block !important;
+  grid-column: 1; grid-row: 2; display: block !important;
 }
 body.night .cm-console > .cm-ticker {
-  grid-column: 1; grid-row: 4;
+  grid-column: 1; grid-row: 3;
 }
 body.night .cm-console > .cm-radar {
-  grid-column: 2; grid-row: 1 / span 4; display: block !important;
+  grid-column: 2; grid-row: 1 / span 3; display: block !important;
 }
 
 /* ---- 首屏标题 / HUD / 四格统计 ---- */
@@ -2283,10 +2285,10 @@ body.night .cm-search-label {
 /* ---- 底部四格统计条：横贯双栏，落在 LIVE 面板之后 ---- */
 body.night .cm-console > .cm-design-stats {
   grid-column: 1 / span 2;
-  grid-row: 5;
+  grid-row: 4;
   margin-top: 10px;
 }
-body.night .cm-console > .cm-radar { grid-row: 1 / span 4; }
+body.night .cm-console > .cm-radar { grid-row: 1 / span 3; }
 
 /* ---- LIVE：设计稿是四行面板，不是横向跑马灯 ---- */
 body.night .cm-console > .cm-ticker { display: block !important; }
