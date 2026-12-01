@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:43:30+08:00",
+  "generated_at": "2026-12-01T10:20:10+08:00",
   "note": "只归档采集器真实观测到的 stars（changes 中的 star 点与最近一次探测值）；同一天去重取最后观测值；单点项目仅建基线不进涨星榜；不伪造任何历史。",
   "ranking": [
     "github.com/nvidia/auto-ontology",
@@ -420,9 +420,9 @@
     },
     "github.com/cloudflare/kitesurf": {
       "category": "githubGPT",
-      "days": 3,
-      "delta": 24,
-      "latest": 2674,
+      "days": 4,
+      "delta": 35,
+      "latest": 2685,
       "name": "cloudflare/kitesurf",
       "points": [
         {
@@ -436,11 +436,15 @@
         {
           "date": "2026-11-30",
           "stars": 2674
+        },
+        {
+          "date": "2026-12-01",
+          "stars": 2685
         }
       ],
       "span": [
         "2026-11-28",
-        "2026-11-30"
+        "2026-12-01"
       ],
       "url": "https://github.com/cloudflare/kitesurf"
     },
@@ -890,9 +894,9 @@
     },
     "github.com/google/skills": {
       "category": "githubGPT",
-      "days": 2,
-      "delta": 115,
-      "latest": 25286,
+      "days": 3,
+      "delta": 175,
+      "latest": 25346,
       "name": "google/skills",
       "points": [
         {
@@ -902,11 +906,15 @@
         {
           "date": "2026-11-30",
           "stars": 25286
+        },
+        {
+          "date": "2026-12-01",
+          "stars": 25346
         }
       ],
       "span": [
         "2026-11-29",
-        "2026-11-30"
+        "2026-12-01"
       ],
       "url": "https://github.com/google/skills"
     },
@@ -1298,9 +1306,9 @@
     },
     "github.com/k-dense-ai/scientific-agent-skills": {
       "category": "githubGPT",
-      "days": 2,
-      "delta": 114,
-      "latest": 58954,
+      "days": 3,
+      "delta": 238,
+      "latest": 59078,
       "name": "K-Dense-AI/scientific-agent-skills",
       "points": [
         {
@@ -1310,11 +1318,15 @@
         {
           "date": "2026-11-30",
           "stars": 58954
+        },
+        {
+          "date": "2026-12-01",
+          "stars": 59078
         }
       ],
       "span": [
         "2026-11-29",
-        "2026-11-30"
+        "2026-12-01"
       ],
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
     },
@@ -1560,9 +1572,9 @@
     },
     "github.com/nv-tlabs/lyra": {
       "category": "githubGPT",
-      "days": 3,
-      "delta": 26,
-      "latest": 2924,
+      "days": 4,
+      "delta": 49,
+      "latest": 2947,
       "name": "nv-tlabs/lyra",
       "points": [
         {
@@ -1576,11 +1588,15 @@
         {
           "date": "2026-11-30",
           "stars": 2924
+        },
+        {
+          "date": "2026-12-01",
+          "stars": 2947
         }
       ],
       "span": [
         "2026-11-27",
-        "2026-11-30"
+        "2026-12-01"
       ],
       "url": "https://github.com/nv-tlabs/Lyra"
     },
@@ -1712,9 +1728,9 @@
     },
     "github.com/open-compass/opencompass": {
       "category": "githubGPT",
-      "days": 4,
-      "delta": 8,
-      "latest": 7654,
+      "days": 5,
+      "delta": 10,
+      "latest": 7656,
       "name": "open-compass/opencompass",
       "points": [
         {
@@ -1732,11 +1748,15 @@
         {
           "date": "2026-11-30",
           "stars": 7654
+        },
+        {
+          "date": "2026-12-01",
+          "stars": 7656
         }
       ],
       "span": [
         "2026-11-27",
-        "2026-11-30"
+        "2026-12-01"
       ],
       "url": "https://github.com/open-compass/opencompass"
     },
@@ -2316,9 +2336,9 @@
   "source": "source/daily/updates.json :: repos[*].changes(kind=star) + last_checked/stars",
   "summary": {
     "baseline_only": 30,
-    "observed_dates": 8,
+    "observed_dates": 9,
     "repos": 99,
-    "total_points": 227,
+    "total_points": 232,
     "window_days": 30,
     "with_trend": 68
   },

@@ -431,6 +431,25 @@
         }
       ],
       "review": 0
+    },
+    "2026-12-01": {
+      "added": 9,
+      "checked": 15,
+      "fail": 0,
+      "pass": 13,
+      "rejected": [
+        {
+          "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/graiz/kittybrowser",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/JovaniPink/mcp-browser-use",
+          "verdict": "review"
+        }
+      ],
+      "review": 2
     }
   },
   "evidence": {
@@ -911,6 +930,22 @@
       "pushed_at": "2026-11-30T02:41:15Z",
       "stars": 656,
       "title": "GitHub - avibe-bot/avibe: Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line",
+      "verdict": "pass"
+    },
+    "github.com/baarai/artex": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-01T10:16:58+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-01T02:14:53Z",
+      "stars": 27060,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/backnotprop/plannotator": {
@@ -1438,6 +1473,22 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/evomap/evolver": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-01T10:16:16+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-11-29T14:50:44Z",
+      "stars": 8751,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/fareedkhan-dev/kimi-k3-in-c": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -1512,6 +1563,22 @@
       "pushed_at": "2026-11-25T01:30:58Z",
       "stars": 5989,
       "title": "GitHub - get-bb/bb: The agent IDE that builds itself · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/getpaseo/paseo": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "claude",
+        "copilot"
+      ],
+      "checked_at": "2026-12-01T10:18:38+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-01T02:12:54Z",
+      "stars": 26453,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/github/gh-aw": {
@@ -1905,6 +1972,22 @@
       "pushed_at": "2026-11-18T02:13:08Z",
       "stars": 94337,
       "title": "GitHub - infiniflow/ragflow: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/ink-q/agy-fast": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-01T10:18:24+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-30T15:43:28Z",
+      "stars": 2922,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/interactive-active-ai/nexttransformer": {
@@ -2508,6 +2591,71 @@
       "title": "GitHub - neo4j/neo4j-graphrag-python: Neo4j GraphRAG for Python · GitHub",
       "verdict": "pass"
     },
+    "github.com/nexu-io/opengame": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-01T10:17:27+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T01:58:00Z",
+      "stars": 4154,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/nexu-io/openmotion": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "generative"
+      ],
+      "checked_at": "2026-12-01T10:17:13+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T00:55:09Z",
+      "stars": 17889,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/nightly-labs/openbot": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-01T10:18:53+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-01T02:15:39Z",
+      "stars": 13032,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/niko1221/strata": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "anthropic",
+        "inference",
+        "openai"
+      ],
+      "checked_at": "2026-12-01T10:19:07+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-28T17:27:31Z",
+      "stars": 49547,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/nkarasiak/qgis-mcp": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -2739,6 +2887,23 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/opensetlabs/openset-llm": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "inference",
+        "llm",
+        "openai"
+      ],
+      "checked_at": "2026-12-01T10:17:41+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-30T13:38:27Z",
+      "stars": 2912,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/orkas-ai/orkas": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2818,6 +2983,21 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/phone-harness/phone-harness": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "checked_at": "2026-12-01T10:16:44+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-28T23:56:51Z",
+      "stars": 6524,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/pierridotite/mobile-agent-testers": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2881,6 +3061,21 @@
       "license": "MIT",
       "pushed_at": "2026-11-24T01:58:28Z",
       "stars": 21357,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/qianyiai/kurocat": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude"
+      ],
+      "checked_at": "2026-12-01T10:18:09+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-01T02:16:06Z",
+      "stars": 2319,
       "title": "",
       "verdict": "pass"
     },
@@ -3298,6 +3493,22 @@
       "title": "GitHub - topoteretes/cognee: Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free · GitHub",
       "verdict": "pass"
     },
+    "github.com/tracer-cloud/opensre": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "llm",
+        "ollama"
+      ],
+      "checked_at": "2026-12-01T10:17:55+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T01:14:31Z",
+      "stars": 17046,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/trpc-group/trpc-agent-go": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -3488,6 +3699,22 @@
       "pushed_at": "2026-11-27T03:13:13Z",
       "stars": 42886,
       "title": "GitHub - volcengine/OpenViking: Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/wangzan101/mika": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-01T10:16:30+08:00",
+      "date": "2026-12-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-30T19:16:19Z",
+      "stars": 10440,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/wanxingai/lightagent": {
@@ -3935,13 +4162,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 154,
-    "checked": 282,
-    "days": 18,
+    "added": 163,
+    "checked": 297,
+    "days": 19,
     "fail": 28,
-    "pass": 228,
-    "review": 26,
-    "verified_sites": 220
+    "pass": 241,
+    "review": 28,
+    "verified_sites": 233
   },
   "warnings": []
 }

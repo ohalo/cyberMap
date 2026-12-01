@@ -46,6 +46,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="nexu-io/openmotion" title="nexu-io/openmotion" url="https://github.com/nexu-io/openmotion" htmlUrl="https://github.com/nexu-io/openmotion" description="开源智能体视频工作室，把参考视频转成可编辑动效，支持品牌素材并导出多平台短视频。" />
         <outline type="link" text="hypit-ai/hypit" title="hypit-ai/hypit" url="https://github.com/hypit-ai/hypit" htmlUrl="https://github.com/hypit-ai/hypit" description="用 AI 智能体复刻爆款视频的开源工作流，一次生成换脸、换词与素材替换的多个变体。" />
         <outline type="link" text="Viggle" title="Viggle" url="https://viggle.ai" htmlUrl="https://viggle.ai" description="Viggle 的 AI 视频与 3D 创作平台，支持视频改写、3D 场景与角色动作生成。" />
         <outline type="link" text="calesthio/OpenMontage" title="calesthio/OpenMontage" url="https://github.com/calesthio/OpenMontage" htmlUrl="https://github.com/calesthio/OpenMontage" description="开源智能体视频制作系统，从脚本自动生成素材、配音与剪辑，内置十二条流水线和数百项技能。" />
@@ -69,6 +70,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="nexu-io/opengame" title="nexu-io/opengame" url="https://github.com/nexu-io/opengame" htmlUrl="https://github.com/nexu-io/opengame" description="面向 Unity 与 Unreal 的游戏开发智能体，提供可二次创作的游戏模板与多平台发布流程。" />
         <outline type="link" text="zhnt/loushang" title="zhnt/loushang" url="https://github.com/zhnt/loushang" htmlUrl="https://github.com/zhnt/loushang" description="Python 编写的 AI 原生编码智能体底座，支持多模型编排、有状态会话、工具治理与可追溯交付。" />
         <outline type="link" text="scanaislop/aislop" title="scanaislop/aislop" url="https://github.com/scanaislop/aislop" htmlUrl="https://github.com/scanaislop/aislop" description="面向 AI 辅助开发的确定性代码质量扫描器，识别死代码与吞异常等问题，支持本地与 CI 门禁。" />
         <outline type="link" text="OpenHands/OpenHands" title="OpenHands/OpenHands" url="https://github.com/OpenHands/OpenHands" htmlUrl="https://github.com/OpenHands/OpenHands" description="开源 AI 软件开发智能体平台，在沙箱中自主完成代码编写、运行、调试与任务协作。" />
@@ -123,6 +125,9 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="wangzan101/Mika" title="wangzan101/Mika" url="https://github.com/wangzan101/Mika" htmlUrl="https://github.com/wangzan101/Mika" description="安卓端侧 AI 智能体，直接操作手机应用与网页完成任务，强调本地运行与无障碍控制。" />
+        <outline type="link" text="Tracer-Cloud/opensre" title="Tracer-Cloud/opensre" url="https://github.com/Tracer-Cloud/opensre" htmlUrl="https://github.com/Tracer-Cloud/opensre" description="面向 CI/CD 可靠性的开源智能体，聚合告警与事件并辅助故障定位和修复建议。" />
+        <outline type="link" text="nightly-labs/openbot" title="nightly-labs/openbot" url="https://github.com/nightly-labs/openbot" htmlUrl="https://github.com/nightly-labs/openbot" description="本地优先的桌面 AI 工作台，为 Codex、Claude 等提供独立工作区、任务队列与智能体协作。" />
         <outline type="link" text="avibe-bot/avibe" title="avibe-bot/avibe" url="https://github.com/avibe-bot/avibe" htmlUrl="https://github.com/avibe-bot/avibe" description="本地优先的 Agent OS，提供桌面与移动端应用，内置 AI 伙伴并可直接运行 Claude Code 等编码智能体。" />
         <outline type="link" text="n8n-io/nod" title="n8n-io/nod" url="https://github.com/n8n-io/nod" htmlUrl="https://github.com/n8n-io/nod" description="n8n 开源的个人智能体，拥有独立电脑环境，可在授权后处理发票、会议准备与试用退订等事务。" />
         <outline type="link" text="assafelovic/gpt-researcher" title="assafelovic/gpt-researcher" url="https://github.com/assafelovic/gpt-researcher" htmlUrl="https://github.com/assafelovic/gpt-researcher" description="自主研究智能体，用任意大模型对网页与本地资料做深度检索并输出带引用的报告。" />
@@ -196,6 +201,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="opensetlabs/openset-llm" title="opensetlabs/openset-llm" url="https://github.com/opensetlabs/openset-llm" htmlUrl="https://github.com/opensetlabs/openset-llm" description="纯 CPU 本地大模型推理引擎，8GB 内存即可运行，提供 OpenAI 兼容接口。" />
         <outline type="link" text="0xShug0/audio.cpp" title="0xShug0/audio.cpp" url="https://github.com/0xShug0/audio.cpp" htmlUrl="https://github.com/0xShug0/audio.cpp" description="基于 ggml 的纯 C++ 本地音频推理引擎，支持语音合成、识别、转换与音乐生成，多后端加速。" />
         <outline type="link" text="shootthesound/Fizgig" title="shootthesound/Fizgig" url="https://github.com/shootthesound/Fizgig" htmlUrl="https://github.com/shootthesound/Fizgig" description="面向图像、视频与音乐模型的 LoRA 微调工作台，支持多模型训练、显存规划并导出 ComfyUI 适配器。" />
         <outline type="link" text="alesha-pro/llm.asm" title="alesha-pro/llm.asm" url="https://github.com/alesha-pro/llm.asm" htmlUrl="https://github.com/alesha-pro/llm.asm" description="纯 x86-64 汇编极限工程合集：12KB Qwen3 推理引擎、22KB 裸机启动系统与 32KB Mini-GPT 训练器，零依赖。" />
@@ -255,6 +261,9 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="EvoMap/evolver" title="EvoMap/evolver" url="https://github.com/EvoMap/evolver" htmlUrl="https://github.com/EvoMap/evolver" description="面向 AI 智能体的自演进引擎，用可审计的 Gene、Capsule 与事件机制记录和复用智能体经验。" />
+        <outline type="link" text="BaaRai/ARTEX" title="BaaRai/ARTEX" url="https://github.com/BaaRai/ARTEX" htmlUrl="https://github.com/BaaRai/ARTEX" description="自托管的 AI 自主渗透测试系统，模型无关，输出带证据的安全 Findings，面向红队自动化。" />
+        <outline type="link" text="INK-Q/agy-fast" title="INK-Q/agy-fast" url="https://github.com/INK-Q/agy-fast" htmlUrl="https://github.com/INK-Q/agy-fast" description="Google Antigravity 的非侵入式 MCP 加速插件，减少 LLM 调用轮次、Token 与上传流量。" />
         <outline type="link" text="Cotal-AI/Cotal" title="Cotal-AI/Cotal" url="https://github.com/Cotal-AI/Cotal" htmlUrl="https://github.com/Cotal-AI/Cotal" description="智能体协作开放标准与 TypeScript 实现，为跨机器智能体提供身份、消息、在场与编排能力。" />
         <outline type="link" text="southleft/figma-console-mcp" title="southleft/figma-console-mcp" url="https://github.com/southleft/figma-console-mcp" htmlUrl="https://github.com/southleft/figma-console-mcp" description="把设计系统变成 API 的 MCP 服务，让 AI 智能体读取、创建与调试 Figma 设计内容。" />
         <outline type="link" text="Leonxlnx/taste-skill" title="Leonxlnx/taste-skill" url="https://github.com/Leonxlnx/taste-skill" htmlUrl="https://github.com/Leonxlnx/taste-skill" description="面向编码智能体的技能集，用艺术指导、参考图与浏览器实测改善生成界面的视觉质量。" />

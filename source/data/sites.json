@@ -13,13 +13,13 @@
       "name": "图像与设计"
     },
     {
-      "count": 21,
+      "count": 22,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
     },
     {
-      "count": 29,
+      "count": 30,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 20,
+      "count": 23,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -49,7 +49,7 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 35,
+      "count": 36,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
@@ -61,7 +61,7 @@
       "name": "RAG 与知识库"
     },
     {
-      "count": 44,
+      "count": 47,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 276,
-    "sites": 313,
-    "verified": 155
+    "sites": 322,
+    "verified": 164
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 126,
+      "count": 131,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 144,
+      "count": 148,
       "name": "模型与开源"
     },
     {
@@ -756,6 +756,27 @@
     {
       "category": "aiVideo",
       "category_name": "视频与音频",
+      "date": "2026-12-01",
+      "description": "开源智能体视频工作室，把参考视频转成可编辑动效，支持品牌素材并导出多平台短视频。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nexu-io/openmotion",
+      "tags": [
+        "视频图像"
+      ],
+      "url": "https://github.com/nexu-io/openmotion",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-01T10:17:13+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 17889
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
       "date": "2026-11-29",
       "description": "用 AI 智能体复刻爆款视频的开源工作流，一次生成换脸、换词与素材替换的多个变体。",
       "group": "AI 工具箱",
@@ -1132,6 +1153,27 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-01",
+      "description": "面向 Unity 与 Unreal 的游戏开发智能体，提供可二次创作的游戏模板与多平台发布流程。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nexu-io/opengame",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/nexu-io/opengame",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-01T10:17:27+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 4154
+      }
     },
     {
       "category": "aiCode",
@@ -2010,6 +2052,70 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-01",
+      "description": "安卓端侧 AI 智能体，直接操作手机应用与网页完成任务，强调本地运行与无障碍控制。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "wangzan101/Mika",
+      "tags": [
+        "浏览器自动化",
+        "本地运行"
+      ],
+      "url": "https://github.com/wangzan101/Mika",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-01T10:16:30+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 10440
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-01",
+      "description": "面向 CI/CD 可靠性的开源智能体，聚合告警与事件并辅助故障定位和修复建议。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Tracer-Cloud/opensre",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-01T10:17:55+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 17046
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-01",
+      "description": "本地优先的桌面 AI 工作台，为 Codex、Claude 等提供独立工作区、任务队列与智能体协作。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nightly-labs/openbot",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/nightly-labs/openbot",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-01T10:18:53+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 13032
+      }
     },
     {
       "category": "aiAgent",
@@ -3232,6 +3338,28 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-12-01",
+      "description": "纯 CPU 本地大模型推理引擎，8GB 内存即可运行，提供 OpenAI 兼容接口。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "opensetlabs/openset-llm",
+      "tags": [
+        "推理引擎",
+        "本地运行"
+      ],
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-01T10:17:41+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 2912
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-11-30",
       "description": "基于 ggml 的纯 C++ 本地音频推理引擎，支持语音合成、识别、转换与音乐生成，多后端加速。",
       "group": "模型与开源",
@@ -4313,6 +4441,69 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-01",
+      "description": "面向 AI 智能体的自演进引擎，用可审计的 Gene、Capsule 与事件机制记录和复用智能体经验。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "EvoMap/evolver",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/EvoMap/evolver",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-01T10:16:16+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 8751
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-01",
+      "description": "自托管的 AI 自主渗透测试系统，模型无关，输出带证据的安全 Findings，面向红队自动化。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "BaaRai/ARTEX",
+      "tags": [
+        "安全审计"
+      ],
+      "url": "https://github.com/BaaRai/ARTEX",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-01T10:16:58+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 27060
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-01",
+      "description": "Google Antigravity 的非侵入式 MCP 加速插件，减少 LLM 调用轮次、Token 与上传流量。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "INK-Q/agy-fast",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/INK-Q/agy-fast",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-01T10:18:24+08:00",
+        "date": "2026-12-01",
+        "http_status": 0,
+        "stars": 2922
+      }
     },
     {
       "category": "agentFrameworks",
