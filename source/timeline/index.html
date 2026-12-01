@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>站点采纳时间线 · cyberMap</title>
+<meta name="description" content="cyberMap 采纳时间线：近 30 天站点采纳增长曲线、方向标签趋势、最近采纳日新站地图与收录质量回执，全部由站内既有证据构建期聚合。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/timeline/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-style:normal;font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --online:#16a34a;--idle:#d97706;--down:#dc2626;--mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ /* 设计稿 05 号板：VOID/SURFACE/EDGE/NEON-C/NEON-M/ONLINE/IDLE/TEXT */
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --online:#39ff88;--idle:#ffb020;--down:#ff5c5c;
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:980px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:800px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 30px}
+.stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:14px 16px}
+.stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted)}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:20px 22px;margin:0 0 22px}
+.panel h2{font-size:19px;margin:0 0 6px;font-weight:600}
+.panel .note{margin:0 0 14px;color:var(--muted);font-size:12px}
+.tl-svg{display:block;width:100%;height:auto;overflow:visible}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--soft)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;flex:none}
+.legend b{font-weight:600;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tile{border:1px solid var(--border);border-radius:11px;background:var(--solid);padding:13px 14px;min-width:0}
+.tile h3{margin:0 0 5px;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tile h3 a:hover{color:var(--accent)}
+.tile p{margin:0 0 8px;font-size:11.5px;color:var(--soft);line-height:1.5;
+ display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{font-size:10.5px;border:1px solid var(--border2);border-radius:11px;
+ padding:1px 7px;color:var(--muted)}
+.chips .cat{color:var(--accent);border-color:var(--accent)}
+.chips .ok{color:var(--online);border-color:var(--online)}
+.chips .down{color:var(--down);border-color:var(--down)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border)}
+th{font-weight:600;color:var(--muted);font-size:11px;letter-spacing:.03em}
+td.num{text-align:right;font-family:var(--mono)}
+tbody tr:hover{background:var(--chip)}
+.tagpill{display:inline-block;margin-right:4px;padding:1px 7px;border-radius:10px;
+ background:var(--chip);color:var(--accent);font-size:10.5px}
+.foot{padding:30px 0 50px;color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:30px}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}
+ .tiles{grid-template-columns:1fr}.hero{padding-top:38px}
+ table{font-size:11px}th,td{padding:6px}}
+/* ---- 设计稿 05 号板：采纳时间线赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-tl-design-only{display:none!important}
+body.night .dy-tl-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .btn:hover{color:var(--accent2);border-color:var(--accent2)}
+body.night .wrap{max-width:1180px}
+body.night .tag{border-radius:2px;font-family:var(--mono);font-size:10px;letter-spacing:.1em}
+body.night .hero h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(30px,3.4vw,44px);letter-spacing:-.02em}
+body.night .hero p{font-size:13px;color:var(--muted)}
+body.night .stat,body.night section.panel,body.night .tile{border-radius:3px;border-color:#12303f}
+body.night .stat b{font-family:"CM Orbitron",sans-serif;font-weight:900}
+body.night .panel h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .note,body.night .legend,body.night td,body.night th{font-family:"CM Chakra","Chakra Petch",sans-serif}
+body.night .chips span{border-radius:2px;font-family:var(--mono);font-size:10px}
+body.night .tagpill{border-radius:2px;font-family:var(--mono)}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-tl-design-only cm-u-hud cm-u-only" id="dyTlHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.11</span><span class="cm-hudbar-metrics">LAT 27.4ms · SECTION 08 // ADOPTION TIMELINE · 163 ADOPTED · 233 EVIDENCE · 6 VECTORS</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+  <div class="brand">cyberMap / timeline</div>
+  <a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+  <nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/">首页</a><a href="/daily/">每日速递</a><a href="/rank/">插件榜</a><a href="/data/">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a><a href="/picker/">选型罗盘</a><a href="/timeline/" class="is-active">采纳时间线</a><a href="/tools/">自研工具</a><a href="/learn/">学习中心</a><a href="/about/">关于</a></nav>
+  <div class="spacer"></div>
+  <span class="cm-u-util">
+  <a class="btn" href="/daily/">看每日速递</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+  </span>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="tag">Adoption timeline · 30 天增长视图 · 随每日收录自动重建</div>
+    <h1>站点采纳时间线</h1>
+    <p>每日速递按天列出「今天收了什么」，这条时间线回答「最近在往哪些方向长」。把 163 条带采纳日期的站点与 233 条验证证据按日聚合：累计曲线看整体增速，方向曲线看重点赛道，最近采纳日地图看最新一批，质量回执看收录门槛。全部在构建期算好，前端零请求。</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><b>163</b><span>带日期的采纳站点</span></div>
+    <div class="stat"><b>163</b><span>近 30 天新增</span></div>
+    <div class="stat"><b>6</b><span>追踪方向标签</span></div>
+    <div class="stat"><b>9</b><span>2026-12-01 新站</span></div>
+  </section>
+  <section class="panel" id="tl-growth">
+    <h2>累计采纳曲线</h2>
+    <p class="note">近 30 天（2026-11-02 → 2026-12-01）；折线为累计站点数，柱为当日新增。窗口起点前已有 0 条计入基数。</p>
+    <svg class="tl-svg" viewBox="0 0 920 250" role="img" aria-label="近 30 天累计采纳曲线与每日新增"><line x1="46" y1="18.0" x2="904" y2="18.0" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="22.0" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">163</text><line x1="46" y1="67.5" x2="904" y2="67.5" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="71.5" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">122</text><line x1="46" y1="117.0" x2="904" y2="117.0" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="121.0" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">82</text><line x1="46" y1="166.5" x2="904" y2="166.5" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="170.5" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">41</text><line x1="46" y1="216.0" x2="904" y2="216.0" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="220.0" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">0</text><rect x="352.7" y="204.8" width="15.7" height="11.2" style="fill:var(--accent2)" opacity=".34"/><rect x="381.3" y="193.6" width="15.7" height="22.4" style="fill:var(--accent2)" opacity=".34"/><rect x="409.9" y="204.8" width="15.7" height="11.2" style="fill:var(--accent2)" opacity=".34"/><rect x="438.5" y="204.8" width="15.7" height="11.2" style="fill:var(--accent2)" opacity=".34"/><rect x="467.1" y="189.9" width="15.7" height="26.1" style="fill:var(--accent2)" opacity=".34"/><rect x="495.7" y="156.4" width="15.7" height="59.6" style="fill:var(--accent2)" opacity=".34"/><rect x="524.3" y="193.6" width="15.7" height="22.4" style="fill:var(--accent2)" opacity=".34"/><rect x="552.9" y="152.6" width="15.7" height="63.4" style="fill:var(--accent2)" opacity=".34"/><rect x="581.5" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="610.1" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="638.7" y="197.4" width="15.7" height="18.6" style="fill:var(--accent2)" opacity=".34"/><rect x="667.3" y="186.2" width="15.7" height="29.8" style="fill:var(--accent2)" opacity=".34"/><rect x="695.9" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="724.5" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="753.1" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="781.7" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="810.3" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="838.9" y="178.7" width="15.7" height="37.3" style="fill:var(--accent2)" opacity=".34"/><rect x="867.5" y="182.5" width="15.7" height="33.5" style="fill:var(--accent2)" opacity=".34"/><polyline points="46.0,216.0 75.6,216.0 105.2,216.0 134.8,216.0 164.3,216.0 193.9,216.0 223.5,216.0 253.1,216.0 282.7,216.0 312.3,216.0 341.9,216.0 371.4,212.4 401.0,205.1 430.6,201.4 460.2,197.8 489.8,189.3 519.4,169.8 549.0,162.6 578.6,141.9 608.1,129.8 637.7,117.6 667.3,111.5 696.9,101.8 726.5,89.7 756.1,77.5 785.7,65.4 815.2,53.2 844.8,41.1 874.4,28.9 904.0,18.0" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><text x="46.0" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-02</text><text x="193.9" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-07</text><text x="341.9" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-12</text><text x="489.8" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-17</text><text x="637.7" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-22</text><text x="785.7" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-27</text><text x="904.0" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">12-01</text></svg>
+  </section>
+  <section class="panel" id="tl-tags">
+    <h2>方向标签采纳趋势</h2>
+    <p class="note">按方向标签统计的累计采纳数；「AI 应用」为兜底标签不计入方向曲线。曲线按构建期数据生成，不额外探测。</p>
+    <svg class="tl-svg" viewBox="0 0 920 250" role="img" aria-label="近 30 天方向标签累计采纳曲线"><line x1="46" y1="18.0" x2="904" y2="18.0" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="22.0" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">35</text><line x1="46" y1="67.5" x2="904" y2="67.5" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="71.5" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">26</text><line x1="46" y1="117.0" x2="904" y2="117.0" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="121.0" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">18</text><line x1="46" y1="166.5" x2="904" y2="166.5" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="170.5" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">9</text><line x1="46" y1="216.0" x2="904" y2="216.0" style="stroke:var(--border2)" stroke-width="1" stroke-dasharray="3 5"/><text x="38" y="220.0" text-anchor="end" style="fill:var(--muted);font:10px var(--mono)">0</text><polyline class="" points="46.0,216.0 75.6,216.0 105.2,216.0 134.8,216.0 164.3,216.0 193.9,216.0 223.5,216.0 253.1,216.0 282.7,216.0 312.3,216.0 341.9,216.0 371.4,210.3 401.0,204.7 430.6,199.0 460.2,193.4 489.8,193.4 519.4,165.1 549.0,153.8 578.6,136.8 608.1,125.5 637.7,125.5 667.3,114.2 696.9,97.2 726.5,91.5 756.1,74.6 785.7,74.6 815.2,68.9 844.8,51.9 874.4,35.0 904.0,18.0" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="904.0" cy="18.0" r="3.4" fill="var(--accent)"/><polyline class="" points="46.0,216.0 75.6,216.0 105.2,216.0 134.8,216.0 164.3,216.0 193.9,216.0 223.5,216.0 253.1,216.0 282.7,216.0 312.3,216.0 341.9,216.0 371.4,216.0 401.0,204.7 430.6,204.7 460.2,204.7 489.8,199.0 519.4,182.1 549.0,182.1 578.6,159.4 608.1,153.8 637.7,142.5 667.3,142.5 696.9,131.1 726.5,108.5 756.1,91.5 785.7,91.5 815.2,80.2 844.8,74.6 874.4,68.9 904.0,63.3" fill="none" stroke="var(--accent2)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="904.0" cy="63.3" r="3.4" fill="var(--accent2)"/><polyline class="" points="46.0,216.0 75.6,216.0 105.2,216.0 134.8,216.0 164.3,216.0 193.9,216.0 223.5,216.0 253.1,216.0 282.7,216.0 312.3,216.0 341.9,216.0 371.4,216.0 401.0,216.0 430.6,216.0 460.2,216.0 489.8,204.7 519.4,193.4 549.0,176.4 578.6,159.4 608.1,142.5 637.7,131.1 667.3,131.1 696.9,114.2 726.5,108.5 756.1,97.2 785.7,91.5 815.2,85.9 844.8,80.2 874.4,74.6 904.0,68.9" fill="none" stroke="var(--online)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="904.0" cy="68.9" r="3.4" fill="var(--online)"/><polyline class="" points="46.0,216.0 75.6,216.0 105.2,216.0 134.8,216.0 164.3,216.0 193.9,216.0 223.5,216.0 253.1,216.0 282.7,216.0 312.3,216.0 341.9,216.0 371.4,216.0 401.0,204.7 430.6,199.0 460.2,193.4 489.8,187.7 519.4,170.7 549.0,159.4 578.6,153.8 608.1,142.5 637.7,142.5 667.3,142.5 696.9,136.8 726.5,131.1 756.1,114.2 785.7,108.5 815.2,108.5 844.8,102.9 874.4,97.2 904.0,91.5" fill="none" stroke="var(--idle)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="904.0" cy="91.5" r="3.4" fill="var(--idle)"/><polyline class="" points="46.0,216.0 75.6,216.0 105.2,216.0 134.8,216.0 164.3,216.0 193.9,216.0 223.5,216.0 253.1,216.0 282.7,216.0 312.3,216.0 341.9,216.0 371.4,216.0 401.0,216.0 430.6,216.0 460.2,210.3 489.8,210.3 519.4,204.7 549.0,199.0 578.6,170.7 608.1,159.4 637.7,159.4 667.3,159.4 696.9,159.4 726.5,153.8 756.1,153.8 785.7,142.5 815.2,142.5 844.8,119.8 874.4,108.5 904.0,108.5" fill="none" stroke="var(--muted)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="904.0" cy="108.5" r="3.4" fill="var(--muted)"/><polyline class="" points="46.0,216.0 75.6,216.0 105.2,216.0 134.8,216.0 164.3,216.0 193.9,216.0 223.5,216.0 253.1,216.0 282.7,216.0 312.3,216.0 341.9,216.0 371.4,216.0 401.0,216.0 430.6,216.0 460.2,216.0 489.8,210.3 519.4,210.3 549.0,210.3 578.6,176.4 608.1,170.7 637.7,165.1 667.3,148.1 696.9,148.1 726.5,148.1 756.1,142.5 785.7,142.5 815.2,142.5 844.8,142.5 874.4,136.8 904.0,131.1" fill="none" stroke="var(--down)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="904.0" cy="131.1" r="3.4" fill="var(--down)"/><text x="46.0" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-02</text><text x="193.9" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-07</text><text x="341.9" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-12</text><text x="489.8" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-17</text><text x="637.7" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-22</text><text x="785.7" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">11-27</text><text x="904.0" y="240" text-anchor="middle" style="fill:var(--muted);font:10px var(--mono)">12-01</text></svg>
+    <div class="legend"><span><i style="background:var(--accent)"></i>本地运行 <b>313</b></span><span><i style="background:var(--accent2)"></i>代码开发 <b>248</b></span><span><i style="background:var(--online)"></i>推理引擎 <b>244</b></span><span><i style="background:var(--idle)"></i>视频图像 <b>230</b></span><span><i style="background:var(--muted)"></i>RAG 检索 <b>158</b></span><span><i style="background:var(--down)"></i>MCP <b>144</b></span></div>
+  </section>
+  <section class="panel" id="tl-today">
+    <h2>2026-12-01 新站地图</h2>
+    <p class="note">最近采纳日入库的站点，分类、标签、健康态与 stars 均取自站内既有验证证据。</p>
+    <div class="tiles">
+      <div class="tile"><h3><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener">BaaRai/ARTEX</a></h3><p>自托管的 AI 自主渗透测试系统，模型无关，输出带证据的安全 Findings，面向红队自动化。</p><div class="chips"><span class="cat">智能体框架</span><span>安全审计</span><span>★27,060</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/EvoMap/evolver" target="_blank" rel="noopener">EvoMap/evolver</a></h3><p>面向 AI 智能体的自演进引擎，用可审计的 Gene、Capsule 与事件机制记录和复用智能体经验。</p><div class="chips"><span class="cat">智能体框架</span><span>AI 应用</span><span>★8,751</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/INK-Q/agy-fast" target="_blank" rel="noopener">INK-Q/agy-fast</a></h3><p>Google Antigravity 的非侵入式 MCP 加速插件，减少 LLM 调用轮次、Token 与上传流量。</p><div class="chips"><span class="cat">智能体框架</span><span>MCP</span><span>★2,922</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/nightly-labs/openbot" target="_blank" rel="noopener">nightly-labs/openbot</a></h3><p>本地优先的桌面 AI 工作台，为 Codex、Claude 等提供独立工作区、任务队列与智能体协作。</p><div class="chips"><span class="cat">智能体与自动化</span><span>本地运行</span><span>★13,032</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/Tracer-Cloud/opensre" target="_blank" rel="noopener">Tracer-Cloud/opensre</a></h3><p>面向 CI/CD 可靠性的开源智能体，聚合告警与事件并辅助故障定位和修复建议。</p><div class="chips"><span class="cat">智能体与自动化</span><span>AI 应用</span><span>★17,046</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/wangzan101/Mika" target="_blank" rel="noopener">wangzan101/Mika</a></h3><p>安卓端侧 AI 智能体，直接操作手机应用与网页完成任务，强调本地运行与无障碍控制。</p><div class="chips"><span class="cat">智能体与自动化</span><span>浏览器自动化</span><span>本地运行</span><span>★10,440</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">nexu-io/opengame</a></h3><p>面向 Unity 与 Unreal 的游戏开发智能体，提供可二次创作的游戏模板与多平台发布流程。</p><div class="chips"><span class="cat">编程与开发</span><span>代码开发</span><span>★4,154</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/opensetlabs/openset-llm" target="_blank" rel="noopener">opensetlabs/openset-llm</a></h3><p>纯 CPU 本地大模型推理引擎，8GB 内存即可运行，提供 OpenAI 兼容接口。</p><div class="chips"><span class="cat">推理与训练框架</span><span>推理引擎</span><span>本地运行</span><span>★2,912</span></div></div>
+      <div class="tile"><h3><a href="https://github.com/nexu-io/openmotion" target="_blank" rel="noopener">nexu-io/openmotion</a></h3><p>开源智能体视频工作室，把参考视频转成可编辑动效，支持品牌素材并导出多平台短视频。</p><div class="chips"><span class="cat">视频与音频</span><span>视频图像</span><span>★17,889</span></div></div>
+    </div>
+  </section>
+  <section class="panel" id="tl-log">
+    <h2>采纳节奏</h2>
+    <p class="note">近 30 天逐日新增、累计与当日主要方向（取 tags 前两位）。</p>
+    <table><thead><tr><th>日期</th><th style="text-align:right">新增</th><th style="text-align:right">累计</th><th>主要方向</th></tr></thead>
+<tbody>
+        <tr><td>2026-12-01</td><td class="num">9</td><td class="num">163</td><td><span class="tagpill">本地运行</span><span class="tagpill">MCP</span></td></tr>
+        <tr><td>2026-11-30</td><td class="num">10</td><td class="num">154</td><td><span class="tagpill">本地运行</span><span class="tagpill">RAG 检索</span></td></tr>
+        <tr><td>2026-11-29</td><td class="num">10</td><td class="num">144</td><td><span class="tagpill">RAG 检索</span><span class="tagpill">办公文档</span></td></tr>
+        <tr><td>2026-11-28</td><td class="num">10</td><td class="num">134</td><td><span class="tagpill">代码开发</span><span class="tagpill">技能生态</span></td></tr>
+        <tr><td>2026-11-27</td><td class="num">10</td><td class="num">124</td><td><span class="tagpill">记忆</span><span class="tagpill">RAG 检索</span></td></tr>
+        <tr><td>2026-11-26</td><td class="num">10</td><td class="num">114</td><td><span class="tagpill">代码开发</span><span class="tagpill">本地运行</span></td></tr>
+        <tr><td>2026-11-25</td><td class="num">10</td><td class="num">104</td><td><span class="tagpill">代码开发</span><span class="tagpill">多智能体</span></td></tr>
+        <tr><td>2026-11-24</td><td class="num">8</td><td class="num">94</td><td><span class="tagpill">推理引擎</span><span class="tagpill">本地运行</span></td></tr>
+        <tr><td>2026-11-23</td><td class="num">5</td><td class="num">86</td><td><span class="tagpill">MCP</span><span class="tagpill">本地运行</span></td></tr>
+        <tr><td>2026-11-22</td><td class="num">10</td><td class="num">81</td><td><span class="tagpill">代码开发</span><span class="tagpill">推理引擎</span></td></tr>
+        <tr><td>2026-11-21</td><td class="num">10</td><td class="num">71</td><td><span class="tagpill">推理引擎</span><span class="tagpill">RAG 检索</span></td></tr>
+        <tr><td>2026-11-20</td><td class="num">17</td><td class="num">61</td><td><span class="tagpill">MCP</span><span class="tagpill">RAG 检索</span></td></tr>
+        <tr><td>2026-11-19</td><td class="num">6</td><td class="num">44</td><td><span class="tagpill">推理引擎</span><span class="tagpill">本地运行</span></td></tr>
+        <tr><td>2026-11-18</td><td class="num">16</td><td class="num">38</td><td><span class="tagpill">本地运行</span><span class="tagpill">代码开发</span></td></tr>
+        <tr><td>2026-11-17</td><td class="num">7</td><td class="num">22</td><td><span class="tagpill">推理引擎</span><span class="tagpill">MCP</span></td></tr>
+        <tr><td>2026-11-16</td><td class="num">3</td><td class="num">15</td><td><span class="tagpill">RAG 检索</span><span class="tagpill">本地运行</span></td></tr>
+        <tr><td>2026-11-15</td><td class="num">3</td><td class="num">12</td><td><span class="tagpill">本地运行</span><span class="tagpill">视频图像</span></td></tr>
+        <tr><td>2026-11-14</td><td class="num">6</td><td class="num">9</td><td><span class="tagpill">代码开发</span><span class="tagpill">视频图像</span></td></tr>
+        <tr><td>2026-11-13</td><td class="num">3</td><td class="num">3</td><td><span class="tagpill">本地运行</span><span class="tagpill">浏览器自动化</span></td></tr>
+</tbody></table>
+  </section>
+  <section class="panel" id="tl-funnel">
+    <h2>收录质量回执（近 7 天）</h2>
+    <p class="note">来自 /daily/verify.json 的当日漏斗：候选实探数、pass / review / fail 判定与实际收录数。</p>
+    <table><thead><tr><th>日期</th><th style="text-align:right">实探</th><th style="text-align:right">pass</th><th style="text-align:right">review</th><th style="text-align:right">fail</th><th style="text-align:right">收录</th><th style="text-align:right">通过率</th></tr></thead>
+<tbody>
+        <tr><td>2026-11-25</td><td class="num">15</td><td class="num">11</td><td class="num">0</td><td class="num">4</td><td class="num">10</td><td class="num">73%</td></tr>
+        <tr><td>2026-11-26</td><td class="num">15</td><td class="num">13</td><td class="num">1</td><td class="num">1</td><td class="num">10</td><td class="num">87%</td></tr>
+        <tr><td>2026-11-27</td><td class="num">15</td><td class="num">12</td><td class="num">1</td><td class="num">2</td><td class="num">10</td><td class="num">80%</td></tr>
+        <tr><td>2026-11-28</td><td class="num">16</td><td class="num">13</td><td class="num">1</td><td class="num">2</td><td class="num">10</td><td class="num">81%</td></tr>
+        <tr><td>2026-11-29</td><td class="num">15</td><td class="num">13</td><td class="num">0</td><td class="num">2</td><td class="num">10</td><td class="num">87%</td></tr>
+        <tr><td>2026-11-30</td><td class="num">15</td><td class="num">13</td><td class="num">0</td><td class="num">2</td><td class="num">10</td><td class="num">87%</td></tr>
+        <tr><td>2026-12-01</td><td class="num">15</td><td class="num">13</td><td class="num">2</td><td class="num">0</td><td class="num">9</td><td class="num">87%</td></tr>
+</tbody></table>
+  </section>
+  <section class="foot">
+    时间线只做站内既有证据的聚合，不新增网络请求、不改写任何数据源；与周报（按周文字回顾）、对比矩阵（同类横排）、选型罗盘（单次决策）各自独立。想看逐日站点详情请前往每日速递，想看机器可读全量数据请前往开放数据层。
+  </section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';
+    apply();
+  });
+})();
+</script>
+</body>
+</html>

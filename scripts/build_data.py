@@ -266,6 +266,7 @@ def unified_nav() -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
              ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
+             ('/timeline/', '采纳时间线'),
              ('/tools/', '自研工具'), ('/learn/', '学习中心'), ('/about/', '关于')]
     parts = []
     for item in links:
@@ -428,6 +429,12 @@ def render_html(payload: dict) -> str:
         <h3>选型罗盘</h3>
         <p>4 步问答筛出 2-4 个适合你的已验证项目，每个推荐都写明基于站内证据的理由。</p>
         <div class="path">/picker/</div>
+      </a>
+      <a class="card" href="/timeline/">
+        <div class="ext">HTML · text/html</div>
+        <h3>采纳时间线</h3>
+        <p>近 30 天累计增长曲线、方向标签趋势、最近采纳日新站地图与收录质量回执。</p>
+        <div class="path">/timeline/</div>
       </a>"""
 
     field_rows = [

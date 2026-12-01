@@ -1,9 +1,9 @@
 /* ==========================================================================
    cyberMap · 赛博模式全局顶栏统一组件（SECTION 05 设计语言）
    --------------------------------------------------------------------------
-   唯一基准 = 首页 injectDesignNav() 的 cyber MAP + 九个全站入口 + 01 号板
+   唯一基准 = 首页 injectDesignNav() 的 cyber MAP + 十一个全站入口 + 01 号板
    32px HUD 状态条。所有页面（首页 / 分类 / 文章 / 关于 / daily / weekly /
-   data / compare / recipes / picker / tools / rank）共用下面两套类名：
+   data / compare / recipes / picker / timeline / tools / rank）共用下面两套类名：
 
      .cm-hudbar.cm-design-only          32px 顶部状态条
      nav.navbar.user-info-navbar       52px 主菜单栏
