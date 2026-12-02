@@ -450,6 +450,30 @@
         }
       ],
       "review": 2
+    },
+    "2026-12-02": {
+      "added": 7,
+      "checked": 16,
+      "fail": 3,
+      "pass": 13,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/kobimusic/dettato",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/TomBadash/Mouser",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/abedegno/borland-reborn",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -682,6 +706,21 @@
       "pushed_at": "2026-11-27T09:45:01Z",
       "stars": 3289,
       "title": "GitHub - AgnesAI-Labs/agnes-harness: Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/aldegad/sprite-gen": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude"
+      ],
+      "checked_at": "2026-12-02T10:43:36+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T04:39:26Z",
+      "stars": 4421,
+      "title": "GitHub - aldegad/sprite-gen: Generate clean 2D game sprites &amp; animation atlases — component-row pipeline: state rows, alpha cleanup, frame extraction, runtime atlases. Codex/Cl",
       "verdict": "pass"
     },
     "github.com/alesha-pro/llm.asm": {
@@ -1256,6 +1295,36 @@
       "pushed_at": "2026-11-30T02:41:34Z",
       "stars": 414,
       "title": "GitHub - Cotal-AI/Cotal: The open standard for agent coordination · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/crafter-station/petdex": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "claude"
+      ],
+      "checked_at": "2026-12-02T10:43:34+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-01T12:12:19Z",
+      "stars": 4393,
+      "title": "GitHub - crafter-station/petdex: A public gallery of animated pets for Codex, Claude Code, DeepSeek Harness, Hermes, OpenCode, Gemini CLI, and more. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/craftos-dev/craftbot": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-02T10:43:47+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-29T07:26:41Z",
+      "stars": 431,
+      "title": "GitHub - CraftOS-dev/CraftBot: One agent. Every kind of work. · GitHub",
       "verdict": "pass"
     },
     "github.com/d4vinci/scrapling": {
@@ -1911,6 +1980,22 @@
       "title": "GitHub - hypit-ai/hypit: Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and ge",
       "verdict": "pass"
     },
+    "github.com/ifixai-ai/ifixai": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-02T10:43:44+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T07:22:01Z",
+      "stars": 47618,
+      "title": "GitHub - ifixai-ai/iFixAi: Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what",
+      "verdict": "pass"
+    },
     "github.com/iflytek/astron-rpa": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2046,6 +2131,20 @@
       "pushed_at": "2026-10-27T06:57:09Z",
       "stars": 66051,
       "title": "GitHub - jingyaogong/minimind: 🧠 Train a 64M-parameter LLM from scratch in just 2h! · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/joeseesun/subcast": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "checked_at": "2026-12-02T10:43:40+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-01T22:09:32Z",
+      "stars": 385,
+      "title": "GitHub - joeseesun/subcast: 海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitles, deep reads and AI Q&amp;A for overseas podcasts and YouTube · GitHub",
       "verdict": "pass"
     },
     "github.com/josssphzhou/poki": {
@@ -2801,6 +2900,23 @@
       "title": "GitHub - ollama/ollama: Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. · GitHub",
       "verdict": "pass"
     },
+    "github.com/ontos-ai/knowhere": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-02T10:43:42+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-02T01:19:00Z",
+      "stars": 4209,
+      "title": "GitHub - Ontos-AI/knowhere: Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/onyx-dot-app/onyx": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -2833,6 +2949,22 @@
       "pushed_at": "2026-11-24T09:43:42Z",
       "stars": 7644,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/open-less/openless": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "llm",
+        "prompt"
+      ],
+      "checked_at": "2026-12-02T10:43:38+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-01T17:27:36Z",
+      "stars": 4211,
+      "title": "GitHub - Open-Less/openless: Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS &amp; Windows. (按住快捷键说话，松开即得润色后的文字) ",
       "verdict": "pass"
     },
     "github.com/open-webui/open-webui": {
@@ -2871,6 +3003,21 @@
       "pushed_at": "2026-11-29T00:38:36Z",
       "stars": 94519,
       "title": "GitHub - OpenHands/OpenHands: 🙌 OpenHands: AI-Driven Development · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/openmoss/moss-tts-nano": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "inference",
+        "text[- ]to[- ]"
+      ],
+      "checked_at": "2026-12-02T10:43:39+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-28T05:48:08Z",
+      "stars": 4741,
+      "title": "GitHub - OpenMOSS/MOSS-TTS-Nano: A 100M-parameter multilingual TTS model for real-time CPU inference, voice cloning, and 48 kHz stereo generation · GitHub",
       "verdict": "pass"
     },
     "github.com/openobserve/openobserve": {
@@ -3032,6 +3179,22 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/pinvou/pinvou-agent": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-02T10:43:45+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-02T02:31:43Z",
+      "stars": 3049,
+      "title": "GitHub - Pinvou/pinvou-agent: Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/primeintellect-ai/prime-agent": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -3045,6 +3208,22 @@
       "pushed_at": "2026-11-20T02:46:35Z",
       "stars": 22845,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/purpledoubled/locally-uncensored": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-02T10:43:33+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-01T23:38:17Z",
+      "stars": 4842,
+      "title": "GitHub - PurpleDoubleD/locally-uncensored: The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Window",
       "verdict": "pass"
     },
     "github.com/pydantic/pydantic-ai": {
@@ -3363,6 +3542,21 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/tashfeenahmed/freellmapi": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "llm",
+        "openai"
+      ],
+      "checked_at": "2026-12-02T10:43:49+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-01T12:59:02Z",
+      "stars": 61127,
+      "title": "GitHub - tashfeenahmed/freellmapi: 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible ",
+      "verdict": "pass"
+    },
     "github.com/tauricresearch/tradingagents": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -3464,6 +3658,20 @@
       "title": "GitHub - thedotmack/claude-mem: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevan",
       "verdict": "pass"
     },
+    "github.com/thirdlayerinc/autoagent": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "agent"
+      ],
+      "checked_at": "2026-12-02T10:43:32+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": "2026-11-25T18:48:41Z",
+      "stars": 4574,
+      "title": "GitHub - thirdlayerinc/autoagent: autonomous harness engineering · GitHub",
+      "verdict": "pass"
+    },
     "github.com/thu-maic/openmaic": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -3539,6 +3747,22 @@
       "pushed_at": "2026-11-19T19:21:17Z",
       "stars": 661,
       "title": "GitHub - truffle-ai/dexto: Agent harness and tookit for building AI agents and agentic applications. CLI and SDKs included · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/uditakhourii/adhd": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-02T10:43:37+08:00",
+      "date": "2026-12-02",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-29T11:21:23Z",
+      "stars": 4614,
+      "title": "GitHub - UditAkhourii/adhd: ADHD — a skill for coding agents. Tree-of-thought with pruning, built on the Claude &amp; Codex Agent SDK. Fans out parallel divergent thoughts under di",
       "verdict": "pass"
     },
     "github.com/unclecode/crawl4ai": {
@@ -4162,13 +4386,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 163,
-    "checked": 297,
-    "days": 19,
-    "fail": 28,
-    "pass": 241,
+    "added": 170,
+    "checked": 313,
+    "days": 20,
+    "fail": 31,
+    "pass": 254,
     "review": 28,
-    "verified_sites": 233
+    "verified_sites": 246
   },
   "warnings": []
 }

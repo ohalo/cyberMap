@@ -299,6 +299,10 @@ aiChat:
     img: https://cybermap.halo26812.eu.org/favicon.ico
     description: 需要魔法,主打准确度,胡说八道概率低体验优于ChatGPT,免费不限量
 aiImage:
+  - name: aldegad/sprite-gen
+    url: https://github.com/aldegad/sprite-gen
+    img: https://github.com/favicon.ico
+    description: "面向 Claude Code 与 Codex 的技能工具，从单张基础图生成干净的 2D 游戏精灵图与动画图集，自动清理透明通道。 · 2026-12-02 收录"
   - name: Scenetra
     url: https://www.scenetra.com
     img: https://www.scenetra.com/favicon.ico
@@ -365,6 +369,10 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: OpenMOSS/MOSS-TTS-Nano
+    url: https://github.com/OpenMOSS/MOSS-TTS-Nano
+    img: https://github.com/favicon.ico
+    description: "商汤开源的一亿参数多语言语音合成模型，可在 CPU 上实时推理，支持声音克隆与 48kHz 立体声输出。 · 2026-12-02 收录"
   - name: nexu-io/openmotion
     url: https://github.com/nexu-io/openmotion
     img: https://github.com/favicon.ico
@@ -577,6 +585,14 @@ aiCode:
     description: 这是一个AI网站生成工具,可以自动设计和生成网站。
 
 aiOffice:
+  - name: Open-Less/openless
+    url: https://github.com/Open-Less/openless
+    img: https://github.com/favicon.ico
+    description: "开源本地语音输入工具，按住键说话松开后，AI 润色过的文字即出现在任意应用光标处，不采集用户数据。 · 2026-12-02 收录"
+  - name: joeseesun/subcast
+    url: https://github.com/joeseesun/subcast
+    img: https://github.com/favicon.ico
+    description: "为海外播客与 YouTube 视频生成双语字幕和精读笔记的桌面应用，支持基于原文时间点的 AI 问答与本地转录。 · 2026-12-02 收录"
   - name: Canner/WrenAI
     url: https://github.com/Canner/WrenAI
     img: https://github.com/favicon.ico
@@ -663,6 +679,10 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: ifixai-ai/iFixAi
+    url: https://github.com/ifixai-ai/iFixAi
+    img: https://github.com/favicon.ico
+    description: "对 AI 智能体做独立审计的开源工具，由人或智能体自身在 120 秒内核验其是否按预期执行，面向合规与对齐评估。 · 2026-12-02 收录"
   - name: wangzan101/Mika
     url: https://github.com/wangzan101/Mika
     img: https://github.com/favicon.ico
@@ -1271,6 +1291,10 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: Ontos-AI/knowhere
+    url: https://github.com/Ontos-AI/knowhere
+    img: https://github.com/favicon.ico
+    description: "把 PDF 等非结构化文档解析为保留章节与附件关联的层次化分块，直接供 AI 智能体与 RAG 管道使用。 · 2026-12-02 收录"
   - name: neo4j/neo4j-graphrag-python
     url: https://github.com/neo4j/neo4j-graphrag-python
     img: https://github.com/favicon.ico
@@ -1353,6 +1377,10 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: thirdlayerinc/autoagent
+    url: https://github.com/thirdlayerinc/autoagent
+    img: https://github.com/favicon.ico
+    description: "自主智能体工程框架，让 AI 自动改进自身的提示词、工具与编排配置，并用基准测试验证每次改动是否带来提升。 · 2026-12-02 收录"
   - name: EvoMap/evolver
     url: https://github.com/EvoMap/evolver
     img: https://github.com/favicon.ico

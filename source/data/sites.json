@@ -7,13 +7,13 @@
       "name": "对话与搜索"
     },
     {
-      "count": 16,
+      "count": 17,
       "group": "AI 工具箱",
       "key": "aiImage",
       "name": "图像与设计"
     },
     {
-      "count": 22,
+      "count": 23,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
@@ -25,13 +25,13 @@
       "name": "编程与开发"
     },
     {
-      "count": 21,
+      "count": 23,
       "group": "AI 工具箱",
       "key": "aiOffice",
       "name": "办公与效率"
     },
     {
-      "count": 23,
+      "count": 24,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -55,13 +55,13 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 20,
+      "count": 21,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 47,
+      "count": 48,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 276,
-    "sites": 322,
-    "verified": 164
+    "sites": 329,
+    "verified": 171
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 131,
+      "count": 136,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 148,
+      "count": 150,
       "name": "模型与开源"
     },
     {
@@ -482,6 +482,28 @@
     {
       "category": "aiImage",
       "category_name": "图像与设计",
+      "date": "2026-12-02",
+      "description": "面向 Claude Code 与 Codex 的技能工具，从单张基础图生成干净的 2D 游戏精灵图与动画图集，自动清理透明通道。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "aldegad/sprite-gen",
+      "tags": [
+        "视频图像",
+        "技能生态"
+      ],
+      "url": "https://github.com/aldegad/sprite-gen",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-02T10:43:36+08:00",
+        "date": "2026-12-02",
+        "http_status": 200,
+        "stars": 4421
+      }
+    },
+    {
+      "category": "aiImage",
+      "category_name": "图像与设计",
       "date": "2026-11-26",
       "description": "视觉 AI 创作工作区，聚合五十多个图像与视频模型，自动比价路由到最低成本供应商按量计费。",
       "group": "AI 工具箱",
@@ -752,6 +774,28 @@
       ],
       "url": "https://segment-anything.com/",
       "verified": null
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-02",
+      "description": "商汤开源的一亿参数多语言语音合成模型，可在 CPU 上实时推理，支持声音克隆与 48kHz 立体声输出。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "OpenMOSS/MOSS-TTS-Nano",
+      "tags": [
+        "推理引擎",
+        "语音"
+      ],
+      "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-02T10:43:39+08:00",
+        "date": "2026-12-02",
+        "http_status": 200,
+        "stars": 4741
+      }
     },
     {
       "category": "aiVideo",
@@ -1708,6 +1752,50 @@
     {
       "category": "aiOffice",
       "category_name": "办公与效率",
+      "date": "2026-12-02",
+      "description": "开源本地语音输入工具，按住键说话松开后，AI 润色过的文字即出现在任意应用光标处，不采集用户数据。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Open-Less/openless",
+      "tags": [
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/Open-Less/openless",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-02T10:43:38+08:00",
+        "date": "2026-12-02",
+        "http_status": 200,
+        "stars": 4211
+      }
+    },
+    {
+      "category": "aiOffice",
+      "category_name": "办公与效率",
+      "date": "2026-12-02",
+      "description": "为海外播客与 YouTube 视频生成双语字幕和精读笔记的桌面应用，支持基于原文时间点的 AI 问答与本地转录。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "joeseesun/subcast",
+      "tags": [
+        "视频图像",
+        "本地运行"
+      ],
+      "url": "https://github.com/joeseesun/subcast",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-02T10:43:40+08:00",
+        "date": "2026-12-02",
+        "http_status": 200,
+        "stars": 385
+      }
+    },
+    {
+      "category": "aiOffice",
+      "category_name": "办公与效率",
       "date": "2026-11-29",
       "description": "开源生成式 BI 语义层，把自然语言问题转成受治理的 SQL，生成可信图表与看板。",
       "group": "AI 工具箱",
@@ -2052,6 +2140,27 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-02",
+      "description": "对 AI 智能体做独立审计的开源工具，由人或智能体自身在 120 秒内核验其是否按预期执行，面向合规与对齐评估。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "ifixai-ai/iFixAi",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/ifixai-ai/iFixAi",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-02T10:43:44+08:00",
+        "date": "2026-12-02",
+        "http_status": 200,
+        "stars": 47618
+      }
     },
     {
       "category": "aiAgent",
@@ -4053,6 +4162,28 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-02",
+      "description": "把 PDF 等非结构化文档解析为保留章节与附件关联的层次化分块，直接供 AI 智能体与 RAG 管道使用。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Ontos-AI/knowhere",
+      "tags": [
+        "办公文档",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/Ontos-AI/knowhere",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-02T10:43:42+08:00",
+        "date": "2026-12-02",
+        "http_status": 200,
+        "stars": 4209
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-11-30",
       "description": "Neo4j 官方 Python GraphRAG 库，用知识图谱组织检索上下文，构建可解释的图增强问答链路。",
       "group": "模型与开源",
@@ -4441,6 +4572,27 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-02",
+      "description": "自主智能体工程框架，让 AI 自动改进自身的提示词、工具与编排配置，并用基准测试验证每次改动是否带来提升。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "thirdlayerinc/autoagent",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/thirdlayerinc/autoagent",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-02T10:43:32+08:00",
+        "date": "2026-12-02",
+        "http_status": 200,
+        "stars": 4574
+      }
     },
     {
       "category": "agentFrameworks",
