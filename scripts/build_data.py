@@ -159,6 +159,20 @@ def collect(repo: Path) -> tuple[dict, list[str]]:
                         "ai_hits": ev.get("ai_hits"),
                         "date": ev.get("date"),
                         "checked_at": ev.get("checked_at"),
+                        # 来源溯源：全部字段直接搬运 verify.json 已有证据，不臆造「发现渠道」。
+                        # 无对应证据的条目 provenance 为 null，绝不伪造。
+                        "provenance": {
+                            "source": "verify-report",
+                            "verified_date": ev.get("date"),
+                            "verdict": ev.get("verdict"),
+                            "http_status": ev.get("http_status"),
+                            "ai_keywords": ev.get("ai_keywords"),
+                            "ai_hits": ev.get("ai_hits"),
+                            "stars": ev.get("stars"),
+                            "pushed_at": ev.get("pushed_at"),
+                            "license": ev.get("license"),
+                            "checked_at": ev.get("checked_at"),
+                        },
                     }
                 hrec = health_sites.get(vkey)
                 health = hrec.get("status") if isinstance(hrec, dict) else None
@@ -446,6 +460,7 @@ def render_html(payload: dict) -> str:
         ("date", "string|null", "收录日期 YYYY-MM-DD，无尾注则为 null"),
         ("tags", "string[]", "方向标签，最多 3 个（与 /daily/ 卡片一致）"),
         ("verified", "object|null", "验证证据：http_status / stars / ai_hits / date / checked_at"),
+        ("verified.provenance", "object|null", "来源溯源：source=verify-report / verified_date / verdict / http_status / ai_keywords / stars / pushed_at / license / checked_at，均搬运自 verify.json 真实证据；无证据则为 null"),
         ("health", "string|null", "站点健康态：ok / down / unverified"),
     ]
     rows = "".join(

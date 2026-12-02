@@ -205,6 +205,7 @@ body.night pre{border-radius:3px;border:1px solid #12303f}
         <tr><td><code>date</code></td><td><code>string|null</code></td><td>收录日期 YYYY-MM-DD，无尾注则为 null</td></tr>
         <tr><td><code>tags</code></td><td><code>string[]</code></td><td>方向标签，最多 3 个（与 /daily/ 卡片一致）</td></tr>
         <tr><td><code>verified</code></td><td><code>object|null</code></td><td>验证证据：http_status / stars / ai_hits / date / checked_at</td></tr>
+        <tr><td><code>verified.provenance</code></td><td><code>object|null</code></td><td>来源溯源：source=verify-report / verified_date / verdict / http_status / ai_keywords / stars / pushed_at / license / checked_at，均搬运自 verify.json 真实证据；无证据则为 null</td></tr>
         <tr><td><code>health</code></td><td><code>string|null</code></td><td>站点健康态：ok / down / unverified</td></tr>
 
         </tbody>

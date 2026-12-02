@@ -383,6 +383,14 @@ body.night .dy-tagbtn.active{color:#0b1020}
   cursor:help;
 }
 .dy-verify b{font-weight:750}
+/* 来源溯源胶囊：比「已核验」更弱一档的描边样式，不抢主徽章视觉 */
+.dy-provenance{
+  display:inline-flex;align-items:center;gap:3px;flex-wrap:wrap;
+  margin-top:9px;padding:2px 8px;border-radius:6px;
+  border:1px dashed var(--dy-border);background:transparent;
+  color:var(--dy-muted);font-size:10px;font-weight:600;line-height:1.5;
+  font-family:var(--dy-mono,monospace);cursor:help;
+}
 .dy-receipt{
   margin:22px 0 4px;padding:16px 18px;border-radius:14px;
   border:1px solid var(--dy-border);background:var(--dy-surface);
@@ -752,6 +760,10 @@ body.night .dy-card-name{display:inline-block;font-family:"CM Chakra",sans-serif
 body.night .dy-card .dy-tag{margin-left:8px}
 body.night .dy-flabel{display:none}
 body.night .dy-verify{border-radius:2px}
+body.night .dy-provenance{
+  border-radius:2px;border-style:solid;
+  font-family:"CM Mono",monospace;
+}
 body.night .dy-morehint{
   display:block!important;grid-column:1;grid-row:6;margin-top:2px;
   font-family:"CM Mono",monospace;font-size:10px;color:var(--dy-muted)
@@ -1168,6 +1180,48 @@ def badge_html(item: dict, evidence: dict) -> str:
         f'<b>{esc(bits[0])}</b>'
         + (" · " + esc(" · ".join(bits[1:])) if len(bits) > 1 else "")
         + "</span>"
+    )
+
+
+def provenance_badge_html(item: dict, evidence: dict) -> str:
+    """收录来源溯源胶囊：紧凑摘要 + title 悬停展开完整证据链。
+
+    所有字段直接来自 verify.json 已聚合的真实证据，无证据则不渲染，绝不臆造
+    「发现渠道」等原始报告里不存在的信息。与 /data/sites.json 的
+    verified.provenance 同源、语义一致。
+    """
+    ev = evidence.get(norm_url(item["url"]))
+    if not ev or ev.get("verdict") != "pass":
+        return ""
+    bits = []
+    if ev.get("date"):
+        bits.append("verify " + str(ev["date"])[5:])
+    if ev.get("ai_hits"):
+        bits.append(f"AI×{ev['ai_hits']}")
+    stars = short_stars(ev.get("stars"))
+    if stars:
+        bits.append(f"★{stars}")
+    label = " · ".join(bits) if bits else "verify 报告"
+
+    details = [
+        "来源：verify 报告（/daily/verify.json 逐条证据）",
+        f"核验日期：{ev.get('date') or '—'}",
+        f"判定：{ev.get('verdict') or '—'}",
+        f"HTTP 状态：{ev.get('http_status') or '—'}",
+    ]
+    if ev.get("ai_keywords"):
+        details.append("AI 命中关键词：" + ", ".join(str(x) for x in ev["ai_keywords"]))
+    if ev.get("stars") is not None:
+        details.append(f"GitHub stars：{ev['stars']}")
+    if ev.get("pushed_at"):
+        details.append(f"最近推送：{ev['pushed_at']}")
+    if ev.get("license"):
+        details.append(f"开源协议：{ev['license']}")
+    if ev.get("checked_at"):
+        details.append(f"核验时间：{ev['checked_at']}")
+    return (
+        f'<span class="dy-provenance" title="{esc("；".join(details))}">'
+        f'⤷ {esc(label)}</span>'
     )
 
 
@@ -1613,7 +1667,8 @@ def card_html(item: dict, evidence: dict, health: dict | None = None,
         f'<span class="dy-card-name">{esc(item["name"])}</span>'
         f'<span class="dy-tag">{esc(item["label"])}</span>'
         f'{desc}<span class="dy-topics">{topics}</span>'
-        f'{badge_html(item, evidence)}{health_badge_html(item, health)}'
+        f'{badge_html(item, evidence)}{provenance_badge_html(item, evidence)}'
+        f'{health_badge_html(item, health)}'
         f'{freshness_badge_html(item, updates, evidence, now)}</span></a>'
     )
 
