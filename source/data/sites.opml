@@ -28,6 +28,7 @@
         <outline type="link" text="perplexity" title="perplexity" url="https://www.perplexity.ai" htmlUrl="https://www.perplexity.ai" description="需要魔法,主打准确度,胡说八道概率低体验优于ChatGPT,免费不限量" />
       </outline>
       <outline text="图像与设计" title="图像与设计">
+        <outline type="link" text="Oldcircle/geo-sleuth" title="Oldcircle/geo-sleuth" url="https://github.com/Oldcircle/geo-sleuth" htmlUrl="https://github.com/Oldcircle/geo-sleuth" description="照片地理位置推断技能，结合 OpenStreetMap 地物、天际线、卫星图与街景定位拍摄地点并展示推理过程。" />
         <outline type="link" text="aldegad/sprite-gen" title="aldegad/sprite-gen" url="https://github.com/aldegad/sprite-gen" htmlUrl="https://github.com/aldegad/sprite-gen" description="面向 Claude Code 与 Codex 的技能工具，从单张基础图生成干净的 2D 游戏精灵图与动画图集，自动清理透明通道。" />
         <outline type="link" text="Scenetra" title="Scenetra" url="https://www.scenetra.com" htmlUrl="https://www.scenetra.com" description="视觉 AI 创作工作区，聚合五十多个图像与视频模型，自动比价路由到最低成本供应商按量计费。" />
         <outline type="link" text="Hydrilla" title="Hydrilla" url="https://hydrilla.ai" htmlUrl="https://hydrilla.ai" description="面向游戏影视的 AI 3D 资产生成工具，用文本或图片生成带 PBR 贴图的生产级网格模型。" />
@@ -47,6 +48,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="Vincentwei1021/video-shotcraft" title="Vincentwei1021/video-shotcraft" url="https://github.com/Vincentwei1021/video-shotcraft" htmlUrl="https://github.com/Vincentwei1021/video-shotcraft" description="基于 Remotion 的 AI 视频技能，用 124 张分镜卡与运动预览生成可编辑的产品宣传片，支持卡点配乐。" />
         <outline type="link" text="OpenMOSS/MOSS-TTS-Nano" title="OpenMOSS/MOSS-TTS-Nano" url="https://github.com/OpenMOSS/MOSS-TTS-Nano" htmlUrl="https://github.com/OpenMOSS/MOSS-TTS-Nano" description="商汤开源的一亿参数多语言语音合成模型，可在 CPU 上实时推理，支持声音克隆与 48kHz 立体声输出。" />
         <outline type="link" text="nexu-io/openmotion" title="nexu-io/openmotion" url="https://github.com/nexu-io/openmotion" htmlUrl="https://github.com/nexu-io/openmotion" description="开源智能体视频工作室，把参考视频转成可编辑动效，支持品牌素材并导出多平台短视频。" />
         <outline type="link" text="hypit-ai/hypit" title="hypit-ai/hypit" url="https://github.com/hypit-ai/hypit" htmlUrl="https://github.com/hypit-ai/hypit" description="用 AI 智能体复刻爆款视频的开源工作流，一次生成换脸、换词与素材替换的多个变体。" />
@@ -129,6 +131,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="HarnessMD/munder-difflin" title="HarnessMD/munder-difflin" url="https://github.com/HarnessMD/munder-difflin" htmlUrl="https://github.com/HarnessMD/munder-difflin" description="本地开源的多供应商 AI 智能体应用，可为 Claude Code、Codex 等构建自定义协作环境，作为 Grok 机器人替代方案。" />
         <outline type="link" text="ifixai-ai/iFixAi" title="ifixai-ai/iFixAi" url="https://github.com/ifixai-ai/iFixAi" htmlUrl="https://github.com/ifixai-ai/iFixAi" description="对 AI 智能体做独立审计的开源工具，由人或智能体自身在 120 秒内核验其是否按预期执行，面向合规与对齐评估。" />
         <outline type="link" text="wangzan101/Mika" title="wangzan101/Mika" url="https://github.com/wangzan101/Mika" htmlUrl="https://github.com/wangzan101/Mika" description="安卓端侧 AI 智能体，直接操作手机应用与网页完成任务，强调本地运行与无障碍控制。" />
         <outline type="link" text="Tracer-Cloud/opensre" title="Tracer-Cloud/opensre" url="https://github.com/Tracer-Cloud/opensre" htmlUrl="https://github.com/Tracer-Cloud/opensre" description="面向 CI/CD 可靠性的开源智能体，聚合告警与事件并辅助故障定位和修复建议。" />
@@ -244,6 +247,7 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="firecrawl/firecrawl-mcp-server" title="firecrawl/firecrawl-mcp-server" url="https://github.com/firecrawl/firecrawl-mcp-server" htmlUrl="https://github.com/firecrawl/firecrawl-mcp-server" description="Firecrawl 官方 MCP 服务，为智能体提供网页搜索、抓取、解析与站点地图能力，把网页转成可用的上下文数据。" />
         <outline type="link" text="Ontos-AI/knowhere" title="Ontos-AI/knowhere" url="https://github.com/Ontos-AI/knowhere" htmlUrl="https://github.com/Ontos-AI/knowhere" description="把 PDF 等非结构化文档解析为保留章节与附件关联的层次化分块，直接供 AI 智能体与 RAG 管道使用。" />
         <outline type="link" text="neo4j/neo4j-graphrag-python" title="neo4j/neo4j-graphrag-python" url="https://github.com/neo4j/neo4j-graphrag-python" htmlUrl="https://github.com/neo4j/neo4j-graphrag-python" description="Neo4j 官方 Python GraphRAG 库，用知识图谱组织检索上下文，构建可解释的图增强问答链路。" />
         <outline type="link" text="MODSetter/SurfSense" title="MODSetter/SurfSense" url="https://github.com/MODSetter/SurfSense" htmlUrl="https://github.com/MODSetter/SurfSense" description="可离线私有部署的文档 AI 研究工具，连接本地文件与外部数据源，提供带引用的检索问答。" />
@@ -267,6 +271,11 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="w01fb0ss/PiBot" title="w01fb0ss/PiBot" url="https://github.com/w01fb0ss/PiBot" htmlUrl="https://github.com/w01fb0ss/PiBot" description="本地优先的桌面 AI 智能体团队工具，支持多智能体群聊、电脑与浏览器操作、MCP 接入和敏感操作审批。" />
+        <outline type="link" text="kajisho5/ffmpeg-skill" title="kajisho5/ffmpeg-skill" url="https://github.com/kajisho5/ffmpeg-skill" htmlUrl="https://github.com/kajisho5/ffmpeg-skill" description="面向编码智能体的本地视频剪辑技能，提供 41 个 FFmpeg 工具与 MCP 服务，可剪辑、加字幕与调响度。" />
+        <outline type="link" text="taylorwilsdon/google_workspace_mcp" title="taylorwilsdon/google_workspace_mcp" url="https://github.com/taylorwilsdon/google_workspace_mcp" htmlUrl="https://github.com/taylorwilsdon/google_workspace_mcp" description="Google Workspace MCP 服务与命令行工具，让 AI 通过统一接口操作 Gmail、日历、文档、表格与云端硬盘。" />
+        <outline type="link" text="Ar9av/obsidian-wiki" title="Ar9av/obsidian-wiki" url="https://github.com/Ar9av/obsidian-wiki" htmlUrl="https://github.com/Ar9av/obsidian-wiki" description="为 AI 智能体构建与维护 Obsidian 知识库的框架，以知识图谱和记忆系统沉淀长期上下文。" />
+        <outline type="link" text="Nimbleway/webrouter" title="Nimbleway/webrouter" url="https://github.com/Nimbleway/webrouter" htmlUrl="https://github.com/Nimbleway/webrouter" description="连接智能体与网页的开源标准，提供 Web 搜索路由与 MCP 接口，让 AI 按需访问实时网络内容。" />
         <outline type="link" text="thirdlayerinc/autoagent" title="thirdlayerinc/autoagent" url="https://github.com/thirdlayerinc/autoagent" htmlUrl="https://github.com/thirdlayerinc/autoagent" description="自主智能体工程框架，让 AI 自动改进自身的提示词、工具与编排配置，并用基准测试验证每次改动是否带来提升。" />
         <outline type="link" text="EvoMap/evolver" title="EvoMap/evolver" url="https://github.com/EvoMap/evolver" htmlUrl="https://github.com/EvoMap/evolver" description="面向 AI 智能体的自演进引擎，用可审计的 Gene、Capsule 与事件机制记录和复用智能体经验。" />
         <outline type="link" text="BaaRai/ARTEX" title="BaaRai/ARTEX" url="https://github.com/BaaRai/ARTEX" htmlUrl="https://github.com/BaaRai/ARTEX" description="自托管的 AI 自主渗透测试系统，模型无关，输出带证据的安全 Findings，面向红队自动化。" />

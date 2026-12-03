@@ -8,11 +8,20 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-11-30（26 个站点）</title>
+      <title>AI 收录周报 · 2026-11-30（35 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-      <description>aldegad/sprite-gen［图像与设计］面向 Claude Code 与 Codex 的技能工具，从单张基础图生成干净的 2D 游戏精灵图与动画图集，自动清理透明通道。 — https://github.com/aldegad/sprite-gen
+      <description>Oldcircle/geo-sleuth［图像与设计］照片地理位置推断技能，结合 OpenStreetMap 地物、天际线、卫星图与街景定位拍摄地点并展示推理过程。 — https://github.com/Oldcircle/geo-sleuth
+Vincentwei1021/video-shotcraft［视频与音频］基于 Remotion 的 AI 视频技能，用 124 张分镜卡与运动预览生成可编辑的产品宣传片，支持卡点配乐。 — https://github.com/Vincentwei1021/video-shotcraft
+HarnessMD/munder-difflin［智能体与自动化］本地开源的多供应商 AI 智能体应用，可为 Claude Code、Codex 等构建自定义协作环境，作为 Grok 机器人替代方案。 — https://github.com/HarnessMD/munder-difflin
+firecrawl/firecrawl-mcp-server［RAG 与知识库］Firecrawl 官方 MCP 服务，为智能体提供网页搜索、抓取、解析与站点地图能力，把网页转成可用的上下文数据。 — https://github.com/firecrawl/firecrawl-mcp-server
+w01fb0ss/PiBot［智能体框架］本地优先的桌面 AI 智能体团队工具，支持多智能体群聊、电脑与浏览器操作、MCP 接入和敏感操作审批。 — https://github.com/w01fb0ss/PiBot
+kajisho5/ffmpeg-skill［智能体框架］面向编码智能体的本地视频剪辑技能，提供 41 个 FFmpeg 工具与 MCP 服务，可剪辑、加字幕与调响度。 — https://github.com/kajisho5/ffmpeg-skill
+taylorwilsdon/google_workspace_mcp［智能体框架］Google Workspace MCP 服务与命令行工具，让 AI 通过统一接口操作 Gmail、日历、文档、表格与云端硬盘。 — https://github.com/taylorwilsdon/google_workspace_mcp
+Ar9av/obsidian-wiki［智能体框架］为 AI 智能体构建与维护 Obsidian 知识库的框架，以知识图谱和记忆系统沉淀长期上下文。 — https://github.com/Ar9av/obsidian-wiki
+Nimbleway/webrouter［智能体框架］连接智能体与网页的开源标准，提供 Web 搜索路由与 MCP 接口，让 AI 按需访问实时网络内容。 — https://github.com/Nimbleway/webrouter
+aldegad/sprite-gen［图像与设计］面向 Claude Code 与 Codex 的技能工具，从单张基础图生成干净的 2D 游戏精灵图与动画图集，自动清理透明通道。 — https://github.com/aldegad/sprite-gen
 OpenMOSS/MOSS-TTS-Nano［视频与音频］商汤开源的一亿参数多语言语音合成模型，可在 CPU 上实时推理，支持声音克隆与 48kHz 立体声输出。 — https://github.com/OpenMOSS/MOSS-TTS-Nano
 Open-Less/openless［办公与效率］开源本地语音输入工具，按住键说话松开后，AI 润色过的文字即出现在任意应用光标处，不采集用户数据。 — https://github.com/Open-Less/openless
 joeseesun/subcast［办公与效率］为海外播客与 YouTube 视频生成双语字幕和精读笔记的桌面应用，支持基于原文时间点的 AI 问答与本地转录。 — https://github.com/joeseesun/subcast

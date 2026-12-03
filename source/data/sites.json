@@ -7,13 +7,13 @@
       "name": "对话与搜索"
     },
     {
-      "count": 17,
+      "count": 18,
       "group": "AI 工具箱",
       "key": "aiImage",
       "name": "图像与设计"
     },
     {
-      "count": 23,
+      "count": 24,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 24,
+      "count": 25,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -55,13 +55,13 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 21,
+      "count": 22,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 48,
+      "count": 53,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -106,9 +106,9 @@
   "counts": {
     "categories": 17,
     "groups": 4,
-    "health_checked": 276,
-    "sites": 329,
-    "verified": 171
+    "health_checked": 338,
+    "sites": 338,
+    "verified": 180
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 136,
+      "count": 139,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 150,
+      "count": 156,
       "name": "模型与开源"
     },
     {
@@ -166,7 +166,7 @@
       "date": "2026-11-29",
       "description": "AI 驱动的搜索引擎，检索后以生成式界面呈现带引用的答案，支持接入本地模型。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "miurla/morphic",
       "tags": [
@@ -279,7 +279,7 @@
       "date": "2026-11-15",
       "description": "本地 AI 模型网关，统一接入 DeepSeek、Claude、Kimi 等模型订阅，供各类编码智能体按需切换。",
       "group": "AI 工具箱",
-      "health": "unverified",
+      "health": "ok",
       "img": "https://usemagpie.ai/favicon.ico",
       "name": "magpie",
       "tags": [
@@ -560,10 +560,49 @@
     {
       "category": "aiImage",
       "category_name": "图像与设计",
+      "date": "2026-12-03",
+      "description": "照片地理位置推断技能，结合 OpenStreetMap 地物、天际线、卫星图与街景定位拍摄地点并展示推理过程。",
+      "group": "AI 工具箱",
+      "health": "ok",
+      "img": "https://github.com/favicon.ico",
+      "name": "Oldcircle/geo-sleuth",
+      "tags": [
+        "推理引擎",
+        "技能生态"
+      ],
+      "url": "https://github.com/Oldcircle/geo-sleuth",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-03T10:05:50+08:00",
+        "date": "2026-12-03",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "copilot"
+          ],
+          "checked_at": "2026-12-03T10:05:50+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-02T10:45:00Z",
+          "source": "verify-report",
+          "stars": 8093,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 8093
+      }
+    },
+    {
+      "category": "aiImage",
+      "category_name": "图像与设计",
       "date": "2026-12-02",
       "description": "面向 Claude Code 与 Codex 的技能工具，从单张基础图生成干净的 2D 游戏精灵图与动画图集，自动清理透明通道。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "aldegad/sprite-gen",
       "tags": [
@@ -600,7 +639,7 @@
       "date": "2026-11-26",
       "description": "视觉 AI 创作工作区，聚合五十多个图像与视频模型，自动比价路由到最低成本供应商按量计费。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://www.scenetra.com/favicon.ico",
       "name": "Scenetra",
       "tags": [
@@ -635,7 +674,7 @@
       "date": "2026-11-25",
       "description": "面向游戏影视的 AI 3D 资产生成工具，用文本或图片生成带 PBR 贴图的生产级网格模型。",
       "group": "AI 工具箱",
-      "health": "unverified",
+      "health": "ok",
       "img": "https://hydrilla.ai/favicon.ico",
       "name": "Hydrilla",
       "tags": [
@@ -808,7 +847,7 @@
       "date": null,
       "description": "在线设计平台，内置 AI 生成图片、排版与文案能力。",
       "group": "AI 工具箱",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://www.canva.com/favicon.ico",
       "name": "Canva",
       "tags": [
@@ -823,7 +862,7 @@
       "date": null,
       "description": "AI 一键去除图片背景的在线工具，支持批量处理。",
       "group": "AI 工具箱",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://www.remove.bg/favicon.ico",
       "name": "Remove.bg",
       "tags": [
@@ -853,7 +892,7 @@
       "date": null,
       "description": "开源 AI 图像超分辨率工具，可在本地离线放大图片。",
       "group": "AI 工具箱",
-      "health": "unverified",
+      "health": "ok",
       "img": "https://cybermap.halo26812.eu.org/favicon.ico",
       "name": "Upscayl",
       "tags": [
@@ -942,10 +981,48 @@
     {
       "category": "aiVideo",
       "category_name": "视频与音频",
+      "date": "2026-12-03",
+      "description": "基于 Remotion 的 AI 视频技能，用 124 张分镜卡与运动预览生成可编辑的产品宣传片，支持卡点配乐。",
+      "group": "AI 工具箱",
+      "health": "ok",
+      "img": "https://github.com/favicon.ico",
+      "name": "Vincentwei1021/video-shotcraft",
+      "tags": [
+        "视频图像",
+        "技能生态"
+      ],
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-03T10:05:35+08:00",
+        "date": "2026-12-03",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-03T10:05:35+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-02T08:39:53Z",
+          "source": "verify-report",
+          "stars": 24310,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 24310
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
       "date": "2026-12-02",
       "description": "商汤开源的一亿参数多语言语音合成模型，可在 CPU 上实时推理，支持声音克隆与 48kHz 立体声输出。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "OpenMOSS/MOSS-TTS-Nano",
       "tags": [
@@ -982,7 +1059,7 @@
       "date": "2026-12-01",
       "description": "开源智能体视频工作室，把参考视频转成可编辑动效，支持品牌素材并导出多平台短视频。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "nexu-io/openmotion",
       "tags": [
@@ -1020,7 +1097,7 @@
       "date": "2026-11-29",
       "description": "用 AI 智能体复刻爆款视频的开源工作流，一次生成换脸、换词与素材替换的多个变体。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "hypit-ai/hypit",
       "tags": [
@@ -1058,7 +1135,7 @@
       "date": "2026-11-27",
       "description": "Viggle 的 AI 视频与 3D 创作平台，支持视频改写、3D 场景与角色动作生成。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://viggle.ai/favicon.ico",
       "name": "Viggle",
       "tags": [
@@ -1094,7 +1171,7 @@
       "date": "2026-11-26",
       "description": "开源智能体视频制作系统，从脚本自动生成素材、配音与剪辑，内置十二条流水线和数百项技能。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "calesthio/OpenMontage",
       "tags": [
@@ -1135,7 +1212,7 @@
       "date": "2026-11-26",
       "description": "完全本地运行的开源配音工作室，支持声音克隆、音色设计、视频配音与转写，覆盖六百余种语言。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "debpalash/VoiceStudio",
       "tags": [
@@ -1544,7 +1621,7 @@
       "date": "2026-12-01",
       "description": "面向 Unity 与 Unreal 的游戏开发智能体，提供可二次创作的游戏模板与多平台发布流程。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "nexu-io/opengame",
       "tags": [
@@ -1581,7 +1658,7 @@
       "date": "2026-11-30",
       "description": "Python 编写的 AI 原生编码智能体底座，支持多模型编排、有状态会话、工具治理与可追溯交付。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "zhnt/loushang",
       "tags": [
@@ -1621,7 +1698,7 @@
       "date": "2026-11-30",
       "description": "面向 AI 辅助开发的确定性代码质量扫描器，识别死代码与吞异常等问题，支持本地与 CI 门禁。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "scanaislop/aislop",
       "tags": [
@@ -1658,7 +1735,7 @@
       "date": "2026-11-29",
       "description": "开源 AI 软件开发智能体平台，在沙箱中自主完成代码编写、运行、调试与任务协作。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "OpenHands/OpenHands",
       "tags": [
@@ -1699,7 +1776,7 @@
       "date": "2026-11-28",
       "description": "多智能体开发工作台：以请求单与验收标准为核心，不同 AI 模型分别执行与交叉审查，人类最终签核。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "mdiri-ai/SoduWork",
       "tags": [
@@ -1737,7 +1814,7 @@
       "date": "2026-11-28",
       "description": "用编码智能体在 iOS 模拟器与安卓仿真器上并行测试移动应用，自动发现流程、翻译与无障碍缺陷。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "pierridotite/mobile-agent-testers",
       "tags": [
@@ -1774,7 +1851,7 @@
       "date": "2026-11-27",
       "description": "GitHub 官方智能体工作流工具，用 Markdown 描述 CI 任务并编译成含推理步骤的 Actions。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "github/gh-aw",
       "tags": [
@@ -1811,7 +1888,7 @@
       "date": "2026-11-27",
       "description": "微软等开源的编码智能体成本控制插件，从历史会话提炼经验以裁剪工具、减少重复 token 消耗。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "microsoft/TokenEconomizer",
       "tags": [
@@ -1849,7 +1926,7 @@
       "date": "2026-11-26",
       "description": "Google Chrome 团队维护的 Web 开发指南，帮助编程智能体遵循现代浏览器最佳实践生成代码。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "GoogleChrome/modern-web-guidance-src",
       "tags": [
@@ -1886,7 +1963,7 @@
       "date": "2026-11-26",
       "description": "远程控制 Claude Code、Codex 等编程智能体的工作台，可用手机或任意电脑随时审批任务。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "pingdotgg/t3code",
       "tags": [
@@ -1925,7 +2002,7 @@
       "date": "2026-11-26",
       "description": "编程智能体的设计语言与审查技能，用 polish、critique 等指令改善 AI 生成界面的视觉质量。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "pbakaus/impeccable",
       "tags": [
@@ -1963,7 +2040,7 @@
       "date": "2026-11-25",
       "description": "AI 质量测试智能体，接入编码智能体后在真实浏览器与移动模拟器验证功能并给出可分享证据。",
       "group": "AI 工具箱",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://cybermap.halo26812.eu.org/favicon.ico",
       "name": "Testsy",
       "tags": [
@@ -2345,7 +2422,7 @@
       "date": "2026-12-02",
       "description": "开源本地语音输入工具，按住键说话松开后，AI 润色过的文字即出现在任意应用光标处，不采集用户数据。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "Open-Less/openless",
       "tags": [
@@ -2383,7 +2460,7 @@
       "date": "2026-12-02",
       "description": "为海外播客与 YouTube 视频生成双语字幕和精读笔记的桌面应用，支持基于原文时间点的 AI 问答与本地转录。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "joeseesun/subcast",
       "tags": [
@@ -2419,7 +2496,7 @@
       "date": "2026-11-29",
       "description": "开源生成式 BI 语义层，把自然语言问题转成受治理的 SQL，生成可信图表与看板。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "Canner/WrenAI",
       "tags": [
@@ -2753,7 +2830,7 @@
       "date": null,
       "description": "Beautiful.ai",
       "group": "AI 工具箱",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://www.beautiful.ai/favicon.ico",
       "name": "制作PPT的工具",
       "tags": [
@@ -2840,10 +2917,47 @@
     {
       "category": "aiAgent",
       "category_name": "智能体与自动化",
+      "date": "2026-12-03",
+      "description": "本地开源的多供应商 AI 智能体应用，可为 Claude Code、Codex 等构建自定义协作环境，作为 Grok 机器人替代方案。",
+      "group": "AI 工具箱",
+      "health": "ok",
+      "img": "https://github.com/favicon.ico",
+      "name": "HarnessMD/munder-difflin",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/HarnessMD/munder-difflin",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-03T10:07:31+08:00",
+        "date": "2026-12-03",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-03T10:07:31+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-03T01:11:53Z",
+          "source": "verify-report",
+          "stars": 10378,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 10378
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
       "date": "2026-12-02",
       "description": "对 AI 智能体做独立审计的开源工具，由人或智能体自身在 120 秒内核验其是否按预期执行，面向合规与对齐评估。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "ifixai-ai/iFixAi",
       "tags": [
@@ -2880,7 +2994,7 @@
       "date": "2026-12-01",
       "description": "安卓端侧 AI 智能体，直接操作手机应用与网页完成任务，强调本地运行与无障碍控制。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "wangzan101/Mika",
       "tags": [
@@ -2918,7 +3032,7 @@
       "date": "2026-12-01",
       "description": "面向 CI/CD 可靠性的开源智能体，聚合告警与事件并辅助故障定位和修复建议。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "Tracer-Cloud/opensre",
       "tags": [
@@ -2955,7 +3069,7 @@
       "date": "2026-12-01",
       "description": "本地优先的桌面 AI 工作台，为 Codex、Claude 等提供独立工作区、任务队列与智能体协作。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "nightly-labs/openbot",
       "tags": [
@@ -2992,7 +3106,7 @@
       "date": "2026-11-30",
       "description": "本地优先的 Agent OS，提供桌面与移动端应用，内置 AI 伙伴并可直接运行 Claude Code 等编码智能体。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "avibe-bot/avibe",
       "tags": [
@@ -3030,7 +3144,7 @@
       "date": "2026-11-30",
       "description": "n8n 开源的个人智能体，拥有独立电脑环境，可在授权后处理发票、会议准备与试用退订等事务。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "n8n-io/nod",
       "tags": [
@@ -3068,7 +3182,7 @@
       "date": "2026-11-29",
       "description": "自主研究智能体，用任意大模型对网页与本地资料做深度检索并输出带引用的报告。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "assafelovic/gpt-researcher",
       "tags": [
@@ -3107,7 +3221,7 @@
       "date": "2026-11-28",
       "description": "科大讯飞开源的 Agent-ready RPA 套件，把遗留系统的 GUI 操作封装成可供智能体调用的自动化动作。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "iflytek/astron-rpa",
       "tags": [
@@ -3144,7 +3258,7 @@
       "date": "2026-11-28",
       "description": "让所有软件智能体原生的工具集，把现有 CLI 软件包装成智能体可直接调用的接口，配套 CLI-Hub 目录。",
       "group": "AI 工具箱",
-      "health": null,
+      "health": "ok",
       "img": "https://github.com/favicon.ico",
       "name": "HKUDS/CLI-Anything",
       "tags": [
@@ -3179,7 +3293,7 @@
       "date": "2026-11-20",
       "description": "开源自动化平台，用可视化流程连接 AI 智能体与数百款应用，支持自托管，用于搭建客服、运营等自动化工作流。",
       "group": "AI 工具箱",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Activepieces/activepieces",
       "tags": [
@@ -3215,7 +3329,7 @@
       "date": "2026-11-19",
       "description": "开源智能体浏览器，基于 Chromium 内置本地大模型与自动化能力，主打隐私优先的浏览器任务代理。",
       "group": "AI 工具箱",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "browseros-ai/BrowserOS",
       "tags": [
@@ -3365,7 +3479,7 @@
       "date": "2026-11-16",
       "description": "开源 AI 智能体记忆平台，用知识图谱与向量检索为大模型应用构建跨会话持久记忆，支持自托管与云服务。",
       "group": "AI 工具箱",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://www.cognee.ai/favicon.ico",
       "name": "Cognee",
       "tags": [
@@ -3917,7 +4031,7 @@
       "date": "2026-11-28",
       "description": "科研智能体技能库，覆盖实验设计、数据分析与科研流程自动化，配套 arXiv 技术报告。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "K-Dense-AI/scientific-agent-skills",
       "tags": [
@@ -3954,7 +4068,7 @@
       "date": "2026-11-28",
       "description": "Google 官方智能体技能集，为 Google 产品与技术提供遵循 Agent Skills 开放标准的可复用技能。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "google/skills",
       "tags": [
@@ -3989,7 +4103,7 @@
       "date": "2026-11-27",
       "description": "Cloudflare 开源的实验性浏览器引擎，运行于 Workers，为 AI 智能体提供低资源网页自动化。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "cloudflare/kitesurf",
       "tags": [
@@ -4024,7 +4138,7 @@
       "date": "2026-11-26",
       "description": "开源大模型评测平台，覆盖推理、代码、安全与长上下文等基准，支持主流商业与开源模型。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "open-compass/opencompass",
       "tags": [
@@ -4080,7 +4194,7 @@
       "date": "2026-11-25",
       "description": "将组织规章策略编译为可验证的决策训练数据，支持数据溯源，用于微调合规决策模型。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Juneo-Lab/decision-forge",
       "tags": [
@@ -4118,7 +4232,7 @@
       "date": "2026-11-23",
       "description": "本地优先的开源 AI 机器人，可接入 GPT、Claude、Gemini 等多种模型搭建专属对话助手。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "modelflare-ai/AnyModelBot",
       "tags": [
@@ -4157,7 +4271,7 @@
       "date": "2026-11-23",
       "description": "开源 iPhone 智能体应用，能读取屏幕并自动点击滑动，通过本地 MCP 自动化操作 iOS 设备。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "JosssphZhou/poki",
       "tags": [
@@ -4196,7 +4310,7 @@
       "date": "2026-11-22",
       "description": "LLM 驱动的多市场股票智能分析系统，聚合行情与新闻、生成决策看板并支持定时推送。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "ZhuLinsen/daily_stock_analysis",
       "tags": [
@@ -4234,7 +4348,7 @@
       "date": "2026-11-21",
       "description": "为并行 AI 编码智能体设计的 Git worktree 管理命令行工具，快速创建、切换与清理隔离工作区。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "max-sixty/worktrunk",
       "tags": [
@@ -4271,7 +4385,7 @@
       "date": "2026-11-21",
       "description": "开源 AI 安全运营中心，融合告警并用大模型智能体做威胁研判，覆盖 MITRE ATT&CK 并留痕可回放。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "beenuar/AiSOC",
       "tags": [
@@ -4309,7 +4423,7 @@
       "date": "2026-11-20",
       "description": "可自托管的全能收藏应用，支持链接、笔记与图片，提供 AI 自动打标和全文搜索。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "karakeep-app/karakeep",
       "tags": [
@@ -4344,7 +4458,7 @@
       "date": "2026-11-18",
       "description": "清华开源的开放式多智能体互动课堂，一键生成含 AI 教师与同学、白板及讲解的沉浸式学习体验。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "THU-MAIC/OpenMAIC",
       "tags": [
@@ -4380,7 +4494,7 @@
       "date": "2026-11-17",
       "description": "英伟达开源的Python框架，为数据构建语义图谱推理层，实现确定性查询生成与可解释的LLM智能体分析。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "NVIDIA/auto-ontology",
       "tags": [
@@ -4417,7 +4531,7 @@
       "date": "2026-11-17",
       "description": "通过MCP协议让Claude、ChatGPT等AI助手以自然语言配置和自动化Home Assistant智能家居设备。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "homeassistant-ai/ha-mcp",
       "tags": [
@@ -4762,7 +4876,7 @@
       "date": "2026-12-01",
       "description": "纯 CPU 本地大模型推理引擎，8GB 内存即可运行，提供 OpenAI 兼容接口。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "opensetlabs/openset-llm",
       "tags": [
@@ -4801,7 +4915,7 @@
       "date": "2026-11-30",
       "description": "基于 ggml 的纯 C++ 本地音频推理引擎，支持语音合成、识别、转换与音乐生成，多后端加速。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "0xShug0/audio.cpp",
       "tags": [
@@ -4839,7 +4953,7 @@
       "date": "2026-11-30",
       "description": "面向图像、视频与音乐模型的 LoRA 微调工作台，支持多模型训练、显存规划并导出 ComfyUI 适配器。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "shootthesound/Fizgig",
       "tags": [
@@ -4877,7 +4991,7 @@
       "date": "2026-11-28",
       "description": "纯 x86-64 汇编极限工程合集：12KB Qwen3 推理引擎、22KB 裸机启动系统与 32KB Mini-GPT 训练器，零依赖。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "alesha-pro/llm.asm",
       "tags": [
@@ -4916,7 +5030,7 @@
       "date": "2026-11-28",
       "description": "本地模型夜间训练引擎：把日常纠正与重试提炼成练习，闲置算力蒸馏小适配器，考核通过才换版本。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "sous-labs/songe",
       "tags": [
@@ -4954,7 +5068,7 @@
       "date": "2026-11-26",
       "description": "面向 NVIDIA Blackwell 显卡优化的本地推理引擎，支持百万上下文、原生视觉与推测解码。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "jesdga95/basalt",
       "tags": [
@@ -5482,7 +5596,7 @@
       "date": "2026-11-24",
       "description": "自动调优本地 LLM 推理速度的 Agent 技能，用爬山法搜索解码、预填充与 KV 缓存的最优配置。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "sybil-solutions/inference-optimisation-skill",
       "tags": [
@@ -5522,7 +5636,7 @@
       "date": "2026-11-20",
       "description": "英伟达开源的 LLM 流量路由工具，保持原生 OpenAI/Anthropic API 兼容，可跨模型与供应商分发请求，便于选型、基准测试与成本优化。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "NVIDIA-NeMo/Switchyard",
       "tags": [
@@ -5559,7 +5673,7 @@
       "date": "2026-11-22",
       "description": "开源 AI/LLM 网关，单文件内置控制台，统一路由、限流与观测多家大模型服务调用。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "eliasbiondo/antirion",
       "tags": [
@@ -5875,10 +5989,48 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-03",
+      "description": "Firecrawl 官方 MCP 服务，为智能体提供网页搜索、抓取、解析与站点地图能力，把网页转成可用的上下文数据。",
+      "group": "模型与开源",
+      "health": "unverified",
+      "img": "https://github.com/favicon.ico",
+      "name": "firecrawl/firecrawl-mcp-server",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-03T10:06:48+08:00",
+        "date": "2026-12-03",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "checked_at": "2026-12-03T10:06:48+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-02T23:33:00Z",
+          "source": "verify-report",
+          "stars": 7979,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 7979
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-02",
       "description": "把 PDF 等非结构化文档解析为保留章节与附件关联的层次化分块，直接供 AI 智能体与 RAG 管道使用。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Ontos-AI/knowhere",
       "tags": [
@@ -5917,7 +6069,7 @@
       "date": "2026-11-30",
       "description": "Neo4j 官方 Python GraphRAG 库，用知识图谱组织检索上下文，构建可解释的图增强问答链路。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "neo4j/neo4j-graphrag-python",
       "tags": [
@@ -5953,7 +6105,7 @@
       "date": "2026-11-29",
       "description": "可离线私有部署的文档 AI 研究工具，连接本地文件与外部数据源，提供带引用的检索问答。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "MODSetter/SurfSense",
       "tags": [
@@ -5991,7 +6143,7 @@
       "date": "2026-11-29",
       "description": "私有化 AI 平台，提供文档分析、企业搜索、深度研究与智能体构建，支持多模型接入。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "arc53/DocsGPT",
       "tags": [
@@ -6030,7 +6182,7 @@
       "date": "2026-11-29",
       "description": "无向量数据库的 RAG 文档索引框架，用推理式树索引与检索替代分块和嵌入。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "VectifyAI/PageIndex",
       "tags": [
@@ -6070,7 +6222,7 @@
       "date": "2026-11-27",
       "description": "火山引擎开源的自演进上下文数据库，统一智能体记忆、RAG 检索与技能管理。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "volcengine/OpenViking",
       "tags": [
@@ -6109,7 +6261,7 @@
       "date": "2026-11-21",
       "description": "阿里开源的轻量级进程内向量数据库，C++ 实现，直接嵌入应用即可做高速向量检索，面向 RAG 与边缘场景。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "alibaba/zvec",
       "tags": [
@@ -6146,7 +6298,7 @@
       "date": "2026-11-21",
       "description": "开源本地文件检索工具，索引文档、代码和截图文字，支持 OCR 与语义搜索，可经只读 MCP 供智能体调用。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "yjid/kensaku",
       "tags": [
@@ -6184,7 +6336,7 @@
       "date": "2026-11-20",
       "description": "开源企业 AI 搜索平台，可连接多种数据源做 RAG 检索问答，内置权限与连接器，用于搭建内部知识助手。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "onyx-dot-app/onyx",
       "tags": [
@@ -6223,7 +6375,7 @@
       "date": "2026-11-20",
       "description": "开源文档解析库，把 PDF、Word、HTML 等转为 Markdown/JSON 结构化数据，为生成式 AI 与 RAG 流程准备输入。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "docling-project/docling",
       "tags": [
@@ -6259,7 +6411,7 @@
       "date": "2026-11-19",
       "description": "腾讯开源大模型知识平台，把文档转成可溯源 RAG 问答、自主推理智能体与自动维护的 Wiki。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Tencent/WeKnora",
       "tags": [
@@ -6301,7 +6453,7 @@
       "date": "2026-11-18",
       "description": "面向智能体的原生 RAG 检索引擎，提供确定性解析、可解释引用与企业级知识库问答能力。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "infiniflow/ragflow",
       "tags": [
@@ -6376,7 +6528,7 @@
       "date": "2026-11-20",
       "description": "在送入大模型前压缩工具输出、日志、文件与 RAG 分块，显著降低 token 消耗，提供库、代理与 MCP 服务三种形态。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "headroomlabs-ai/headroom",
       "tags": [
@@ -6521,10 +6673,203 @@
     {
       "category": "agentFrameworks",
       "category_name": "智能体框架",
+      "date": "2026-12-03",
+      "description": "本地优先的桌面 AI 智能体团队工具，支持多智能体群聊、电脑与浏览器操作、MCP 接入和敏感操作审批。",
+      "group": "模型与开源",
+      "health": "unverified",
+      "img": "https://github.com/favicon.ico",
+      "name": "w01fb0ss/PiBot",
+      "tags": [
+        "浏览器自动化",
+        "多智能体",
+        "MCP"
+      ],
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-03T10:05:33+08:00",
+        "date": "2026-12-03",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-03T10:05:33+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-03T01:50:46Z",
+          "source": "verify-report",
+          "stars": 806,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 806
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-03",
+      "description": "面向编码智能体的本地视频剪辑技能，提供 41 个 FFmpeg 工具与 MCP 服务，可剪辑、加字幕与调响度。",
+      "group": "模型与开源",
+      "health": "unverified",
+      "img": "https://github.com/favicon.ico",
+      "name": "kajisho5/ffmpeg-skill",
+      "tags": [
+        "视频图像",
+        "MCP",
+        "技能生态"
+      ],
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-03T10:05:34+08:00",
+        "date": "2026-12-03",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-03T10:05:34+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-02T23:38:30Z",
+          "source": "verify-report",
+          "stars": 13731,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 13731
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-03",
+      "description": "Google Workspace MCP 服务与命令行工具，让 AI 通过统一接口操作 Gmail、日历、文档、表格与云端硬盘。",
+      "group": "模型与开源",
+      "health": "unverified",
+      "img": "https://github.com/favicon.ico",
+      "name": "taylorwilsdon/google_workspace_mcp",
+      "tags": [
+        "办公文档",
+        "MCP"
+      ],
+      "url": "https://github.com/taylorwilsdon/google_workspace_mcp",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-03T10:06:04+08:00",
+        "date": "2026-12-03",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "chatgpt",
+            "claude",
+            "gpt"
+          ],
+          "checked_at": "2026-12-03T10:06:04+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-03T01:30:39Z",
+          "source": "verify-report",
+          "stars": 3615,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 3615
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-03",
+      "description": "为 AI 智能体构建与维护 Obsidian 知识库的框架，以知识图谱和记忆系统沉淀长期上下文。",
+      "group": "模型与开源",
+      "health": "unverified",
+      "img": "https://github.com/favicon.ico",
+      "name": "Ar9av/obsidian-wiki",
+      "tags": [
+        "RAG 检索",
+        "记忆"
+      ],
+      "url": "https://github.com/Ar9av/obsidian-wiki",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-03T10:06:19+08:00",
+        "date": "2026-12-03",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "checked_at": "2026-12-03T10:06:19+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-02T09:26:01Z",
+          "source": "verify-report",
+          "stars": 3845,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 3845
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-03",
+      "description": "连接智能体与网页的开源标准，提供 Web 搜索路由与 MCP 接口，让 AI 按需访问实时网络内容。",
+      "group": "模型与开源",
+      "health": "unverified",
+      "img": "https://github.com/favicon.ico",
+      "name": "Nimbleway/webrouter",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/Nimbleway/webrouter",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-03T10:07:46+08:00",
+        "date": "2026-12-03",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "checked_at": "2026-12-03T10:07:46+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-03T00:58:03Z",
+          "source": "verify-report",
+          "stars": 1250,
+          "verdict": "pass",
+          "verified_date": "2026-12-03"
+        },
+        "stars": 1250
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
       "date": "2026-12-02",
       "description": "自主智能体工程框架，让 AI 自动改进自身的提示词、工具与编排配置，并用基准测试验证每次改动是否带来提升。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "thirdlayerinc/autoagent",
       "tags": [
@@ -6559,7 +6904,7 @@
       "date": "2026-12-01",
       "description": "面向 AI 智能体的自演进引擎，用可审计的 Gene、Capsule 与事件机制记录和复用智能体经验。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "EvoMap/evolver",
       "tags": [
@@ -6596,7 +6941,7 @@
       "date": "2026-12-01",
       "description": "自托管的 AI 自主渗透测试系统，模型无关，输出带证据的安全 Findings，面向红队自动化。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "BaaRai/ARTEX",
       "tags": [
@@ -6633,7 +6978,7 @@
       "date": "2026-12-01",
       "description": "Google Antigravity 的非侵入式 MCP 加速插件，减少 LLM 调用轮次、Token 与上传流量。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "INK-Q/agy-fast",
       "tags": [
@@ -6670,7 +7015,7 @@
       "date": "2026-11-30",
       "description": "智能体协作开放标准与 TypeScript 实现，为跨机器智能体提供身份、消息、在场与编排能力。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Cotal-AI/Cotal",
       "tags": [
@@ -6707,7 +7052,7 @@
       "date": "2026-11-30",
       "description": "把设计系统变成 API 的 MCP 服务，让 AI 智能体读取、创建与调试 Figma 设计内容。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "southleft/figma-console-mcp",
       "tags": [
@@ -6742,7 +7087,7 @@
       "date": "2026-11-29",
       "description": "面向编码智能体的技能集，用艺术指导、参考图与浏览器实测改善生成界面的视觉质量。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Leonxlnx/taste-skill",
       "tags": [
@@ -6781,7 +7126,7 @@
       "date": "2026-11-28",
       "description": "NVIDIA 开源的智能体安全运行时，用内核级沙箱与外部策略监督隔离智能体执行，保护凭据与出站流量。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "NVIDIA/OpenShell",
       "tags": [
@@ -6817,7 +7162,7 @@
       "date": "2026-11-28",
       "description": "双系统智能体运行底座：9B 小模型负责工具选择等高频决策，大模型负责意图拆解与异常兜底。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "AgnesAI-Labs/agnes-harness",
       "tags": [
@@ -6852,7 +7197,7 @@
       "date": "2026-11-27",
       "description": "Vercel Labs 开源的智能体界面行为库，把键盘导航、焦点与弹层交互拆成跨框架可组合能力。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "vercel-labs/ui",
       "tags": [
@@ -6888,7 +7233,7 @@
       "date": "2026-11-27",
       "description": "开源智能体基座，支持多智能体蜂群协作、持久记忆与 RAG 集成，可对接 Claude Code、Codex。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "ruvnet/ruflo",
       "tags": [
@@ -6928,7 +7273,7 @@
       "date": "2026-11-27",
       "description": "DeepSeek 官方插件化智能体宿主，以插件形式扩展编码智能体的工具、记忆与执行能力。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "deepseek-ai/deepseek-harness",
       "tags": [
@@ -6964,7 +7309,7 @@
       "date": "2026-11-26",
       "description": "分布式智能体环境运行时，用 Firecracker 微虚拟机实现毫秒级快照与分叉，用于大规模强化学习训练。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "kvcache-ai/AgentENV",
       "tags": [
@@ -7001,7 +7346,7 @@
       "date": "2026-11-26",
       "description": "通过 MCP 让 AI 操控真实 iPhone 或安卓手机的桌面工具，全程投屏录像并支持人工随时接管。",
       "group": "模型与开源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "DIYgod/Pinky",
       "tags": [
@@ -7039,7 +7384,7 @@
       "date": "2026-11-25",
       "description": "为 AI 智能体访问企业敏感系统提供执行护栏，按精细权限与自定义工具安全调用，减少 token 消耗。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "withcoral/coral",
       "tags": [
@@ -7075,7 +7420,7 @@
       "date": "2026-11-25",
       "description": "面向智能体的集成开发环境，围绕 Claude Code、Codex 等编码智能体构建，可自主迭代扩展能力。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "get-bb/bb",
       "tags": [
@@ -7111,7 +7456,7 @@
       "date": "2026-11-25",
       "description": "读取 API 文档自动生成面向 AI 智能体的命令行工具，内置 SQLite 同步、离线检索与组合洞察命令。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "mvanhorn/cli-printing-press",
       "tags": [
@@ -7149,7 +7494,7 @@
       "date": "2026-11-25",
       "description": "滴滴开源的 AI 编码工程化框架，支持团队结合业务知识与研发流程持续构建专属 Harness。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "didi/helixharness",
       "tags": [
@@ -7185,7 +7530,7 @@
       "date": "2026-11-25",
       "description": "在本地组建 AI 智能体团队，可频道协作、写代码、互相评审，真实世界操作需人工确认。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "eduwxyz/tucano",
       "tags": [
@@ -7224,7 +7569,7 @@
       "date": "2026-11-25",
       "description": "智能体技能插件，审查并改写文本去除 AI 写作痕迹，兼容 Claude Code、Codex、Hermes 等。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "conorbronsdon/avoid-ai-writing",
       "tags": [
@@ -7264,7 +7609,7 @@
       "date": "2026-11-24",
       "description": "可完全跑在本机的开源个人智能体，自研 PolyStrata 引擎让大模型在消费级硬件上运行，数据留存本地。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "simplexai-labs/linger",
       "tags": [
@@ -7301,7 +7646,7 @@
       "date": "2026-11-23",
       "description": "腾讯开源的 Go 语言生产级智能体框架，支持图工作流、记忆、A2A 与 MCP 协议，内置评测与可观测能力。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "trpc-group/trpc-agent-go",
       "tags": [
@@ -7339,7 +7684,7 @@
       "date": "2026-11-22",
       "description": "Agent-User Interaction 协议，为 AI 智能体与前端应用提供标准化的事件交互与状态同步接口。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "ag-ui-protocol/ag-ui",
       "tags": [
@@ -7375,7 +7720,7 @@
       "date": "2026-11-22",
       "description": "把 Chrome 开发者工具通过 MCP 暴露给编码智能体，支持页面调试、检查与交互自动化。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "tags": [
@@ -7411,7 +7756,7 @@
       "date": "2026-11-22",
       "description": "英伟达开源的多层评估框架，用质量门槛与安全扫描检验 AI 智能体技能与插件。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "NVIDIA/SkillEvaluator",
       "tags": [
@@ -7449,7 +7794,7 @@
       "date": "2026-11-22",
       "description": "腾讯开源的自托管编码智能体交付工作流，编排 CodeBuddy、Codex 等并支持人工审批。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Tencent/LoopForge",
       "tags": [
@@ -7486,7 +7831,7 @@
       "date": "2026-11-21",
       "description": "DeepSeek 开源的自主智能体原型，采用 Router+Worker 双层架构，让编码 Agent 自行拆解任务、发现缺陷并提交修复 PR。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "deepseek-ai/dsh-superagent-prototype",
       "tags": [
@@ -7522,7 +7867,7 @@
       "date": "2026-11-20",
       "description": "可扩展的开源 AI 智能体，支持命令行、桌面与 API 多种形态，能连接任意大模型和 MCP 工具，自动完成开发与日常任务。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "aaif-goose/goose",
       "tags": [
@@ -7561,7 +7906,7 @@
       "date": "2026-11-20",
       "description": "谷歌开源的终端 AI 编码智能体，在命令行读写代码、执行 shell 命令并集成 MCP，支持 Gemini 模型辅助开发与调试。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "google-gemini/gemini-cli",
       "tags": [
@@ -7598,7 +7943,7 @@
       "date": "2026-11-20",
       "description": "现代 TypeScript AI 应用框架，内置智能体、RAG、评估与 MCP 支持，用于构建聊天机器人和 AI 驱动的应用。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "mastra-ai/mastra",
       "tags": [
@@ -7636,7 +7981,7 @@
       "date": "2026-11-18",
       "description": "本地优先的开源多智能体桌面团队，指挥官把目标拆成待办并协调内置专家与主流编码智能体协同完成。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "Orkas-AI/Orkas",
       "tags": [
@@ -7674,7 +8019,7 @@
       "date": "2026-11-18",
       "description": "Cloudflare 开源的编码智能体技能，执行多阶段安全审计并输出经独立验证、机器可读的漏洞发现结果。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "cloudflare/security-audit-skill",
       "tags": [
@@ -7710,7 +8055,7 @@
       "date": "2026-11-18",
       "description": "面向前沿嵌入式场景的智能体 SDK，提供可长期运行、支持代码模式的智能体开发接口与工具链。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "nanocodexyz/nanocode",
       "tags": [
@@ -7750,7 +8095,7 @@
       "date": "2026-11-18",
       "description": "零基础设施的编码智能体协调器，用群聊式已读与投递回执从手机远程调度多个智能体持续执行任务。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "ChesterRa/cccc",
       "tags": [
@@ -7790,7 +8135,7 @@
       "date": "2026-11-18",
       "description": "为 AI 智能体提供持久化记忆层的开源基础设施，可跨会话记住用户偏好并注入相关上下文。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "mem0ai/mem0",
       "tags": [
@@ -7829,7 +8174,7 @@
       "date": "2026-11-17",
       "description": "字节跳动开源的长程超级智能体框架，集成沙箱、记忆、技能与子智能体，自主完成研究、编码与创作等多步任务。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "bytedance/deer-flow",
       "tags": [
@@ -7867,7 +8212,7 @@
       "date": "2026-11-17",
       "description": "Vercel开源的Rust浏览器自动化CLI，以无障碍树读取页面并让AI智能体逐步操作网页元素，失败即报错。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "vercel-labs/agent-browser",
       "tags": [
@@ -7903,7 +8248,7 @@
       "date": "2026-11-16",
       "description": "Vercel Labs 开源的命令行工具，通过系统无障碍树让 AI 智能体识别并操作桌面应用，支持无头运行与多平台。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "vercel-labs/agent-desktop",
       "tags": [
@@ -7940,7 +8285,7 @@
       "date": "2026-11-15",
       "description": "可视化拖拽构建 AI 智能体与工作流的开源工具，支持接入主流大模型并部署为 API。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "langflow-ai/langflow",
       "tags": [
@@ -8031,7 +8376,7 @@
       "date": "2026-11-24",
       "description": "Pydantic 官方 AI Agent 开发框架，端到端类型安全，支持实时语音、图像生成、嵌入与多模型接入。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "pydantic/pydantic-ai",
       "tags": [
@@ -8071,7 +8416,7 @@
       "date": "2026-11-24",
       "description": "用 Rust 构建模块化、可扩展 LLM 应用的框架，主打高性能与低延迟的 AI 应用开发。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "0xPlaygrounds/rig",
       "tags": [
@@ -8110,7 +8455,7 @@
       "date": "2026-11-18",
       "description": "科大讯飞开源的企业级自托管智能体技能注册中心，支持技能包发布、版本管理与权限治理。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "iflytek/skillhub",
       "tags": [
@@ -8146,7 +8491,7 @@
       "date": "2026-11-18",
       "description": "面向智能体与生成式 UI 的前端开发框架，支持 React、Angular 与移动端快速集成对话交互。",
       "group": "模型与开源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "CopilotKit/CopilotKit",
       "tags": [
@@ -8252,7 +8597,7 @@
       "date": "2026-11-30",
       "description": "分步骤讲解 LLM、RAG 与智能体系统设计的教程仓库，覆盖架构权衡与工程落地要点。",
       "group": "学习与资源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "amitshekhariitbhu/ai-system-design",
       "tags": [
@@ -8290,7 +8635,7 @@
       "date": "2026-11-29",
       "description": "Datawhale 开源智能体教程，从原理到实践系统讲解如何从头构建 AI 智能体。",
       "group": "学习与资源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "datawhalechina/hello-agents",
       "tags": [
@@ -8328,7 +8673,7 @@
       "date": "2026-11-27",
       "description": "从零用 PyTorch 实现类 ChatGPT 大模型的渐进式教程，覆盖注意力机制、微调与指令对齐。",
       "group": "学习与资源",
-      "health": null,
+      "health": "unverified",
       "img": "https://github.com/favicon.ico",
       "name": "rasbt/LLMs-from-scratch",
       "tags": [
@@ -8550,7 +8895,7 @@
       "date": null,
       "description": "指南针- Midjourney 学习导航",
       "group": "学习与资源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://learningprompt.wiki/img/favicon.ico",
       "name": "指南针- Midjourney 学习导航",
       "tags": [
@@ -8580,7 +8925,7 @@
       "date": null,
       "description": "Hello from Learning Prompt",
       "group": "学习与资源",
-      "health": "ok",
+      "health": "unverified",
       "img": "https://learningprompt.wiki/img/favicon.ico",
       "name": "Hello from Learning Prompt",
       "tags": [
@@ -8912,7 +9257,7 @@
       "date": "2026-11-27",
       "description": "AI 文本检测服务，识别 ChatGPT、Claude、Gemini 等生成的文章与文档内容。",
       "group": "站点与常用",
-      "health": null,
+      "health": "ok",
       "img": "https://www.pangram.com/favicon.ico",
       "name": "Pangram AI Detector",
       "tags": [
