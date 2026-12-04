@@ -74,6 +74,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="OrchestratorInc/agent-orchestrator" title="OrchestratorInc/agent-orchestrator" url="https://github.com/Untrivial-ai/agent-orchestrator" htmlUrl="https://github.com/Untrivial-ai/agent-orchestrator" description="桌面与移动端智能体编排工具，负责规划、运行和监督编码智能体直至合并 PR。" />
         <outline type="link" text="nexu-io/opengame" title="nexu-io/opengame" url="https://github.com/nexu-io/opengame" htmlUrl="https://github.com/nexu-io/opengame" description="面向 Unity 与 Unreal 的游戏开发智能体，提供可二次创作的游戏模板与多平台发布流程。" />
         <outline type="link" text="zhnt/loushang" title="zhnt/loushang" url="https://github.com/zhnt/loushang" htmlUrl="https://github.com/zhnt/loushang" description="Python 编写的 AI 原生编码智能体底座，支持多模型编排、有状态会话、工具治理与可追溯交付。" />
         <outline type="link" text="scanaislop/aislop" title="scanaislop/aislop" url="https://github.com/scanaislop/aislop" htmlUrl="https://github.com/scanaislop/aislop" description="面向 AI 辅助开发的确定性代码质量扫描器，识别死代码与吞异常等问题，支持本地与 CI 门禁。" />
@@ -131,6 +132,8 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="xiaofang142/hivemtk" title="xiaofang142/hivemtk" url="https://github.com/xiaofang142/hivemtk" htmlUrl="https://github.com/xiaofang142/hivemtk" description="自托管私域营销 AI 系统，用 ReAct 智能体连接多渠道并管理客户触达。" />
+        <outline type="link" text="LearningCircuit/local-deep-research" title="LearningCircuit/local-deep-research" url="https://github.com/LearningCircuit/local-deep-research" htmlUrl="https://github.com/LearningCircuit/local-deep-research" description="本地深度研究工具，结合多搜索引擎与本地或云端大模型检索论文和私有文档。" />
         <outline type="link" text="HarnessMD/munder-difflin" title="HarnessMD/munder-difflin" url="https://github.com/HarnessMD/munder-difflin" htmlUrl="https://github.com/HarnessMD/munder-difflin" description="本地开源的多供应商 AI 智能体应用，可为 Claude Code、Codex 等构建自定义协作环境，作为 Grok 机器人替代方案。" />
         <outline type="link" text="ifixai-ai/iFixAi" title="ifixai-ai/iFixAi" url="https://github.com/ifixai-ai/iFixAi" htmlUrl="https://github.com/ifixai-ai/iFixAi" description="对 AI 智能体做独立审计的开源工具，由人或智能体自身在 120 秒内核验其是否按预期执行，面向合规与对齐评估。" />
         <outline type="link" text="wangzan101/Mika" title="wangzan101/Mika" url="https://github.com/wangzan101/Mika" htmlUrl="https://github.com/wangzan101/Mika" description="安卓端侧 AI 智能体，直接操作手机应用与网页完成任务，强调本地运行与无障碍控制。" />
@@ -209,6 +212,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="timmyy123/LLM-Hub" title="timmyy123/LLM-Hub" url="https://github.com/timmyy123/LLM-Hub" htmlUrl="https://github.com/timmyy123/LLM-Hub" description="本地多模态模型运行器，可在手机等设备上运行大语言模型及图像、视频、音乐生成。" />
         <outline type="link" text="opensetlabs/openset-llm" title="opensetlabs/openset-llm" url="https://github.com/opensetlabs/openset-llm" htmlUrl="https://github.com/opensetlabs/openset-llm" description="纯 CPU 本地大模型推理引擎，8GB 内存即可运行，提供 OpenAI 兼容接口。" />
         <outline type="link" text="0xShug0/audio.cpp" title="0xShug0/audio.cpp" url="https://github.com/0xShug0/audio.cpp" htmlUrl="https://github.com/0xShug0/audio.cpp" description="基于 ggml 的纯 C++ 本地音频推理引擎，支持语音合成、识别、转换与音乐生成，多后端加速。" />
         <outline type="link" text="shootthesound/Fizgig" title="shootthesound/Fizgig" url="https://github.com/shootthesound/Fizgig" htmlUrl="https://github.com/shootthesound/Fizgig" description="面向图像、视频与音乐模型的 LoRA 微调工作台，支持多模型训练、显存规划并导出 ComfyUI 适配器。" />
@@ -247,6 +251,9 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="pipeshub-ai/pipeshub-ai" title="pipeshub-ai/pipeshub-ai" url="https://github.com/pipeshub-ai/pipeshub-ai" htmlUrl="https://github.com/pipeshub-ai/pipeshub-ai" description="开源企业上下文层，按权限检索 Slack、Drive、Jira 等来源并为智能体提供引用回答。" />
+        <outline type="link" text="Marker-Inc-Korea/AutoRAG" title="Marker-Inc-Korea/AutoRAG" url="https://github.com/Marker-Inc-Korea/AutoRAG" htmlUrl="https://github.com/Marker-Inc-Korea/AutoRAG" description="本地文件检索智能体，可问答、整理文件并记住重要信息，充当个人图书管理员。" />
+        <outline type="link" text="StarTrail-org/PixelRAG" title="StarTrail-org/PixelRAG" url="https://github.com/StarTrail-org/PixelRAG" htmlUrl="https://github.com/StarTrail-org/PixelRAG" description="像素原生检索研究项目，绕过传统网页解析直接从页面图像进行可扩展搜索。" />
         <outline type="link" text="firecrawl/firecrawl-mcp-server" title="firecrawl/firecrawl-mcp-server" url="https://github.com/firecrawl/firecrawl-mcp-server" htmlUrl="https://github.com/firecrawl/firecrawl-mcp-server" description="Firecrawl 官方 MCP 服务，为智能体提供网页搜索、抓取、解析与站点地图能力，把网页转成可用的上下文数据。" />
         <outline type="link" text="Ontos-AI/knowhere" title="Ontos-AI/knowhere" url="https://github.com/Ontos-AI/knowhere" htmlUrl="https://github.com/Ontos-AI/knowhere" description="把 PDF 等非结构化文档解析为保留章节与附件关联的层次化分块，直接供 AI 智能体与 RAG 管道使用。" />
         <outline type="link" text="neo4j/neo4j-graphrag-python" title="neo4j/neo4j-graphrag-python" url="https://github.com/neo4j/neo4j-graphrag-python" htmlUrl="https://github.com/neo4j/neo4j-graphrag-python" description="Neo4j 官方 Python GraphRAG 库，用知识图谱组织检索上下文，构建可解释的图增强问答链路。" />
@@ -271,6 +278,9 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="LnYo-Cly/ai4j" title="LnYo-Cly/ai4j" url="https://github.com/LnYo-Cly/ai4j" htmlUrl="https://github.com/LnYo-Cly/ai4j" description="面向 Java 8+ 的智能体 SDK，统一多家大模型接入并支持工具调用、MCP 与 RAG。" />
+        <outline type="link" text="vstorm-co/agenticos" title="vstorm-co/agenticos" url="https://github.com/vstorm-co/agenticos" htmlUrl="https://github.com/vstorm-co/agenticos" description="自托管企业智能体平台，支持在自有服务器与模型上构建、运行和治理 AI 助手。" />
+        <outline type="link" text="apify/apify-mcp-server" title="apify/apify-mcp-server" url="https://github.com/apify/apify-mcp-server" htmlUrl="https://github.com/apify/apify-mcp-server" description="Apify 提供的 MCP 服务器，让 AI 智能体调用现成爬虫采集网页、搜索与电商数据。" />
         <outline type="link" text="w01fb0ss/PiBot" title="w01fb0ss/PiBot" url="https://github.com/w01fb0ss/PiBot" htmlUrl="https://github.com/w01fb0ss/PiBot" description="本地优先的桌面 AI 智能体团队工具，支持多智能体群聊、电脑与浏览器操作、MCP 接入和敏感操作审批。" />
         <outline type="link" text="kajisho5/ffmpeg-skill" title="kajisho5/ffmpeg-skill" url="https://github.com/kajisho5/ffmpeg-skill" htmlUrl="https://github.com/kajisho5/ffmpeg-skill" description="面向编码智能体的本地视频剪辑技能，提供 41 个 FFmpeg 工具与 MCP 服务，可剪辑、加字幕与调响度。" />
         <outline type="link" text="taylorwilsdon/google_workspace_mcp" title="taylorwilsdon/google_workspace_mcp" url="https://github.com/taylorwilsdon/google_workspace_mcp" htmlUrl="https://github.com/taylorwilsdon/google_workspace_mcp" description="Google Workspace MCP 服务与命令行工具，让 AI 通过统一接口操作 Gmail、日历、文档、表格与云端硬盘。" />

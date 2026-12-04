@@ -19,7 +19,7 @@
       "name": "视频与音频"
     },
     {
-      "count": 30,
+      "count": 31,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 25,
+      "count": 27,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -49,19 +49,19 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 36,
+      "count": 37,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 22,
+      "count": 25,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 53,
+      "count": 56,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 338,
-    "sites": 338,
-    "verified": 180
+    "sites": 348,
+    "verified": 190
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 139,
+      "count": 142,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 156,
+      "count": 163,
       "name": "模型与开源"
     },
     {
@@ -1618,6 +1618,45 @@
     {
       "category": "aiCode",
       "category_name": "编程与开发",
+      "date": "2026-12-04",
+      "description": "桌面与移动端智能体编排工具，负责规划、运行和监督编码智能体直至合并 PR。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "OrchestratorInc/agent-orchestrator",
+      "tags": [
+        "多智能体",
+        "代码开发",
+        "本地运行"
+      ],
+      "url": "https://github.com/Untrivial-ai/agent-orchestrator",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-04T20:55:45+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-04T20:55:45+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-04T12:55:43Z",
+          "source": "verify-report",
+          "stars": 15449,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 15449
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
       "date": "2026-12-01",
       "description": "面向 Unity 与 Unreal 的游戏开发智能体，提供可二次创作的游戏模板与多平台发布流程。",
       "group": "AI 工具箱",
@@ -2913,6 +2952,84 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-04",
+      "description": "自托管私域营销 AI 系统，用 ReAct 智能体连接多渠道并管理客户触达。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "xiaofang142/hivemtk",
+      "tags": [
+        "前端 UI"
+      ],
+      "url": "https://github.com/xiaofang142/hivemtk",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-04T20:55:32+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "rag\\b",
+            "智能体"
+          ],
+          "checked_at": "2026-12-04T20:55:32+08:00",
+          "http_status": 200,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-04T12:52:28Z",
+          "source": "verify-report",
+          "stars": 256,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 256
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-04",
+      "description": "本地深度研究工具，结合多搜索引擎与本地或云端大模型检索论文和私有文档。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "LearningCircuit/local-deep-research",
+      "tags": [
+        "教育课堂",
+        "办公文档",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/LearningCircuit/local-deep-research",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-04T20:55:41+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "anthropic",
+            "llm",
+            "ollama"
+          ],
+          "checked_at": "2026-12-04T20:55:41+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-04T10:53:23Z",
+          "source": "verify-report",
+          "stars": 9730,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 9730
+      }
     },
     {
       "category": "aiAgent",
@@ -4873,6 +4990,44 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-12-04",
+      "description": "本地多模态模型运行器，可在手机等设备上运行大语言模型及图像、视频、音乐生成。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "timmyy123/LLM-Hub",
+      "tags": [
+        "视频图像",
+        "本地运行"
+      ],
+      "url": "https://github.com/timmyy123/LLM-Hub",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-04T20:55:31+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "gpt",
+            "llm"
+          ],
+          "checked_at": "2026-12-04T20:55:31+08:00",
+          "http_status": 200,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-04T12:24:13Z",
+          "source": "verify-report",
+          "stars": 679,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 679
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-12-01",
       "description": "纯 CPU 本地大模型推理引擎，8GB 内存即可运行，提供 OpenAI 兼容接口。",
       "group": "模型与开源",
@@ -5989,6 +6144,123 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-04",
+      "description": "开源企业上下文层，按权限检索 Slack、Drive、Jira 等来源并为智能体提供引用回答。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "pipeshub-ai/pipeshub-ai",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/pipeshub-ai/pipeshub-ai",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-04T20:55:36+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-04T20:55:36+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-04T12:54:32Z",
+          "source": "verify-report",
+          "stars": 4184,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 4184
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-04",
+      "description": "本地文件检索智能体，可问答、整理文件并记住重要信息，充当个人图书管理员。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Marker-Inc-Korea/AutoRAG",
+      "tags": [
+        "RAG 检索",
+        "本地运行"
+      ],
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-04T20:55:38+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "embedding",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-04T20:55:38+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-04T12:29:10Z",
+          "source": "verify-report",
+          "stars": 6487,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 6487
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-04",
+      "description": "像素原生检索研究项目，绕过传统网页解析直接从页面图像进行可扩展搜索。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "StarTrail-org/PixelRAG",
+      "tags": [
+        "视频图像",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/StarTrail-org/PixelRAG",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-04T20:55:40+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "multimodal",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-04T20:55:40+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-03T02:43:45Z",
+          "source": "verify-report",
+          "stars": 11352,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 11352
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-03",
       "description": "Firecrawl 官方 MCP 服务，为智能体提供网页搜索、抓取、解析与站点地图能力，把网页转成可用的上下文数据。",
       "group": "模型与开源",
@@ -6669,6 +6941,126 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-04",
+      "description": "面向 Java 8+ 的智能体 SDK，统一多家大模型接入并支持工具调用、MCP 与 RAG。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "LnYo-Cly/ai4j",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/LnYo-Cly/ai4j",
+      "verified": {
+        "ai_hits": 9,
+        "checked_at": "2026-12-04T20:55:30+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 9,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "chatgpt",
+            "embedding",
+            "gpt",
+            "llm",
+            "openai"
+          ],
+          "checked_at": "2026-12-04T20:55:30+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-04T12:48:00Z",
+          "source": "verify-report",
+          "stars": 444,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 444
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-04",
+      "description": "自托管企业智能体平台，支持在自有服务器与模型上构建、运行和治理 AI 助手。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "vstorm-co/agenticos",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/vstorm-co/agenticos",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-04T20:55:35+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "gpt",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-04T20:55:35+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-04T12:44:21Z",
+          "source": "verify-report",
+          "stars": 971,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 971
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-04",
+      "description": "Apify 提供的 MCP 服务器，让 AI 智能体调用现成爬虫采集网页、搜索与电商数据。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "apify/apify-mcp-server",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/apify/apify-mcp-server",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-04T20:55:47+08:00",
+        "date": "2026-12-04",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-04T20:55:47+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-04T10:07:06Z",
+          "source": "verify-report",
+          "stars": 19243,
+          "verdict": "pass",
+          "verified_date": "2026-12-04"
+        },
+        "stars": 19243
+      }
     },
     {
       "category": "agentFrameworks",
