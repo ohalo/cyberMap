@@ -7,7 +7,7 @@
       "name": "对话与搜索"
     },
     {
-      "count": 18,
+      "count": 20,
       "group": "AI 工具箱",
       "key": "aiImage",
       "name": "图像与设计"
@@ -49,25 +49,25 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 37,
+      "count": 38,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 25,
+      "count": 27,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 56,
+      "count": 60,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 19,
+      "count": 20,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 338,
-    "sites": 348,
-    "verified": 190
+    "sites": 358,
+    "verified": 200
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 142,
+      "count": 144,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 163,
+      "count": 170,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 39,
+      "count": 40,
       "name": "学习与资源"
     },
     {
@@ -556,6 +556,82 @@
       ],
       "url": "https://www.perplexity.ai",
       "verified": null
+    },
+    {
+      "category": "aiImage",
+      "category_name": "图像与设计",
+      "date": "2026-12-05",
+      "description": "OpenMOSS 开源的 5B 参数 DiT 图像生成基座模型，擅长高质量文字渲染与版面生成，支持高效微调。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "OpenMOSS/MOSS-Image",
+      "tags": [
+        "视频图像",
+        "训练微调"
+      ],
+      "url": "https://github.com/OpenMOSS/MOSS-Image",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-05T09:21:03+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "fine[- ]?tun",
+            "text[- ]to[- ]"
+          ],
+          "checked_at": "2026-12-05T09:21:03+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-01T14:47:07Z",
+          "source": "verify-report",
+          "stars": 3174,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 3174
+      }
+    },
+    {
+      "category": "aiImage",
+      "category_name": "图像与设计",
+      "date": "2026-12-05",
+      "description": "Blender 5.0 扩展插件，在视口内生成 AI 图像、视频、3D 与 PBR 材质，并附带本地 MCP 服务供智能体调用。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "scenario-labs/blender-plugin",
+      "tags": [
+        "视频图像",
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/scenario-labs/blender-plugin",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-05T09:21:32+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "generative"
+          ],
+          "checked_at": "2026-12-05T09:21:32+08:00",
+          "http_status": 0,
+          "license": "GPL-3.0",
+          "pushed_at": "2026-12-04T19:05:04Z",
+          "source": "verify-report",
+          "stars": 1706,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 1706
+      }
     },
     {
       "category": "aiImage",
@@ -4990,6 +5066,47 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-12-05",
+      "description": "面向 AMD Strix Halo 的开源本地 AI 引擎，单二进制集成文本、嵌入、语音、图像与视频模型，提供 OpenAI 兼容接口。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "gufo-org/gufo",
+      "tags": [
+        "视频图像",
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/gufo-org/gufo",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-05T09:21:47+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "embedding",
+            "llm",
+            "openai"
+          ],
+          "checked_at": "2026-12-05T09:21:47+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-05T01:03:24Z",
+          "source": "verify-report",
+          "stars": 1378,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 1378
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-12-04",
       "description": "本地多模态模型运行器，可在手机等设备上运行大语言模型及图像、视频、音乐生成。",
       "group": "模型与开源",
@@ -6144,6 +6261,83 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-05",
+      "description": "Rust 编写的轻量级知识库，为人与智能体提供极速索引与精准检索，支持知识图谱与 RAG 问答。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Zleap-AI/SAG-Wiki",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/Zleap-AI/SAG-Wiki",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-05T09:20:34+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-05T09:20:34+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-03T22:53:36Z",
+          "source": "verify-report",
+          "stars": 1783,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 1783
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-05",
+      "description": "本地优先的 AI 知识库系统，把 Markdown、PDF、表格等本地文档接入向量检索与大模型问答，支持 MCP 服务。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "veyliss/ai-localbase",
+      "tags": [
+        "办公文档",
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://github.com/veyliss/ai-localbase",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-05T09:23:13+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "ollama",
+            "rag\\b",
+            "大模型"
+          ],
+          "checked_at": "2026-12-05T09:23:13+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-11-29T09:42:10Z",
+          "source": "verify-report",
+          "stars": 392,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 392
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-04",
       "description": "开源企业上下文层，按权限检索 Slack、Drive、Jira 等来源并为智能体提供引用回答。",
       "group": "模型与开源",
@@ -6941,6 +7135,160 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-05",
+      "description": "微软研究院开源智能体 harness，约 200 词提示与单个 bash 工具，把任务拆分与上下文管理交给模型自主决定。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "microsoft/FreeHand",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/microsoft/FreeHand",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-05T09:20:05+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm",
+            "prompt"
+          ],
+          "checked_at": "2026-12-05T09:20:05+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-04T18:53:53Z",
+          "source": "verify-report",
+          "stars": 1736,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 1736
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-05",
+      "description": "通义千问开源终端 AI 编码代理，支持自动记忆、子代理与 MCP，可切换多家模型或本地模型完成开发任务。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "QwenLM/qwen-code",
+      "tags": [
+        "记忆",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/qwenlm/qwen-code",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-05T09:20:20+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "checked_at": "2026-12-05T09:20:20+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-05T00:37:59Z",
+          "source": "verify-report",
+          "stars": 31118,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 31118
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-05",
+      "description": "企业数字员工构建与运行平台，集成多平台 IM、MCP 连接器、知识检索与审批护栏，支持全流程观测。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "zj-unicom-ai/UniEmployee",
+      "tags": [
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://github.com/zj-unicom-ai/UniEmployee",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-05T09:22:15+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-05T09:22:15+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-03T07:08:17Z",
+          "source": "verify-report",
+          "stars": 934,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 934
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-05",
+      "description": "开源可审计的智能体分身，把个人知识、记忆与决策沉淀为可检查的 AI Agent Twin，支持知识图谱与 RAG。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "jzjzzzzzzz/agent-me",
+      "tags": [
+        "RAG 检索",
+        "记忆"
+      ],
+      "url": "https://github.com/jzjzzzzzzz/agent-me",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-05T09:22:44+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-05T09:22:44+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-01T20:59:18Z",
+          "source": "verify-report",
+          "stars": 633,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 633
+      }
     },
     {
       "category": "agentFrameworks",
@@ -8982,6 +9330,49 @@
       ],
       "url": "https://github.com/langgenius/dify",
       "verified": null
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2026-12-05",
+      "description": "中文大模型全栈学习路线与教程，覆盖提示工程、RAG、智能体、微调、部署与面试，从入门到生产实践。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "youngyangyang04/llm-master",
+      "tags": [
+        "教育课堂",
+        "训练微调",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/youngyangyang04/llm-master",
+      "verified": {
+        "ai_hits": 7,
+        "checked_at": "2026-12-05T09:22:01+08:00",
+        "date": "2026-12-05",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 7,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "prompt",
+            "rag\\b",
+            "transformer",
+            "大模型"
+          ],
+          "checked_at": "2026-12-05T09:22:01+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-11-11T09:06:57Z",
+          "source": "verify-report",
+          "stars": 1810,
+          "verdict": "pass",
+          "verified_date": "2026-12-05"
+        },
+        "stars": 1810
+      }
     },
     {
       "category": "studyGPT",

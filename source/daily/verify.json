@@ -512,6 +512,40 @@
         }
       ],
       "review": 0
+    },
+    "2026-12-05": {
+      "added": 10,
+      "checked": 16,
+      "fail": 4,
+      "pass": 11,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/TelegramMessenger/Dictator",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ReadTimeout: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=14)；GitHub 仓库不存在或已删除；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/MOSS-Image/MOSS-Image",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/neuregex/freefield",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/Kling-Keye/VibeVideoAgent",
+          "verdict": "review"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/modelscope/sirchmunk",
+          "verdict": "fail"
+        }
+      ],
+      "review": 1
     }
   },
   "evidence": {
@@ -1891,6 +1925,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/gufo-org/gufo": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "embedding",
+        "llm",
+        "openai"
+      ],
+      "checked_at": "2026-12-05T09:21:47+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-05T01:03:24Z",
+      "stars": 1378,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/harnessmd/munder-difflin": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2330,6 +2382,23 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/jzjzzzzzzz/agent-me": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-05T09:22:44+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-01T20:59:18Z",
+      "stars": 633,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/k-dense-ai/scientific-agent-skills": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2635,6 +2704,24 @@
       "pushed_at": "2026-11-18T02:31:08Z",
       "stars": 30196,
       "title": "GitHub - meta/astryx: An open source design system that&#39;s fully customizable and agent ready · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/microsoft/freehand": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm",
+        "prompt"
+      ],
+      "checked_at": "2026-12-05T09:20:05+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-04T18:53:53Z",
+      "stars": 1736,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/microsoft/markitdown": {
@@ -3289,6 +3376,21 @@
       "title": "GitHub - OpenHands/OpenHands: 🙌 OpenHands: AI-Driven Development · GitHub",
       "verdict": "pass"
     },
+    "github.com/openmoss/moss-image": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "fine[- ]?tun",
+        "text[- ]to[- ]"
+      ],
+      "checked_at": "2026-12-05T09:21:03+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T14:47:07Z",
+      "stars": 3174,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/openmoss/moss-tts-nano": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -3576,6 +3678,22 @@
       "title": "GitHub - The-Vibe-Company/quivr: An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for f",
       "verdict": "pass"
     },
+    "github.com/qwenlm/qwen-code": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-05T09:20:20+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-05T00:37:59Z",
+      "stars": 31118,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/rasbt/llms-from-scratch": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -3678,6 +3796,22 @@
       "pushed_at": "2026-11-30T02:29:18Z",
       "stars": 790,
       "title": "GitHub - scanaislop/aislop: Open-source code-quality scanner for AI-assisted development. Catch dead code, unsafe casts, swallowed errors, and duplication locally or in CI. Determi",
+      "verdict": "pass"
+    },
+    "github.com/scenario-labs/blender-plugin": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative"
+      ],
+      "checked_at": "2026-12-05T09:21:32+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-04T19:05:04Z",
+      "stars": 1706,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/shootthesound/fizgig": {
@@ -4276,6 +4410,23 @@
       "title": "GitHub - vercel/eve: The Open Framework for Building Agents · GitHub",
       "verdict": "pass"
     },
+    "github.com/veyliss/ai-localbase": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "ollama",
+        "rag\\b",
+        "大模型"
+      ],
+      "checked_at": "2026-12-05T09:23:13+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-29T09:42:10Z",
+      "stars": 392,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/vincentwei1021/video-shotcraft": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -4522,6 +4673,44 @@
       "title": "GitHub - yonatangross/orchestkit: OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skil",
       "verdict": "pass"
     },
+    "github.com/youngyangyang04/llm-master": {
+      "ai_hits": 7,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "prompt",
+        "rag\\b",
+        "transformer",
+        "大模型"
+      ],
+      "checked_at": "2026-12-05T09:22:01+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-11T09:06:57Z",
+      "stars": 1810,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/yzw202011/omnispace": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "diffusion",
+        "llm",
+        "rag\\b",
+        "transformer"
+      ],
+      "checked_at": "2026-12-05T09:22:30+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": null,
+      "pushed_at": "2026-12-02T21:35:10Z",
+      "stars": 538,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/zhnt/loushang": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -4555,6 +4744,37 @@
       "license": "MIT",
       "pushed_at": "2026-11-21T17:45:27Z",
       "stars": 73639,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/zj-unicom-ai/uniemployee": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "checked_at": "2026-12-05T09:22:15+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-03T07:08:17Z",
+      "stars": 934,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/zleap-ai/sag-wiki": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-05T09:20:34+08:00",
+      "date": "2026-12-05",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-03T22:53:36Z",
+      "stars": 1783,
       "title": "",
       "verdict": "pass"
     },
@@ -4860,13 +5080,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 189,
-    "checked": 343,
-    "days": 22,
-    "fail": 34,
-    "pass": 280,
-    "review": 29,
-    "verified_sites": 272
+    "added": 199,
+    "checked": 359,
+    "days": 23,
+    "fail": 38,
+    "pass": 291,
+    "review": 30,
+    "verified_sites": 283
   },
   "warnings": []
 }
