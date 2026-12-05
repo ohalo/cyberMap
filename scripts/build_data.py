@@ -280,7 +280,7 @@ def unified_nav() -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
              ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
-             ('/timeline/', '采纳时间线'),
+             ('/timeline/', '采纳时间线'), ('/coverage/', '版图缺口雷达'),
              ('/tools/', '自研工具'), ('/learn/', '学习中心'), ('/about/', '关于')]
     parts = []
     for item in links:
@@ -449,6 +449,12 @@ def render_html(payload: dict) -> str:
         <h3>采纳时间线</h3>
         <p>近 30 天累计增长曲线、方向标签趋势、最近采纳日新站地图与收录质量回执。</p>
         <div class="path">/timeline/</div>
+      </a>
+      <a class="card" href="/coverage/">
+        <div class="ext">HTML · text/html</div>
+        <h3>版图缺口雷达</h3>
+        <p>17 分类的条目规模、近 30 天新增、最近收录距今、验证覆盖与健康态诊断，标出饥饿分类与补强方向。</p>
+        <div class="path">/coverage/</div>
       </a>"""
 
     field_rows = [
