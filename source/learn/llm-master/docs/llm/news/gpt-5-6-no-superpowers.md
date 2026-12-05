@@ -40,7 +40,7 @@ AI时代变化太快了。
 
 **不用补课了。**
 
-[GPT-5.6发布](./gpt-5-6.md)之后，模型自己理解需求、规划步骤、调用工具、运行测试和检查结果的能力又往前走了一大截。
+[GPT-5.6发布](docs/llm/news/gpt-5-6.md)之后，模型自己理解需求、规划步骤、调用工具、运行测试和检查结果的能力又往前走了一大截。
 
 过去用来“教模型怎么干活”的很多Skill，正在从必装插件变成重复说明。
 
@@ -86,7 +86,7 @@ Superpowers相当于给模型装了一套外置工程纪律。
 
 模型容易跑偏，就把设计、计划、实现、审查拆成一道道门。
 
-我前面在[AI增强开发三件套](../../interview/llm/ai_enhanced_development_openspec_superpowers_gstack.md)里还专门介绍过它。
+我前面在[AI增强开发三件套](docs/interview/llm/ai_enhanced_development_openspec_superpowers_gstack.md)里还专门介绍过它。
 
 那篇文章在当时没有问题。
 
@@ -215,7 +215,7 @@ OpenAI目前仍然把Skill定义为可复用工作流，并通过渐进式加载
 
 **通用常识交给模型，组织经验留在Skill，安全边界交给系统。**
 
-这和[Agent Skill面试详解](../../interview/llm/agent_skill_interview.md)里讲的原则并不矛盾。
+这和[Agent Skill面试详解](docs/interview/llm/agent_skill_interview.md)里讲的原则并不矛盾。
 
 Skill仍然是复用经验的方法。
 
@@ -233,7 +233,7 @@ Skill仍然是复用经验的方法。
 
 不要上来就规定模型必须走哪套方法论。
 
-如果你还在用GPT-5.5时期的长Prompt，可以先看[GPT-5.6 Sol Prompt指南](../intro/gpt56_sol_prompt_guide.md)。
+如果你还在用GPT-5.5时期的长Prompt，可以先看[GPT-5.6 Sol Prompt指南](docs/llm/intro/gpt56_sol_prompt_guide.md)。
 
 ### 第二步：让GPT-5.6裸跑
 

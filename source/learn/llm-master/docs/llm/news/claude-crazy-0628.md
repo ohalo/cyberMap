@@ -38,7 +38,7 @@ tags: [Claude, Claude Code, AI编程, 大模型动态, 账号风控]
 
 有一次Codex 额度用没了，我也不能干等了。
 
-就又切回Claude，当时感觉确实 [Opus 4.8](./claude-opus-4-8.md) 做的更好，比Codex顺手。
+就又切回Claude，当时感觉确实 [Opus 4.8](docs/llm/news/claude-opus-4-8.md) 做的更好，比Codex顺手。
 
 我现在改成 Codex 5.5 + Opus 4.8（[中转站](https://apidock.ai/)）混着用。
 

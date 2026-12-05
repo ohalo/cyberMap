@@ -23,7 +23,7 @@ Harness 团队负责人，在各大平台公开招人：
 
 ![DeepSeek Harness团队负责人公开招聘Agent Harness工程师](https://file1.kamacoder.com/i/web/2026-07-01_15-46-19.jpg?v=20261005)
 
-DeepSeek 从 V3、R1 到 [DeepSeek V4](./deepseek-v4.md)，一直都是用很强的模型能力和很低的价格打市场。现在模型有了，调用量有了，下一步一定不是只继续堆参数。
+DeepSeek 从 V3、R1 到 [DeepSeek V4](docs/llm/news/deepseek-v4.md)，一直都是用很强的模型能力和很低的价格打市场。现在模型有了，调用量有了，下一步一定不是只继续堆参数。
 
 下一步是：**把模型变成能干活的系统。**
 
@@ -84,7 +84,7 @@ DeepSeek 从 V3、R1 到 [DeepSeek V4](./deepseek-v4.md)，一直都是用很强
 - 一路执行没有 trace，出错后根本复盘不了
 - 权限边界不清楚，容易误删、误调用、误提交
 
-这些问题，录友做过 [Agent为什么容易翻车](../app/agent_failure_modes.md) 就知道，不是“prompt 写细一点”就能解决的。
+这些问题，录友做过 [Agent为什么容易翻车](docs/llm/app/agent_failure_modes.md) 就知道，不是“prompt 写细一点”就能解决的。
 
 它需要一套工程底座。这套底座就是 Harness。
 
@@ -118,9 +118,9 @@ Harness 是一组工程职责。
 
 **第二，上下文选择。** Agent 不可能把整个世界都读进上下文。它要知道先搜什么、读什么、压缩什么、丢掉什么。
 
-[Claude Code怎么读懂大代码库](../claude/claude_code_large_codebase.md) 里我们讲过，大代码库不是靠“全塞进去”解决的，而是靠搜索、规则、记忆和工具协同。
+[Claude Code怎么读懂大代码库](docs/llm/claude/claude_code_large_codebase.md) 里我们讲过，大代码库不是靠“全塞进去”解决的，而是靠搜索、规则、记忆和工具协同。
 
-**第三，工具访问。** Agent 不是有工具就行。工具要有清晰的输入输出，要有权限边界，要能返回结构化结果。这里可以接着看 [工具设计决定Agent上限](../app/agent_tool_design.md) 和 [MCP协议详解](../app/mcp_protocol.md)。
+**第三，工具访问。** Agent 不是有工具就行。工具要有清晰的输入输出，要有权限边界，要能返回结构化结果。这里可以接着看 [工具设计决定Agent上限](docs/llm/app/agent_tool_design.md) 和 [MCP协议详解](docs/llm/app/mcp_protocol.md)。
 
 **第四，状态管理。** Agent 执行一半，必须知道自己现在在哪：读过什么、改过什么、失败过几次、当前假设是什么、下一步为什么这么做。如果状态只放在聊天上下文里，长任务一定会乱。
 

@@ -15,13 +15,13 @@ tags: ["Agent面经", "大模型面试", "LLM面试", "AI求职"]
 
 不少录友能说出OpenClaw、Hermes Agent、Claude Code这三个名字，但一追问就露馅——只知道名字，不知道里面怎么干的，更说不清楚三者之间到底差在哪。
 
-[字节agent开发岗的面试里](./company/20260506bytedance.md)，就有录友被问到"这三个框架的记忆系统怎么实现的"、"Claude Code的Hook是怎么实现的"这种深挖题。
+[字节agent开发岗的面试里](docs/interview/llm/company/20260506bytedance.md)，就有录友被问到"这三个框架的记忆系统怎么实现的"、"Claude Code的Hook是怎么实现的"这种深挖题。
 
 这篇文章把三个框架**从底层架构到核心机制全部对比讲透**，认真看完，面试官再追问你就不怕了。
 
 **三者的定位一句话区分**：OpenClaw是全平台个人助手，Hermes Agent是自进化Agent，Claude Code是产品级编程Agent。它们都是Harness Engineering的具体实现，但各自走了不同的路。
 
-关于Harness Engineering的完整拆解，可以看[这篇Harness面试文章](./harness_interview.md)。关于Claude Code的万字深度解析，可以看[这篇Claude Code拆解](./claude_code_deep_dive.md)。本文聚焦在**三者对比**，不重复展开细节。
+关于Harness Engineering的完整拆解，可以看[这篇Harness面试文章](docs/interview/llm/harness_interview.md)。关于Claude Code的万字深度解析，可以看[这篇Claude Code拆解](docs/interview/llm/claude_code_deep_dive.md)。本文聚焦在**三者对比**，不重复展开细节。
 
 ---
 

@@ -7,7 +7,7 @@ tags: ["Transformer", "位置编码", "大模型原理"]
 
 # 位置编码详解:Transformer为什么必须知道Token顺序,正弦编码原理
 
-上一篇[《Multi-Head Attention详解:为什么一个头不够,多头怎么拆分和拼接》](./mha.md)讲了多头注意力的运作方式——多个头并行、各自关注不同关系,最后融合输出。
+上一篇[《Multi-Head Attention详解:为什么一个头不够,多头怎么拆分和拼接》](docs/llm/transformer/mha.md)讲了多头注意力的运作方式——多个头并行、各自关注不同关系,最后融合输出。
 
 但有一个反直觉的事实:Attention 机制本身**完全不知道词的顺序**。把"我爱你"和"你爱我"这两句话输入进去,Attention 算出来的权重矩阵是一样的,因为它只看"有哪些词",不看"这些词在哪里"。
 
@@ -232,4 +232,4 @@ Transformer 用 Self-Attention 并行处理所有词,带来了速度优势,但�
 
 把每一步的设计目的、不同方案的优劣讲清楚,面试官才会觉得你真的懂位置编码,而不是背概念。
 
-下一篇[《残差连接、LayerNorm、FFN:Transformer里缺一不可的配角组件》](./ffn_ln.md)我们来聊聊残差连接、LayerNorm 和 FFN,看看 Transformer 是怎么防止信息在层层传递中"消失"的,点个关注不迷路～
+下一篇[《残差连接、LayerNorm、FFN:Transformer里缺一不可的配角组件》](docs/llm/transformer/ffn_ln.md)我们来聊聊残差连接、LayerNorm 和 FFN,看看 Transformer 是怎么防止信息在层层传递中"消失"的,点个关注不迷路～

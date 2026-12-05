@@ -7,7 +7,7 @@ tags: [GPT-6, OpenAI, Codex, AGENTS.md, Agent Skill, 提示词工程, AI编程, 
 
 # GPT-6 Astra来了，你去年攒的AGENTS.md和Skills可能该删了
 
-前段时间写 [GPT-5.6发布后，Superpowers已经没必要学了？](./gpt-5-6-no-superpowers.md) 时，我给出的建议是：**先让模型直接做，真的做不好，再补一个最小Skill。**
+前段时间写 [GPT-5.6发布后，Superpowers已经没必要学了？](docs/llm/news/gpt-5-6-no-superpowers.md) 时，我给出的建议是：**先让模型直接做，真的做不好，再补一个最小Skill。**
 
 现在 OpenAI 又专门发了一篇文章，标题叫《Rethinking skills and prompts for GPT-6 Astra》。
 
@@ -25,7 +25,7 @@ tags: [GPT-6, OpenAI, Codex, AGENTS.md, Agent Skill, 提示词工程, AI编程, 
 
 ![模型升级与说明书负担](https://file1.kamacoder.com/i/web/20260916111946.jpg?v=20261005)
 
-所以这篇不聊 Astra 的跑分和价格，那些内容可以看 [GPT-6 Astra正式发布](./gpt-6-astra.md)。
+所以这篇不聊 Astra 的跑分和价格，那些内容可以看 [GPT-6 Astra正式发布](docs/llm/news/gpt-6-astra.md)。
 
 这篇只做一件事：把你过去积累的 `AGENTS.md`、Skills 和任务提示词，重新检查一遍。
 

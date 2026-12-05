@@ -7,7 +7,7 @@ tags: [Transformer, MoE, 大模型原理, 推理部署, 大模型面试]
 
 # MoE：稀疏模型为什么越来越流行
 
-前面[《FFN 和 LayerNorm》](./ffn_ln.md)讲了，Attention 负责让 Token 交换信息，FFN 负责对每个 Token 做非线性加工。但如果想继续增加 FFN 的容量，又不想让每个 Token 都多算一遍，怎么办？
+前面[《FFN 和 LayerNorm》](docs/llm/transformer/ffn_ln.md)讲了，Attention 负责让 Token 交换信息，FFN 负责对每个 Token 做非线性加工。但如果想继续增加 FFN 的容量，又不想让每个 Token 都多算一遍，怎么办？
 
 **MoE 流行的核心原因，是模型还想继续扩大容量，但训练和每次生成的计算成本不能跟着总参数一起涨。**它让不同 Token 只调用部分专家，用更大的参数容量，争取更好的质量与计算成本组合。这里的“稀疏”指专家按需激活，不是权重里有大量零。
 
@@ -88,7 +88,7 @@ $$
 y=0.75E_1(x)+0.25E_2(x)
 $$
 
-这是本篇和[《手撕 MoE-FFN》](./moe_ffn_code.md)采用的规则。真实模型也可能使用 Sigmoid 打分、额外缩放或共享专家，不能只看见 Top-K 就认定计算细节完全一样。
+这是本篇和[《手撕 MoE-FFN》](docs/llm/transformer/moe_ffn_code.md)采用的规则。真实模型也可能使用 Sigmoid 打分、额外缩放或共享专家，不能只看见 Top-K 就认定计算细节完全一样。
 
 ### 5. 为什么不能用 K/N 算整模型的成本？
 
@@ -179,4 +179,4 @@ DeepSeek-V3 的负载均衡值得单独看：它通过负载统计调整专家�
 
 录友记住：**总参数、激活参数、实际延迟，是三个需要分别解释的指标。**能把它们之间的关系和边界讲清楚，比背一句“MoE 更省钱”有用。
 
-实现细节可以接着看[《手撕 MoE-FFN》](./moe_ffn_code.md)，重点盯住“选中谁”和“梯度怎么回去”。
+实现细节可以接着看[《手撕 MoE-FFN》](docs/llm/transformer/moe_ffn_code.md)，重点盯住“选中谁”和“梯度怎么回去”。

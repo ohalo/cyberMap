@@ -13,7 +13,7 @@ tags: [Claude Code, Codex CLI, AI编程, Agent, CLI, 大模型入门]
 
 这不是谁抄谁。两家公司同时撞上了同一个工程事实：**聊天框适合模型“说”，CLI 才方便 Agent 真正“做”。**
 
-前面我们在 [Claude Code 作者说“不写 Prompt，写 Loop”](./claude_code_loop.md) 里讲过 Agent 闭环，又在 [动态工作流](./dynamic_workflows.md) 和 [Loop Engineering 实战](./loop_engineering_guide.md) 里继续拆了怎么编排、怎么验证。这一篇再往下挖：为什么承载这些 Loop 的第一块好地基，偏偏是几十年前的命令行。
+前面我们在 [Claude Code 作者说“不写 Prompt，写 Loop”](docs/llm/claude/claude_code_loop.md) 里讲过 Agent 闭环，又在 [动态工作流](docs/llm/claude/dynamic_workflows.md) 和 [Loop Engineering 实战](docs/llm/claude/loop_engineering_guide.md) 里继续拆了怎么编排、怎么验证。这一篇再往下挖：为什么承载这些 Loop 的第一块好地基，偏偏是几十年前的命令行。
 
 ## CLI 的前世今生：它从来不只是“黑框里敲字”
 

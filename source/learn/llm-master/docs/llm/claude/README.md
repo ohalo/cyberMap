@@ -27,41 +27,41 @@ Claude Code 真正的价值，是把项目规则、上下文管理、工具调�
 
 先建立完整能力地图，避免一上来就在 Skills、Hooks、MCP 之间来回试错。
 
-- [Claude Code高效使用指南：5件事把它调教成一个会自己干活的团队](./claude_code_efficient_guide.md)
-- [Claude Code完整使用指南：CLAUDE.md、Skills、Subagents、MCP、Hooks、Plugins怎么用](./claude_code_toolkit_guide.md)
-- [CLAUDE.md到底怎么写？项目记忆、团队规范和上下文管理一篇讲明白](./claude_md.md)
+- [Claude Code高效使用指南：5件事把它调教成一个会自己干活的团队](docs/llm/claude/claude_code_efficient_guide.md)
+- [Claude Code完整使用指南：CLAUDE.md、Skills、Subagents、MCP、Hooks、Plugins怎么用](docs/llm/claude/claude_code_toolkit_guide.md)
+- [CLAUDE.md到底怎么写？项目记忆、团队规范和上下文管理一篇讲明白](docs/llm/claude/claude_md.md)
 
 ## 第二阶段：理解上下文和代码库
 
 Claude Code 不是把整个仓库塞进上下文。它需要搜索、读取、压缩和缓存，也需要你给它清楚的项目入口。
 
-- [Claude Code怎么读懂大代码库？Agent搜索、CLAUDE.md、Hooks、Skills、MCP和LSP一篇讲明白](./claude_code_large_codebase.md)
-- [Claude Code为什么快？Prompt Cache、Plan Mode、MCP工具加载和上下文压缩一篇讲明白](./claude_prompt_cache.md)
-- [为什么Agent时代大家都在做CLI？Claude Code、Codex与命令行的前世今生](./agent_cli.md)
+- [Claude Code怎么读懂大代码库？Agent搜索、CLAUDE.md、Hooks、Skills、MCP和LSP一篇讲明白](docs/llm/claude/claude_code_large_codebase.md)
+- [Claude Code为什么快？Prompt Cache、Plan Mode、MCP工具加载和上下文压缩一篇讲明白](docs/llm/claude/claude_prompt_cache.md)
+- [为什么Agent时代大家都在做CLI？Claude Code、Codex与命令行的前世今生](docs/llm/claude/agent_cli.md)
 
 ## 第三阶段：从Prompt走向Agent Loop
 
 当任务从“一次回答”变成“读取代码、执行修改、检查结果、继续修正”，重点就不再是某一句 Prompt，而是整个闭环能不能稳定运行。
 
-- [Claude Code作者说“不写Prompt，写Loop”：AI编程从提示词到Agent闭环到底变了什么](./claude_code_loop.md)
-- [深入理解Claude Code：从CLAUDE.md到Hooks、Skills、Subagents](./claude_code_extensions_evolution.md)
-- [Claude Skills实战：Anthropic几百个Skill总结出的9大分类和实战经验](./claude_skills.md)
-- [Claude Code动态工作流详解：让Claude自己现写一套harness](./dynamic_workflows.md)
-- [Loop Engineering实战：14步路线图，从判断要不要做到上线后守住](./loop_engineering_guide.md)
+- [Claude Code作者说“不写Prompt，写Loop”：AI编程从提示词到Agent闭环到底变了什么](docs/llm/claude/claude_code_loop.md)
+- [深入理解Claude Code：从CLAUDE.md到Hooks、Skills、Subagents](docs/llm/claude/claude_code_extensions_evolution.md)
+- [Claude Skills实战：Anthropic几百个Skill总结出的9大分类和实战经验](docs/llm/claude/claude_skills.md)
+- [Claude Code动态工作流详解：让Claude自己现写一套harness](docs/llm/claude/dynamic_workflows.md)
+- [Loop Engineering实战：14步路线图，从判断要不要做到上线后守住](docs/llm/claude/loop_engineering_guide.md)
 
 ## 第四阶段：团队与生产工程
 
 最后再看规模化问题：怎么拆任务、怎么隔离执行环境、怎么验证迁移结果，以及怎样让 Agent 真正进入生产系统。
 
-- [百万行代码两周迁完：Anthropic如何用Claude Code做大规模代码迁移](./ai_code_migration.md)
-- [Claude Code写代码快到飞起，为什么你的研发流程反而更堵了？](./ai_native_sdlc_playbook.md)
-- [Claude Managed Agents详解：把Agent的“大脑”和“双手”拆开](./managed_agents.md)
+- [百万行代码两周迁完：Anthropic如何用Claude Code做大规模代码迁移](docs/llm/claude/ai_code_migration.md)
+- [Claude Code写代码快到飞起，为什么你的研发流程反而更堵了？](docs/llm/claude/ai_native_sdlc_playbook.md)
+- [Claude Managed Agents详解：把Agent的“大脑”和“双手”拆开](docs/llm/claude/managed_agents.md)
 
 ## 第五阶段：看清AI编程真正改变了什么
 
 工具会继续变，但人和Agent怎么分工、什么能力会变得更值钱，是更长期的问题。
 
-- [40万次Claude Code会话揭示：真正拉开差距的不是Prompt](./claude_code_400k_sessions.md)
+- [40万次Claude Code会话揭示：真正拉开差距的不是Prompt](docs/llm/claude/claude_code_400k_sessions.md)
 
 如果你刚开始用 Claude Code，从第一阶段按顺序看就够了。
 

@@ -7,7 +7,7 @@ tags: ["Transformer", "Attention", "大模型原理"]
 
 # Multi-Head Attention详解:为什么一个头不够,多头怎么拆分和拼接
 
-上一篇[《Attention计算全过程:从QK转置到Softmax加权求和一步步拆解》](./qkv_cal.md)把 Attention 的计算过程完整走了一遍,从 QK^T 到 Softmax 再到加权求和。
+上一篇[《Attention计算全过程:从QK转置到Softmax加权求和一步步拆解》](docs/llm/transformer/qkv_cal.md)把 Attention 的计算过程完整走了一遍,从 QK^T 到 Softmax 再到加权求和。
 
 但到了真实的 Transformer 里,你会发现它用的不是一个 Attention,而是 **Multi-Head Attention**——同时用 8 个、16 个甚至 32 个 Attention 头。
 
@@ -227,4 +227,4 @@ Multi-Head Attention 解决的核心问题,就是**单头 Attention 视角太单
 
 把每一步的设计目的、工程权衡讲清楚,面试官才会觉得你真的懂 Multi-Head Attention,而不是背概念。
 
-下一篇[《位置编码:Transformer为什么必须知道Token顺序,正弦编码原理》](./pos_encode.md)我们来聊聊位置编码,看看为什么 Transformer 必须显式地告诉模型"词的顺序",点个关注不迷路～
+下一篇[《位置编码:Transformer为什么必须知道Token顺序,正弦编码原理》](docs/llm/transformer/pos_encode.md)我们来聊聊位置编码,看看为什么 Transformer 必须显式地告诉模型"词的顺序",点个关注不迷路～

@@ -7,7 +7,7 @@ tags: [RAG, Agentic RAG, AI Agent, 大模型应用, 大模型面试]
 
 # Agentic RAG：RAG为什么一步一步长出了Agent能力？
 
-前面我们已经讲过[为什么大模型需要 RAG](../app/why_rag.md)，也拆过[传统 RAG 的完整链路](../app/chain_of_rag.md)：用户提问，系统检索文档，拼进上下文，再让模型生成答案。
+前面我们已经讲过[为什么大模型需要 RAG](docs/llm/app/why_rag.md)，也拆过[传统 RAG 的完整链路](docs/llm/app/chain_of_rag.md)：用户提问，系统检索文档，拼进上下文，再让模型生成答案。
 
 这套流程处理“退款政策是什么”没什么问题。
 
@@ -51,7 +51,7 @@ tags: [RAG, Agentic RAG, AI Agent, 大模型应用, 大模型面试]
 
 于是系统开始增加 Query 改写、Multi-Query、混合检索、Rerank、父子块检索、Context 压缩。
 
-这些方法在[RAG 优化文章](../app/rag_optimization.md)里已经详细讲过。它们非常有用：检索召回更高了，送给模型的上下文也更干净了。
+这些方法在[RAG 优化文章](docs/llm/app/rag_optimization.md)里已经详细讲过。它们非常有用：检索召回更高了，送给模型的上下文也更干净了。
 
 但要看清它的边界：**流水线变强了，流水线本身仍然是固定的。**
 
@@ -128,7 +128,7 @@ Agentic RAG 会先评估证据。相关性低、来源冲突或关键字段缺�
 
 ## 三、Agentic RAG 的核心原理
 
-它的底层并不神秘，就是把[Agent 的规划、工具、执行和反馈](../app/agent_intro.md)放进 RAG 在线链路。
+它的底层并不神秘，就是把[Agent 的规划、工具、执行和反馈](docs/llm/app/agent_intro.md)放进 RAG 在线链路。
 
 一个实用的 Agentic RAG，通常有五个角色：
 
@@ -215,7 +215,7 @@ Agentic RAG 不是免费午餐。
 - **失败能降级**：Agent 超时或判断不稳时，可以退回固定 RAG、澄清问题或拒答。
 - **分层评估**：既评估检索是否找全，也评估答案是否忠于证据；还要统计平均步骤、P95 延迟和单次费用。
 
-工具怎么设计，可以继续看[Agent 工具设计](../app/agent_tool_design.md)；指标怎么拆，可以参考[RAG 评估](../app/rag_evaluation.md)和[Agent 评估](../app/agent_evaluation.md)。
+工具怎么设计，可以继续看[Agent 工具设计](docs/llm/app/agent_tool_design.md)；指标怎么拆，可以参考[RAG 评估](docs/llm/app/rag_evaluation.md)和[Agent 评估](docs/llm/app/agent_evaluation.md)。
 
 ## 七、什么场景值得用 Agentic RAG？
 

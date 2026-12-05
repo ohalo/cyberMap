@@ -8,7 +8,7 @@ tags: [DeepSeek, 大模型发布, AI编程, Agent, 开源模型, API, 大模型�
 # DeepSeek V4.1 Flash新版发布：故宫、赛车、传送门，许愿就能做？
 
 
-前面写 [DeepSeek V4-Flash正式版](./deepseek-v4-flash-official.md)时，重点还是 Agent 跑分和编程工具接入；后来测 [Vision-Exp](./deepseek-v4-flash-vision-exp.md)，它又补上了看图的能力。
+前面写 [DeepSeek V4-Flash正式版](docs/llm/news/deepseek-v4-flash-official.md)时，重点还是 Agent 跑分和编程工具接入；后来测 [Vision-Exp](docs/llm/news/deepseek-v4-flash-vision-exp.md)，它又补上了看图的能力。
 
 这次，DeepSeek 直接拿出了四个完整项目的展示：故宫 3D 建模、网页版赛车、Godot 版《传送门2》，还有一段从史前走到现代的 3D 场景。
 
@@ -130,7 +130,7 @@ tags: [DeepSeek, 大模型发布, AI编程, Agent, 开源模型, API, 大模型�
 
 想直接体验，可以从已更新的官方网页端或 App 开始。
 
-想复现编程案例，官方建议把 **DeepSeek Harness 升级到 `0.2.1-rc.1` 或以上版本**。安装和基本操作可以参考前面的 [Harness教程](./deepseek-harness-guide.md)，版本要求以本次公告为准。
+想复现编程案例，官方建议把 **DeepSeek Harness 升级到 `0.2.1-rc.1` 或以上版本**。安装和基本操作可以参考前面的 [Harness教程](docs/llm/news/deepseek-harness-guide.md)，版本要求以本次公告为准。
 
 模型权重也已经发布，Hugging Face 和 ModelScope 都有下载入口。需要自部署的团队，可以进一步评估部署资源和实际吞吐。
 

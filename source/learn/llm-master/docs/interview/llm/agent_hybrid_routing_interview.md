@@ -7,7 +7,7 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 大模型求职]
 
 # Agent混合路由优化：从"一刀切"到"看菜下碟"
 
-[录友四面字节Agent开发岗的面经](./company/20260506bytedance.md)里录友分享自己面字节的时候，面试官问：agent里 混合路由优化 是怎么回事
+[录友四面字节Agent开发岗的面经](docs/interview/llm/company/20260506bytedance.md)里录友分享自己面字节的时候，面试官问：agent里 混合路由优化 是怎么回事
 
 有的录友可能还不知道**混合路由优化** 是啥。
 
@@ -209,6 +209,6 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 大模型求职]
 
 这个回答从问题本质讲到方案设计，再指出级联降级的坑，比只背"用小模型省钱"高一档。
 
-路由只是 Agent 成本与稳定性的一环。它在多 Agent 系统里怎么和预算熔断、降级策略配合，看 [Multi-Agent Harness 面试详解](./multi_agent_harness_interview.md)；成本和质量怎么被持续监控、做评估闭环，看 [Agent Harness 可观测性面试详解](./agent_harness_observability_interview.md)；Agent 的整体原理和考点回到 [Agent 大厂面试题汇总](./agent_interview.md)。
+路由只是 Agent 成本与稳定性的一环。它在多 Agent 系统里怎么和预算熔断、降级策略配合，看 [Multi-Agent Harness 面试详解](docs/interview/llm/multi_agent_harness_interview.md)；成本和质量怎么被持续监控、做评估闭环，看 [Agent Harness 可观测性面试详解](docs/interview/llm/agent_harness_observability_interview.md)；Agent 的整体原理和考点回到 [Agent 大厂面试题汇总](docs/interview/llm/agent_interview.md)。
 
 加油

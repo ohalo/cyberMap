@@ -7,9 +7,9 @@ tags: [Transformer, Llama, 模型架构, 大模型, 大模型面试]
 
 # 现代LLM的四大改进：RoPE、RMSNorm、SwiGLU、GQA
 
-上一篇[《MoE：稀疏模型为什么越来越流行》](./moe.md)讲了用多个专家替换FFN，让参数变多、计算不跟着变多。
+上一篇[《MoE：稀疏模型为什么越来越流行》](docs/llm/transformer/moe.md)讲了用多个专家替换FFN，让参数变多、计算不跟着变多。
 
-但打开Llama的配置文件，你会发现就算不用MoE，它的Block也和[《一层Transformer Block的前向过程》](./transformer_structure.md)里的标准结构不一样。
+但打开Llama的配置文件，你会发现就算不用MoE，它的Block也和[《一层Transformer Block的前向过程》](docs/llm/transformer/transformer_structure.md)里的标准结构不一样。
 
 **位置编码、归一化、FFN、注意力，四个地方都换了零件。** 面试问"Llama相比Transformer改了什么"，问的就是这四处。
 
@@ -57,7 +57,7 @@ tags: [Transformer, Llama, 模型架构, 大模型, 大模型面试]
 
 ## RoPE为什么能替代正弦位置编码？
 
-[《位置编码》](./pos_encode.md)讲过，正弦编码把位置向量**加**到词向量上。
+[《位置编码》](docs/llm/transformer/pos_encode.md)讲过，正弦编码把位置向量**加**到词向量上。
 
 问题在于加上去的是**绝对位置**。"猫"在第1位、"垫子"在第4位，和同样的短语出现在第101位、第104位，它们拿到的位置向量完全不同。
 
@@ -105,7 +105,7 @@ RMSNorm的输出不再是零均值。实践证明这对大模型训练影响不�
 
 ## SwiGLU给FFN加了什么？
 
-[《残差连接、LayerNorm、FFN》](./ffn_ln.md)讲过，标准FFN是两层线性中间夹一个激活函数：
+[《残差连接、LayerNorm、FFN》](docs/llm/transformer/ffn_ln.md)讲过，标准FFN是两层线性中间夹一个激活函数：
 
 ```text
 FFN(x) = W2 · ReLU(W1 · x)
@@ -142,7 +142,7 @@ GLU变体的论文在相同计算量下对比过，带门控的FFN困惑度更�
 
 ## GQA为什么能省下大量显存？
 
-[《KV Cache为什么会吃光显存》](../app/kv_cache_paged_attention.md)讲过，生成时每个Token每一层的K、V都要缓存下来。
+[《KV Cache为什么会吃光显存》](docs/llm/app/kv_cache_paged_attention.md)讲过，生成时每个Token每一层的K、V都要缓存下来。
 
 MHA里每个Query头都有自己的K、V头，所以**KV Cache大小和头数成正比**。
 

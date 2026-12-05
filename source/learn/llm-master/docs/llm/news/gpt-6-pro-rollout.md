@@ -7,7 +7,7 @@ tags: [GPT-6, GPT-6 Astra, OpenAI, ChatGPT Pro, ChatGPT充值, 大模型动态]
 
 # GPT-6 Pro终于开始推送：100美元、200美元Pro用户先上车
 
-前天写完 [GPT-6 Astra正式发布](./gpt-6-astra.md) 后，录友问得最多的不是跑分，而是一句很直接的话：
+前天写完 [GPT-6 Astra正式发布](docs/llm/news/gpt-6-astra.md) 后，录友问得最多的不是跑分，而是一句很直接的话：
 
 **我到底什么时候能在 ChatGPT 里用上 GPT-6？**
 
@@ -38,7 +38,7 @@ tags: [GPT-6, GPT-6 Astra, OpenAI, ChatGPT Pro, ChatGPT充值, 大模型动态]
 - **GPT-6 Pro** 是它在 ChatGPT 里的高算力使用方式，面向符合资格的付费套餐；
 - 订阅 ChatGPT Pro 不等于获得 API 余额，API 调用仍然单独计费。
 
-GPT-6 Astra 的能力、Computer Use、上下文窗口、API 价格和完整评测，我已经在 [GPT-6 Astra发布详解](./gpt-6-astra.md) 里拆过了，这篇不再重复堆跑分。
+GPT-6 Astra 的能力、Computer Use、上下文窗口、API 价格和完整评测，我已经在 [GPT-6 Astra发布详解](docs/llm/news/gpt-6-astra.md) 里拆过了，这篇不再重复堆跑分。
 
 这次真正值得关注的是：**GPT-6 不再只是发布页和 API 文档里的名字，普通 Pro 用户已经开始拿到真实入口。**
 
@@ -73,7 +73,7 @@ OpenAI 官方定价文档已经在 ChatGPT Work 和 Codex 的额度表中列出 
 
 如果你的 ChatGPT 结账页可以正常使用官方支持的银行卡，优先直接订阅。没有海外信用卡，也不想折腾虚拟卡，可以查看当前提供的 ChatGPT Pro 充值选项：
 
-👉 **[前往充值 ChatGPT Pro 5x（100美元档）](../../ai/chatgpt/recharge.md)**
+👉 **[前往充值 ChatGPT Pro 5x（100美元档）](docs/ai/chatgpt/recharge.md)**
 
 
 ## 已经是Pro，为什么还看不到GPT-6 Pro？

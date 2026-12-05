@@ -23,7 +23,7 @@ tags: [生产级Agent, Harness Engineering, Agent架构, 大模型面试, AI求�
 
 更麻烦的是，Agent 不是只回答一句话。它会连续行动。前面一步错了，后面十步可能全错。
 
-我们前面已经分别讲过 [Agent 的基础原理](./agent_interview.md)、[Agent Loop 怎么治理](./loop_engineering_interview.md)、[Harness Engineering 到底是什么](./harness_interview.md)、[Multi-Agent Harness 怎么搭](./multi_agent_harness_interview.md) 和 [Agent 可观测性](./agent_harness_observability_interview.md)。
+我们前面已经分别讲过 [Agent 的基础原理](docs/interview/llm/agent_interview.md)、[Agent Loop 怎么治理](docs/interview/llm/loop_engineering_interview.md)、[Harness Engineering 到底是什么](docs/interview/llm/harness_interview.md)、[Multi-Agent Harness 怎么搭](docs/interview/llm/multi_agent_harness_interview.md) 和 [Agent 可观测性](docs/interview/llm/agent_harness_observability_interview.md)。
 
 那些文章讲的是零件。
 

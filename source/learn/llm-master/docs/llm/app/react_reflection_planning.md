@@ -11,7 +11,7 @@ tags: ["大模型应用", "AI Agent", "Agent设计", "大模型面试"]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇我们讲了 [Agent 到底是什么](./agent_intro.md)。
+上一篇我们讲了 [Agent 到底是什么](docs/llm/app/agent_intro.md)。
 
 核心就一句话：**Agent 不是更会聊天的大模型，而是能围绕目标持续行动的系统。**
 

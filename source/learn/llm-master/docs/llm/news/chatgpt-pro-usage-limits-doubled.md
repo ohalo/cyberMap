@@ -7,7 +7,7 @@ tags: [ChatGPT, OpenAI, Codex, ChatGPT Pro, AI编程, 大模型动态]
 
 # ChatGPT Pro所有档位额度翻倍，200美元档也不降额了
 
-> 需要国内充值GPT会员，支付宝、微信付款、代付或续费，直接看[ChatGPT 充值教程](/ai/chatgpt/recharge.md)。
+> 需要国内充值GPT会员，支付宝、微信付款、代付或续费，直接看[ChatGPT 充值教程](docs/ai/chatgpt/recharge.md)。
 
 之前还在担心 Codex 额度要缩水，现在等来了一次反转。
 
@@ -19,7 +19,7 @@ tags: [ChatGPT, OpenAI, Codex, ChatGPT Pro, AI编程, 大模型动态]
 
 不过，“所有档位翻倍”有个细节得先说清：**已经拿着高额度的 Pro 200 老用户，是保留原额度，不是在原有高额度上再翻一倍。**
 
-需要开通或续费，可以先看[ChatGPT Plus / Pro 充值教程](/ai/chatgpt/recharge.md)。先确认自己要买哪个档位，再付款。
+需要开通或续费，可以先看[ChatGPT Plus / Pro 充值教程](docs/ai/chatgpt/recharge.md)。先确认自己要买哪个档位，再付款。
 
 ## 三档Pro，到底怎么变？
 
@@ -44,7 +44,7 @@ tags: [ChatGPT, OpenAI, Codex, ChatGPT Pro, AI编程, 大模型动态]
 
 ## Pro 200：原定降额取消，这才是老用户最关心的
 
-之前我们写过[ChatGPT 暂停 Pro 20X 新订阅](./chatgpt-pro-20x-subscription-pause.md)。那是 9 月的停售事件，不能拿来判断现在还能不能买。
+之前我们写过[ChatGPT 暂停 Pro 20X 新订阅](docs/llm/news/chatgpt-pro-20x-subscription-pause.md)。那是 9 月的停售事件，不能拿来判断现在还能不能买。
 
 **目前 Pro 200 已恢复新订阅，月费仍是 200 美元。**
 
@@ -71,7 +71,7 @@ Plus 用量没有变化。Chat 中的 GPT-6 Pro 每周消息上限也有单独�
 
 读同一个仓库，要求“定位一个函数”和“检查整个项目、修改代码、跑完测试”，消耗可能差很多。模型、上下文、推理强度和速度模式都会影响实际用量。
 
-我们之前写的[Claude 与 Codex 额度风波](./claude-codex-usage-limits-reset.md)里，用户最不舒服的就是这种不确定性：同样在工作，却很难预估什么时候会撞限额。
+我们之前写的[Claude 与 Codex 额度风波](docs/llm/news/claude-codex-usage-limits-reset.md)里，用户最不舒服的就是这种不确定性：同样在工作，却很难预估什么时候会撞限额。
 
 这次提额能缓解压力，但用量面板依然得看。
 
@@ -95,7 +95,7 @@ Tibo 还发了一个自嘲：从“重置公司”，毕业到“Token 公司”
 
 别因为“翻倍”两个字，就给自己买一份用不完的套餐。
 
-需要国内付款、代付或续费，直接看[ChatGPT 充值教程](/ai/chatgpt/recharge.md)。**额度够不够，拿每天真正完成的工作来算。**
+需要国内付款、代付或续费，直接看[ChatGPT 充值教程](docs/ai/chatgpt/recharge.md)。**额度够不够，拿每天真正完成的工作来算。**
 
 ## 资料来源
 

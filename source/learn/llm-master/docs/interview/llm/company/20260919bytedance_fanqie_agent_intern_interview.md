@@ -16,7 +16,7 @@ faq:
 
 > 面经时间：2026年9月19日
 
-前面整理过一篇[字节 Agent 开发四面面经](./20260506bytedance.md)，覆盖 Prompt、RAG、MCP、微调和 Agent 架构，题目很广。
+前面整理过一篇[字节 Agent 开发四面面经](docs/interview/llm/company/20260506bytedance.md)，覆盖 Prompt、RAG、MCP、微调和 Agent 架构，题目很广。
 
 这次[知识星球](https://programmercarl.com/other/kstar.html)里录友分享了是番茄小说 Agent 应用开发日常实习的面试题。
 
@@ -209,9 +209,9 @@ RAG、多 Agent、记忆、MCP、Transformer、滑动窗口，都是常见内容
 
 第三，少说“保证正确”“绝对不会爆”。真实系统很少有这种保证。更像工程师的说法是：**我在哪些环节降低风险，触发什么阈值以后如何降级，出了错能不能追溯。**
 
-如果这篇里的 Multi-Agent 部分还不熟，可以继续看[多 Agent 通信与编排面试详解](../multi_agent_communication_interview.md)和[Multi-Agent Harness 面试详解](../multi_agent_harness_interview.md)；检索评测可以对照[RAG 落地最难的地方在哪](../rag_hardest_parts_interview.md)；QKV 和多头注意力再回到[Transformer 大厂面试题汇总](../transformer_interview.md)补基础。
+如果这篇里的 Multi-Agent 部分还不熟，可以继续看[多 Agent 通信与编排面试详解](docs/interview/llm/multi_agent_communication_interview.md)和[Multi-Agent Harness 面试详解](docs/interview/llm/multi_agent_harness_interview.md)；检索评测可以对照[RAG 落地最难的地方在哪](docs/interview/llm/rag_hardest_parts_interview.md)；QKV 和多头注意力再回到[Transformer 大厂面试题汇总](docs/interview/llm/transformer_interview.md)补基础。
 
-如果想练“模型返回什么、执行器调用什么、代码怎么落盘和提交”这条链，可以接着看[阿里淘天 Agent 研发岗面经](./20260818alibaba_taotian_agent_interview.md)，里面还覆盖了 RAG 索引、Harness 和 Java 并发基础的连续追问。
+如果想练“模型返回什么、执行器调用什么、代码怎么落盘和提交”这条链，可以接着看[阿里淘天 Agent 研发岗面经](docs/interview/llm/company/20260818alibaba_taotian_agent_interview.md)，里面还覆盖了 RAG 索引、Harness 和 Java 并发基础的连续追问。
 
 面试不是念答案。
 

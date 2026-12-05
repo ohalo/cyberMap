@@ -7,7 +7,7 @@ tags: [RAG, 大模型应用, 代码检索, 大模型面试]
 
 # 长文档与代码怎么检索？固定切片为什么不够
 
-上一篇[《RAG优化不是“加个Rerank”就完了》](./rag_optimization.md)讲了混合检索、Rerank 和 Parent-Child Retrieval。
+上一篇[《RAG优化不是“加个Rerank”就完了》](docs/llm/app/rag_optimization.md)讲了混合检索、Rerank 和 Parent-Child Retrieval。
 
 但碰到几百页的需求文档，或者几十万行的代码仓库，只知道“父子块”还不够。这里多了三个硬问题：**结构不能断、版本不能错、权限不能漏。**
 
@@ -33,7 +33,7 @@ tags: [RAG, 大模型应用, 代码检索, 大模型面试]
 
 ### 固定切片为什么在长文档里容易失效？
 
-[《RAG切片策略》](./how_to_chunking.md)已经讲过 Chunk 太大和太小的矛盾。长文档会把这个问题继续放大。
+[《RAG切片策略》](docs/llm/app/how_to_chunking.md)已经讲过 Chunk 太大和太小的矛盾。长文档会把这个问题继续放大。
 
 一份需求文档通常是“章节 → 小节 → 条款 → 表格”的层级。某个子块里只有“退款周期为 7 个工作日”，但适用范围可能写在父标题“企业版年付客户”里。只返回子块，答案缺条件；返回整篇文档，噪声和 Token 又太多。
 

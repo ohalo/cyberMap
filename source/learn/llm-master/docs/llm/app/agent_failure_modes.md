@@ -13,13 +13,13 @@ tags: ["大模型应用", "AI Agent", "Agent可靠性", "大模型面试"]
 
 前几篇我们把 Agent 的核心能力一路讲下来了。
 
-[Agent 到底是什么](./agent_intro.md)，讲的是 Agent 和普通问答的区别。
+[Agent 到底是什么](docs/llm/app/agent_intro.md)，讲的是 Agent 和普通问答的区别。
 
-[Agent vs Workflow](./agent_vs_workflow.md)，讲的是不要什么场景都硬上 Agent。
+[Agent vs Workflow](docs/llm/app/agent_vs_workflow.md)，讲的是不要什么场景都硬上 Agent。
 
-[工具设计决定 Agent 上限](./agent_tool_design.md)，讲的是工具描述、参数、返回值和权限边界。
+[工具设计决定 Agent 上限](docs/llm/app/agent_tool_design.md)，讲的是工具描述、参数、返回值和权限边界。
 
-[MCP 协议](./mcp_protocol.md)，讲的是工具和上下文怎么标准化接入 AI 应用。
+[MCP 协议](docs/llm/app/mcp_protocol.md)，讲的是工具和上下文怎么标准化接入 AI 应用。
 
 到这里，很多录友会以为：
 

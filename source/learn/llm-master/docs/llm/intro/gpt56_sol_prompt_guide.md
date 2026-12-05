@@ -7,7 +7,7 @@ tags: [GPT-5.6, OpenAI, Prompt工程, AI编程, Agent, 大模型应用]
 
 # GPT-5.6 Sol Prompt怎么写？别再拿5.5那套“遥控”它
 
-前面我们在[《Prompt Engineering不是“写提示词”》](../app/prompt_engineering.md)里讲过，生产环境的Prompt不是灵感文案，而是有角色、数据、约束和输出格式的工程资产。
+前面我们在[《Prompt Engineering不是“写提示词”》](docs/llm/app/prompt_engineering.md)里讲过，生产环境的Prompt不是灵感文案，而是有角色、数据、约束和输出格式的工程资产。
 
 OpenAI 搞 Codex 的大佬已经提醒大家了，之前用 GPT-5.5 的提示词，不再适用于 GPT 5.6 ，同时他也给出官方  Prompt 指南
 
@@ -353,7 +353,7 @@ OpenAI官方建议的复杂Prompt结构，可以整理成下面这版：
 
 **Q2：还需要Few-shot吗？**
 
-需要，但只在示例确实编码了产品要求或修复了可测量的偏差时保留。输出格式特殊、标签边界模糊、品牌语气严格时，少量高质量示例仍然有价值。相关区别可以继续看[《Few-shot、CoT与自我反思》](../app/prompt_fewshot_cot_reflection.md)。
+需要，但只在示例确实编码了产品要求或修复了可测量的偏差时保留。输出格式特殊、标签边界模糊、品牌语气严格时，少量高质量示例仍然有价值。相关区别可以继续看[《Few-shot、CoT与自我反思》](docs/llm/app/prompt_fewshot_cot_reflection.md)。
 
 **Q3：还要写“请一步一步思考”吗？**
 

@@ -12,7 +12,7 @@ tags: [DeepSeek, 大模型价格, AI编程, 大模型动态]
 </a>
 
 
-前面写[DeepSeek V4降价75%实测](./deepseek-v4-price.md)的时候，卡哥还提醒录友：V4-Pro 的 2.5 折是特惠价，优惠结束后可能会恢复原价。
+前面写[DeepSeek V4降价75%实测](docs/llm/news/deepseek-v4-price.md)的时候，卡哥还提醒录友：V4-Pro 的 2.5 折是特惠价，优惠结束后可能会恢复原价。
 
 结果 5 月 22 号，有录友发现 DeepSeek 官方定价页悄悄改了一行字。
 
@@ -78,7 +78,7 @@ DeepSeek V4-Pro 原价是：
 
 便宜归便宜，还是要说清楚：**V4-Pro 不等于 Claude Opus，也不等于 GPT-5.5。**
 
-在[DeepSeek V4发布](./deepseek-v4.md)那篇里，我们已经拆过它的能力边界。
+在[DeepSeek V4发布](docs/llm/news/deepseek-v4.md)那篇里，我们已经拆过它的能力边界。
 
 V4-Pro 的强项很明确：
 

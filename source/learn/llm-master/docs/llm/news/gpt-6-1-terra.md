@@ -7,15 +7,15 @@ tags: [GPT-6.1 Terra, OpenAI, ChatGPT, Codex, Agent, AI编程, 大模型发布, 
 
 # GPT-6.1 Terra来了：价格只有Astra十分之一，日常Agent该换主力了？
 
-> 想开通会员体验新模型的录友，充值方法看这里：[ChatGPT充值教程：国内怎么开通Plus？](/ai/chatgpt/recharge.md)
+> 想开通会员体验新模型的录友，充值方法看这里：[ChatGPT充值教程：国内怎么开通Plus？](docs/ai/chatgpt/recharge.md)
 
-前面聊 [GPT-6.1 Sol](./gpt-6-1-sol.md) 时，我最关心的是：复杂任务的主力模型，能不能再便宜一点。
+前面聊 [GPT-6.1 Sol](docs/llm/news/gpt-6-1-sol.md) 时，我最关心的是：复杂任务的主力模型，能不能再便宜一点。
 
 现在，OpenAI 又往下压了一档。
 
 **GPT-6.1 Terra 正式发布，标准 API 输入每百万 Token 1 美元，输出 5 美元。**
 
-输入、输出单价都是 Sol 的一半、[GPT-6 Astra](./gpt-6-astra.md) 的十分之一。它的重点是看图、操作电脑，以及把日常工作更快地做完。
+输入、输出单价都是 Sol 的一半、[GPT-6 Astra](docs/llm/news/gpt-6-astra.md) 的十分之一。它的重点是看图、操作电脑，以及把日常工作更快地做完。
 
 ![GPT-6.1 Terra发布公告](https://img.36krcdn.com/hsossms/20261027/v2_d1d9975c2d734fffbd39c690750bcd9b@1200352198_oswg401018oswg1080oswg1179_img_000?x-oss-process=image/format,jpg/interlace,1&v=20261005)
 
@@ -134,13 +134,13 @@ Terra 的一个主要方向，是把视觉推理和电脑操作连接起来。
 | 高频简单分类、抽取 | 更便宜的Luna或现有小模型 |
 | 有自部署要求、大批量处理 | 将DeepSeek、GLM等方案纳入独立评估 |
 
-关于 [Claude Opus](./gpt-6-sol-luna-claude-opus-5-5.md)、[GLM](./glm-5-2.md) 和 [DeepSeek](./deepseek-v4.md)，之前的文章可以作为理解各条产品路线的背景；实际选型要用当前可用版本重新测试。
+关于 [Claude Opus](docs/llm/news/gpt-6-sol-luna-claude-opus-5-5.md)、[GLM](docs/llm/news/glm-5-2.md) 和 [DeepSeek](docs/llm/news/deepseek-v4.md)，之前的文章可以作为理解各条产品路线的背景；实际选型要用当前可用版本重新测试。
 
 我更愿意让便宜模型先处理容易验收的任务，遇到反复失败或高难度环节，再升级模型。这样是否省钱，取决于升级条件和失败成本，不能只看一张单价表。
 
 ## 国内怎么充值ChatGPT会员？
 
-想在 Work 或 Codex 里体验 Terra 的录友，可以参考 [ChatGPT充值教程：国内开通Plus的方法与注意事项](/ai/chatgpt/recharge.md)。
+想在 Work 或 Codex 里体验 Terra 的录友，可以参考 [ChatGPT充值教程：国内开通Plus的方法与注意事项](docs/ai/chatgpt/recharge.md)。
 
 **ChatGPT 会员订阅与 OpenAI API 独立计费。** 如果你准备在自己的程序里调用 `gpt-6.1-terra`，开通 Plus 不等于获得 API 余额。
 

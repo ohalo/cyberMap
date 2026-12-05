@@ -9,7 +9,7 @@ tags: [Claude Code, AI编程, Agent Skills, 多Agent, 上下文工程, 大模型
 
 大家好，今天不讲某一个 Claude Code 功能怎么配，而是把四个最容易混在一起的东西串起来：`CLAUDE.md`、Hooks、Skills、Subagents。
 
-前面我们单独讲过 [CLAUDE.md 到底怎么写](./claude_md.md)，也拆过 [Claude Skills 的实战经验](./claude_skills.md)。但很多录友学完还是有个问题：**这些东西不都是给 Claude 加规则吗，到底为什么要分四套？**
+前面我们单独讲过 [CLAUDE.md 到底怎么写](docs/llm/claude/claude_md.md)，也拆过 [Claude Skills 的实战经验](docs/llm/claude/claude_skills.md)。但很多录友学完还是有个问题：**这些东西不都是给 Claude 加规则吗，到底为什么要分四套？**
 
 因为它们控制的根本不是一件事。
 
@@ -141,7 +141,7 @@ Skill 是一套**按需加载的知识和工作流**。Claude Code 启动时通�
 
 `CLAUDE.md` 是“每次都带上”；Skill 是“这次用到才展开”。`SKILL.md` 还可以继续指向参考资料、脚本和模板，让 Claude 用到哪一块再读哪一块。
 
-这就是渐进式披露。关于 Skill 怎么分类、怎么写 description、怎么积累 Gotchas，我们在 [Claude Skills 实战](./claude_skills.md) 已经详细讲过，这里不重复。
+这就是渐进式披露。关于 Skill 怎么分类、怎么写 description、怎么积累 Gotchas，我们在 [Claude Skills 实战](docs/llm/claude/claude_skills.md) 已经详细讲过，这里不重复。
 
 现在可以把 Hook 和 Skill 分清了：
 
@@ -192,7 +192,7 @@ skills:
 
 两者还可以组合。安全审查 Agent 预加载安全 Skill，测试 Agent 预加载测试 Skill，主 Agent 负责拆任务、汇总结论和决定是否继续修改。
 
-这一步往后，就是我们在 [动态工作流](./dynamic_workflows.md) 里讲的更复杂编排了：多个 Agent 并行、对抗验证、生成与筛选。但别急着冲到那一步，两个角色能讲清楚的任务，不要为了显得高级硬开十个 Agent。
+这一步往后，就是我们在 [动态工作流](docs/llm/claude/dynamic_workflows.md) 里讲的更复杂编排了：多个 Agent 并行、对抗验证、生成与筛选。但别急着冲到那一步，两个角色能讲清楚的任务，不要为了显得高级硬开十个 Agent。
 
 ## 四层能力放在一起，到底怎么选
 

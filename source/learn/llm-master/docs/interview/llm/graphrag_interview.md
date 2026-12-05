@@ -7,7 +7,7 @@ tags: [GraphRAG面经, LightRAG面经, RAG面试, 大模型面试, LLM面试, AI
 
 # GraphRAG与LightRAG大厂面试题汇总：从RAG到知识图谱检索
 
-之前写了[讲透RAG](./rag_interview.md)，把向量检索、混合检索、Rerank、幻觉处理这些讲透了。
+之前写了[讲透RAG](docs/interview/llm/rag_interview.md)，把向量检索、混合检索、Rerank、幻觉处理这些讲透了。
 
 很多录友看完后反馈：传统 RAG 的那些优化手段确实好用，但有一类问题怎么优化都答不好——
 
@@ -17,7 +17,7 @@ tags: [GraphRAG面经, LightRAG面经, RAG面试, 大模型面试, LLM面试, AI
 
 后来面试官也追上来了："你们 RAG 检索到了但答不对，怎么办？""GraphRAG 了解吗？""LightRAG 和 GraphRAG 区别？"一问一个不吱声。
 
-先避开一个最近很容易混淆的词：这里的 GraphRAG 说的是**知识图谱检索**，不是 Agent 的控制图。后者讲“任务下一步怎么走”，详见 [Graph Engineering 与 Agent 图编排](./graph_engineering_interview.md)；本篇讲“知识里的实体关系怎么检索”。
+先避开一个最近很容易混淆的词：这里的 GraphRAG 说的是**知识图谱检索**，不是 Agent 的控制图。后者讲“任务下一步怎么走”，详见 [Graph Engineering 与 Agent 图编排](docs/interview/llm/graph_engineering_interview.md)；本篇讲“知识里的实体关系怎么检索”。
 
 **传统 RAG 到底卡在哪？GraphRAG 怎么突破的？LightRAG 又是什么？两者怎么选**？这篇把 RAG 的下一代演进从头讲透。
 
@@ -74,7 +74,7 @@ tags: [GraphRAG面经, LightRAG面经, RAG面试, 大模型面试, LLM面试, AI
 
 ### 这不是调参能解决的
 
-[讲透RAG](./rag_interview.md)讲的混合检索、Rerank、Query 改写，都是在"找更好的文本块"。但有些问题需要的不是更好的文本块，是**实体之间的关系**和**全局的结构性理解**。
+[讲透RAG](docs/interview/llm/rag_interview.md)讲的混合检索、Rerank、Query 改写，都是在"找更好的文本块"。但有些问题需要的不是更好的文本块，是**实体之间的关系**和**全局的结构性理解**。
 
 这才是 GraphRAG 要解决的问题。
 
@@ -90,9 +90,9 @@ tags: [GraphRAG面经, LightRAG面经, RAG面试, 大模型面试, LLM面试, AI
 
 要理解 GraphRAG 为什么出现，得先看 RAG 这条线是怎么一步步走过来的。
 
-**Naive RAG**——最原始的 RAG：文档切块 → 向量化 → 检索 → 塞给 LLM 生成。问题很多：检索不准、幻觉严重、没有 Rerank。[讲透RAG](./rag_interview.md)讲的很多优化手段，在 Naive RAG 里都没有。
+**Naive RAG**——最原始的 RAG：文档切块 → 向量化 → 检索 → 塞给 LLM 生成。问题很多：检索不准、幻觉严重、没有 Rerank。[讲透RAG](docs/interview/llm/rag_interview.md)讲的很多优化手段，在 Naive RAG 里都没有。
 
-**Advanced RAG**——在[讲透RAG](./rag_interview.md)里详细讲过的那些优化：混合检索补上关键词匹配的短板、Rerank 做精排提准、Query 改写对付模糊问题、Parent-Child 检索兼顾精度和上下文。这些优化确实把"找文本块"这件事做到了极致。
+**Advanced RAG**——在[讲透RAG](docs/interview/llm/rag_interview.md)里详细讲过的那些优化：混合检索补上关键词匹配的短板、Rerank 做精排提准、Query 改写对付模糊问题、Parent-Child 检索兼顾精度和上下文。这些优化确实把"找文本块"这件事做到了极致。
 
 **GraphRAG**——换了一条路：不再只找文本块，而是先建一个知识图谱，把实体和关系都结构化地存下来，检索时走图谱找关系。**从"找文本"变成了"找关系"。**
 

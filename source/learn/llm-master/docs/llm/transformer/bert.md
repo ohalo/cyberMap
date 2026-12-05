@@ -290,6 +290,6 @@ BERT 的贡献在于：
 ---
 
 **相关文章**：
-- [Transformer 整体架构](/llm/transformer/transformer_base_encoder_decoder.html)（理解 Encoder vs Decoder）
-- [Self-Attention 机制](/llm/transformer/qkv.html)（BERT 的核心是双向 Attention）
-- [位置编码](/llm/transformer/pos_encode.html)（BERT 用可学习的位置编码，而不是正弦编码）
+- [Transformer 整体架构](docs/llm/transformer/transformer_base_encoder_decoder.html)（理解 Encoder vs Decoder）
+- [Self-Attention 机制](docs/llm/transformer/qkv.html)（BERT 的核心是双向 Attention）
+- [位置编码](docs/llm/transformer/pos_encode.html)（BERT 用可学习的位置编码，而不是正弦编码）

@@ -7,11 +7,11 @@ tags: [AI编程面经, 规约驱动开发, Agent工程化, 大模型面试, AI�
 
 # Spec-Driven Development规约驱动开发：AI写代码越快，为什么越要先写清楚
 
-前面我们聊过 [Vibe Coding](./vibe_coding_interview.md)，核心问题是：AI 可以把代码写得很快，但“写得快”不等于“写得对”。
+前面我们聊过 [Vibe Coding](docs/interview/llm/vibe_coding_interview.md)，核心问题是：AI 可以把代码写得很快，但“写得快”不等于“写得对”。
 
-后面又聊了 [AI 增强开发三件套](./ai_enhanced_development_openspec_superpowers_gstack.md)，其中 OpenSpec 负责把模糊需求变成可审查的规格。
+后面又聊了 [AI 增强开发三件套](docs/interview/llm/ai_enhanced_development_openspec_superpowers_gstack.md)，其中 OpenSpec 负责把模糊需求变成可审查的规格。
 
-想看面试里怎么讲，可以结合[理想智能应用研发一面](./company/20261010lixiang_intelligent_application_interview.md)：面试官从“SDD 是什么、是不是都用子 Agent”，接着要求现场用 AI 完成四数之和并生成验证脚本，正好把规约、实现和验收串起来。
+想看面试里怎么讲，可以结合[理想智能应用研发一面](docs/interview/llm/company/20261010lixiang_intelligent_application_interview.md)：面试官从“SDD 是什么、是不是都用子 Agent”，接着要求现场用 AI 完成四数之和并生成验证脚本，正好把规约、实现和验收串起来。
 
 这篇继续往下挖一个更底层的问题：
 
@@ -402,7 +402,7 @@ AI 越来越擅长把一个明确方案翻译成代码。
 
 对于长任务来说，这相当于给 Agent 一份稳定的任务状态和项目记忆。
 
-这和 [Claude Code 上下文窗口](./claude_code_context_window_interview.md) 里讲的道理是一致的：上下文窗口会压缩、会丢细节，关键约束必须沉淀到外部工件，不能只藏在对话里。
+这和 [Claude Code 上下文窗口](docs/interview/llm/claude_code_context_window_interview.md) 里讲的道理是一致的：上下文窗口会压缩、会丢细节，关键约束必须沉淀到外部工件，不能只藏在对话里。
 
 ### 3. 让并行开发有共同坐标
 

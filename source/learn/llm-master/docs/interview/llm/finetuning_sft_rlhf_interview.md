@@ -178,7 +178,7 @@ SFT，全称是 Supervised Fine-Tuning，监督微调。
 
 这类动态知识，更适合用 RAG 或工具查询。
 
-之前写 [RAG落地最难的地方在哪](./rag_hardest_parts_interview.md) 时讲过，RAG 更适合处理外部知识和动态文档。
+之前写 [RAG落地最难的地方在哪](docs/interview/llm/rag_hardest_parts_interview.md) 时讲过，RAG 更适合处理外部知识和动态文档。
 
 所以你可以这样理解：
 
@@ -623,7 +623,7 @@ RL 听起来高级。
 
 当然，真正执行动作时还要靠工具和系统校验。
 
-之前在 [Agent系统如何约束大模型幻觉](./agent_hallucination_control_interview.md) 里讲过，Agent 不能只靠 Prompt，工具调用和高风险动作必须有工程层拦截。
+之前在 [Agent系统如何约束大模型幻觉](docs/interview/llm/agent_hallucination_control_interview.md) 里讲过，Agent 不能只靠 Prompt，工具调用和高风险动作必须有工程层拦截。
 
 SFT 只能让模型更倾向于正确流程，不能替代权限、审批、回滚。
 

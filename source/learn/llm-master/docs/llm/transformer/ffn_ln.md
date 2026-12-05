@@ -7,7 +7,7 @@ tags: ["Transformer", "核心组件", "大模型原理"]
 
 # 残差连接、LayerNorm、FFN:Transformer里缺一不可的配角组件
 
-上一篇[《位置编码详解:Transformer为什么必须知道Token顺序,正弦编码原理》](./pos_encode.md)讲了位置编码,解决了 Self-Attention 不感知顺序的问题。
+上一篇[《位置编码详解:Transformer为什么必须知道Token顺序,正弦编码原理》](docs/llm/transformer/pos_encode.md)讲了位置编码,解决了 Self-Attention 不感知顺序的问题。
 
 但 Transformer 能真正训练起来,还得靠三个经常被忽略的"配角":**残差连接(Residual Connection)、LayerNorm 和前馈网络(FFN)**。
 
@@ -275,4 +275,4 @@ GELU 比 ReLU 更"平滑",不会像 ReLU 那样把负值直接截断为 0,梯度
 
 把每一步的设计目的、不同方案的优劣讲清楚,面试官才会觉得你真的懂 Transformer,而不是背概念。
 
-下一篇[《一层Transformer Block长什么样?自注意力、FFN、残差、LayerNorm拼起来》](./transformer_structure.md)我们来把所有核心组件串起来,看看一层完整的 Transformer Block 是怎么运转的,点个关注不迷路～
+下一篇[《一层Transformer Block长什么样?自注意力、FFN、残差、LayerNorm拼起来》](docs/llm/transformer/transformer_structure.md)我们来把所有核心组件串起来,看看一层完整的 Transformer Block 是怎么运转的,点个关注不迷路～

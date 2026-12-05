@@ -9,7 +9,7 @@ tags: [Claude Code, AI编程, Agent, 大模型入门]
 
 录友们好，继续聊 Claude。
 
-上一篇我们讲了 [Claude Skills 实战](./claude_skills.md)，那是「怎么给 Agent 加专项能力」。这一篇往下沉一层，聊一个更底层、但工程上更要命的问题：**Agent 到底怎么跑起来、怎么稳稳地上生产？**
+上一篇我们讲了 [Claude Skills 实战](docs/llm/claude/claude_skills.md)，那是「怎么给 Agent 加专项能力」。这一篇往下沉一层，聊一个更底层、但工程上更要命的问题：**Agent 到底怎么跑起来、怎么稳稳地上生产？**
 
 Anthropic 刚发了一篇博客《building with Claude Managed Agents》，把他们这套新的 Agent 基础设施摊开讲了。
 
@@ -25,7 +25,7 @@ Anthropic 刚发了一篇博客《building with Claude Managed Agents》，把�
 
 **2023 年，简单 API 时代。** 最早的 Claude API 故意做得很朴素：tokens in, tokens out（喂进去 token，吐出来 token）。模型只负责思考，至于怎么让它调工具、跑循环、连文件系统——那套「外壳」（harness）全得开发者自己搭。
 
-**2025 年，Claude Code 和 Agent SDK。** Claude Code 自带了一套打磨过的内部 harness，后来通过 Claude Agent SDK 开放出来，开发者不用自己写 Agent 循环了。这一步我们在 [Claude Code 作者说「不写 Prompt，写 Loop」](./claude_code_loop.md) 里聊过——Agent 的核心就是那个「想—做—看结果—再想」的闭环。
+**2025 年，Claude Code 和 Agent SDK。** Claude Code 自带了一套打磨过的内部 harness，后来通过 Claude Agent SDK 开放出来，开发者不用自己写 Agent 循环了。这一步我们在 [Claude Code 作者说「不写 Prompt，写 Loop」](docs/llm/claude/claude_code_loop.md) 里聊过——Agent 的核心就是那个「想—做—看结果—再想」的闭环。
 
 **现在，Managed Agents。** 不只是给你 harness，而是把 **harness + 整套生产基础设施**一起托管起来。你专注写 Agent 的逻辑和领域知识，运行、伸缩、安全这些脏活累活，交给平台。
 
@@ -43,7 +43,7 @@ Managed Agents 的解法很干脆：**把大脑和双手拆开，放到不同的
 
 ![大脑和双手解耦](https://file1.kamacoder.com/i/web/20260616203448_managed_agents_decouple.png?v=20261005)
 
-这个 session 是关键——它是**一条 append-only 的日志，记录每一次模型调用、每一次工具调用、每一个返回结果**。大脑在一边推理，双手在另一边执行，两边通过这条只追加、不修改的事件流对话。这条 append-only 日志，跟我们在 [Claude Skills 实战](./claude_skills.md) 里讲的「让 Claude 读自己的历史」是同一个思路，只不过这里把它抬到了整个运行架构的层面。
+这个 session 是关键——它是**一条 append-only 的日志，记录每一次模型调用、每一次工具调用、每一个返回结果**。大脑在一边推理，双手在另一边执行，两边通过这条只追加、不修改的事件流对话。这条 append-only 日志，跟我们在 [Claude Skills 实战](docs/llm/claude/claude_skills.md) 里讲的「让 Claude 读自己的历史」是同一个思路，只不过这里把它抬到了整个运行架构的层面。
 
 拆开之后，整套东西由**三种资源**组成，理解了这三个，你就理解了 Managed Agents：
 
@@ -79,7 +79,7 @@ Managed Agents 的解法很干脆：**把大脑和双手拆开，放到不同的
 
 博客给了一个很清醒的判断：**对绝大多数团队来说，维护一套 harness 是「不产生差异化」的纯开销。**
 
-你的产品凭什么赢？是你的领域知识、你对上下文的组织能力，不是你那套 Agent 循环写得比别人精巧。基础设施这层，能交出去就交出去，把精力放在真正拉开差距的地方。关于「什么时候真需要一个 Agent、什么时候不需要」，可以回看 [Agent vs Workflow](../app/agent_vs_workflow.md)，先想清楚再决定上不上这套东西。
+你的产品凭什么赢？是你的领域知识、你对上下文的组织能力，不是你那套 Agent 循环写得比别人精巧。基础设施这层，能交出去就交出去，把精力放在真正拉开差距的地方。关于「什么时候真需要一个 Agent、什么时候不需要」，可以回看 [Agent vs Workflow](docs/llm/app/agent_vs_workflow.md)，先想清楚再决定上不上这套东西。
 
 几个客户数据也挺有说服力：
 
@@ -87,7 +87,7 @@ Managed Agents 的解法很干脆：**把大脑和双手拆开，放到不同的
 - **Sentry**：调试 + 自动生成 PR 的 Agent，**单个工程师几周就搞定**，过去得几个月；
 - **Rakuten、Asana、Atlassian**：跨部门把 Agent 铺开，大约一周就能上。
 
-它还带了一堆生产级特性：Memory 和 Dreaming（定时回顾 session、从中提炼模式、整理记忆）、Outcomes（Agent 按评分标准给自己的活打分）、多 Agent 编排、权限策略、webhook，以及用 MCP tunnel 连你私网里的服务器。关于 MCP 这个协议本身，可以看 [MCP 协议详解](../app/mcp_protocol.md)。
+它还带了一堆生产级特性：Memory 和 Dreaming（定时回顾 session、从中提炼模式、整理记忆）、Outcomes（Agent 按评分标准给自己的活打分）、多 Agent 编排、权限策略、webhook，以及用 MCP tunnel 连你私网里的服务器。关于 MCP 这个协议本身，可以看 [MCP 协议详解](docs/llm/app/mcp_protocol.md)。
 
 ## 写在最后
 

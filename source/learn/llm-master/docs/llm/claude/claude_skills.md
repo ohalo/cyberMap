@@ -9,7 +9,7 @@ tags: [Claude Code, AI编程, Agent Skills, 大模型入门]
 
 录友们好，今天聊 Claude Code 里这一阵最火、但也最容易被用浅的一个能力：**Skill（技能）**。
 
-前面我们专门讲过 [CLAUDE.md 到底怎么写](./claude_md.md)，那篇说的是怎么给 Claude Code 写一份「always-on 的项目规则」。Skill 是另一回事：它是**按需加载的专项能力**，平时不占上下文，用到了才被调起来。
+前面我们专门讲过 [CLAUDE.md 到底怎么写](docs/llm/claude/claude_md.md)，那篇说的是怎么给 Claude Code 写一份「always-on 的项目规则」。Skill 是另一回事：它是**按需加载的专项能力**，平时不占上下文，用到了才被调起来。
 
 正好 Anthropic 团队发了一篇博客《Lessons from building Claude Code: How we use skills》，把他们内部的实践摊开讲了。这家公司内部已经在用**几百个 Skill**，这篇是我目前看到关于 Skill 写得最实、最有信息量的一篇。
 
@@ -92,7 +92,7 @@ Claude 本身就懂很多编程知识。所以如果你的 Skill 主要是传递
 
 聪明办法叫**渐进式披露（progressive disclosure）**：`SKILL.md` 只放一个轻量的概要和「指针」——告诉 Claude「要做计费相关的事，去看 `references/billing.md`」。Claude 真用到了，才去读那个文件。
 
-这其实就是**上下文工程**。文件夹结构本身就是你给 Claude 安排的上下文加载顺序。关于 Claude Code 怎么管理上下文、怎么读大代码库，我们在 [Claude Code 作者说「不写 Prompt，写 Loop」](./claude_code_loop.md) 里聊过同一套思路，可以串起来看。
+这其实就是**上下文工程**。文件夹结构本身就是你给 Claude 安排的上下文加载顺序。关于 Claude Code 怎么管理上下文、怎么读大代码库，我们在 [Claude Code 作者说「不写 Prompt，写 Loop」](docs/llm/claude/claude_code_loop.md) 里聊过同一套思路，可以串起来看。
 
 ### 描述（description）是写给模型看的，不是写给人看的
 
@@ -108,7 +108,7 @@ Claude 本身就懂很多编程知识。所以如果你的 Skill 主要是传递
 
 做法是在 Skill 里维护一个 append-only 的日志或 JSON 文件，Claude 每次跑的时候读一眼自己上次的记录，据此调整这次的行为。官方还提了一个 `${CLAUDE_PLUGIN_DATA}` 环境变量，用来做持久化存储。
 
-相当于给 Skill 加了一层「记忆」。Agent 的记忆怎么分短期、长期，我们在 [Agent 的记忆](../app/agent_memory.md) 里专门拆过，Skill 这个用法本质上就是在做长期记忆。
+相当于给 Skill 加了一层「记忆」。Agent 的记忆怎么分短期、长期，我们在 [Agent 的记忆](docs/llm/app/agent_memory.md) 里专门拆过，Skill 这个用法本质上就是在做长期记忆。
 
 ### 存脚本、给现成代码，让 Claude 把算力花在「决策」上
 
@@ -116,7 +116,7 @@ Claude 本身就懂很多编程知识。所以如果你的 Skill 主要是传递
 
 原文说得很到位——这样 Claude 就能「把它的回合花在组合上，决定下一步做什么，而不是重新拼样板代码」。
 
-翻译成人话：Claude 的每一步推理都是有成本的。你把重复的样板活做成脚本，它就能省下脑子去想真正需要判断的事。这跟我们一直强调的 [工具设计决定 Agent 上限](../app/agent_tool_design.md) 是一个道理。
+翻译成人话：Claude 的每一步推理都是有成本的。你把重复的样板活做成脚本，它就能省下脑子去想真正需要判断的事。这跟我们一直强调的 [工具设计决定 Agent 上限](docs/llm/app/agent_tool_design.md) 是一个道理。
 
 ## 别想着一上来就写个完美 Skill
 

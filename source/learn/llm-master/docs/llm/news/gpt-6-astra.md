@@ -7,9 +7,9 @@ tags: [GPT-6, OpenAI, AI编程, Agent, Computer Use, 大模型发布, 大模型�
 
 # GPT-6 Astra发布：跑分几乎刷满，但我更在意它开始接管鼠标了
 
-> **想尽快体验 Astra，目前更直接的方式是升级 ChatGPT Pro。** 国内没有海外卡的录友，可以看这篇 [GPT-6 Astra开放 与 充值方法](./gpt-6-pro-rollout.md)，里面整理了 ChatGPT充值服务网站的 Pro 100 美元、Pro 200 美元两个充值入口和注意事项。需要提醒的是，Pro 用户现在也是有限灰度，并非充值后立刻出现；Plus 用户想在 Chat 里直接使用 GPT-6 Astra，还需要再等几天。
+> **想尽快体验 Astra，目前更直接的方式是升级 ChatGPT Pro。** 国内没有海外卡的录友，可以看这篇 [GPT-6 Astra开放 与 充值方法](docs/llm/news/gpt-6-pro-rollout.md)，里面整理了 ChatGPT充值服务网站的 Pro 100 美元、Pro 200 美元两个充值入口和注意事项。需要提醒的是，Pro 用户现在也是有限灰度，并非充值后立刻出现；Plus 用户想在 Chat 里直接使用 GPT-6 Astra，还需要再等几天。
 
-两个月前写 [GPT-5.6](./gpt-5-6.md) 时，我说 OpenAI 正在把 ChatGPT 从聊天框改造成一个能持续干活的工作台。
+两个月前写 [GPT-5.6](docs/llm/news/gpt-5-6.md) 时，我说 OpenAI 正在把 ChatGPT 从聊天框改造成一个能持续干活的工作台。
 
 现在，GPT-6 Astra 来了。
 
@@ -78,7 +78,7 @@ ARC-AGI-3 的成绩来自带状态的 Responses API Harness，模型会在交互
 
 我反而更关注 Terminal-Bench Science 0.1。
 
-它让智能体用代码和终端完成科研工作流，包括分析数据、运行模拟和拟合模型。Astra 最高拿到 64.6%，[Claude Fable 5.1](./claude-fable-5-1.md) 是 52.6%，GPT-5.6 Sol 只有 22.4%。
+它让智能体用代码和终端完成科研工作流，包括分析数据、运行模拟和拟合模型。Astra 最高拿到 64.6%，[Claude Fable 5.1](docs/llm/news/claude-fable-5-1.md) 是 52.6%，GPT-5.6 Sol 只有 22.4%。
 
 ![GPT-6 Astra科学评测](https://file1.kamacoder.com/i/web/20260904143408.png?v=20261005)
 
@@ -113,7 +113,7 @@ AutomationBench 从 18.1% 涨到 41.4%，是我认为这次最有含金量的提
 
 ## 编程很强，但没有把Claude全面打趴下
 
-GPT-6 Astra 在 Terminal-Bench 4.0 上从 Sol 的 37.3% 提升到 57.9%，也高于 Fable 5.1 的 55.8% 和 [Claude Opus 5](./claude-opus-5.md) 的 52.3%。
+GPT-6 Astra 在 Terminal-Bench 4.0 上从 Sol 的 37.3% 提升到 57.9%，也高于 Fable 5.1 的 55.8% 和 [Claude Opus 5](docs/llm/news/claude-opus-5.md) 的 52.3%。
 
 数据库迁移内部评测也从 42.7% 涨到 63.9%。这类任务要求模型读懂旧结构、生成迁移方案、执行并验证，很符合 Astra 的长链路优势。
 

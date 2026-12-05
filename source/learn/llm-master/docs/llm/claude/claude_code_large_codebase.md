@@ -9,7 +9,7 @@ tags: [Claude Code, AI编程, 大代码库, Agentic Search, 大模型入门]
 
 录友们好，今天继续聊 Claude Code。
 
-前面我们刚写过一篇 [CLAUDE.md到底怎么写](./claude_md.md)，讲的是一个项目怎么把命令、规范、禁区、验证流程沉淀给 Claude Code。
+前面我们刚写过一篇 [CLAUDE.md到底怎么写](docs/llm/claude/claude_md.md)，讲的是一个项目怎么把命令、规范、禁区、验证流程沉淀给 Claude Code。
 
 但如果项目变大呢？
 
@@ -31,7 +31,7 @@ Anthropic 在 2026 年 5 月 14 日发了一篇博客：How Claude Code works in
 
 **Claude Code 在大代码库里能不能跑稳，不只看模型，还看你有没有给 Agent 铺好路。**
 
-> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](/ai/claude/recharge.md)
+> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](docs/ai/claude/recharge.md)
 
 模型是发动机。
 

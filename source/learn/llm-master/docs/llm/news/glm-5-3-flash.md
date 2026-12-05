@@ -8,7 +8,7 @@ tags: [GLM, 智谱, 大模型发布, 多模态, AI编程, Agent, 开源大模型
 # GLM-5.3-Flash 发布：价格砍到十分之一，这次还把“眼睛”补上了
 
 
-前面写 [GLM-5.3](./glm-5-3.md) 时，重点是同一个基座只靠后训练，编程能力还能再涨 50%。
+前面写 [GLM-5.3](docs/llm/news/glm-5-3.md) 时，重点是同一个基座只靠后训练，编程能力还能再涨 50%。
 
 12 天后，智谱又发布了 GLM-5.3-Flash。
 
@@ -163,7 +163,7 @@ GLM-5.3-Flash 支持图片、视频和文件输入，不是外挂一个 OCR 再�
 
 *截图说明：官方案例左边是存在布局问题的初版，右边是模型经过视觉自检后的版本。重点不是“会识图”，而是观察、修改、再次验证形成闭环。*
 
-这和前面实测的 [DeepSeek V4-Flash-Vision-Exp](./deepseek-v4-flash-vision-exp.md) 有点像：视觉不只是回答“图里有什么”，而是把截图变成下一步工具行动。
+这和前面实测的 [DeepSeek V4-Flash-Vision-Exp](docs/llm/news/deepseek-v4-flash-vision-exp.md) 有点像：视觉不只是回答“图里有什么”，而是把截图变成下一步工具行动。
 
 不过 GLM-5.3-Flash 发布时权重已经开放，模型名里也没有 `Exp`。它更适合直接进入本地部署、Agent 和产品选型名单。
 
@@ -207,10 +207,10 @@ GLM-5.3-Flash 支持图片、视频和文件输入，不是外挂一个 OCR 再�
 
 | 你的任务 | 优先试谁 | 原因 |
 |---|---|---|
-| 最难的跨模块工程、长程排障，失败成本高 | [GLM-5.3](./glm-5-3.md) | 官方私榜上限更高，输出 Token 也更克制 |
+| 最难的跨模块工程、长程排障，失败成本高 | [GLM-5.3](docs/llm/news/glm-5-3.md) | 官方私榜上限更高，输出 Token 也更克制 |
 | 高频 Coding Agent、批量工具调用、预算敏感 | GLM-5.3-Flash | 标准价约为 5.3 的十分之一，Coding Plan 额度 3 倍 |
-| 截图驱动前端、Office、视频或 GUI 操作 | GLM-5.3-Flash / [Kimi K3](./kimi-k3.md) | 两者都要用真实视觉任务比完成度，别只看文本榜 |
-| 已经围绕 DeepSeek API 和 Harness 搭好链路 | [DeepSeek V4](./deepseek-v4.md) | 迁移成本也是成本，先看 Flash 能否明显提高成功率 |
+| 截图驱动前端、Office、视频或 GUI 操作 | GLM-5.3-Flash / [Kimi K3](docs/llm/news/kimi-k3.md) | 两者都要用真实视觉任务比完成度，别只看文本榜 |
+| 已经围绕 DeepSeek API 和 Harness 搭好链路 | [DeepSeek V4](docs/llm/news/deepseek-v4.md) | 迁移成本也是成本，先看 Flash 能否明显提高成功率 |
 | 数据不能出内网、需要改权重 | GLM-5.3-Flash | MIT 权重已发布，但要先核算 320B 模型的硬件和吞吐 |
 | 极难任务，一次失败代价远高于 Token | Claude Opus 4.8 或 GLM-5.3 | 这时买的是一次成功率，不是最低单价 |
 

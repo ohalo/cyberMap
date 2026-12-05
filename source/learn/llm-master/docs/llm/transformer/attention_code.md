@@ -7,7 +7,7 @@ tags: [Transformer, 手撕代码, 面试]
 
 # 手撕Attention：50行代码看懂注意力机制的每一步计算
 
-上一篇[《一层Transformer Block的前向过程》](./transformer_structure.md)把 Attention、FFN、残差、LayerNorm 全串起来了，但面试官最爱问的还是这个：**"Attention 那几个矩阵乘法你能手写一遍吗？Q、K、V 的维度怎么变的？"**
+上一篇[《一层Transformer Block的前向过程》](docs/llm/transformer/transformer_structure.md)把 Attention、FFN、残差、LayerNorm 全串起来了，但面试官最爱问的还是这个：**"Attention 那几个矩阵乘法你能手写一遍吗？Q、K、V 的维度怎么变的？"**
 
 很多录友会这样答："Q 乘 K 的转置，除以根号 d_k，做 softmax，再乘 V。"
 

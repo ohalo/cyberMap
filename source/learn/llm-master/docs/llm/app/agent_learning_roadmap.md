@@ -16,7 +16,7 @@ tags: ["大模型", "AI Agent", "学习路线"]
 
 先说清一件事：**Agent 学习路线，本质上就是大模型学习路线的一段。** Agent 不是一个独立的新技术，它是"大模型 + 会调工具 + 会用记忆 + 会自己决定下一步"拼出来的系统。所以你没法跳过前面直接学 Agent——前面缺了地基，学 Agent 就是背名词。
 
-如果你还没看过整条主线，建议先扫一眼[大模型学习路线](../intro/llm_learning_roadmap.md)，知道 Agent 在整张地图的哪个位置。这篇我们把镜头拉近，**只讲 Agent 这一段该怎么走。**
+如果你还没看过整条主线，建议先扫一眼[大模型学习路线](docs/llm/intro/llm_learning_roadmap.md)，知道 Agent 在整张地图的哪个位置。这篇我们把镜头拉近，**只讲 Agent 这一段该怎么走。**
 
 整段路线先放在这，下面六步逐个拆：
 
@@ -38,8 +38,8 @@ Agent 是大模型应用里**最容易做出 Demo、也最容易翻车**的方�
 
 二是 **Function Calling**，这是 Agent 的命根子。Agent 之所以能"动手"，靠的就是 Function Calling 去调外部工具。这一篇必须先吃透：
 
-- [结构化输出：JSON Schema 怎么约束](./structured_output.md)
-- [Function Calling 详解：大模型怎么调用工具，为什么是 Agent 的基础](./function_calling.md)
+- [结构化输出：JSON Schema 怎么约束](docs/llm/app/structured_output.md)
+- [Function Calling 详解：大模型怎么调用工具，为什么是 Agent 的基础](docs/llm/app/function_calling.md)
 
 这一步没过关，后面全是空中楼阁。
 
@@ -49,7 +49,7 @@ Agent 是大模型应用里**最容易做出 Demo、也最容易翻车**的方�
 
 很多人对 Agent 的理解停在"更会聊天"，错得离谱。核心区别是：**普通问答是答一句就结束，Agent 是围绕一个目标持续行动、边做边判断。**
 
-- [Agent 到底是什么？和普通大模型问答有什么区别](./agent_intro.md)
+- [Agent 到底是什么？和普通大模型问答有什么区别](docs/llm/app/agent_intro.md)
 
 这一篇是整条 Agent 路线的"定盘星"，理解偏了，后面越学越乱。
 
@@ -59,11 +59,11 @@ Agent 是大模型应用里**最容易做出 Demo、也最容易翻车**的方�
 
 Agent 不是只有一种写法。工具调用型任务用 ReAct，需要自我检查的用 Reflection，复杂任务拆解用 Plan-and-Execute。这三种是面试高频：
 
-- [ReAct、Reflection、规划执行：Agent 三种常见思路怎么选](./react_reflection_planning.md)
+- [ReAct、Reflection、规划执行：Agent 三种常见思路怎么选](docs/llm/app/react_reflection_planning.md)
 
 然后是一个最容易被忽视、却最能体现工程判断力的问题——**很多场景根本不需要 Agent**：
 
-- [Agent vs Workflow：什么时候根本不需要 Agent](./agent_vs_workflow.md)
+- [Agent vs Workflow：什么时候根本不需要 Agent](docs/llm/app/agent_vs_workflow.md)
 
 能讲清"什么时候不用 Agent"，比会写十个 Agent Demo 更值钱。"过度 Agent 化"是新手最常踩的坑。
 
@@ -71,8 +71,8 @@ Agent 不是只有一种写法。工具调用型任务用 ReAct，需要自我�
 
 目标：理解 Agent 能干多少事，取决于你给它的工具设计得好不好；并搞懂 MCP 是怎么回事。
 
-- [工具设计决定 Agent 上限：Tool Use、参数 Schema、返回值怎么设计](./agent_tool_design.md)
-- [MCP 协议详解：Agent 工具调用的新标准，和 Function Calling 有什么区别](./mcp_protocol.md)
+- [工具设计决定 Agent 上限：Tool Use、参数 Schema、返回值怎么设计](docs/llm/app/agent_tool_design.md)
+- [MCP 协议详解：Agent 工具调用的新标准，和 Function Calling 有什么区别](docs/llm/app/mcp_protocol.md)
 
 MCP 是这两年 Agent 工程绕不开的关键词，面试越来越爱问，务必能讲清它和 Function Calling 的关系。
 
@@ -80,7 +80,7 @@ MCP 是这两年 Agent 工程绕不开的关键词，面试越来越爱问，务
 
 目标：知道 Agent 在生产里有哪些典型故障，以及怎么设兜底机制。这是从"会做 Demo"到"敢上线"的分水岭。
 
-- [Agent 为什么容易翻车？死循环、误调用、上下文污染、权限越界怎么兜底](./agent_failure_modes.md)
+- [Agent 为什么容易翻车？死循环、误调用、上下文污染、权限越界怎么兜底](docs/llm/app/agent_failure_modes.md)
 
 面试官最爱在这里钻——"你的 Agent 陷入死循环怎么办""它调错工具怎么兜底"。答得上来，立刻和只会跑 Demo 的人拉开差距。
 
@@ -88,10 +88,10 @@ MCP 是这两年 Agent 工程绕不开的关键词，面试越来越爱问，务
 
 目标：搞懂 Agent 的记忆机制，以及怎么量化一个 Agent 到底靠不靠谱。
 
-- [Agent 的记忆：短期记忆、长期记忆、RAG 到底什么关系](./agent_memory.md)
-- [Agent 怎么评估？任务完成率与可靠性度量](./agent_evaluation.md)
+- [Agent 的记忆：短期记忆、长期记忆、RAG 到底什么关系](docs/llm/app/agent_memory.md)
+- [Agent 怎么评估？任务完成率与可靠性度量](docs/llm/app/agent_evaluation.md)
 
-这里你会发现 Agent 和 RAG 是连在一起的——长期记忆很多时候就是用 RAG 实现的。所以如果你 RAG 那段跳过了，建议补回来，看[大模型学习路线](../intro/llm_learning_roadmap.md)里的 RAG 阶段。
+这里你会发现 Agent 和 RAG 是连在一起的——长期记忆很多时候就是用 RAG 实现的。所以如果你 RAG 那段跳过了，建议补回来，看[大模型学习路线](docs/llm/intro/llm_learning_roadmap.md)里的 RAG 阶段。
 
 ## 这条 Agent 路线要走多久
 
@@ -101,8 +101,8 @@ MCP 是这两年 Agent 工程绕不开的关键词，面试越来越爱问，务
 
 ## 顺手准备 Agent 面试
 
-Agent 是现在面试问得最细的方向之一。相关面试题我整理在[大模型面经](../../interview/llm/)里，简历怎么把 Agent 项目写出彩，可以看[简历专栏](../../jianli/)。
+Agent 是现在面试问得最细的方向之一。相关面试题我整理在[大模型面经](docs/interview/llm)里，简历怎么把 Agent 项目写出彩，可以看[简历专栏](docs/jianli)。
 
 我也在[知识星球](https://mp.weixin.qq.com/s/lLq0U6momirYMwzqyQ5KXg)里带过不少录友做 Agent 项目、抠面试细节，路线和项目一路盯着改。
 
-想看完整的大模型知识体系，回到[卡码大模型专栏首页](../)，Agent 只是其中一章，前后串起来才是完整的战斗力。
+想看完整的大模型知识体系，回到[卡码大模型专栏首页](docs/llm)，Agent 只是其中一章，前后串起来才是完整的战斗力。

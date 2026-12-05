@@ -11,7 +11,7 @@ tags: [大模型应用, 大模型部署, 推理服务, 性能压测, 容量规�
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《量化不是只看4bit/8bit：权重、激活和KV Cache怎么选》](./model_quantization.md)讲了：模型文件变小，不代表推理一定更快。量化方案最后仍要回到真实负载，比较质量、延迟、吞吐和成本。
+上一篇[《量化不是只看4bit/8bit：权重、激活和KV Cache怎么选》](docs/llm/app/model_quantization.md)讲了：模型文件变小，不代表推理一定更快。量化方案最后仍要回到真实负载，比较质量、延迟、吞吐和成本。
 
 这一步，就是压测。
 
@@ -231,7 +231,7 @@ SLO达标率 = 满足全部SLO的成功请求数 / 实际发送请求数
 ≈ GPU数量 × 每小时成本 /（Goodput × 3600）
 ```
 
-真实TCO还要加CPU、网络、存储、网关和运维。这和前文[《云API、托管推理还是自部署？》](./deployment_options.md)的判断一致：**比较的不是“每秒吐了多少Token”，而是每个合格任务花了多少钱。**
+真实TCO还要加CPU、网络、存储、网关和运维。这和前文[《云API、托管推理还是自部署？》](docs/llm/app/deployment_options.md)的判断一致：**比较的不是“每秒吐了多少Token”，而是每个合格任务花了多少钱。**
 
 ## 知识拓展
 
@@ -249,7 +249,7 @@ Prefill和Decode的计算特征不同。业务流量的输入输出比例一变�
 
 **Q4：压测时要不要开启Prefix Cache？**
 
-先跑关闭或冷缓存基线，再按线上真实共享前缀和命中率复测。全量命中会高估容量，全量关闭又会漏掉真实收益。Prefix Cache的机制可以回看[《KV Cache为什么会吃光显存？》](./kv_cache_paged_attention.md)。
+先跑关闭或冷缓存基线，再按线上真实共享前缀和命中率复测。全量命中会高估容量，全量关闭又会漏掉真实收益。Prefix Cache的机制可以回看[《KV Cache为什么会吃光显存？》](docs/llm/app/kv_cache_paged_attention.md)。
 
 **Q5：CPU、GPU利用率越高越好吗？**
 

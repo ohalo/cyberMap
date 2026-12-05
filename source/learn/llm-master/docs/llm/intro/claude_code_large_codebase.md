@@ -17,7 +17,7 @@ meta:
 
 这篇文章已经移到 Claude 学习专栏：
 
-[Claude Code怎么读懂大代码库](../claude/claude_code_large_codebase.md)
+[Claude Code怎么读懂大代码库](docs/llm/claude/claude_code_large_codebase.md)
 
 <script>
 if (typeof window !== 'undefined') {

@@ -22,13 +22,13 @@ tags:
 
 # 终于又能用Fable 5了，我体验了一下，发现用不起
 
-> 不少读者问我，如何Claude账号被封，如果用上Claude opus4.8，或者Fable5，充值Claude会员，我在这里单独讲一下：[没有Claude账号，怎么用上Opus模型](/qita/0020.no-claude-account-use-opus-4-8-fable-5.md)
+> 不少读者问我，如何Claude账号被封，如果用上Claude opus4.8，或者Fable5，充值Claude会员，我在这里单独讲一下：[没有Claude账号，怎么用上Opus模型](docs/qita/0020.no-claude-account-use-opus-4-8-fable-5.md)
 
 话说 Fable 5 终于又能用了。这事不是普通的模型上线、下线、再上线。
 
 6月9日，Anthropic 发布 Fable 5，当时的定位很猛：**目前公开可用的最强 Claude 模型。**
 
-我前面已经写过一篇：[Claude Fable 5发布：最强模型来了，但先别急着把Opus 4.8换掉](./claude-fable-5.md)。那篇主要讲价格、API变化、fallback、adaptive thinking，以及它和 Opus 4.8 怎么选。
+我前面已经写过一篇：[Claude Fable 5发布：最强模型来了，但先别急着把Opus 4.8换掉](docs/llm/news/claude-fable-5.md)。那篇主要讲价格、API变化、fallback、adaptive thinking，以及它和 Opus 4.8 怎么选。
 
 结果没过多久，Fable 5 就被按下暂停键。
 

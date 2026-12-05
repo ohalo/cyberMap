@@ -11,7 +11,7 @@ tags: [大模型应用, AI Agent, Browser Agent, 上下文工程, 工具调用, 
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《多Agent上下文、消息和Token怎么治理》](./multi_agent_context_governance.md)讲了一个原则：大结果留在外部，Agent之间只传任务需要的摘要、状态和引用。Browser Agent也一样。
+上一篇[《多Agent上下文、消息和Token怎么治理》](docs/llm/app/multi_agent_context_governance.md)讲了一个原则：大结果留在外部，Agent之间只传任务需要的摘要、状态和引用。Browser Agent也一样。
 
 一个电商后台可能有几千行表格，一个文档站可能有几十万字，页面里还混着脚本、样式、隐藏节点和重复导航。**浏览器能加载完整网页，不等于模型应该读取完整网页。**
 
@@ -104,7 +104,7 @@ Agent看到`重试策略`位于`r7`，再调用`read_region(ref="r7", query="重
 - content summary：表格行数、列表项数、正文摘要；
 - action ref：按钮、链接、输入框等可操作节点的临时引用。
 
-这和[《长文档与代码怎么检索》](./long_document_code_retrieval.md)里的Parent-Child思路很像：小表示负责定位，大内容按需返回。区别在于网页会实时变化，所以引用还必须绑定页面版本。
+这和[《长文档与代码怎么检索》](docs/llm/app/long_document_code_retrieval.md)里的Parent-Child思路很像：小表示负责定位，大内容按需返回。区别在于网页会实时变化，所以引用还必须绑定页面版本。
 
 ## DOM分块为什么不能按字符数硬切
 
@@ -179,7 +179,7 @@ Agent看到`重试策略`位于`r7`，再调用`read_region(ref="r7", query="重
 
 预算快耗尽时，优先级应该是：精确命中区域 > 当前可视区域 > 相邻上下文 > 低相关页面扩展。订单号、按钮状态、表头和证据引用不能为了省Token被摘要掉。
 
-关于窗口为什么要预留输出空间，可以先看[《Context Engineering入门》](./context_engineering.md)。
+关于窗口为什么要预留输出空间，可以先看[《Context Engineering入门》](docs/llm/app/context_engineering.md)。
 
 ## 一套可落地的读取链路
 
@@ -200,7 +200,7 @@ def read_more(page, ref, cursor, budget):
 
 `wait_for_stable_enough`不是固定`sleep(3)`。它应该围绕任务等到目标区域出现、关键请求结束或loading状态消失，同时有超时上限。广告轮播和心跳请求可能永远不停，等“整个页面绝对静止”会把Agent卡死。
 
-这条链路也要遵守[《工具设计决定Agent上限》](./agent_tool_design.md)的边界：工具返回的不只是内容，还要返回完整性、版本、下一步入口和错误类型，让Agent知道能否继续行动。
+这条链路也要遵守[《工具设计决定Agent上限》](docs/llm/app/agent_tool_design.md)的边界：工具返回的不只是内容，还要返回完整性、版本、下一步入口和错误类型，让Agent知道能否继续行动。
 
 ## 怎么评估读取策略是不是真的有效
 

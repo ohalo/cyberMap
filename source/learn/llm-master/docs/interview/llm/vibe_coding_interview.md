@@ -117,7 +117,7 @@ AI 能解决你定义好的问题，但**定义问题本身就是最难的部分
 
 这也是为什么同一个 AI 工具，高手用和新人用效果差 10 倍。不是工具不同，是输入不同。
 
-关于怎么科学地构建上下文，之前写过一篇 [Claude Code 深度解析](./claude_code_deep_dive.md)，里面有专门讲 200K 上下文窗口的管理策略，录友们可以翻翻。
+关于怎么科学地构建上下文，之前写过一篇 [Claude Code 深度解析](docs/interview/llm/claude_code_deep_dive.md)，里面有专门讲 200K 上下文窗口的管理策略，录友们可以翻翻。
 
 **面试怎么说**："同样用 Claude Code，不同人产出质量差很多。差别在于上下文构建——我给 AI 的 Prompt 包含完整的业务规则、相关代码片段和边界条件，而不是一句话就让它写。AI 的上限是由你的输入质量决定的。"
 
@@ -212,7 +212,7 @@ AI 的建议是通用的，你的决策是具体的。**通用建议和具体场
 
 ![模型路由策略](https://file1.kamacoder.com/i/web/vibe_102_1778210318.png?v=20261005)
 
-当然，模型路由不是让你手动选。Claude Code 内部已经在做这件事——简单补全走轻量模型，复杂推理走主力模型。[Claude Code 深度解析](./claude_code_deep_dive.md) 里有讲它的双模型策略。
+当然，模型路由不是让你手动选。Claude Code 内部已经在做这件事——简单补全走轻量模型，复杂推理走主力模型。[Claude Code 深度解析](docs/interview/llm/claude_code_deep_dive.md) 里有讲它的双模型策略。
 
 但面试官想听的不是"工具自动做了"，而是**你理解为什么这么做**。
 
@@ -258,7 +258,7 @@ AI 的建议是通用的，你的决策是具体的。**通用建议和具体场
 
 ![Prompt优化对比](https://file1.kamacoder.com/i/web/vibe_104_1778210321.png?v=20261005)
 
-之前写过一篇 [Harness Engineering 面试题](./harness_interview.md)，核心观点就是 AI 编程的重心正在从 Prompt Engineering 转向 Context Engineering——不是你怎么说，是你给什么信息。录友们可以连着看。
+之前写过一篇 [Harness Engineering 面试题](docs/interview/llm/harness_interview.md)，核心观点就是 AI 编程的重心正在从 Prompt Engineering 转向 Context Engineering——不是你怎么说，是你给什么信息。录友们可以连着看。
 
 ### 策略四：缓存和复用
 
@@ -407,6 +407,6 @@ AI 编程工具都有代码上传的行为——你的代码会发送到模型�
 
 **你的优势不是比 AI 写得好，是让 AI 写得更好。**
 
-至于怎么把"让 AI 写得更好"落到工程纪律上——Git 恢复点、数据库备份、模块拆分、线上回滚，可以接着看 [Vibe Coding 避坑指南](./vibe_coding_backup_engineering.md)；为什么要从模糊 Prompt 走向规格、计划、任务和验证，看 [Spec-Driven Development 规约驱动开发详解](./spec_driven_development_interview.md)；OpenSpec、Review 闭环和 QA 交付，看 [AI 增强开发三件套面试详解](./ai_enhanced_development_openspec_superpowers_gstack.md)；想搞懂 AI 编程工具底层原理，看 [Claude Code 大厂面试题汇总](./claude_code_deep_dive.md)。
+至于怎么把"让 AI 写得更好"落到工程纪律上——Git 恢复点、数据库备份、模块拆分、线上回滚，可以接着看 [Vibe Coding 避坑指南](docs/interview/llm/vibe_coding_backup_engineering.md)；为什么要从模糊 Prompt 走向规格、计划、任务和验证，看 [Spec-Driven Development 规约驱动开发详解](docs/interview/llm/spec_driven_development_interview.md)；OpenSpec、Review 闭环和 QA 交付，看 [AI 增强开发三件套面试详解](docs/interview/llm/ai_enhanced_development_openspec_superpowers_gstack.md)；想搞懂 AI 编程工具底层原理，看 [Claude Code 大厂面试题汇总](docs/interview/llm/claude_code_deep_dive.md)。
 
 加油

@@ -8,7 +8,7 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 多Agent]
 # 多Agent架构面试全解析：通信、编排、Tool取舍与工程代价
 
 
-之前分享了[录友四面字节Agent开发岗的面经](./company/20260506bytedance.md)，里面就有一个很不错的面试问题：
+之前分享了[录友四面字节Agent开发岗的面经](docs/interview/llm/company/20260506bytedance.md)，里面就有一个很不错的面试问题：
 
 "为什么你这里要拆多个 Agent？一个 Agent 多挂几个 Tool 不行吗？"
 
@@ -20,7 +20,7 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 多Agent]
 
 面试官下一句大概率就是："智能在哪里？通信怎么做？失败怎么兜底？成本和延迟怎么算？"
 
-[Claude Code大厂面试题汇总](./claude_code_deep_dive.md) 里拆解过 Claude Code 的子Agent机制——主Agent通过Agent工具启动Explore、Plan、General-purpose三类子Agent，各自独立执行，结果回传汇总。这就是一个典型的多Agent架构：看起来是调Tool，内部其实是完整的Agent。
+[Claude Code大厂面试题汇总](docs/interview/llm/claude_code_deep_dive.md) 里拆解过 Claude Code 的子Agent机制——主Agent通过Agent工具启动Explore、Plan、General-purpose三类子Agent，各自独立执行，结果回传汇总。这就是一个典型的多Agent架构：看起来是调Tool，内部其实是完整的Agent。
 
 但Claude Code只是多Agent架构的一种实现。
 
@@ -204,7 +204,7 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 多Agent]
 
 比如：用户发来一条请求，主Agent判断是代码问题，转给编程Agent；判断是数据问题，转给分析Agent。主Agent更像一个调度员。
 
-适用于：请求类型多样、每种类型有专门处理逻辑的场景。类似[Agent混合路由优化](./agent_hybrid_routing_interview.md)里讲的思想：先判断任务类型和复杂度，再选择最合适的执行路径。
+适用于：请求类型多样、每种类型有专门处理逻辑的场景。类似[Agent混合路由优化](docs/interview/llm/agent_hybrid_routing_interview.md)里讲的思想：先判断任务类型和复杂度，再选择最合适的执行路径。
 
 <!-- drawio源文件: ./drawio/multi_agent_03_orchestration_modes.drawio -->
 ![多Agent四种编排模式](https://file1.kamacoder.com/i/web/20260513182731_multi_agent_03_orchestration_modes.png?v=20261005)

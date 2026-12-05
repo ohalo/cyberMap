@@ -7,8 +7,10 @@
 
 设计：
 - 文档/图片从上游仓库复制到 source/learn/llm-master/，保持 docs/ 目录结构；
+- **docs/ 下 md 的相对链接会被重写为从课件根出发的路径（docs/...）**：docsify 按站点根
+  解析正文相对链接，而上游链接是相对 docs/ 写的，不重写会全部 404（2026-12-05 修复）；
 - _sidebar.md 由上游 docs/README.md 的分组自动生成，避免手工罗列 200+ 条目；
-- 学习中心首页 source/learn/index.html 从 git HEAD 读取后做幂等登记（卡片/统计/知识地图）；
+- 学习中心首页 source/learn/index.html 做幂等登记（卡片/统计/知识地图）；
 - 全程标准库、原子写入、可重复执行；index.html（docsify 壳）为独立模板，不由本脚本覆盖。
 """
 
@@ -16,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import posixpath
 import re
 import subprocess
 import sys
@@ -84,6 +87,43 @@ def atomic_write(path: Path, text: str) -> bool:
     tmp.write_text(text, encoding="utf-8")
     os.replace(tmp, path)
     return True
+
+
+LINK_RE = re.compile(r"(\[[^\]]*\]\()([^)]+)(\))")
+
+
+def rewrite_links(text: str, src_rel_in_docs: str) -> str:
+    """把 docs/ 下某篇 md 的相对链接重写为从课件根出发的路径。
+
+    docsify 按站点根解析正文相对链接；上游链接是相对 docs/ 写的，必须补 docs/ 前缀。
+    例：docs/roadmap/README.md 里的 `[RAG](topics/rag.md)` → `docs/topics/rag.md`。
+    外链、锚点、mailto 等原样保留；保留 #anchor 与 ?query。
+    """
+    cur_dir = posixpath.dirname(src_rel_in_docs)
+
+    def repl(m: re.Match) -> str:
+        href = m.group(2).strip()
+        if href.startswith(("http://", "https://", "#", "mailto:", "data:", "//")):
+            return m.group(0)
+        # 拆出锚点与 query，只对路径部分做重写
+        path, hash_mark, anchor = href.partition("#")
+        path, query_mark, query = path.partition("?")
+        if not path:
+            return m.group(0)
+        if path.startswith("/"):
+            # 上游少数以 / 开头的链接（如 /ai/claude/recharge.md）本就相对 docs 根，
+            # 直接以 docs 为基准，不再拼当前目录
+            target = posixpath.normpath(path.lstrip("/"))
+        else:
+            target = posixpath.normpath(posixpath.join(cur_dir, path))
+        new_href = "docs/" + target
+        if query_mark:
+            new_href += "?" + query
+        if hash_mark:
+            new_href += "#" + anchor
+        return m.group(1) + new_href + m.group(3)
+
+    return LINK_RE.sub(repl, text)
 
 
 def build_sidebar(docs_dir: Path) -> str:
@@ -206,14 +246,19 @@ def main() -> int:
         print(f"course_dir={dest} exists={dest.is_dir()}")
         return 0 if dest.is_dir() else 1
 
-    # 复制 md 与图片
+    # 复制 md 与图片；docs/ 下的 md 需重写相对链接（docsify 按站点根解析）
     for rel in md_files + assets:
         target = dest / rel
-        if target.exists() and target.read_bytes() == (args.source / rel).read_bytes():
+        raw = (args.source / rel).read_bytes()
+        if rel.suffix.lower() == ".md" and rel.parts[0] == "docs":
+            text = raw.decode("utf-8")
+            new_text = rewrite_links(text, rel.relative_to("docs").as_posix())
+            raw = new_text.encode("utf-8")
+        if target.exists() and target.read_bytes() == raw:
             continue
         target.parent.mkdir(parents=True, exist_ok=True)
         tmp = target.with_name(target.name + ".tmp")
-        tmp.write_bytes((args.source / rel).read_bytes())
+        tmp.write_bytes(raw)
         os.replace(tmp, target)
         written.append(rel.as_posix())
 

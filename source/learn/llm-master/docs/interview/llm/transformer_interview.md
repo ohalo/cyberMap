@@ -151,7 +151,7 @@ Self-Attention 用三个矩阵把每个 Token 映射成三个向量：
 - **结构化的 Prompt 效果好**：清晰的结构让注意力更容易找到关键信息
 - **上下文里塞太多无关代码质量下降**：无关信息抢占了注意力，关键信息被稀释
 
-之前在 [Vibe Coding 面试题](./vibe_coding_interview.md) 里讲过"上下文构建能力"，底层原理就在这——**你给的上下文质量直接决定了 Self-Attention 的效果，而 Self-Attention 决定了模型的输出质量**。
+之前在 [Vibe Coding 面试题](docs/interview/llm/vibe_coding_interview.md) 里讲过"上下文构建能力"，底层原理就在这——**你给的上下文质量直接决定了 Self-Attention 的效果，而 Self-Attention 决定了模型的输出质量**。
 
 **面试怎么说**："Self-Attention 的本质是让每个 Token 根据上下文动态调整自己的表示。
 
@@ -264,7 +264,7 @@ Multi-Head Attention 就是把 QKV 复制多份，每份独立算注意力，每
 
 ![中间迷失](https://file1.kamacoder.com/i/web/1778232935.png?v=20261005)
 
-关于上下文窗口的管理，之前在 [Claude Code 深度解析](./claude_code_deep_dive.md) 里有详细讲 200K 窗口的管理策略，录友们可以翻翻。
+关于上下文窗口的管理，之前在 [Claude Code 深度解析](docs/interview/llm/claude_code_deep_dive.md) 里有详细讲 200K 窗口的管理策略，录友们可以翻翻。
 
 **面试怎么说**："Transformer 的 Self-Attention 本身没有顺序感，位置编码是硬加进去的。这意味着模型对位置的处理能力受限于训练时见过的位置范围。超长上下文质量下降、中间位置信息容易被忽略，都和位置编码有关。所以我在实际开发中会注意把关键信息放在上下文的开头或结尾，而不是塞在中间。"
 
@@ -371,7 +371,7 @@ Self-Attention 的计算量和序列长度的平方成正比。序列长度翻�
 - **上下文窗口不能无限大**：200K 上下文的注意力计算量已经是 40 亿级别，硬件扛不住更大了
 - **长对话越来越慢**：对话越长，每次新生成都要对全部历史做注意力计算
 
-对应用开发的启示：**控制上下文长度不只是省钱，是在控制计算复杂度。** 之前在 [Vibe Coding 面试题](./vibe_coding_interview.md) 里讲的上下文管理策略，底层原因就在这。
+对应用开发的启示：**控制上下文长度不只是省钱，是在控制计算复杂度。** 之前在 [Vibe Coding 面试题](docs/interview/llm/vibe_coding_interview.md) 里讲的上下文管理策略，底层原因就在这。
 
 ### 局限二：位置编码的外推问题
 

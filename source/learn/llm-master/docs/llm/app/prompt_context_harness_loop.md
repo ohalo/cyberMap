@@ -9,7 +9,7 @@ tags: [大模型应用, AI Agent, Prompt工程, Context Engineering, Harness Eng
 
 做大模型应用时，很多录友会遇到这种情况：模型用的是同一个，Prompt也改了好几轮，结果还是不稳定。问题可能出在模型看到的信息不对、工具权限不合适，也可能是任务失败后系统根本没有正确重试。
 
-前面的[《结构化Prompt设计》](./prompt_engineering.md)讲指令怎么写，[《Context Engineering入门》](./context_engineering.md)讲本轮信息怎么编排。这篇接着往执行现场走一步：模型拿到指令和材料后，周围还需要什么，才能安全地把任务做完？
+前面的[《结构化Prompt设计》](docs/llm/app/prompt_engineering.md)讲指令怎么写，[《Context Engineering入门》](docs/llm/app/context_engineering.md)讲本轮信息怎么编排。这篇接着往执行现场走一步：模型拿到指令和材料后，周围还需要什么，才能安全地把任务做完？
 
 所以，先别急着继续“优化提示词”。这篇用一个报销助手，把四个经常一起出现的词拆开：**Prompt、Context、Harness、Loop分别负责什么，出了问题该从哪一层查。**
 

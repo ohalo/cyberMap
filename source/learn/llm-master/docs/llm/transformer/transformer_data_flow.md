@@ -7,7 +7,7 @@ tags: [Transformer, 大模型原理, 大模型面试]
 
 # 学Transformer先别看公式：先看懂数据怎么流动的
 
-上一篇[为什么大模型常用 Transformer](./transformer_base_1.md)讲了它的优势：让序列里的位置直接交换信息，训练时还能并行计算。但拿到一句话，它到底怎么变成模型输出？
+上一篇[为什么大模型常用 Transformer](docs/llm/transformer/transformer_base_1.md)讲了它的优势：让序列里的位置直接交换信息，训练时还能并行计算。但拿到一句话，它到底怎么变成模型输出？
 
 录友面试时可能会被问：“输入一段文本，到生成下一个 Token，中间经过了什么？每一步的数据形状是什么？”
 
@@ -48,17 +48,17 @@ Embedding 可以理解成一张 **10000 行、512 列的可训练查找表**。�
 
 经典 Transformer 会把位置编码加到输入向量上；也有模型使用 RoPE（旋转位置编码），在 Attention 内对 Q、K 做位置相关变换。**不能把所有模型都画成“Embedding 后统一加一次位置向量”。**
 
-这篇只记一件事：位置信息参与后续计算，使模型能利用先后和距离关系。它通常不会给矩阵额外加一列，我们跟踪的表示仍是 `3 × 512`。具体机制见[位置编码](./pos_encode.md)。
+这篇只记一件事：位置信息参与后续计算，使模型能利用先后和距离关系。它通常不会给矩阵额外加一列，我们跟踪的表示仍是 `3 × 512`。具体机制见[位置编码](docs/llm/transformer/pos_encode.md)。
 
 ## 一个 Block 里，哪些数据在互相影响？
 
-进入 Block 的不是汉字，也不是 Token ID，而是每个位置当前的向量表示。这里先看 Attention 和 FFN 的分工，完整组件顺序可对照[一层 Transformer Block](./transformer_structure.md)。
+进入 Block 的不是汉字，也不是 Token ID，而是每个位置当前的向量表示。这里先看 Attention 和 FFN 的分工，完整组件顺序可对照[一层 Transformer Block](docs/llm/transformer/transformer_structure.md)。
 
 **Attention 做跨位置的信息汇聚。** 计算“在”这个位置时，它可以根据当前表示，对“小”“猫”和自身分配不同权重，再把相应信息聚合回来。
 
 但 Decoder-only 模型有因果掩码：第一个位置不能看第二、第三个位置，第二个只能看自己和第一个。**能访问哪些位置，先由掩码限制；对可见位置分配多少权重，再由注意力计算决定。**
 
-多头注意力会并行计算多组这样的关系，再合并并投影回隐藏维度。我们跟踪的主干输出仍是 `3 × 512`，但每行已经结合了可见上下文。Q、K、V 的具体角色见[Attention 到底在干嘛](./qkv.md)。
+多头注意力会并行计算多组这样的关系，再合并并投影回隐藏维度。我们跟踪的主干输出仍是 `3 × 512`，但每行已经结合了可见上下文。Q、K、V 的具体角色见[Attention 到底在干嘛](docs/llm/transformer/qkv.md)。
 
 **FFN（前馈网络）做逐位置的非线性加工。** 在一个简单的两层 FFN 例子里，三个位置都先从 512 维升到 2048 维，经过激活函数，再回到 512 维：
 
@@ -133,6 +133,6 @@ Softmax 把它们转换成概率分布。假设“睡”“跑”“吃”都有
 
 **问：所有 Transformer 都按这个方式生成吗？**
 
-不是。这里跟踪的是 Decoder-only 自回归语言模型。Encoder-only 常输出上下文表示，Encoder-Decoder 还涉及编码器输出和交叉注意力。区别见[Transformer 三种架构](./transformer_base_encoder_decoder.md)。
+不是。这里跟踪的是 Decoder-only 自回归语言模型。Encoder-only 常输出上下文表示，Encoder-Decoder 还涉及编码器输出和交叉注意力。区别见[Transformer 三种架构](docs/llm/transformer/transformer_base_encoder_decoder.md)。
 
 录友先拿“小猫在”走一遍：编号在哪一步变成向量，哪里交换上下文，哪里选出新 Token。能把每条箭头两端的数据讲明白，再看公式就有落点了。

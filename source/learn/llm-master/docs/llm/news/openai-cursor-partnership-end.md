@@ -37,7 +37,7 @@ Cursor 本质上是 OpenAI 模型的一个强力前端。用户在 Cursor 里习
 
 **第三，Cursor开始支持更多竞品模型。**
 
-Cursor 不只接 OpenAI，还支持 [Claude Opus 5](./claude-opus-5.md)、Gemini、本地模型。用户可以在设置里自由切换。
+Cursor 不只接 OpenAI，还支持 [Claude Opus 5](docs/llm/news/claude-opus-5.md)、Gemini、本地模型。用户可以在设置里自由切换。
 
 OpenAI 可能不愿意继续为一个"多模型编辑器"提供独家通道，尤其是当这个编辑器还在大力推广 Claude 的时候。
 
@@ -69,7 +69,7 @@ OpenAI 断掉的是 Cursor 的内置通道，**不是 OpenAI API 本身。**
 
 中转服务的逻辑很简单：你通过中转商提供的 API Key 调用模型，中转商负责把请求转发给 OpenAI，再把结果返回给你。你不需要直接和 OpenAI 打交道，也不需要担心 IP 和支付问题。
 
-**[中转服务](apidock.ai) 是目前国内比较稳定的 OpenAI API 中转服务之一。**
+**[中转服务](docs/llm/news/apidock.ai) 是目前国内比较稳定的 OpenAI API 中转服务之一。**
 
 
 它支持 GPT-5.6、GPT-4o、o1 等主流模型，兼容 OpenAI 官方 API 格式，可以直接在 Cursor、Continue、Windsurf 等编辑器里配置使用。
@@ -87,7 +87,7 @@ OpenAI 断掉的是 Cursor 的内置通道，**不是 OpenAI API 本身。**
 
 配置过程很简单，5 分钟就能搞定。
 
-而且关于[中转服务](apidock.ai)有配置相关问题，可以直接在这里问客服。
+而且关于[中转服务](docs/llm/news/apidock.ai)有配置相关问题，可以直接在这里问客服。
 
 ![](https://file1.kamacoder.com/i/web/2026-07-08_16-59-21.jpg?v=20261005)
 

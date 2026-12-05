@@ -7,10 +7,10 @@ tags: [GPT-6, GPT-6 Astra, OpenAI, AI Agent, Computer Use, AI编程, 3D建模, �
 
 # 彻底杀疯了！分享9个让人惊艳的GPT-6 Astra案例
 
-> **想尽快体验 Astra，目前更直接的方式是升级 ChatGPT Pro。**可以看这篇 [GPT-6 Astra开放 与 充值方法](./gpt-6-pro-rollout.md)**。
+> **想尽快体验 Astra，目前更直接的方式是升级 ChatGPT Pro。**可以看这篇 [GPT-6 Astra开放 与 充值方法](docs/llm/news/gpt-6-pro-rollout.md)**。
 
 
-前面写 [GPT-6 Astra正式发布](./gpt-6-astra.md) 时，我最关注的就是它的 Computer Use：模型不只在聊天框里回答问题，而是开始进入浏览器、Blender、Figma、KiCad 这些真实软件，把任务做出来。
+前面写 [GPT-6 Astra正式发布](docs/llm/news/gpt-6-astra.md) 时，我最关注的就是它的 Computer Use：模型不只在聊天框里回答问题，而是开始进入浏览器、Blender、Figma、KiCad 这些真实软件，把任务做出来。
 
 这两天再看 X 上大家交出来的“作业”，题材已经扩展到了人体解剖、V8 发动机、蒸汽火车、电路板，甚至是完整的 3D 场景。
 
@@ -214,7 +214,7 @@ Matt Shumer 的题材更大：让 Astra 在 [Unreal Engine 中搭建曼哈顿街
 
 ## Astra确实能干，但额度也是真的贵
 
-我在 [GPT-6 Astra发布详解](./gpt-6-astra.md) 里算过价格：Astra 的标准 API 价格是每百万输入 Token 10 美元、输出 Token 50 美元，长上下文、Fast 模式和多轮工具调用还会继续放大成本。
+我在 [GPT-6 Astra发布详解](docs/llm/news/gpt-6-astra.md) 里算过价格：Astra 的标准 API 价格是每百万输入 Token 10 美元、输出 Token 50 美元，长上下文、Fast 模式和多轮工具调用还会继续放大成本。
 
 所以我的建议很简单：
 

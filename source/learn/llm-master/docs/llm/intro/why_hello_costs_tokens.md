@@ -7,7 +7,7 @@ tags: [大模型入门, token计费, Prompt Cache, AI编程]
 
 # 用上Claude之后，只发了一句「你好」，为什么消耗了十万 token？一篇讲清你的 token 到底花哪了
 
-最近这[两天 Claude 疯癫](../news/claude-crazy-0628.md)，开始大封号。
+最近这[两天 Claude 疯癫](docs/llm/news/claude-crazy-0628.md)，开始大封号。
 
 我的号也被封了，所有就转头走API的方式用 opus4.8 。
 
@@ -92,7 +92,7 @@ Claude Code 能读文件、改文件、跑命令、搜索代码、调 MCP……�
 
 如果你在一个项目里用 Claude Code，它每次开会话都会先读项目根目录的 `CLAUDE.md`——你的技术栈、代码规范、踩过的坑、常用命令，全在里面。
 
-这文件写得越详细，越「贴合你的项目」，但也越占 token。它是个双刃剑，后面讲怎么平衡。怎么把它写得管用又不臃肿，我们专门写过一篇：[CLAUDE.md 到底怎么写](./claude_md.md)。
+这文件写得越详细，越「贴合你的项目」，但也越占 token。它是个双刃剑，后面讲怎么平衡。怎么把它写得管用又不臃肿，我们专门写过一篇：[CLAUDE.md 到底怎么写](docs/llm/intro/claude_md.md)。
 
 而且用来做测试的这个项目，目录本来就有比较长的CALUDE.md ，里面写了——仓库概述、画图规范、drawio 样式、文章风格、简历四要素…… 全文每次都会加载进来,这样Claude才知道这个项目的规矩。
 
@@ -136,7 +136,7 @@ Claude Code 能读文件、改文件、跑命令、搜索代码、调 MCP……�
 
 关键在于：**缓存创建是「贵但只发生一次」，缓存读是「便宜且反复发生」。**
 
-> Prompt Cache 缓存的不是你的答案，而是模型处理上下文时的中间计算。这背后还有一整套工程设计——为什么系统提示词不能随便改、工具不能随便加，都是为了不破坏缓存。想深挖的录友看这篇：[Claude Code 为什么快？Prompt Cache 一篇讲明白](./claude_prompt_cache.md)。
+> Prompt Cache 缓存的不是你的答案，而是模型处理上下文时的中间计算。这背后还有一整套工程设计——为什么系统提示词不能随便改、工具不能随便加，都是为了不破坏缓存。想深挖的录友看这篇：[Claude Code 为什么快？Prompt Cache 一篇讲明白](docs/llm/intro/claude_prompt_cache.md)。
 
 ## 四、这钱花得冤吗？
 
@@ -193,7 +193,7 @@ Claude Code 能读文件、改文件、跑命令、搜索代码、调 MCP……�
 
 **4. 注意上下文别无限膨胀**
 
-会话太长，历史对话那层会越堆越厚。Claude Code 有上下文自动压缩，必要时也可以主动开新会话——这是另一个权衡，具体怎么管理上下文，可以看[Claude上线文管理](./claude_prompt_cache.md)。
+会话太长，历史对话那层会越堆越厚。Claude Code 有上下文自动压缩，必要时也可以主动开新会话——这是另一个权衡，具体怎么管理上下文，可以看[Claude上线文管理](docs/llm/intro/claude_prompt_cache.md)。
 
 ## 最后
 

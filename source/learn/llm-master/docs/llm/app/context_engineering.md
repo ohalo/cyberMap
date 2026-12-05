@@ -11,7 +11,7 @@ tags: [大模型应用, Context Engineering, 上下文管理, Prompt工程, 大�
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《大模型结构化输出》](./structured_output.md)讲的是怎么管住模型的输出：用JSON Schema定义结构，用校验和重试接住异常。
+上一篇[《大模型结构化输出》](docs/llm/app/structured_output.md)讲的是怎么管住模型的输出：用JSON Schema定义结构，用校验和重试接住异常。
 
 但模型输出之前，还有一个更容易被忽略的问题：**这次到底给模型看什么？**
 
@@ -113,7 +113,7 @@ Anthropic把随着上下文增长而出现的召回、聚焦能力下降称为co
 
 ### Context Engineering和Prompt Engineering有什么区别？
 
-[《Prompt Engineering不是“写提示词”》](./prompt_engineering.md)里，我们强调了角色、任务、约束和输出格式；[《Few-shot、CoT与自我反思》](./prompt_fewshot_cot_reflection.md)又讲了怎么用示例、推理步骤和复核机制改变生成过程。它们都属于Prompt Engineering，重点是**怎么表达指令、怎么引导生成**。
+[《Prompt Engineering不是“写提示词”》](docs/llm/app/prompt_engineering.md)里，我们强调了角色、任务、约束和输出格式；[《Few-shot、CoT与自我反思》](docs/llm/app/prompt_fewshot_cot_reflection.md)又讲了怎么用示例、推理步骤和复核机制改变生成过程。它们都属于Prompt Engineering，重点是**怎么表达指令、怎么引导生成**。
 
 Context Engineering的范围更大，它要管整次推理能看到的所有状态：
 
@@ -223,7 +223,7 @@ def build_context(request, session):
 
 每一轮结束后，系统要判断新信息去哪：当前就要用的留在窗口，长期有效的写入状态或记忆，纯过程噪声只保留日志地址。下一轮再围绕新问题取回必要部分。
 
-这才是“记忆管理”。**不是让模型永远背着全部历史，而是让信息在合适的时候重新进入工作上下文。** 关于短期记忆、长期记忆和RAG的边界，可以接着看[《Agent的记忆》](./agent_memory.md)。
+这才是“记忆管理”。**不是让模型永远背着全部历史，而是让信息在合适的时候重新进入工作上下文。** 关于短期记忆、长期记忆和RAG的边界，可以接着看[《Agent的记忆》](docs/llm/app/agent_memory.md)。
 
 ### 工具调用为什么特别容易污染上下文？
 
@@ -237,7 +237,7 @@ Agent一旦开始调用工具，上下文膨胀会非常快。
 - **工具输出先加工**：分页、过滤、只返回必要字段，错误日志保留关键堆栈和定位信息；
 - **旧结果及时清理**：结论已经写入状态后，原始大结果移出工作窗口，通过ID或文件路径保留追溯能力。
 
-缓存也救不了这个问题。Prompt Cache可以降低重复输入的计算或费用，但缓存里的Token通常仍占上下文窗口。**便宜地塞满，还是塞满。** 这部分的计算和缓存复用过程，可以看[《Claude Code为什么快？Prompt Cache一篇讲明白》](../claude/claude_prompt_cache.md)。
+缓存也救不了这个问题。Prompt Cache可以降低重复输入的计算或费用，但缓存里的Token通常仍占上下文窗口。**便宜地塞满，还是塞满。** 这部分的计算和缓存复用过程，可以看[《Claude Code为什么快？Prompt Cache一篇讲明白》](docs/llm/claude/claude_prompt_cache.md)。
 
 ### 怎么判断上下文工程做得好不好？
 
@@ -262,7 +262,7 @@ Agent一旦开始调用工具，上下文膨胀会非常快。
 
 **Q2：RAG和Context Engineering是什么关系？**
 
-[RAG](./chain_of_rag.md)是上下文工程的一种重要手段，负责从外部知识库找相关材料。但Context Engineering还要管理系统规则、消息历史、工具定义、工具结果、任务状态、排序、压缩和预算。**RAG解决“找什么”，上下文工程还要解决“怎么放、放多少、什么时候更新”。**
+[RAG](docs/llm/app/chain_of_rag.md)是上下文工程的一种重要手段，负责从外部知识库找相关材料。但Context Engineering还要管理系统规则、消息历史、工具定义、工具结果、任务状态、排序、压缩和预算。**RAG解决“找什么”，上下文工程还要解决“怎么放、放多少、什么时候更新”。**
 
 **Q3：滑动窗口和摘要压缩怎么选？**
 

@@ -20,7 +20,7 @@ OpenAI 推出 **GPT-6 Sol、GPT-6 Luna**，Anthropic 推出 **Claude Opus 5.5**�
 - 要最高的综合能力、长时间自主干活，先试 Opus 5.5；
 - 要高频 AI 编程和 Agent 跑量，Sol 的成本更容易接受；
 - 要分类、抽取、批处理和便宜 Worker，Luna 才是这次最狠的产品；
-- 最难任务仍应把 [GPT-6 Astra](./gpt-6-astra.md) 和 Claude Fable 5.1 放进评测，不要只在这三款里选。
+- 最难任务仍应把 [GPT-6 Astra](docs/llm/news/gpt-6-astra.md) 和 Claude Fable 5.1 放进评测，不要只在这三款里选。
 
 > 国内想体验 Claude Opus 5.5，基本只能走中转路线，因为账号封杀很严重。 [推荐使用这个中转](https://apidock.ai/docs/apidock-easy-install)、一键使用原生Claude Opus 5.5
 
@@ -46,7 +46,7 @@ OpenAI 推出 **GPT-6 Sol、GPT-6 Luna**，Anthropic 推出 **Claude Opus 5.5**�
 
 *截图说明：OpenAI 官方模型页列出了 GPT-6 Sol 的 105 万上下文、128K 最大输出，以及 2 / 10 美元的标准 API 价格。*
 
-GPT-6 Sol 的输入、输出价格都是 [GPT-5.6 Sol](./gpt-5-6.md) 发布优惠价的一半。它支持从 `none` 到 `max` 的推理档位，也保留了网页搜索、文件搜索、函数调用和电脑操作等工具能力。
+GPT-6 Sol 的输入、输出价格都是 [GPT-5.6 Sol](docs/llm/news/gpt-5-6.md) 发布优惠价的一半。它支持从 `none` 到 `max` 的推理档位，也保留了网页搜索、文件搜索、函数调用和电脑操作等工具能力。
 
 OpenAI 给出的几个数字很亮眼：
 
@@ -84,7 +84,7 @@ Luna 最值得看的不是“比 Sol 弱多少”，而是它已经便宜到可�
 
 *截图说明：Anthropic 在 9 月 22 日正式发布 Claude Opus 5.5，这是 Claude 5.5 家族的第一款模型。*
 
-[Opus 5](./claude-opus-5.md) 的价格是 5 / 25 美元，Opus 5.5 降到了 4 / 20 美元。缓存读取从 0.50 美元降到 0.20 美元。
+[Opus 5](docs/llm/news/claude-opus-5.md) 的价格是 5 / 25 美元，Opus 5.5 降到了 4 / 20 美元。缓存读取从 0.50 美元降到 0.20 美元。
 
 Anthropic 的说法是：单价降 20%，再叠加更少的 Token 和工具调用，典型任务的总成本比 Opus 5 低约 40%，输出速度快 30% 以上。
 

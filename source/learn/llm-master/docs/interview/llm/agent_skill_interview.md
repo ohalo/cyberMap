@@ -21,9 +21,9 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 大模型求职]
 
 "如何评估一个 Skill 是否真的有用？"
 
-之前写过 [Agent大厂面试题汇总](./agent_interview.md)，里面讲过 ReAct、Function Calling、MCP、RAG 这些 Agent 高频问题。
+之前写过 [Agent大厂面试题汇总](docs/interview/llm/agent_interview.md)，里面讲过 ReAct、Function Calling、MCP、RAG 这些 Agent 高频问题。
 
-也写过 [未来的竞争，不是谁的 Agent 更多，而是谁的 Harness 更稳](./harness_interview.md)，重点讲的是生产级 Agent 怎么被 Harness 管住。
+也写过 [未来的竞争，不是谁的 Agent 更多，而是谁的 Harness 更稳](docs/interview/llm/harness_interview.md)，重点讲的是生产级 Agent 怎么被 Harness 管住。
 
 这篇继续往下讲一个更细的点：**当 Agent 能力越来越多，怎么把重复经验沉淀成 Skill。**
 
@@ -212,7 +212,7 @@ MCP 是工具接入协议。
 
 它解决的是工具怎么标准化暴露给模型或 Agent 应用。
 
-在 [未来的竞争，不是谁的 Agent 更多，而是谁的 Harness 更稳](./harness_interview.md) 里，我们讲过 MCP 接入不能裸奔。MCP 提供的是工具生态，Harness 提供的是治理。
+在 [未来的竞争，不是谁的 Agent 更多，而是谁的 Harness 更稳](docs/interview/llm/harness_interview.md) 里，我们讲过 MCP 接入不能裸奔。MCP 提供的是工具生态，Harness 提供的是治理。
 
 Skill 不负责协议。
 
@@ -270,7 +270,7 @@ Skill 是局部任务能力。
 
 **Skill 让局部任务做得更稳，Harness 让整个 Agent 系统跑得更稳。**
 
-之前写过 [未来的竞争，不是谁的 Agent 更多，而是谁的 Harness 更稳](./harness_interview.md)，那篇讲的是全局执行框架。
+之前写过 [未来的竞争，不是谁的 Agent 更多，而是谁的 Harness 更稳](docs/interview/llm/harness_interview.md)，那篇讲的是全局执行框架。
 
 这篇讲的是局部能力沉淀。
 
@@ -467,7 +467,7 @@ Skill 最有价值的来源，是 Agent 犯过的错。
 
 "必须检查答案关键结论是否被检索文档支持。"
 
-这和 [RAG落地最难的地方在哪](./rag_hardest_parts_interview.md) 里讲的生成忠实度是一回事：RAG 不是只要召回文档，还要检查回答是否真的被证据支持。
+这和 [RAG落地最难的地方在哪](docs/interview/llm/rag_hardest_parts_interview.md) 里讲的生成忠实度是一回事：RAG 不是只要召回文档，还要检查回答是否真的被证据支持。
 
 Agent 写代码时经常忘记跑测试。
 
@@ -477,7 +477,7 @@ Agent 写代码时经常忘记跑测试。
 
 **好的 Skill，是从错误里长出来的。**
 
-之前在 [Agent系统如何约束大模型幻觉](./agent_hallucination_control_interview.md) 里讲过，Agent 幻觉不能只靠一句 Prompt 兜住，要靠工具、证据、输出校验和兜底机制。
+之前在 [Agent系统如何约束大模型幻觉](docs/interview/llm/agent_hallucination_control_interview.md) 里讲过，Agent 幻觉不能只靠一句 Prompt 兜住，要靠工具、证据、输出校验和兜底机制。
 
 Skill 也应该从这些失败案例里吸收经验，但要记住：**Skill 是软约束，工程拦截才是硬约束。**
 

@@ -7,7 +7,7 @@ tags: [DeepSeek, 大模型发布, API价格, AI编程, Agent, 大模型动态]
 
 # DeepSeek V4全系列正式版上线：Flash、Pro新定价，API最高涨12倍
 
-前面写 [DeepSeek V4-Flash 正式版](./deepseek-v4-flash-official.md) 时，卡哥提醒过录友：峰谷定价已经在路上，但具体什么时候生效，要等官方公告。
+前面写 [DeepSeek V4-Flash 正式版](docs/llm/news/deepseek-v4-flash-official.md) 时，卡哥提醒过录友：峰谷定价已经在路上，但具体什么时候生效，要等官方公告。
 
 现在时间和价格都定了。
 
@@ -89,8 +89,8 @@ tags: [DeepSeek, 大模型发布, API价格, AI编程, Agent, 大模型动态]
 模型怎么选，还是那套账：
 
 - 量大、可延迟、能自动验收，DeepSeek V4 仍然值得用，但尽量放到闲时。
-- 失败代价高、需要长时间自主执行，优先看任务成功率，可以对比 [Claude Opus 5](./claude-opus-5.md)。
-- 需要国产模型、预算又比较敏感，也可以把 [GLM-5.2](./glm-5-2.md) 放进同一套真实任务里测，不要只比厂商跑分。
+- 失败代价高、需要长时间自主执行，优先看任务成功率，可以对比 [Claude Opus 5](docs/llm/news/claude-opus-5.md)。
+- 需要国产模型、预算又比较敏感，也可以把 [GLM-5.2](docs/llm/news/glm-5-2.md) 放进同一套真实任务里测，不要只比厂商跑分。
 
 不是站队，是算账。
 

@@ -7,7 +7,7 @@ tags: [Transformer, 手撕代码, 面试]
 
 # 手撕LayerNorm与残差连接：Add&Norm、Post-Norm与Pre-Norm代码实现
 
-上一篇[《手撕FFN》](./fnn_code.md)把前馈网络拆成了升维、激活、降维三步。到这里，Transformer Block 里负责"干活"的两个子层，Attention 和 FFN，都写完了。
+上一篇[《手撕FFN》](docs/llm/transformer/fnn_code.md)把前馈网络拆成了升维、激活、降维三步。到这里，Transformer Block 里负责"干活"的两个子层，Attention 和 FFN，都写完了。
 
 但只有这两个子层，模型堆不深。面试官常问：**"残差连接和 LayerNorm 各自解决什么问题？Pre-Norm 和 Post-Norm 有什么区别？"**
 

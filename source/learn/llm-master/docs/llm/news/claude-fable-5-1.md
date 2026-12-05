@@ -7,9 +7,9 @@ tags: [Claude, 大模型发布, AI编程, Agent, Claude Code, 大模型评测]
 
 # Claude Fable 5.1发布：缓存价降75%，Anthropic这次终于开始管账单了
 
-前面写 [Fable 5](./claude-fable-5.md) 时，我的判断是：能力很强，但更像一台只在关键时刻启动的攻坚机器。
+前面写 [Fable 5](docs/llm/news/claude-fable-5.md) 时，我的判断是：能力很强，但更像一台只在关键时刻启动的攻坚机器。
 
-中间又来了 [Claude Opus 5](./claude-opus-5.md)，把大部分日常 Coding 和 Agent 任务接了过去。
+中间又来了 [Claude Opus 5](docs/llm/news/claude-opus-5.md)，把大部分日常 Coding 和 Agent 任务接了过去。
 
 9 月 1 日，Anthropic 发布 Claude Fable 5.1 和 Mythos 5.1。这次不是简单补丁：**能力继续往上推，缓存价格直接砍掉 75%，安全误判和数据留存也一起改了。**
 
@@ -136,8 +136,8 @@ EFS 会从 2026 年秋季开始分阶段推出。在它正式可用前，符合�
 | 你的任务 | 优先试谁 | 原因 |
 |---|---|---|
 | 多天运行、跨应用、复杂根因分析，失败一次代价很高 | Fable 5.1 | 能力上限最高，长链路和自我验证更强 |
-| 高频 Claude Code、常规代码审查和功能开发 | [Opus 5](./claude-opus-5.md) | 输入输出单价是 Fable 的一半，日常任务更容易算账 |
-| 多智能体并行、成本敏感、已经在 Codex 工作流里 | [GPT-5.6 Sol](./gpt-5-6.md) | 工具链和多 Agent 模式不同，不要只按 Anthropic 私榜迁移 |
+| 高频 Claude Code、常规代码审查和功能开发 | [Opus 5](docs/llm/news/claude-opus-5.md) | 输入输出单价是 Fable 的一半，日常任务更容易算账 |
+| 多智能体并行、成本敏感、已经在 Codex 工作流里 | [GPT-5.6 Sol](docs/llm/news/gpt-5-6.md) | 工具链和多 Agent 模式不同，不要只按 Anthropic 私榜迁移 |
 | 旧 Fable 5 工作流，缓存命中率高 | 直接 A/B Fable 5.1 | 同单价、缓存更便宜，Low 或 Medium 就可能超过旧版高档 |
 | 涉及高风险网络安全或生命科学 | 先确认回退和访问资格 | 安全策略可能换模型，Mythos 5.1 只向审核组织开放 |
 

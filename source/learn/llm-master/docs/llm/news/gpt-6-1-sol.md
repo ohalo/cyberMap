@@ -7,7 +7,7 @@ tags: [GPT-6, GPT-6.1 Sol, OpenAI, Codex, ChatGPT, AI编程, Agent, 大模型发
 
 # GPT-6 Sol才发布7天，OpenAI就用GPT-6.1 Sol把它替了
 
-> 国内没有海外信用卡，又想开通会员体验新模型的录友，可以直接看这篇：[ChatGPT充值方法推荐：国内开通Plus怎么选？](/ai/chatgpt/recharge.md)
+> 国内没有海外信用卡，又想开通会员体验新模型的录友，可以直接看这篇：[ChatGPT充值方法推荐：国内开通Plus怎么选？](docs/ai/chatgpt/recharge.md)
 
 9 月 22 日，OpenAI 刚发布 GPT-6 Sol。
 
@@ -27,7 +27,7 @@ OpenAI 给它的定位很直接：**用 Astra 五分之一的标准 Token 单价
 
 我先说结论。
 
-GPT-6.1 Sol 不是新的能力天花板，最难任务还是 Astra 和 [Claude Opus 5.5](./gpt-6-sol-luna-claude-opus-5-5.md) 更值得测。
+GPT-6.1 Sol 不是新的能力天花板，最难任务还是 Astra 和 [Claude Opus 5.5](docs/llm/news/gpt-6-sol-luna-claude-opus-5-5.md) 更值得测。
 
 但如果你每天都在跑 Codex、代码 Agent、网页操作和长链路任务，**6.1 Sol 很可能是当前最适合当主力的 GPT 模型。**
 
@@ -184,7 +184,7 @@ GPT-6.1 Sol 已经向 Plus、Pro、Business、Enterprise 和 Edu 用户开放，
 
 有稳定海外信用卡的录友，优先走 ChatGPT 官网订阅。没有海外卡、不想折腾美区 Apple ID 或虚拟信用卡，可以参考 `qita` 目录里这篇完整教程：
 
-👉 **[国内充值ChatGPT Plus完整方法](/ai/chatgpt/recharge.md)**
+👉 **[国内充值ChatGPT Plus完整方法](docs/ai/chatgpt/recharge.md)**
 
 教程里使用的是 第三方卡密代充：先用人民币购买对应套餐，再按照订单页教程，在自己的浏览器中完成充值。
 

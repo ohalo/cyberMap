@@ -44,7 +44,7 @@ tags:
 
 ![OpenAI宣布GPT-5.6 Sol、Terra和Luna在ChatGPT、Codex及API上线](https://file1.kamacoder.com/i/web/20260710114641_01-hero_compressed.png?v=20261005)
 
-前面写[GPT-5.5](./gpt-5-5.md)的时候，我说它最大的变化是从“帮你写代码”走向“替你跑完整任务”。
+前面写[GPT-5.5](docs/llm/news/gpt-5-5.md)的时候，我说它最大的变化是从“帮你写代码”走向“替你跑完整任务”。
 
 GPT-5.6 接着往前推了一步：**模型不只会跑任务，还会自己拆任务、调工具、并行拉起多个智能体，最后把结果收回来。**
 
@@ -128,7 +128,7 @@ FrontierMath Tier 4 上，Sol 是83%，Fable 5 是87.8%；GDPval-AA 专业工作
 
 **GPT-5.6 在长链路Agent、终端任务、速度和单位成本上非常强；Claude 在部分代码修复、专业工作和高难数学上仍然领先。**
 
-这和我前面分析[Claude Fable 5](./claude-fable-5.md)、[Claude Opus 4.8](./claude-opus-4-8.md)时的结论一致：别只问谁是最强模型，要看你的失败成本发生在哪。
+这和我前面分析[Claude Fable 5](docs/llm/news/claude-fable-5.md)、[Claude Opus 4.8](docs/llm/news/claude-opus-4-8.md)时的结论一致：别只问谁是最强模型，要看你的失败成本发生在哪。
 
 ## ultra模式：一个模型干不过，就拉一队模型一起干
 
@@ -268,7 +268,7 @@ GPT-5.6 Sol 的安全系统拦截的潜在有害行为约为上一代的10倍。
 
 **任务能并行拆开，而且时间比 Token 更贵，再考虑 ultra。**
 
-这和选择[DeepSeek V4](./deepseek-v4.md)、Opus 4.8、Fable 5 的逻辑一样：不是站队，是算账。
+这和选择[DeepSeek V4](docs/llm/news/deepseek-v4.md)、Opus 4.8、Fable 5 的逻辑一样：不是站队，是算账。
 
 你需要算的不是每百万 Token 的单价，而是：
 

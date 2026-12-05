@@ -11,7 +11,7 @@ tags: ["大模型应用", "AI Agent", "Agent设计", "任务调度", "大模型�
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[ReAct、Reflection、规划执行三种思路](./react_reflection_planning.md)讲了Plan-and-Execute的设计理念：先拆步骤，再按计划推进，适合复杂任务。
+上一篇[ReAct、Reflection、规划执行三种思路](docs/llm/app/react_reflection_planning.md)讲了Plan-and-Execute的设计理念：先拆步骤，再按计划推进，适合复杂任务。
 
 但到了真实项目里，还有一个问题绕不开：
 

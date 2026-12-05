@@ -7,7 +7,7 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 # 大模型学习路线：程序员从零入门到上手项目，该按什么顺序学
 
-> 温馨提示：如果你还没有用过 Codex、Claude Code 这些Agent工具，那就是上古时期的程序员，先赶紧用起来：[AI编程工具使用教程](../../ai/)
+> 温馨提示：如果你还没有用过 Codex、Claude Code 这些Agent工具，那就是上古时期的程序员，先赶紧用起来：[AI编程工具使用教程](docs/ai)
 
 经常有录友问我同一个问题：**我是做后端的，想转大模型，到底该从哪学起？**
 
@@ -17,7 +17,7 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 做大模型"应用"开发，和做"算法/训练"是两条路。你要补的不是数学，而是一条从"会调一次大模型"到"能搭一套能上线的系统"的完整链路。这篇就把这条路线讲清楚——**每一步学什么、为什么先学它、哪些要深挖、哪些点到为止就行。**
 
-如果你还没搞清楚自己要走哪条路，建议先看这两篇打底：[大模型应用开发、算法岗、开发岗到底什么区别](./application_development.md) 和 [大模型应用开发到底在做什么](./app_dev_overview.md)。想清楚定位，再开始走路线，不然容易学偏。
+如果你还没搞清楚自己要走哪条路，建议先看这两篇打底：[大模型应用开发、算法岗、开发岗到底什么区别](docs/llm/intro/application_development.md) 和 [大模型应用开发到底在做什么](docs/llm/intro/app_dev_overview.md)。想清楚定位，再开始走路线，不然容易学偏。
 
 先把整条路线放出来，下面每一步都对着这张图讲：
 
@@ -39,13 +39,13 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 这一步**不要写代码**，就是建立认知框架。最怕的是术语满天飞——Prompt、Token、RAG、Agent、MCP、微调、Embedding——每个单独搜都能搜到，但串不起来。
 
-建议从这篇开始，它把核心概念串成一条进化线：[大模型关键词全解：从 Prompt 到 Agent 到 MCP，一篇搞懂 13 个核心概念](./llm_keywords.md)。
+建议从这篇开始，它把核心概念串成一条进化线：[大模型关键词全解：从 Prompt 到 Agent 到 MCP，一篇搞懂 13 个核心概念](docs/llm/intro/llm_keywords.md)。
 
 然后补几块认知拼图：
 
-- [大模型到底是怎么训练出来的](./how_llm_trained.md)——知道它是怎么来的，才理解它为什么会幻觉
-- [大模型 API 到底怎么计费](./llm_pricing.md)——这是你以后天天要算的账
-- [大模型蒸馏到底是什么](./model_distillation.md)——理解小模型、降本是怎么回事
+- [大模型到底是怎么训练出来的](docs/llm/intro/how_llm_trained.md)——知道它是怎么来的，才理解它为什么会幻觉
+- [大模型 API 到底怎么计费](docs/llm/intro/llm_pricing.md)——这是你以后天天要算的账
+- [大模型蒸馏到底是什么](docs/llm/intro/model_distillation.md)——理解小模型、降本是怎么回事
 
 这一阶段不用久，**一周以内**，目的是不再"听不懂别人在说什么"。
 
@@ -57,10 +57,10 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 按这个顺序走：
 
-- [从聊天框到业务系统：一个请求是怎么被大模型处理的](../app/model_integration.md)
-- [结构化输出：JSON Schema 怎么约束](../app/structured_output.md)——业务系统离不开稳定的结构化输出
-- [同步、异步、流式输出怎么选](../app/streaming_output.md)
-- [Function Calling 详解：大模型怎么调用工具](../app/function_calling.md)——这是后面 Agent 的地基
+- [从聊天框到业务系统：一个请求是怎么被大模型处理的](docs/llm/app/model_integration.md)
+- [结构化输出：JSON Schema 怎么约束](docs/llm/app/structured_output.md)——业务系统离不开稳定的结构化输出
+- [同步、异步、流式输出怎么选](docs/llm/app/streaming_output.md)
+- [Function Calling 详解：大模型怎么调用工具](docs/llm/app/function_calling.md)——这是后面 Agent 的地基
 
 学完这一阶段，你已经能写出一个"接了大模型、能调工具、输出可控"的小程序了。这是从读者变成开发者的分水岭。
 
@@ -72,13 +72,13 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 先搞清楚为什么需要它，再一环一环拆：
 
-- [为什么有了大模型还需要 RAG](../app/why_rag.md)
-- [RAG 完整链路拆解：离线阶段和在线阶段](../app/chain_of_rag.md)
-- [Embedding 是什么：语义压缩与模型选型](../app/embedding.md)
-- [向量数据库解决了什么问题](../app/vector_database.md)
-- [RAG 切片策略：四种方式对比](../app/how_to_chunking.md)
-- [RAG 系统答不准的常见问题排查](../app/rag_problems.md)
-- [RAG 优化思路：Query 改写到 Context 压缩](../app/rag_optimization.md)
+- [为什么有了大模型还需要 RAG](docs/llm/app/why_rag.md)
+- [RAG 完整链路拆解：离线阶段和在线阶段](docs/llm/app/chain_of_rag.md)
+- [Embedding 是什么：语义压缩与模型选型](docs/llm/app/embedding.md)
+- [向量数据库解决了什么问题](docs/llm/app/vector_database.md)
+- [RAG 切片策略：四种方式对比](docs/llm/app/how_to_chunking.md)
+- [RAG 系统答不准的常见问题排查](docs/llm/app/rag_problems.md)
+- [RAG 优化思路：Query 改写到 Context 压缩](docs/llm/app/rag_optimization.md)
 
 这一阶段是重头戏，**别赶进度**。RAG 答不准的排查能力，是面试里最能拉开差距的地方。
 
@@ -88,16 +88,16 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 有了第二阶段的 Function Calling 和第三阶段的 RAG，Agent 才学得动——因为 Agent 本质就是"会调工具 + 会用记忆 + 会自己决定下一步"。
 
-如果你就是冲着 Agent 来的，这一阶段我单独拆了一篇更细的 [AI Agent 学习路线](../app/agent_learning_roadmap.md)，把下面这些文章该按什么顺序学讲透了，建议照那篇走。
+如果你就是冲着 Agent 来的，这一阶段我单独拆了一篇更细的 [AI Agent 学习路线](docs/llm/app/agent_learning_roadmap.md)，把下面这些文章该按什么顺序学讲透了，建议照那篇走。
 
-- [Agent 到底是什么？和普通大模型问答有什么区别](../app/agent_intro.md)
-- [ReAct、Reflection、规划执行：三种常见思路怎么选](../app/react_reflection_planning.md)
-- [Agent vs Workflow：什么时候根本不需要 Agent](../app/agent_vs_workflow.md)——这一篇能帮你少踩很多"过度 Agent 化"的坑
-- [工具设计决定 Agent 上限](../app/agent_tool_design.md)
-- [MCP 协议详解：和 Function Calling 有什么区别](../app/mcp_protocol.md)
-- [Agent 为什么容易翻车](../app/agent_failure_modes.md)
-- [Agent 的记忆：短期、长期、RAG 到底什么关系](../app/agent_memory.md)
-- [Agent 怎么评估：任务完成率与可靠性度量](../app/agent_evaluation.md)
+- [Agent 到底是什么？和普通大模型问答有什么区别](docs/llm/app/agent_intro.md)
+- [ReAct、Reflection、规划执行：三种常见思路怎么选](docs/llm/app/react_reflection_planning.md)
+- [Agent vs Workflow：什么时候根本不需要 Agent](docs/llm/app/agent_vs_workflow.md)——这一篇能帮你少踩很多"过度 Agent 化"的坑
+- [工具设计决定 Agent 上限](docs/llm/app/agent_tool_design.md)
+- [MCP 协议详解：和 Function Calling 有什么区别](docs/llm/app/mcp_protocol.md)
+- [Agent 为什么容易翻车](docs/llm/app/agent_failure_modes.md)
+- [Agent 的记忆：短期、长期、RAG 到底什么关系](docs/llm/app/agent_memory.md)
+- [Agent 怎么评估：任务完成率与可靠性度量](docs/llm/app/agent_evaluation.md)
 
 ## 第五阶段：微调选型——不亲手训，但要懂边界
 
@@ -105,8 +105,8 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 注意这里的关键词是**"认知"**，不是"亲手训一个"。对应用开发者来说，绝大多数问题用 Prompt + RAG 就解决了，微调是最后才考虑的手段。但面试必问，所以你得懂选型边界：什么时候微调、用哪种微调、要多少数据、成本多大。
 
-- [SFT、RLHF、DPO：微调方法全景认知](../app/finetuning_sft_rlhf_dpo.md)
-- [LoRA / QLoRA：为什么低秩微调这么流行](../app/lora_qlora.md)
+- [SFT、RLHF、DPO：微调方法全景认知](docs/llm/app/finetuning_sft_rlhf_dpo.md)
+- [LoRA / QLoRA：为什么低秩微调这么流行](docs/llm/app/lora_qlora.md)
 
 ## 第六阶段：部署与工程化——把 Demo 变成能扛流量的系统
 
@@ -114,7 +114,7 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 这是应用开发者真正的护城河。很多人 Demo 做得漂亮，一问部署、压测、扩容就哑火。面试官也最爱从这里往深里钻。
 
-- [大模型服务怎么压测？TTFT、TPOT、吞吐与Goodput](../app/stress_testing.md)
+- [大模型服务怎么压测？TTFT、TPOT、吞吐与Goodput](docs/llm/app/stress_testing.md)
 
 为什么大模型系统特别关注"首字延迟"？vLLM 又优化了什么？这些都是工程化的入门必答题。
 
@@ -126,17 +126,17 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 先理解结构：
 
-- [为什么都绕不开 Transformer](../transformer/transformer_base_1.md)
-- [Attention 机制：Q、K、V 是什么](../transformer/qkv.md)
-- [Multi-Head Attention：为什么一个头不够](../transformer/mha.md)
-- [位置编码：Transformer 为什么必须知道顺序](../transformer/pos_encode.md)
+- [为什么都绕不开 Transformer](docs/llm/transformer/transformer_base_1.md)
+- [Attention 机制：Q、K、V 是什么](docs/llm/transformer/qkv.md)
+- [Multi-Head Attention：为什么一个头不够](docs/llm/transformer/mha.md)
+- [位置编码：Transformer 为什么必须知道顺序](docs/llm/transformer/pos_encode.md)
 
 再手撕代码，面试有底气：
 
-- [手撕 Attention：不依赖框架从零实现](../transformer/attention_code.md)
-- [手撕 Tiny Transformer：从零拼出完整模型](../transformer/tiny_transformer_code.md)
+- [手撕 Attention：不依赖框架从零实现](docs/llm/transformer/attention_code.md)
+- [手撕 Tiny Transformer：从零拼出完整模型](docs/llm/transformer/tiny_transformer_code.md)
 
-完整的 Transformer 原理篇和手撕篇，都在[卡码大模型专栏首页](../)按章节列好了，照着顺序走即可。
+完整的 Transformer 原理篇和手撕篇，都在[卡码大模型专栏首页](docs/llm)按章节列好了，照着顺序走即可。
 
 ## 这条路线要走多久
 
@@ -150,7 +150,7 @@ tags: ["大模型", "应用开发", "学习路线"]
 
 学到能做项目，下一步就是把它变成简历和面试里的筹码。
 
-大模型相关的面试题，我整理在了[大模型面经](../../interview/llm/)里；简历怎么写，可以看[简历专栏](../../jianli/)。学和找工作不要分两段，**边学边按四要素把项目写进简历**，效率最高。
+大模型相关的面试题，我整理在了[大模型面经](docs/interview/llm)里；简历怎么写，可以看[简历专栏](docs/jianli)。学和找工作不要分两段，**边学边按四要素把项目写进简历**，效率最高。
 
 我也在[知识星球](https://mp.weixin.qq.com/s/lLq0U6momirYMwzqyQ5KXg)里辅导过很多录友转大模型，路线、项目、面试一路盯着改，少走弯路。
 

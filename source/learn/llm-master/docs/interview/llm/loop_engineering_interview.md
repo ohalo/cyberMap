@@ -22,7 +22,7 @@ faq:
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-前面在 [Agent 大厂面试题汇总](./agent_interview.md) 里讲过 ReAct，把它当作四种 Agent 工作模式之一，知道了"思考-行动-观察"这个三步循环；在 [Claude Code 深度拆解](./claude_code_deep_dive.md) 里又看到，一个真实的 AI 编程工具，核心就是一个 while 循环。
+前面在 [Agent 大厂面试题汇总](docs/interview/llm/agent_interview.md) 里讲过 ReAct，把它当作四种 Agent 工作模式之一，知道了"思考-行动-观察"这个三步循环；在 [Claude Code 深度拆解](docs/interview/llm/claude_code_deep_dive.md) 里又看到，一个真实的 AI 编程工具，核心就是一个 while 循环。
 
 这篇接着往里走一层。
 
@@ -76,7 +76,7 @@ Final Answer: 明天北京中雨，14-20°C，记得带伞
 
 裸 ReAct 在 Demo 里很惊艳，一上量就裂。五个裂缝：
 
-**裂缝一：上下文越滚越长。** ReAct 每一圈都把新的 Thought、Action、Observation 拼回上下文。一个工具返回 2000 行日志，原封不动塞进去；跑 30 步，上下文直接撑爆窗口。结果是 Token 成本指数上涨，而且模型注意力被稀释——关键指令淹没在一堆 Observation 里，越跑越蠢。这个现象在 [Agent 漂移与幻觉怎么解](./agent_drift_hallucination_interview.md) 里叫"注意力稀释"。
+**裂缝一：上下文越滚越长。** ReAct 每一圈都把新的 Thought、Action、Observation 拼回上下文。一个工具返回 2000 行日志，原封不动塞进去；跑 30 步，上下文直接撑爆窗口。结果是 Token 成本指数上涨，而且模型注意力被稀释——关键指令淹没在一堆 Observation 里，越跑越蠢。这个现象在 [Agent 漂移与幻觉怎么解](docs/interview/llm/agent_drift_hallucination_interview.md) 里叫"注意力稀释"。
 
 **裂缝二：状态全靠上下文记。** 裸 ReAct 没有独立的状态存储，"我已经做到哪一步了、拿到过什么结果"全靠模型从上下文里自己读。上下文一截断，状态就丢了，模型可能重复执行已经做过的步骤，甚至忘了原始目标——这就是任务漂移的源头。
 
@@ -107,7 +107,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 
 说白了，**ReAct 关心的是"模型这一步想对了没"，Loop Engineering 关心的是"这台不断转的机器会不会失控、会不会跑偏、会不会烧钱、停不停得下来"。**
 
-这正好呼应 [Claude Code 深度拆解](./claude_code_deep_dive.md) 里那句话：Agent 架构没有魔法，核心就是个 while 循环——但**所有的复杂性，工具选择、上下文管理、安全检查，都是在这个循环的各个环节上做文章**。那篇讲的是"循环长什么样"，这篇讲的是"循环里的每个环节具体要工程化什么"。
+这正好呼应 [Claude Code 深度拆解](docs/interview/llm/claude_code_deep_dive.md) 里那句话：Agent 架构没有魔法，核心就是个 while 循环——但**所有的复杂性，工具选择、上下文管理、安全检查，都是在这个循环的各个环节上做文章**。那篇讲的是"循环长什么样"，这篇讲的是"循环里的每个环节具体要工程化什么"。
 
 ## 4. Agent 到底在循环什么？拆开循环里流动的五样东西
 
@@ -128,7 +128,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 - **压**：长的 Observation 先摘要再入上下文，2000 行日志压成 3 行结论。
 - **截**：超过阈值时，把早期的对话压缩成一段摘要（Auto-Compact），给关键状态留出空间。
 
-上下文这块单独展开是另一门学问——往循环里喂什么、怎么喂，是 Context Engineering 的范畴，详见 [Claude Code 上下文窗口面试详解](./claude_code_context_window_interview.md)。这里要记住的是：**上下文是循环里第一个会失控的变量，不管它，Token 和注意力一起崩。**
+上下文这块单独展开是另一门学问——往循环里喂什么、怎么喂，是 Context Engineering 的范畴，详见 [Claude Code 上下文窗口面试详解](docs/interview/llm/claude_code_context_window_interview.md)。这里要记住的是：**上下文是循环里第一个会失控的变量，不管它，Token 和注意力一起崩。**
 
 ### 变量二：状态与记忆（State）——循环里要独立存、要传递
 
@@ -138,7 +138,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 - 已经拿到的关键结果（结构化存储，而不是混在对话里）
 - 原始目标（单独钉住，每圈提醒模型，防止漂移）
 
-这样即使上下文被压缩，状态依然完整。这就是为什么生产级 Agent 都有独立的 state/scratchpad 机制——它是循环能跨多步保持一致的基础。记忆系统的设计见 [Agent 大厂面试题汇总](./agent_interview.md) 的记忆部分。
+这样即使上下文被压缩，状态依然完整。这就是为什么生产级 Agent 都有独立的 state/scratchpad 机制——它是循环能跨多步保持一致的基础。记忆系统的设计见 [Agent 大厂面试题汇总](docs/interview/llm/agent_interview.md) 的记忆部分。
 
 ### 变量三：预算（Budget）——循环里要计数、要设上限
 
@@ -148,7 +148,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 - 累计花了多少 Token / 多少钱？（成本预算）
 - 跑了多久？（时间预算）
 
-任何一个预算触顶，循环就该优雅退出——基于已有信息给个答案，而不是无限烧下去。**把预算当成循环的一等公民，是 Loop Engineering 和裸 ReAct 最直观的区别。** 面试时这点一定要主动提，体现你有成本意识，相关的成本治理见 [Multi-Agent Harness 面试详解](./multi_agent_harness_interview.md)。
+任何一个预算触顶，循环就该优雅退出——基于已有信息给个答案，而不是无限烧下去。**把预算当成循环的一等公民，是 Loop Engineering 和裸 ReAct 最直观的区别。** 面试时这点一定要主动提，体现你有成本意识，相关的成本治理见 [Multi-Agent Harness 面试详解](docs/interview/llm/multi_agent_harness_interview.md)。
 
 ### 变量四：可用工具集（Tools）——循环里可以动态变
 
@@ -158,7 +158,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 - 根据当前子任务，只暴露相关的工具子集
 - 危险工具（删除、转账）加二次确认或权限门
 
-工具集是循环里一个常被忽略、但很影响稳定性的变量。工具怎么治理详见 [Multi-Agent Harness 面试详解](./multi_agent_harness_interview.md)。
+工具集是循环里一个常被忽略、但很影响稳定性的变量。工具怎么治理详见 [Multi-Agent Harness 面试详解](docs/interview/llm/multi_agent_harness_interview.md)。
 
 ### 变量五：终止与收敛判断（Termination）——循环里最难、不能全信模型
 
@@ -168,7 +168,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 - **外部校验**：模型说做完了，用规则或另一个检查再验一遍（任务目标真达成了吗）
 - **兜底闸**：预算触顶、重复动作检测、超时——这几道是硬退出，不给模型商量的余地
 
-死循环防控（最大步数、重复动作检测、超时）的代码示例，[Agent 大厂面试题汇总](./agent_interview.md) 里给过，这里强调的是更上一层：**收敛判断要"模型信号 + 外部校验 + 硬兜底"三层叠加，不能单点依赖模型。**
+死循环防控（最大步数、重复动作检测、超时）的代码示例，[Agent 大厂面试题汇总](docs/interview/llm/agent_interview.md) 里给过，这里强调的是更上一层：**收敛判断要"模型信号 + 外部校验 + 硬兜底"三层叠加，不能单点依赖模型。**
 
 把这五个变量摆在一起看，"Agent 到底在循环什么"就有答案了：**循环的不是一段文本，是一个由上下文、状态、预算、工具、终止条件构成的、不断演化的系统状态。** Loop Engineering 就是让这个系统状态可控地收敛到目标，而不是放任它发散。
 
@@ -202,7 +202,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 
 三者是嵌套关系，不是并列竞争：**Context 是循环的输入治理，Loop 是循环的控制治理，Harness 是把这一切兜住的整体框架。Loop 是 Harness 的心脏。**
 
-记住一个等式（[Harness 面试题](./harness_interview.md) 里讲过）：**Agent = Model + Harness**。模型负责想，Harness 负责让它在一个受控的循环里把事干完。Loop Engineering，就是这颗心脏怎么跳得稳。Harness 的完整六层组件和来龙去脉，看 [Harness Engineering 大厂面试题汇总](./harness_interview.md)。
+记住一个等式（[Harness 面试题](docs/interview/llm/harness_interview.md) 里讲过）：**Agent = Model + Harness**。模型负责想，Harness 负责让它在一个受控的循环里把事干完。Loop Engineering，就是这颗心脏怎么跳得稳。Harness 的完整六层组件和来龙去脉，看 [Harness Engineering 大厂面试题汇总](docs/interview/llm/harness_interview.md)。
 
 ## 7. 大厂真实面试追问汇总
 
@@ -222,7 +222,7 @@ Loop Engineering 时代，循环是"系统"——Prompt 怎么写当然还重要
 
 **追问四："循环跑出问题了，你怎么排查？"**
 
-答可观测性：每一圈结构化记录（这步调了什么工具、入参出参、花了多少 Token、耗时多少、状态怎么变），出问题能回放定位到具体某一圈，而不是从一坨对话文本里人肉扒。展开看 [Agent Harness 可观测性面试详解](./agent_harness_observability_interview.md)。
+答可观测性：每一圈结构化记录（这步调了什么工具、入参出参、花了多少 Token、耗时多少、状态怎么变），出问题能回放定位到具体某一圈，而不是从一坨对话文本里人肉扒。展开看 [Agent Harness 可观测性面试详解](docs/interview/llm/agent_harness_observability_interview.md)。
 
 **追问五："Loop Engineering、Context Engineering、Harness Engineering 怎么区分？"**
 
@@ -260,6 +260,6 @@ Context Engineering 关注往循环里喂什么上下文，Loop Engineering 关�
 
 2026 年面试官想听的，是你知道这个循环放到生产里会怎么裂、你怎么把它治住。**循环不是写个 while 就完事，循环本身就是工程。** 上下文要管、状态要存、预算要卡、工具要收放、终止要校验、过程要可观测——这六件事做到位，你的 Agent 才从"Demo 能跑"变成"线上能用"。
 
-把这篇和 [Graph Engineering 与 Agent 图编排](./graph_engineering_interview.md)、[Agent 大厂面试题汇总](./agent_interview.md)、[Harness Engineering 大厂面试题汇总](./harness_interview.md)、[Claude Code 深度拆解](./claude_code_deep_dive.md) 串起来看，ReAct 是地基、Loop 是单个控制单元、Graph 是多个单元之间的编排、Context 是输入、Harness 是外壳，这张网连起来，面试里关于 Agent 循环的追问，你就能一层层接住了。
+把这篇和 [Graph Engineering 与 Agent 图编排](docs/interview/llm/graph_engineering_interview.md)、[Agent 大厂面试题汇总](docs/interview/llm/agent_interview.md)、[Harness Engineering 大厂面试题汇总](docs/interview/llm/harness_interview.md)、[Claude Code 深度拆解](docs/interview/llm/claude_code_deep_dive.md) 串起来看，ReAct 是地基、Loop 是单个控制单元、Graph 是多个单元之间的编排、Context 是输入、Harness 是外壳，这张网连起来，面试里关于 Agent 循环的追问，你就能一层层接住了。
 
 加油

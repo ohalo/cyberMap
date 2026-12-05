@@ -344,6 +344,6 @@ OpenAI 的 Scaling Law 研究发现：**Decoder-only 模型的能力随规模增
 ---
 
 **相关文章**：
-- [BERT：双向编码的代表](/llm/transformer/bert.html)（理解 BERT vs GPT）
-- [Transformer 整体架构](/llm/transformer/transformer_base_encoder_decoder.html)（理解 Decoder 的因果掩码）
-- [Multi-Head Attention](/llm/transformer/mha.html)（GPT 的核心是 Masked Self-Attention）
+- [BERT：双向编码的代表](docs/llm/transformer/bert.html)（理解 BERT vs GPT）
+- [Transformer 整体架构](docs/llm/transformer/transformer_base_encoder_decoder.html)（理解 Decoder 的因果掩码）
+- [Multi-Head Attention](docs/llm/transformer/mha.html)（GPT 的核心是 Masked Self-Attention）

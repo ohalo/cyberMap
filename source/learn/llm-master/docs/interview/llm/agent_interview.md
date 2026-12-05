@@ -185,7 +185,7 @@ Final Answer: 明天北京有中雨，气温14-20°C，建议带伞。
 
 **缺点**：Token 消耗大（每步都要完整推理）、可能死循环（工具反复失败时卡住）、延迟高（每次 Action 都要等 LLM 响应）。
 
-ReAct 本质是个 Prompt 范式，循环的是文本。这些缺点放到生产环境会被放大，怎么把"循环"这件事单独工程化（上下文、状态、预算、工具、终止五类治理），单独展开见 [从 ReAct 到 Loop Engineering：Agent 到底在循环什么](./loop_engineering_interview.md)。
+ReAct 本质是个 Prompt 范式，循环的是文本。这些缺点放到生产环境会被放大，怎么把"循环"这件事单独工程化（上下文、状态、预算、工具、终止五类治理），单独展开见 [从 ReAct 到 Loop Engineering：Agent 到底在循环什么](docs/interview/llm/loop_engineering_interview.md)。
 
 #### 如何防止 ReAct 死循环？← 面试高频追问
 
@@ -746,7 +746,7 @@ RAG（检索增强生成）是一种**给 LLM 补充外部知识**的技术：�
 - 当 Agent 判断需要操作时 → 调用 API/数据库工具
 - 当 Agent 判断需要计算时 → 调用代码执行工具
 
-**RAG 是 Agent 工具箱里的"知识查询器"。** 面试时说出这个关系，比单纯对比两者的区别要有深度得多。RAG 本身的检索策略、混合检索、Rerank、幻觉处理是另一大块高频考点，单独展开见 [RAG 大厂面试题汇总](./rag_interview.md)。
+**RAG 是 Agent 工具箱里的"知识查询器"。** 面试时说出这个关系，比单纯对比两者的区别要有深度得多。RAG 本身的检索策略、混合检索、Rerank、幻觉处理是另一大块高频考点，单独展开见 [RAG 大厂面试题汇总](docs/interview/llm/rag_interview.md)。
 
 ### Agentic RAG：进阶玩法
 
@@ -806,7 +806,7 @@ Few-shot 教格式，Skills 教方法论。Few-shot 给 LLM 几个输入输出�
 4. **Token 爆炸**：某个工具返回了超大数据（如整个数据库） → 解法：工具输出截断 + 分页策略
 5. **Prompt Injection**：外部数据包含恶意指令 → 解法：数据/指令分离，外部内容放在明确的数据区域
 
-这五个坑里，任务漂移和工具调用幻觉是最难缠的，单独展开见 [Agent 漂移与幻觉怎么解](./agent_drift_hallucination_interview.md) 和 [Agent 系统如何约束大模型幻觉](./agent_hallucination_control_interview.md)。
+这五个坑里，任务漂移和工具调用幻觉是最难缠的，单独展开见 [Agent 漂移与幻觉怎么解](docs/interview/llm/agent_drift_hallucination_interview.md) 和 [Agent 系统如何约束大模型幻觉](docs/interview/llm/agent_hallucination_control_interview.md)。
 
 ---
 
@@ -850,7 +850,7 @@ RAG 负责补充知识，Agent 负责完成任务，两者不对立。RAG 是 Ag
 
 这些知识点不是孤立的，面试时要把它们串起来。比如面试官问"设计一个 Agent 系统"，你不能只说"用 ReAct + MCP"，要从工作模式选择、工具管理、记忆设计、安全防护、成本控制五个维度展开，才能拿到高分。
 
-这篇是 Agent 面试的总览，几个高频追问方向都有独立深挖：生产级 Agent 怎么被框架管住看 [Harness Engineering 大厂面试题汇总](./harness_interview.md)，多个 Agent 怎么协作看 [多 Agent 通信与编排面试详解](./multi_agent_communication_interview.md)，能力怎么沉淀复用看 [Agent Skill 面试详解](./agent_skill_interview.md)。想看真实面试现场，可以读[字节 Agent 开发四面面经](./company/20260506bytedance.md)和[字节番茄小说 Agent 应用开发实习一面](./company/20260919bytedance_fanqie_agent_intern_interview.md)，后一篇重点看项目数据和多 Agent 工程细节怎么扛追问。
+这篇是 Agent 面试的总览，几个高频追问方向都有独立深挖：生产级 Agent 怎么被框架管住看 [Harness Engineering 大厂面试题汇总](docs/interview/llm/harness_interview.md)，多个 Agent 怎么协作看 [多 Agent 通信与编排面试详解](docs/interview/llm/multi_agent_communication_interview.md)，能力怎么沉淀复用看 [Agent Skill 面试详解](docs/interview/llm/agent_skill_interview.md)。想看真实面试现场，可以读[字节 Agent 开发四面面经](docs/interview/llm/company/20260506bytedance.md)和[字节番茄小说 Agent 应用开发实习一面](docs/interview/llm/company/20260919bytedance_fanqie_agent_intern_interview.md)，后一篇重点看项目数据和多 Agent 工程细节怎么扛追问。
 
 Agent 这条赛道还在快速演进，MCP 刚成事实标准，A2A 已经在追赶，新的框架和工具几乎每个月都在变。但底层的核心逻辑——**LLM 怎么调用工具、工具怎么标准化接入、Agent 之间怎么协作、怎么保证安全可靠**——这些是不会变的。把这些吃透，不管技术栈怎么演进，你都能快速跟上。
 

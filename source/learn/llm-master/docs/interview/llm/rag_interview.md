@@ -321,7 +321,7 @@ splitter = RecursiveCharacterTextSplitter(
 
 面试官会问："RAG 检索到了正确信息，LLM 还是编造了不存在的内容，怎么办？"
 
-幻觉是 RAG 项目最大的工程挑战，面试官必问（它本质是检索召回和生成忠实度的级联问题，更深一层的拆解见 [RAG 落地最难的地方在哪](./rag_hardest_parts_interview.md)）。
+幻觉是 RAG 项目最大的工程挑战，面试官必问（它本质是检索召回和生成忠实度的级联问题，更深一层的拆解见 [RAG 落地最难的地方在哪](docs/interview/llm/rag_hardest_parts_interview.md)）。
 
 ### 幻觉的两种类型
 
@@ -402,7 +402,7 @@ VERIFICATION_PROMPT = """
 
 ### Agentic RAG：让 RAG 自己决定怎么检索
 
-Agentic RAG 把 [Agent](./agent_interview.md) 的规划能力引入 RAG——LLM 自己判断：需要检索哪些数据源？检索结果够不够？不够就换个角度再检索。
+Agentic RAG 把 [Agent](docs/interview/llm/agent_interview.md) 的规划能力引入 RAG——LLM 自己判断：需要检索哪些数据源？检索结果够不够？不够就换个角度再检索。
 
 | | 普通 RAG | Agentic RAG |
 |---|---------|-------------|
@@ -426,7 +426,7 @@ Agentic RAG 把 [Agent](./agent_interview.md) 的规划能力引入 RAG——LLM
 
 **面试核心点**：Agentic RAG 适合复杂知识问答场景（法律、医疗、金融），简单问答用普通 RAG 就够了，别过度设计。能说出这个判断，面试官就知道你有工程判断力。
 
-还有一类问题普通 RAG 和 Agentic RAG 都吃力：实体之间的复杂关联、多跳推理、全局关系归纳。这种场景要把检索从向量切到知识图谱，具体见 [GraphRAG 与 LightRAG 大厂面试题汇总](./graphrag_interview.md)。
+还有一类问题普通 RAG 和 Agentic RAG 都吃力：实体之间的复杂关联、多跳推理、全局关系归纳。这种场景要把检索从向量切到知识图谱，具体见 [GraphRAG 与 LightRAG 大厂面试题汇总](docs/interview/llm/graphrag_interview.md)。
 
 ---
 
@@ -505,6 +505,6 @@ RAG 已经是大模型方向面试的必考项了。字节、阿里、百度、�
 
 这些知识点不是孤立的，面试时要把它们串起来。面试官问"你们 RAG 怎么做的"，你不能只说"用了 Milvus + LangChain"，要从检索策略设计、Chunk 参数调优、混合检索 + Rerank、幻觉处理、延迟优化五个维度展开，才能拿到高分。
 
-另外面试官很爱把 RAG 和微调放一起问"知识更新到底该用哪个、什么时候才值得微调"，这块的取舍判断可以看 [SFT、RLHF、DPO 面试详解](./finetuning_sft_rlhf_interview.md)。
+另外面试官很爱把 RAG 和微调放一起问"知识更新到底该用哪个、什么时候才值得微调"，这块的取舍判断可以看 [SFT、RLHF、DPO 面试详解](docs/interview/llm/finetuning_sft_rlhf_interview.md)。
 
 加油

@@ -9,9 +9,9 @@ tags: [Transformer, 手撕代码, 面试]
 
 前面几篇文章，我们已经把 Transformer Block 里的核心零件都手撕了一遍：
 
-- [Multi-Head Attention](./mha_code.md)：让不同 Token 之间互相交流
-- [FFN](./fnn_code.md)：让每个 Token 独立做非线性加工
-- [残差连接与 LayerNorm](./layernorm_residual_code.md)：把输入加回来防止梯度消失，把数值拉回稳定范围
+- [Multi-Head Attention](docs/llm/transformer/mha_code.md)：让不同 Token 之间互相交流
+- [FFN](docs/llm/transformer/fnn_code.md)：让每个 Token 独立做非线性加工
+- [残差连接与 LayerNorm](docs/llm/transformer/layernorm_residual_code.md)：把输入加回来防止梯度消失，把数值拉回稳定范围
 
 但面试官会继续问：**"这些组件怎么拼起来？为什么是 Add&Norm，不是 Norm&Add？残差能不能省？"**
 

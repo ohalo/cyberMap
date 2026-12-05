@@ -13,9 +13,9 @@ tags: ["大模型应用", "AI Agent", "Workflow", "大模型面试"]
 
 前两篇我们把 Agent 的基础讲了一遍。
 
-第一篇讲 [Agent 到底是什么](./agent_intro.md)，核心是：**Agent 不是更会聊天，而是能围绕目标持续行动。**
+第一篇讲 [Agent 到底是什么](docs/llm/app/agent_intro.md)，核心是：**Agent 不是更会聊天，而是能围绕目标持续行动。**
 
-第二篇讲 [ReAct、Reflection、规划执行](./react_reflection_planning.md)，核心是：**Agent 要能边做边判断，做完还要检查。**
+第二篇讲 [ReAct、Reflection、规划执行](docs/llm/app/react_reflection_planning.md)，核心是：**Agent 要能边做边判断，做完还要检查。**
 
 但到这里，很多录友会产生一个新误区：
 

@@ -11,9 +11,9 @@ tags: [Agent面经, Harness Engineering, 大模型面试, LLM面试, AI求职]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-前面我们聊过 [Harness Engineering](./harness_interview.md)，讲的是 Agent 不能只靠 Prompt，要靠一整套运行环境把模型、工具、上下文、状态、评估都管起来。
+前面我们聊过 [Harness Engineering](docs/interview/llm/harness_interview.md)，讲的是 Agent 不能只靠 Prompt，要靠一整套运行环境把模型、工具、上下文、状态、评估都管起来。
 
-后面又聊过 [Multi-Agent Harness](./multi_agent_harness_interview.md)，讲的是多 Agent 真正进生产，拼的不是 Agent 数量，而是谁的执行框架更稳。
+后面又聊过 [Multi-Agent Harness](docs/interview/llm/multi_agent_harness_interview.md)，讲的是多 Agent 真正进生产，拼的不是 Agent 数量，而是谁的执行框架更稳。
 
 再往前推进一步，问题就来了。
 
@@ -336,7 +336,7 @@ Agent 是会改变环境的。它可能写文件、改数据库、创建工单�
 
 面试官可能会这么问："Agent 跑一个长任务，执行了二三十步，你怎么判断它没有偏离原始目标？"
 
-这个问题和之前聊过的 [Agent上下文漂移](./agent_drift_hallucination_interview.md) 强相关。
+这个问题和之前聊过的 [Agent上下文漂移](docs/interview/llm/agent_drift_hallucination_interview.md) 强相关。
 
 长链路任务里，Agent 跑偏不是突然发生的。
 

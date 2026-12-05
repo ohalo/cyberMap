@@ -11,7 +11,7 @@ tags: ["大模型应用", "AI Agent", "Multi-Agent", "Agent架构", "大模型�
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《Plan-and-Execute怎么落地成DAG执行器》](./plan_execute_dag.md)讲了怎么把文本计划变成可调度、可恢复的执行图。
+上一篇[《Plan-and-Execute怎么落地成DAG执行器》](docs/llm/app/plan_execute_dag.md)讲了怎么把文本计划变成可调度、可恢复的执行图。
 
 但任务图能跑，不代表协作就可靠。
 
@@ -282,7 +282,7 @@ Reviewer发现代码有问题，可以生成修改建议或补丁草稿，但不
 
 例如Worker可以写`artifact://incident-20260903/*`，但不能写其他任务目录；可以查询9月2日晚上的日志，但不能把时间范围扩大到整个月。
 
-这和[《工具设计决定Agent上限》](./agent_tool_design.md)里的读写分离是同一条原则，只是从“一个工具能做什么”进一步收紧到“当前角色在当前任务里能做什么”。
+这和[《工具设计决定Agent上限》](docs/llm/app/agent_tool_design.md)里的读写分离是同一条原则，只是从“一个工具能做什么”进一步收紧到“当前角色在当前任务里能做什么”。
 
 ## 编排器是控制面，不是第四个自由决策Agent
 
@@ -332,7 +332,7 @@ PLANNED -> RUNNING -> REVIEWING -> PASSED
 
 超过上限后，不应该偷偷降低标准，也不能继续烧Token，而是升级给人工，并保留当前Artifact、证据和每次退回原因。
 
-这和[《Agent为什么容易翻车》](./agent_failure_modes.md)里讲的停止条件一样：**失败不可怕，没有明确退出路径才危险。**
+这和[《Agent为什么容易翻车》](docs/llm/app/agent_failure_modes.md)里讲的停止条件一样：**失败不可怕，没有明确退出路径才危险。**
 
 ## Multi-Agent什么时候反而不值得用
 

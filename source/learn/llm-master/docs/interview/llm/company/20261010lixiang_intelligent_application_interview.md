@@ -125,7 +125,7 @@ Query 是用户输入，分类是处理这个输入的一次操作，两者不�
 <!-- drawio源文件: ../drawio/02_workflow_vs_agent.drawio -->
 ![固定工作流与Agent决策](https://file1.kamacoder.com/i/web/20260414170247.png?v=20261005)
 
-这张图可以用来解释本题的边界：哪些路径由代码预先确定，哪些下一步由模型结合结果选择。流程与角色的区别，也可以结合[Agent 面试题](../agent_interview.md)继续练。
+这张图可以用来解释本题的边界：哪些路径由代码预先确定，哪些下一步由模型结合结果选择。流程与角色的区别，也可以结合[Agent 面试题](docs/interview/llm/agent_interview.md)继续练。
 
 ### 九、后面的主要流程了解吗，还是只做意图识别？
 
@@ -165,7 +165,7 @@ SDD 是 Spec-Driven Development，可以理解为规约驱动开发：先把要�
 
 子 Agent 是执行组织方式，和 SDD 可以配合，但并非必需。读取独立模块、审查修改、梳理测试等任务适合分工；多个 Agent 同时改同一份接口定义，则容易冲突，还增加上下文重复和汇总成本。
 
-我会按任务是否独立、能否清楚验收来决定是否拆分，不会所有开发都开多个子 Agent。更完整的流程可以接着看[SDD 面试详解](../spec_driven_development_interview.md)。
+我会按任务是否独立、能否清楚验收来决定是否拆分，不会所有开发都开多个子 Agent。更完整的流程可以接着看[SDD 面试详解](docs/interview/llm/spec_driven_development_interview.md)。
 
 ![规约实现与验证反馈闭环](https://file1.kamacoder.com/i/web/2026-07-20_15-04-06.jpg?v=20261005)
 

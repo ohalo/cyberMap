@@ -7,7 +7,7 @@ tags: [DeepSeek, 大模型发布, AI编程, Agent, Codex, API]
 
 # DeepSeek V4-Flash正式版上线：Agent跑分82.7，能替代Codex主力模型吗？
 
-前面写 [DeepSeek V4发布](./deepseek-v4.md)、[V4 降价实测](./deepseek-v4-price.md) 时，卡哥的判断一直没变：V4-Flash 便宜，日常任务很香；但碰到长程 Agent 任务，不能只看参数和单次回答。
+前面写 [DeepSeek V4发布](docs/llm/news/deepseek-v4.md)、[V4 降价实测](docs/llm/news/deepseek-v4-price.md) 时，卡哥的判断一直没变：V4-Flash 便宜，日常任务很香；但碰到长程 Agent 任务，不能只看参数和单次回答。
 
 现在这件事有了新变量。
 
@@ -60,7 +60,7 @@ DeepSeek 已经把 Codex 接入文档放出来了：目前只有 `deepseek-v4-fl
 - 一次只换一个变量：同一个仓库、同一份任务说明、同一套测试，比较完成率、耗时和 Token 消耗。
 - 涉及生产、权限、资金、安全的改动，仍然保留人工 review 和 CI；**模型跑分再高，也不是发布审批。**
 
-如果你刚开始做这类工作流，可以先看 [Agent 到底是什么](../app/agent_intro.md) 和 [Agent 为什么容易翻车](../app/agent_failure_modes.md)。模型能力只是其中一环，工具边界、上下文和验证闭环更决定结果。
+如果你刚开始做这类工作流，可以先看 [Agent 到底是什么](docs/llm/app/agent_intro.md) 和 [Agent 为什么容易翻车](docs/llm/app/agent_failure_modes.md)。模型能力只是其中一环，工具边界、上下文和验证闭环更决定结果。
 
 ## 价格没变，峰谷定价要盯住
 

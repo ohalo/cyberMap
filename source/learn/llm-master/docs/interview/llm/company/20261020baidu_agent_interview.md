@@ -16,7 +16,7 @@ faq:
 
 > 面经时间：2026年9月24日
 
-前面那篇[阿里淘天 Agent 研发岗面经](./20260818alibaba_taotian_agent_interview.md)，重点是代码 Agent 如何读仓库、改文件、运行测试和完成交付。
+前面那篇[阿里淘天 Agent 研发岗面经](docs/interview/llm/company/20260818alibaba_taotian_agent_interview.md)，重点是代码 Agent 如何读仓库、改文件、运行测试和完成交付。
 
 这次看百度 Agent 开发岗。问题从个人背景和实习项目切入，接着追问：前端按钮和 Agent Chat 怎么分工，零散功能算 Skill 还是 Tool，十个工具怎么选，上千个工具又怎么办。后半场还有两道 Coding，以及 Java 集合、Go Channel。
 
@@ -67,7 +67,7 @@ faq:
 
 至于零散功能，我会看职责，不能按功能大小分类。`get_ticket`、`search_knowledge`、`create_ticket` 这种有明确输入输出、能被执行器调用的能力适合做 Tool；“排查登录故障”包含查现象、检索历史、核验证据和输出建议，更适合组织成 Skill。
 
-这里的 Skill 指可复用的任务指导与资源包，具体格式取决于实现，可以包含步骤、模板和脚本，也可以调用多个 Tool。**Tool 提供可执行动作，Skill 提供完成一类任务的方法；Skill 本身不授予执行权限。** 更细的边界可以看[Agent Skill 面试详解](../agent_skill_interview.md)。
+这里的 Skill 指可复用的任务指导与资源包，具体格式取决于实现，可以包含步骤、模板和脚本，也可以调用多个 Tool。**Tool 提供可执行动作，Skill 提供完成一类任务的方法；Skill 本身不授予执行权限。** 更细的边界可以看[Agent Skill 面试详解](docs/interview/llm/agent_skill_interview.md)。
 
 ![Agent Skill工程定位](https://file1.kamacoder.com/i/web/20260521103624_skill_01_positioning.png?v=20261005)
 
@@ -111,7 +111,7 @@ faq:
 
 压缩还不能破坏调用协议。尚未完成的工具请求及其对应结果应保持可关联，已完成的历史调用才适合整体归档。若创建工单的响应丢失，需要保留“结果未知”和请求标识，恢复后先查状态，不能被摘要改成“创建失败”再执行一次。
 
-更完整的上下文预算与按需读取，可以接着看[上下文窗口与 Token 管理面试详解](../claude_code_context_window_interview.md)。
+更完整的上下文预算与按需读取，可以接着看[上下文窗口与 Token 管理面试详解](docs/interview/llm/claude_code_context_window_interview.md)。
 
 
 ### 十、Coding：滑动窗口最大值

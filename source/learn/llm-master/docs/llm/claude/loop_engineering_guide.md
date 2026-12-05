@@ -9,7 +9,7 @@ tags: [Claude Code, AI编程, Agent, 大模型入门]
 
 录友们好，继续聊 Claude Code。
 
-上一篇 [动态工作流详解](./dynamic_workflows.md) 我们讲了 Claude 怎么自己现写 harness、把任务拆给一队 Claude 去干。这一篇往实战方向走：**你自己搭一套 Loop Engineering，从零到上线，完整的 14 步路线图。**
+上一篇 [动态工作流详解](docs/llm/claude/dynamic_workflows.md) 我们讲了 Claude 怎么自己现写 harness、把任务拆给一队 Claude 去干。这一篇往实战方向走：**你自己搭一套 Loop Engineering，从零到上线，完整的 14 步路线图。**
 
 这份路线图综合自 Anthropic 的工程文档、Addy Osmani 那篇全网 220w 人看过的 loop 工程长文，以及最近几篇带实测数据的研究。
 
@@ -49,9 +49,9 @@ Loop 很诱人，但它不是免费午餐。**它烧 token、要花时间搭、�
 
 **Worktrees——并行不打架。** 多个 Agent 同时干活，最怕改同一个文件。Git worktree 给每个 Agent 一份独立工作区，互不干扰。但 worktree 有 200-500ms 的 setup 开销，只在真需要并行修改文件时才用。
 
-**Skills——把背景写下来。** 项目用什么框架、有什么约定、踩过什么坑，写成一个 skill 存着，Agent 每轮直接读。这块我们在 [Claude Skills 实战](./claude_skills.md) 里讲得很透了。
+**Skills——把背景写下来。** 项目用什么框架、有什么约定、踩过什么坑，写成一个 skill 存着，Agent 每轮直接读。这块我们在 [Claude Skills 实战](docs/llm/claude/claude_skills.md) 里讲得很透了。
 
-**Connectors——连上真实工具链。** 通过 MCP 接上 GitHub、Linear/Jira、Slack、Sentry，loop 才算真正接入你的工作流。关于 MCP 协议本身，可以看 [MCP 协议详解](../app/mcp_protocol.md)。
+**Connectors——连上真实工具链。** 通过 MCP 接上 GitHub、Linear/Jira、Slack、Sentry，loop 才算真正接入你的工作流。关于 MCP 协议本身，可以看 [MCP 协议详解](docs/llm/app/mcp_protocol.md)。
 
 **Sub-agents——写的和验的分开。** 写代码的模型给自己打分太宽容。换一个带不同指令的第二个 Agent 来验收，能抓到第一个自我说服过去的问题。
 

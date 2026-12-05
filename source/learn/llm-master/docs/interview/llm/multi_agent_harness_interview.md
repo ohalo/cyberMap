@@ -999,4 +999,4 @@ Multi-Agent Harness 不是一天建成的。
 
 这就是 Harness 的价值。
 
-这篇讲的是多 Agent 的全局治理，几个相关方向可以连着看：Harness 的来龙去脉和六层组件看 [Harness Engineering 大厂面试题汇总](./harness_interview.md)；多个 Agent 之间到底怎么通信和编排看 [多 Agent 通信与编排面试详解](./multi_agent_communication_interview.md)；轨迹评估和可观测怎么落地看 [Agent Harness 可观测性面试详解](./agent_harness_observability_interview.md)；成本控制里的模型路由怎么设计看 [Agent 混合路由优化详解](./agent_hybrid_routing_interview.md)。
+这篇讲的是多 Agent 的全局治理，几个相关方向可以连着看：Harness 的来龙去脉和六层组件看 [Harness Engineering 大厂面试题汇总](docs/interview/llm/harness_interview.md)；多个 Agent 之间到底怎么通信和编排看 [多 Agent 通信与编排面试详解](docs/interview/llm/multi_agent_communication_interview.md)；轨迹评估和可观测怎么落地看 [Agent Harness 可观测性面试详解](docs/interview/llm/agent_harness_observability_interview.md)；成本控制里的模型路由怎么设计看 [Agent 混合路由优化详解](docs/interview/llm/agent_hybrid_routing_interview.md)。

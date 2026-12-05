@@ -16,7 +16,7 @@ faq:
 
 > 面经时间：2026年8月18日
 
-前面那篇[字节番茄小说 Agent 应用开发实习一面](./20260919bytedance_fanqie_agent_intern_interview.md)，重点是混合检索、多 Agent 编排和项目效果怎么衡量。
+前面那篇[字节番茄小说 Agent 应用开发实习一面](docs/interview/llm/company/20260919bytedance_fanqie_agent_intern_interview.md)，重点是混合检索、多 Agent 编排和项目效果怎么衡量。
 
 这次看阿里淘天 Agent 研发岗。面试官抓住一个代码 Agent 项目，沿着“需求怎么进来、代码在哪读、模型返回什么、谁负责执行、改完怎么提交”连续往下问，后半场再切到 Java 基础。
 
@@ -104,7 +104,7 @@ faq:
 
 ![代码上下文逐步收敛](https://file1.kamacoder.com/i/web/20260523142705_claude_grep_03_tool_triad_compressed.png?v=20261005)
 
-更完整的取舍，可以看[代码 Agent 为什么需要 grep 和 RAG](../claude_code_grep_rag_interview.md)。
+更完整的取舍，可以看[代码 Agent 为什么需要 grep 和 RAG](docs/interview/llm/claude_code_grep_rag_interview.md)。
 
 ### 五、要改某个项目的代码，怎么做？
 
@@ -290,7 +290,7 @@ public class AlternateABC {
 
 ![RAG分块粒度取舍](https://file1.kamacoder.com/i/web/20260512175454_04.png?v=20261005)
 
-分块和召回的联动问题，可以继续看[RAG 落地最难的地方在哪](../rag_hardest_parts_interview.md)。
+分块和召回的联动问题，可以继续看[RAG 落地最难的地方在哪](docs/interview/llm/rag_hardest_parts_interview.md)。
 
 ### 十七、召回的分片不完整怎么办？
 
@@ -327,7 +327,7 @@ public class AlternateABC {
 
 长文档还可以构建章节摘要和层级索引，先定位主题再下钻原文。摘要适合路由，具体结论仍要核对原文，避免摘要遗漏限定条件。
 
-这些方法并不都排斥分片，图节点也可能关联原文块。**RAG 的关键是先取回任务相关的外部证据，再辅助生成，不是必须把文件按固定长度切成向量。** 图检索的适用范围可以看[GraphRAG 面试详解](../graphrag_interview.md)。
+这些方法并不都排斥分片，图节点也可能关联原文块。**RAG 的关键是先取回任务相关的外部证据，再辅助生成，不是必须把文件按固定长度切成向量。** 图检索的适用范围可以看[GraphRAG 面试详解](docs/interview/llm/graphrag_interview.md)。
 
 ### 二十、AI 方面还有哪些探索和学习？
 
@@ -345,7 +345,7 @@ public class AlternateABC {
 
 比如模型申请运行测试，Harness 要决定这个命令能否执行、在哪执行、多久超时、日志返回多少；进程失败后，是重试、回到定位阶段，还是报告阻塞。模型负责提出动作，执行层控制动作如何落地。
 
-概念和常见追问可以对照[Harness Engineering 面试题](../harness_interview.md)。
+概念和常见追问可以对照[Harness Engineering 面试题](docs/interview/llm/harness_interview.md)。
 
 ### 二十二、Harness 相比 MCP、ReAct 多了什么？
 
@@ -377,7 +377,7 @@ ReAct 也可以运行在完善的 Harness 里。它没有禁止这些工程能�
 
 ![Agent与Harness控制边界](https://file1.kamacoder.com/i/web/20260519175445_harness_stable_03_control_boundary.png?v=20261005)
 
-这些机制把一部分约束变成执行系统的硬边界，降低越权、重复执行和虚假完成的概率。更多实现细节见[Multi-Agent Harness 面试详解](../multi_agent_harness_interview.md)。
+这些机制把一部分约束变成执行系统的硬边界，降低越权、重复执行和虚假完成的概率。更多实现细节见[Multi-Agent Harness 面试详解](docs/interview/llm/multi_agent_harness_interview.md)。
 
 ### 二十四、Java 类从字节码到内存，经历了什么？
 
@@ -495,15 +495,15 @@ CPU 的 L1、L2、L3 则由硬件按缓存行管理。通常越靠近核心容�
 
 ### 这场面试真正考什么？
 
-如果想继续练“撤掉人工审核后怎么验收”，可以看[美团 AI-Agent 开发秋招一面](./20261015meituan_agent_campus_interview.md)：从 Markdown 记忆更新追问到多工具调度、错误放行率，以及评测集、归因和回归门禁。
+如果想继续练“撤掉人工审核后怎么验收”，可以看[美团 AI-Agent 开发秋招一面](docs/interview/llm/company/20261015meituan_agent_campus_interview.md)：从 Markdown 记忆更新追问到多工具调度、错误放行率，以及评测集、归因和回归门禁。
 
-如果想练习资料问答项目的设计取舍，可以看[阿里千问 AI 应用研发一面](./20261015alibaba_qianwen_rag_interview.md)：从 CSV 解析、混合检索问到私人 RAG 为什么需要权限，以及 Harness 的数据到底怎么走。
+如果想练习资料问答项目的设计取舍，可以看[阿里千问 AI 应用研发一面](docs/interview/llm/company/20261015alibaba_qianwen_rag_interview.md)：从 CSV 解析、混合检索问到私人 RAG 为什么需要权限，以及 Harness 的数据到底怎么走。
 
-如果想把 RAG 检索继续往下讲，可以练[美团 Agent 开发日常实习面经](./20261021meituan_agent_intern_interview.md)：不考虑 Token 消耗时怎么比较 RAG 与 grep，短 Query 如何评测，以及知识更新与冲突证据如何处理。
+如果想把 RAG 检索继续往下讲，可以练[美团 Agent 开发日常实习面经](docs/interview/llm/company/20261021meituan_agent_intern_interview.md)：不考虑 Token 消耗时怎么比较 RAG 与 grep，短 Query 如何评测，以及知识更新与冲突证据如何处理。
 
-执行链路讲清楚后，可以接着练[快手 Agent 开发一面](./20260928kuaishou_agent_interview.md)：为什么不用多 Agent、代码知识库为什么不用图，以及可观测性指标和 QPS 提升怎么验证。
+执行链路讲清楚后，可以接着练[快手 Agent 开发一面](docs/interview/llm/company/20260928kuaishou_agent_interview.md)：为什么不用多 Agent、代码知识库为什么不用图，以及可观测性指标和 QPS 提升怎么验证。
 
-如果想继续练工具规模和入口设计，可以看[百度 Agent 开发岗面经](./20261020baidu_agent_interview.md)，从前端与 Chat 分工追问到上千工具的路由，以及长对话中的状态保留。
+如果想继续练工具规模和入口设计，可以看[百度 Agent 开发岗面经](docs/interview/llm/company/20261020baidu_agent_interview.md)，从前端与 Chat 分工追问到上千工具的路由，以及长对话中的状态保留。
 
 前半场问“模型返回什么”，后半场问“第二个任务会不会复用线程”，其实都要求你把执行过程讲准确。
 

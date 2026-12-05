@@ -11,7 +11,7 @@ tags: [大模型应用, 大模型微调, SFT, RLHF, DPO, 大模型面试]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇我们讲了 [Agent 怎么评估](./agent_evaluation.md)。
+上一篇我们讲了 [Agent 怎么评估](docs/llm/app/agent_evaluation.md)。
 
 评估这件事很重要，因为大模型应用不是“看起来能答”就算完成。
 
@@ -60,7 +60,7 @@ tags: [大模型应用, 大模型微调, SFT, RLHF, DPO, 大模型面试]
 
 这类东西硬训进模型里，后面规则一变，模型参数里的旧知识还在，很难清干净。
 
-之前讲 [为什么有了大模型还需要 RAG](./why_rag.md) 时说过，RAG 更适合处理外部知识、私有知识、动态知识。
+之前讲 [为什么有了大模型还需要 RAG](docs/llm/app/why_rag.md) 时说过，RAG 更适合处理外部知识、私有知识、动态知识。
 
 微调更适合处理另外一类问题：
 

@@ -16,11 +16,11 @@ faq:
 
 > 面经时间：2026年9月28日
 
-前面那篇[阿里淘天 Agent 研发岗面经](./20260818alibaba_taotian_agent_interview.md)，重点是代码 Agent 从读仓库、改文件到运行验证的执行过程。
+前面那篇[阿里淘天 Agent 研发岗面经](docs/interview/llm/company/20260818alibaba_taotian_agent_interview.md)，重点是代码 Agent 从读仓库、改文件到运行验证的执行过程。
 
 这次看快手 Agent 开发一面，追问进一步落到了技术选型和验证依据。
 
-如果想把可观测性继续展开到统一采集协议、查询优化和评测回放，可以接着看[小红书 AI 研发一面](./20261012xiaohongshu_ai_engineer_interview.md)，里面补充了这条链路的口述参考，也保留了候选人面对质疑时的现场交锋。
+如果想把可观测性继续展开到统一采集协议、查询优化和评测回放，可以接着看[小红书 AI 研发一面](docs/interview/llm/company/20261012xiaohongshu_ai_engineer_interview.md)，里面补充了这条链路的口述参考，也保留了候选人面对质疑时的现场交锋。
 
 ![](https://file1.kamacoder.com/i/web/20261021114858.jpg?v=20261005)
 
@@ -69,11 +69,11 @@ faq:
 
 ![ReAct任务执行循环](https://file1.kamacoder.com/i/web/20260414171449.png?v=20261005)
 
-图里的模型与工具循环已经能承载多步任务。要不要拆成多个 Agent，可以继续对照[Multi-Agent Harness 面试详解](../multi_agent_harness_interview.md)看协调和隔离成本。
+图里的模型与工具循环已经能承载多步任务。要不要拆成多个 Agent，可以继续对照[Multi-Agent Harness 面试详解](docs/interview/llm/multi_agent_harness_interview.md)看协调和隔离成本。
 
 ### 三、MCP 调用和本地 CLI 调用有什么区别，各有什么优缺点？
 
-我先区分层次：**MCP 是接入协议，CLI 是程序的命令行入口，两者可以配合使用。** MCP 服务既能通过 stdio 在本地启动，也能通过 Streamable HTTP 提供服务，所以不能把 MCP 等同于远程调用。接入方式可以结合本站的 [MCP 协议详解](../../../llm/app/mcp_protocol.md)理解。
+我先区分层次：**MCP 是接入协议，CLI 是程序的命令行入口，两者可以配合使用。** MCP 服务既能通过 stdio 在本地启动，也能通过 Streamable HTTP 提供服务，所以不能把 MCP 等同于远程调用。接入方式可以结合本站的 [MCP 协议详解](docs/llm/app/mcp_protocol.md)理解。
 
 以搜代码为例，执行器可以直接启动 `rg`，也可以调用 MCP 暴露的 `search_code`，由服务端在内部运行 `rg`。模型提出调用请求后，都需要宿主侧校验并执行，模型不会因为看见工具定义就获得操作系统权限。
 
@@ -90,7 +90,7 @@ faq:
 
 ### 四、Agent 的可观测性怎么做，指标是怎么得出的？
 
-我会把一次任务关联成一条 Trace，模型请求、检索、工具执行和验收分别记录 Span，再关联日志与指标。跨进程或队列传递 Trace 上下文，才能从“最终失败”追到具体哪一步；Trace 的记录与回放可以结合本站的[Agent Harness 可观测性面试详解](../agent_harness_observability_interview.md)理解。
+我会把一次任务关联成一条 Trace，模型请求、检索、工具执行和验收分别记录 Span，再关联日志与指标。跨进程或队列传递 Trace 上下文，才能从“最终失败”追到具体哪一步；Trace 的记录与回放可以结合本站的[Agent Harness 可观测性面试详解](docs/interview/llm/agent_harness_observability_interview.md)理解。
 
 工具层记录调用 ID、工具名、脱敏后的参数、开始结束时间、退出码、超时和重试；模型层记录模型与 Prompt 版本、usage、错误和流式响应时间；任务层记录基线 commit、检索到的路径、补丁和最终验收状态。长文本可以保存受控引用，没必要把所有原始内容塞进指标标签，也不依赖模型内部思维过程。
 
@@ -105,7 +105,7 @@ faq:
 
 比如 `rg` 正常退出只证明搜索过程完成，不证明找到了正确实现；测试命令返回成功，也不证明覆盖了全部需求。**工具成功、测试通过和任务完成，是三种不同的状态。**
 
-指标还要交代统计窗口、样本来源、重试口径和版本。全量计数器用于算总体比例，采样 Trace 用于分析个案；如果 Trace 特意保留更多失败样本，就不能直接用它计算总体失败率。更完整的记录字段和回放方法，可以看[Agent Harness 可观测性面试详解](../agent_harness_observability_interview.md)。
+指标还要交代统计窗口、样本来源、重试口径和版本。全量计数器用于算总体比例，采样 Trace 用于分析个案；如果 Trace 特意保留更多失败样本，就不能直接用它计算总体失败率。更完整的记录字段和回放方法，可以看[Agent Harness 可观测性面试详解](docs/interview/llm/agent_harness_observability_interview.md)。
 
 <!-- drawio源文件: ../drawio/agent_observability_02_scope.drawio -->
 ![Agent可观测性采集范围](https://file1.kamacoder.com/i/web/20260602120022_agent_observability_02_scope_compressed.png?v=20261005)
@@ -118,7 +118,7 @@ faq:
 
 代码任务里，能用编译、测试、静态检查和 Diff 规则判断的条件，我会先用这些客观检查。LLM 再看测试难覆盖的部分，比如解释有没有引用真实证据、修改有没有超出需求。**编译失败不能靠一个“代码质量 9 分”抵消。**
 
-人工标注时先写清评分标准和失败示例，让多人独立标注一部分共同样本，分歧再讨论。模型评测固定评委模型、Prompt 和评分规则，要求给证据；做 A/B 比较时交换答案顺序、隐藏方案名称，并检查重复评测是否稳定。同时要检查评委是否偏好靠前的答案、更长的文字或与自身风格相近的输出。评委的使用边界，可以继续看本站的[Agent 幻觉约束与输出校验](../agent_hallucination_control_interview.md)。
+人工标注时先写清评分标准和失败示例，让多人独立标注一部分共同样本，分歧再讨论。模型评测固定评委模型、Prompt 和评分规则，要求给证据；做 A/B 比较时交换答案顺序、隐藏方案名称，并检查重复评测是否稳定。同时要检查评委是否偏好靠前的答案、更长的文字或与自身风格相近的输出。评委的使用边界，可以继续看本站的[Agent 幻觉约束与输出校验](docs/interview/llm/agent_hallucination_control_interview.md)。
 
 我会在独立保留的人工标注集上，检查模型判断的一致率，以及把失败错判为成功的比例。调评委 Prompt 的样本和最终验收样本要分开。模型判高分但测试失败、两种评委结论冲突的任务，进入人工复核，评测分数也不直接等同于真实用户满意度。
 
@@ -133,7 +133,7 @@ faq:
 
 所以我不会说“图没有用”，而是用查询集判断收益。若主要失败来自自然语言召回，就优化切分、混合检索和重排；若主要失败来自调用链缺失，就加符号跳转或调用图扩展。图、关键词和向量也能组合，并非只能选一个。
 
-对比时看标注集上的 Recall@K、证据完整性、最终回答正确性，以及索引更新延迟、查询耗时和维护成本。取舍可以结合[代码 Agent 为什么需要 grep 和 RAG](../claude_code_grep_rag_interview.md)与[GraphRAG 面试题](../graphrag_interview.md)继续理解，不能只用“图更复杂”代替分析。
+对比时看标注集上的 Recall@K、证据完整性、最终回答正确性，以及索引更新延迟、查询耗时和维护成本。取舍可以结合[代码 Agent 为什么需要 grep 和 RAG](docs/interview/llm/claude_code_grep_rag_interview.md)与[GraphRAG 面试题](docs/interview/llm/graphrag_interview.md)继续理解，不能只用“图更复杂”代替分析。
 
 ### 八、KV Cache 的原理是什么，工程侧怎样提升复用？
 
@@ -150,7 +150,7 @@ faq:
 
 前缀复用要求 Token 前缀相同，并满足引擎对模型权重、适配器、位置编码等配置的兼容要求；只是“意思差不多”不能直接复用。路由到保存缓存的实例有助于命中，但还要平衡排队和负载。缓存也会被淘汰，权限或租户隔离要求不能为了命中率被绕过。
 
-PagedAttention 的分页管理有助于减少显存浪费和管理共享块，但不能等同于“自动获得更多相同前缀”。量化、卸载也属于容量或存储取舍，需要分别评估精度与搬运成本。缓存与显存管理的关系，可以继续看本站的 [KV Cache 与 PagedAttention 详解](../../../llm/app/kv_cache_paged_attention.md)。
+PagedAttention 的分页管理有助于减少显存浪费和管理共享块，但不能等同于“自动获得更多相同前缀”。量化、卸载也属于容量或存储取舍，需要分别评估精度与搬运成本。缓存与显存管理的关系，可以继续看本站的 [KV Cache 与 PagedAttention 详解](docs/llm/app/kv_cache_paged_attention.md)。
 
 我会同时看缓存命中 Token 占可缓存输入 Token 的比例、冷暖请求的首 Token 延迟、端到端延迟、显存和吞吐，记录请求长度与并发。不能只报命中率，也不能把答案缓存、会话记忆和 KV Cache 当成一个东西。
 

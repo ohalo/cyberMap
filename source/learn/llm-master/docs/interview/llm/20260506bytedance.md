@@ -35,7 +35,7 @@ tags: ["面经", "大模型", "Agent开发"]
 
 从他的面经里也能看出来，大厂对agent开发这一新兴岗位的要求。 
 
-这次四面覆盖的考点很全，每个方向卡码笔记都有对应的深度拆解，可以对照着补：[Agent 大厂面试题汇总](./agent_interview.md)（ReAct、Function Calling、MCP）、[RAG 大厂面试题汇总](./rag_interview.md)（检索、Rerank、幻觉）、[SFT、RLHF、DPO 面试详解](./finetuning_sft_rlhf_interview.md)（微调）、[Agent Skill 面试详解](./agent_skill_interview.md)（能力复用）、[Agent 混合路由优化详解](./agent_hybrid_routing_interview.md)（限流路由）、[Agent 系统如何约束大模型幻觉](./agent_hallucination_control_interview.md)（幻觉控制）。如果想看面试官围着一个项目连续追问指标、三层记忆、DAG 编排和 Token 治理，可以接着读[字节番茄小说 Agent 应用开发实习一面](./bytedance_fanqie_agent_intern_interview.md)。
+这次四面覆盖的考点很全，每个方向卡码笔记都有对应的深度拆解，可以对照着补：[Agent 大厂面试题汇总](docs/interview/llm/agent_interview.md)（ReAct、Function Calling、MCP）、[RAG 大厂面试题汇总](docs/interview/llm/rag_interview.md)（检索、Rerank、幻觉）、[SFT、RLHF、DPO 面试详解](docs/interview/llm/finetuning_sft_rlhf_interview.md)（微调）、[Agent Skill 面试详解](docs/interview/llm/agent_skill_interview.md)（能力复用）、[Agent 混合路由优化详解](docs/interview/llm/agent_hybrid_routing_interview.md)（限流路由）、[Agent 系统如何约束大模型幻觉](docs/interview/llm/agent_hallucination_control_interview.md)（幻觉控制）。如果想看面试官围着一个项目连续追问指标、三层记忆、DAG 编排和 Token 治理，可以接着读[字节番茄小说 Agent 应用开发实习一面](docs/interview/llm/bytedance_fanqie_agent_intern_interview.md)。
 
 下面是他在[知识星球](https://programmercarl.com/other/kstar.html)里分享的面经经历、心得，以及面试题。
 

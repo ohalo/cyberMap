@@ -9,7 +9,7 @@ tags: [Claude Code, AI编程, 代码迁移, 多Agent, Agent, 大模型入门]
 
 今天聊 Claude Code的最新博客。
 
-前面我们在 [动态工作流](./dynamic_workflows.md) 里讲过，Claude 可以现场写 harness，把任务拆给一队 Agent；又在 [Loop Engineering 实战](./loop_engineering_guide.md) 里讲了怎么用测试、状态和停止条件守住循环。
+前面我们在 [动态工作流](docs/llm/claude/dynamic_workflows.md) 里讲过，Claude 可以现场写 harness，把任务拆给一队 Agent；又在 [Loop Engineering 实战](docs/llm/claude/loop_engineering_guide.md) 里讲了怎么用测试、状态和停止条件守住循环。
 
 Anthropic 最新这篇博客（https://claude.com/blog/ai-code-migration），正好给了一个最硬的生产案例：**拿 Claude Code 迁移整套编程语言，而且不是几千行 Demo，是百万行生产代码。**
 

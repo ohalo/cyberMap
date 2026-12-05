@@ -17,7 +17,7 @@ meta:
 
 这篇文章已经移到大模型动态栏目：
 
-[Claude Code为什么针对中国IP封号](../news/claude_code_china_ip_ban.md)
+[Claude Code为什么针对中国IP封号](docs/llm/news/claude_code_china_ip_ban.md)
 
 <script>
 if (typeof window !== 'undefined') {

@@ -9,11 +9,11 @@ tags: ["Transformer", "核心组件", "大模型原理"]
 
 前面几篇文章我们把 Transformer 的核心组件一个个拆开讲了:
 
-- [Attention 到底在干嘛](./qkv.md)——Q、K、V 的直觉含义
-- [Attention 计算全过程](./qkv_cal.md)——从 QK^T 到 Softmax 到加权求和
-- [Multi-Head Attention](./mha.md)——为什么要用多个头,怎么拆分和拼接
-- [位置编码](./pos_encode.md)——Transformer 怎么知道词的顺序
-- [残差连接、LayerNorm、FFN](./ffn_ln.md)——三个缺一不可的配角
+- [Attention 到底在干嘛](docs/llm/transformer/qkv.md)——Q、K、V 的直觉含义
+- [Attention 计算全过程](docs/llm/transformer/qkv_cal.md)——从 QK^T 到 Softmax 到加权求和
+- [Multi-Head Attention](docs/llm/transformer/mha.md)——为什么要用多个头,怎么拆分和拼接
+- [位置编码](docs/llm/transformer/pos_encode.md)——Transformer 怎么知道词的顺序
+- [残差连接、LayerNorm、FFN](docs/llm/transformer/ffn_ln.md)——三个缺一不可的配角
 
 这篇文章我们把焦点放在最关键的地方:**一层 Transformer Block 到底长什么样?这些组件是怎么串起来的?**
 

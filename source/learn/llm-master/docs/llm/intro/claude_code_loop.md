@@ -17,7 +17,7 @@ meta:
 
 这篇文章已经移到 Claude 学习专栏：
 
-[Claude Code作者说“不写Prompt，写Loop”](../claude/claude_code_loop.md)
+[Claude Code作者说“不写Prompt，写Loop”](docs/llm/claude/claude_code_loop.md)
 
 <script>
 if (typeof window !== 'undefined') {

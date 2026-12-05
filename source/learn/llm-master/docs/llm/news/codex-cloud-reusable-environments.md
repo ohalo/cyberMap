@@ -110,7 +110,7 @@ Reusable Environment 的价值，就是把“这项目到底怎么跑起来”�
 
 **模型负责想，机器负责跑。机器不够，Agent 再聪明也只能等。**
 
-国内录友如果卡在 ChatGPT 会员付款，可以直接看这篇：[国内ChatGPT充值教程2026：支付宝微信开通Plus全方案](/ai/chatgpt/recharge.md)。充值方式这里不单独展开。
+国内录友如果卡在 ChatGPT 会员付款，可以直接看这篇：[国内ChatGPT充值教程2026：支付宝微信开通Plus全方案](docs/ai/chatgpt/recharge.md)。充值方式这里不单独展开。
 
 ## 五、怎么把一个项目真正搬进Codex Cloud
 
@@ -174,7 +174,7 @@ Codex 现在不是只有一种工作方式。
 
 第一，云端任务不会自动拿到你本地的文件、正在运行的进程、浏览器登录状态和 VPN。缺什么服务，要在云环境里单独配置。
 
-第二，当前 OpenAI 官方文档仍把 **Computer Use 和浏览器操作**列在云环境暂不支持的能力里。桌面端 [Codex Record & Replay](./codex-record-replay.md) 能做的事，不代表 Cloud 全都能做。
+第二，当前 OpenAI 官方文档仍把 **Computer Use 和浏览器操作**列在云环境暂不支持的能力里。桌面端 [Codex Record & Replay](docs/llm/news/codex-record-replay.md) 能做的事，不代表 Cloud 全都能做。
 
 第三，仓库里的 Skills 可以给云任务使用，但你电脑上的个人 Skills 不会自动同步过去。团队真正依赖的规则和技能，最好跟仓库一起维护。
 

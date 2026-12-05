@@ -11,7 +11,7 @@ tags: ["大模型应用", "AI Agent", "Agent评估", "大模型面试", "LLM评�
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇我们讲了 [Agent 的记忆](./agent_memory.md)。
+上一篇我们讲了 [Agent 的记忆](docs/llm/app/agent_memory.md)。
 
 短期记忆、Session State、长期记忆、RAG，不是几个时髦名词。
 
@@ -311,7 +311,7 @@ Agent B：
 
 这通常说明 Agent 缺少失败记忆。
 
-前面 [Agent 为什么容易翻车](./agent_failure_modes.md) 里讲死循环，本质就是这个。
+前面 [Agent 为什么容易翻车](docs/llm/app/agent_failure_modes.md) 里讲死循环，本质就是这个。
 
 ### 4. 关键路径长度
 

@@ -46,7 +46,7 @@ tags: [RAG面经, 大模型面试, LLM面试, AI求职, 大模型求职]
 
 ## 一、三个难点，级联放大
 
-先看 RAG 的完整链路（向量检索、Rerank、Chunk 这些基础概念如果还不熟，建议先看 [RAG 大厂面试题汇总](./rag_interview.md)）：用户提问 → 检索相关文档 → 把文档和问题一起丢给大模型 → 大模型生成回答。
+先看 RAG 的完整链路（向量检索、Rerank、Chunk 这些基础概念如果还不熟，建议先看 [RAG 大厂面试题汇总](docs/interview/llm/rag_interview.md)）：用户提问 → 检索相关文档 → 把文档和问题一起丢给大模型 → 大模型生成回答。
 
 这个链路看似简单，实际每个环节都有坑：
 
@@ -171,7 +171,7 @@ Top-K 参数的选取是个经典取舍：
 
 混合检索 + Rerank 是目前工业界的标配方案，效果比单独用关键词或语义检索都好。
 
-但如果知识本身是图状的——实体之间多跳关联、需要全局归纳，向量召回再怎么调也会碰天花板，这时候得换知识图谱检索的思路，见 [GraphRAG 与 LightRAG 大厂面试题汇总](./graphrag_interview.md)。
+但如果知识本身是图状的——实体之间多跳关联、需要全局归纳，向量召回再怎么调也会碰天花板，这时候得换知识图谱检索的思路，见 [GraphRAG 与 LightRAG 大厂面试题汇总](docs/interview/llm/graphrag_interview.md)。
 
 
 ## 四、生成忠实度：最容易被忽视的难点
@@ -184,7 +184,7 @@ Top-K 参数的选取是个经典取舍：
 
 比如文档写的是"退货需在7天内申请，且商品未拆封"，模型回答"退货需在7天内申请"——这还OK。但有的模型会接着说"超过7天也可以联系客服协商处理"——文档里根本没这句话，模型自己"补"的。
 
-**这种幻觉最危险，因为它和正确信息混在一起，用户很难分辨。** RAG 只是幻觉的一个来源，Agent 系统里还有工具调用、多轮上下文等更多触发点，系统性的幻觉约束思路见 [Agent 系统如何约束大模型幻觉](./agent_hallucination_control_interview.md)。
+**这种幻觉最危险，因为它和正确信息混在一起，用户很难分辨。** RAG 只是幻觉的一个来源，Agent 系统里还有工具调用、多轮上下文等更多触发点，系统性的幻觉约束思路见 [Agent 系统如何约束大模型幻觉](docs/interview/llm/agent_hallucination_control_interview.md)。
 
 实际解法：
 
@@ -195,7 +195,7 @@ Top-K 参数的选取是个经典取舍：
 
 ### Lost in the Middle：关键信息被淹没
 
-[Transformer大厂面试题汇总](./transformer_interview.md) 里讲过 "Lost in the Middle" 现象：大模型对上下文中间位置的信息关注度最低。
+[Transformer大厂面试题汇总](docs/interview/llm/transformer_interview.md) 里讲过 "Lost in the Middle" 现象：大模型对上下文中间位置的信息关注度最低。
 
 RAG 场景里，检索到的多篇文档拼接后塞进 Prompt，关键信息可能恰好落在中间位置。模型"看到了"但"没注意到"，生成时忽略了最重要的那段文档。
 

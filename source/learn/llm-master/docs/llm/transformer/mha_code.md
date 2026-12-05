@@ -7,7 +7,7 @@ tags: [Transformer, 手撕代码, 面试]
 
 # 手撕Multi-Head Attention：拆分、并行、拼接三步走
 
-上一篇[《手撕Attention》](./attention_code.md)从零实现了 Scaled Dot-Product Attention，走完了 Q、K、V → Softmax → 加权求和的完整流程。
+上一篇[《手撕Attention》](docs/llm/transformer/attention_code.md)从零实现了 Scaled Dot-Product Attention，走完了 Q、K、V → Softmax → 加权求和的完整流程。
 
 但面试官会继续问：**"单头 Attention 有什么问题？Multi-Head 怎么实现？为什么要有输出投影 W_O？"**
 

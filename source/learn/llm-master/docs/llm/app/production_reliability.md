@@ -11,7 +11,7 @@ tags: [大模型应用, 大模型部署, LLM网关, 稳定性, 可观测性, 灰
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《大模型服务怎么压测？TTFT、TPOT、吞吐与Goodput》](./stress_testing.md)讲了怎么用真实负载找到容量拐点。
+上一篇[《大模型服务怎么压测？TTFT、TPOT、吞吐与Goodput》](docs/llm/app/stress_testing.md)讲了怎么用真实负载找到容量拐点。
 
 但压测通过，只能证明这套配置在测试窗口里扛得住。真正上线后，还会遇到租户突发流量、上游超时、供应商限流、模型版本漂移、Prompt改坏、工具误调用和单副本故障。
 

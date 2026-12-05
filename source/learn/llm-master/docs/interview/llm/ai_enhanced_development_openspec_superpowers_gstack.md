@@ -7,11 +7,11 @@ tags: [AI编程面经, Agent工程化, 大模型面试, LLM面试, AI求职]
 
 # AI增强开发三件套：OpenSpec、Superpowers、gstack怎么把 Vibe Coding 拉回工程交付
 
-前面我们聊过 [Vibe Coding](./vibe_coding_interview.md)，讲的是 AI 编程时代，程序员的优势不是比 AI 写得好，而是让 AI 写得更对、更稳、更可控。
+前面我们聊过 [Vibe Coding](docs/interview/llm/vibe_coding_interview.md)，讲的是 AI 编程时代，程序员的优势不是比 AI 写得好，而是让 AI 写得更对、更稳、更可控。
 
-如果你更关心真实项目里最容易翻车的 Git 恢复点、数据库备份、代码和数据隔离、线上环境差异，可以先看 [Vibe Coding 避坑指南](./vibe_coding_backup_engineering.md)。那篇讲的是底线，这篇讲的是进一步工程化。
+如果你更关心真实项目里最容易翻车的 Git 恢复点、数据库备份、代码和数据隔离、线上环境差异，可以先看 [Vibe Coding 避坑指南](docs/interview/llm/vibe_coding_backup_engineering.md)。那篇讲的是底线，这篇讲的是进一步工程化。
 
-后面又聊过 [Claude Code 深度解析](./claude_code_deep_dive.md)，把 Agent Loop、工具调用、上下文管理、安全机制都拆了一遍。
+后面又聊过 [Claude Code 深度解析](docs/interview/llm/claude_code_deep_dive.md)，把 Agent Loop、工具调用、上下文管理、安全机制都拆了一遍。
 
 再往前走一步，问题就来了：
 
@@ -181,7 +181,7 @@ AI 增强开发三件套，就是把这些工程动作外化出来。
 
 OpenSpec 解决的第一个问题是：**需求太模糊。**
 
-如果你想把这里的“规格驱动”继续往下挖，搞清楚它为什么在 AI 编程时代重新流行、和 PRD/TDD/BDD 有什么区别、完整流程怎么落地，可以接着看 [Spec-Driven Development 规约驱动开发详解](./spec_driven_development_interview.md)。
+如果你想把这里的“规格驱动”继续往下挖，搞清楚它为什么在 AI 编程时代重新流行、和 PRD/TDD/BDD 有什么区别、完整流程怎么落地，可以接着看 [Spec-Driven Development 规约驱动开发详解](docs/interview/llm/spec_driven_development_interview.md)。
 
 AI 最怕的不是需求复杂，而是需求含糊。
 

@@ -7,7 +7,7 @@ tags: ["Transformer", "Attention", "大模型原理"]
 
 # Attention计算全过程:从QK转置到Softmax加权求和一步步拆解
 
-上一篇[《Attention到底在干嘛?为什么它是Transformer的核心》](./qkv.md)讲了 Q、K、V 的直觉含义——Query 在问"我该注意谁",Key 在回答"注意我",Value 是真正的信息。
+上一篇[《Attention到底在干嘛?为什么它是Transformer的核心》](docs/llm/transformer/qkv.md)讲了 Q、K、V 的直觉含义——Query 在问"我该注意谁",Key 在回答"注意我",Value 是真正的信息。
 
 但到了面试里,面试官不会只让你讲直觉,一定会追问:**Attention 是怎么算出来的?QK^T 那一步为什么要转置?为什么要除以根号d?Softmax 之后得到的权重矩阵是什么维度?**
 
@@ -255,4 +255,4 @@ Attention 的计算过程看起来复杂,本质是四个步骤:算相似度、�
 
 把每一步的输入输出维度、数值变化、设计目的讲清楚,面试官才会觉得你真的懂 Attention,而不是背公式。
 
-下一篇[《Multi-Head Attention:为什么一个头不够,多头怎么拆分和拼接》](./mha.md)我们来聊聊多头注意力,看看为什么 Transformer 要同时用多个 Attention 头,点个关注不迷路～
+下一篇[《Multi-Head Attention:为什么一个头不够,多头怎么拆分和拼接》](docs/llm/transformer/mha.md)我们来聊聊多头注意力,看看为什么 Transformer 要同时用多个 Attention 头,点个关注不迷路～

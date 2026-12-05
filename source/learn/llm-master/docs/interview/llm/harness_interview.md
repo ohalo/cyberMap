@@ -219,7 +219,7 @@ MCP（Model Context Protocol）本质上就是在做工具层的标准化，让�
 
 Agent 的本质，说白了就是一个 **for 循环**：思考一步 → 行动一步 → 观察结果 → 再思考下一步。经典名字叫 ReAct（Reasoning + Acting）。
 
-但魔鬼藏在这个循环里。Agent 经常翻车的场景是：每一步它都会做，但把所有步骤串起来之后就不会了。它知道拉数据、知道写摘要，但不知道应该先拉全量再逐个分析，最后交付给你的经常是一堆半成品。把这个循环本身工程化（上下文、状态、预算、工具、终止怎么治理），就是 Loop Engineering，Loop 可以说是 Harness 的心脏，单独展开见 [从 ReAct 到 Loop Engineering](./loop_engineering_interview.md)。
+但魔鬼藏在这个循环里。Agent 经常翻车的场景是：每一步它都会做，但把所有步骤串起来之后就不会了。它知道拉数据、知道写摘要，但不知道应该先拉全量再逐个分析，最后交付给你的经常是一堆半成品。把这个循环本身工程化（上下文、状态、预算、工具、终止怎么治理），就是 Loop Engineering，Loop 可以说是 Harness 的心脏，单独展开见 [从 ReAct 到 Loop Engineering](docs/interview/llm/loop_engineering_interview.md)。
 
 这一层的职责就是**给模型一条明确的工作轨道**，让它知道"我现在在哪一步，下一步该干啥"。
 
@@ -520,7 +520,7 @@ Agent = Model + Harness。换模型提升天花板，搭 Harness 提升落地能
 
 **会搭 Agent 的人越来越多，但能让 Agent 在生产环境稳定运行的人，才是稀缺的**。
 
-顺着这条线继续深挖：想先建立从技术架构到组织人才的整体认识，看 [生产级 Agent 全景面试详解](./production_agent_architecture_harness_org_talent.md)；Agent 的底层原理和协议体系看 [Agent 大厂面试题汇总](./agent_interview.md)；多 Agent 场景下 Harness 怎么编排调度看 [Multi-Agent Harness 面试详解](./multi_agent_harness_interview.md)；怎么给 Agent 装上"仪表盘"做可观测看 [Agent Harness 可观测性面试详解](./agent_harness_observability_interview.md)；几个主流框架的 Harness 实现对比看 [Agent 框架横评](./agent_framework_comparison.md)。
+顺着这条线继续深挖：想先建立从技术架构到组织人才的整体认识，看 [生产级 Agent 全景面试详解](docs/interview/llm/production_agent_architecture_harness_org_talent.md)；Agent 的底层原理和协议体系看 [Agent 大厂面试题汇总](docs/interview/llm/agent_interview.md)；多 Agent 场景下 Harness 怎么编排调度看 [Multi-Agent Harness 面试详解](docs/interview/llm/multi_agent_harness_interview.md)；怎么给 Agent 装上"仪表盘"做可观测看 [Agent Harness 可观测性面试详解](docs/interview/llm/agent_harness_observability_interview.md)；几个主流框架的 Harness 实现对比看 [Agent 框架横评](docs/interview/llm/agent_framework_comparison.md)。
 
 加油
 

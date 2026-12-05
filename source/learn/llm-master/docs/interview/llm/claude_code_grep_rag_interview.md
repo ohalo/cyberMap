@@ -23,7 +23,7 @@ tags: [Claude Code面经, AI编程面试, Agent面经, RAG面试, 大模型面�
 
 这套东西当然重要。
 
-之前写 [RAG大厂面试题汇总](./rag_interview.md) 的时候，卡哥也讲过，RAG 是大模型应用开发绕不开的基础能力。
+之前写 [RAG大厂面试题汇总](docs/interview/llm/rag_interview.md) 的时候，卡哥也讲过，RAG 是大模型应用开发绕不开的基础能力。
 
 但注意，**RAG 很强，不等于所有检索都该用 RAG。**
 
@@ -68,7 +68,7 @@ tags: [Claude Code面经, AI编程面试, Agent面经, RAG面试, 大模型面�
 9. grep 方案也有边界，什么时候 RAG 仍然有价值
 10. 面试怎么答
 
-> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](/ai/claude/recharge.md)
+> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](docs/ai/claude/recharge.md)
 
 ## 一、先说结论：这不是 grep 赢了 RAG
 
@@ -571,7 +571,7 @@ Claude Code 大概率不是直接写代码。
 
 **Claude Code 的检索发生在 Agent Loop 里。**
 
-之前写 [Claude Code大厂面试题汇总](./claude_code_deep_dive.md) 的时候讲过，Claude Code 的底层形态就是多轮循环：
+之前写 [Claude Code大厂面试题汇总](docs/interview/llm/claude_code_deep_dive.md) 的时候讲过，Claude Code 的底层形态就是多轮循环：
 
 模型思考下一步，调用工具，拿到工具结果，再继续判断。
 

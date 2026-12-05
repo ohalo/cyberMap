@@ -11,7 +11,7 @@ tags: [大模型应用, AI Agent, Multi-Agent, 上下文工程, Token治理, 大
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《Planner、Worker、Reviewer怎么分工》](./multi_agent_roles.md)讲了角色边界：Planner定义任务，Worker交付Artifact和证据，Reviewer负责验收，编排器执行硬约束。
+上一篇[《Planner、Worker、Reviewer怎么分工》](docs/llm/app/multi_agent_roles.md)讲了角色边界：Planner定义任务，Worker交付Artifact和证据，Reviewer负责验收，编排器执行硬约束。
 
 但角色拆开以后，系统才刚开始变复杂。
 
@@ -87,7 +87,7 @@ root thread
 
 如果B确实需要A的监控结论，编排器传的是经过验收的Artifact引用，而不是A从第一轮到最后一轮的全部对话。
 
-这和[《Context Engineering入门》](./context_engineering.md)里的原则一致：**给当前推理最少但足够的高信号信息。** 多Agent只是把这个原则从“一个窗口怎么编排”扩展到了“多个窗口怎么隔离”。
+这和[《Context Engineering入门》](docs/llm/app/context_engineering.md)里的原则一致：**给当前推理最少但足够的高信号信息。** 多Agent只是把这个原则从“一个窗口怎么编排”扩展到了“多个窗口怎么隔离”。
 
 ## 子Agent到底应该收到什么
 
@@ -230,7 +230,7 @@ Worker A在10:00:03完成，Worker B在10:00:02完成，并不能说明B的结�
 - 模型调用次数、工具调用次数和重试次数；
 - 子Agent数量、递归深度和任务总时长。
 
-关于输入、输出、成本和延迟之间的基础关系，可以先看[《Token、成本与延迟》](./token_cost_latency.md)。
+关于输入、输出、成本和延迟之间的基础关系，可以先看[《Token、成本与延迟》](docs/llm/app/token_cost_latency.md)。
 
 ## 预算快用完时怎么降级
 
@@ -268,7 +268,7 @@ Worker发现任务需要继续拆分，可以返回Planner重构DAG。只有层�
 
 有些Agent不会创建完全相同的任务ID，却会连续创建“继续搜索”“补充搜索”“深入搜索”。编排器可以用规范化目标、输入范围和工具集合生成任务指纹，相似任务超过阈值就拒绝，避免换个名字继续烧钱。
 
-这部分和[《Agent为什么容易翻车》](./agent_failure_modes.md)里的循环控制是一回事：**自由派生必须有深度、宽度、相似任务和预算四重停止条件。**
+这部分和[《Agent为什么容易翻车》](docs/llm/app/agent_failure_modes.md)里的循环控制是一回事：**自由派生必须有深度、宽度、相似任务和预算四重停止条件。**
 
 ## 模型路由怎么和预算配合
 
@@ -296,7 +296,7 @@ Worker发现任务需要继续拆分，可以返回Planner重构DAG。只有层�
 
 如果全局预算触发熔断，则冻结新派生，取消非关键运行节点，把剩余额度留给状态总结和部分结果交付。
 
-这依赖[《Plan-and-Execute怎么落地成DAG执行器》](./plan_execute_dag.md)里的状态机与Checkpoint。没有持久化状态，所谓“重试”往往只是把整段昂贵流程再跑一遍。
+这依赖[《Plan-and-Execute怎么落地成DAG执行器》](docs/llm/app/plan_execute_dag.md)里的状态机与Checkpoint。没有持久化状态，所谓“重试”往往只是把整段昂贵流程再跑一遍。
 
 ## 怎么验证治理真的有效
 
@@ -343,7 +343,7 @@ Worker发现任务需要继续拆分，可以返回Planner重构DAG。只有层�
 
 ### Artifact和长期记忆有什么区别
 
-Artifact是当前任务产生、可版本化和可验收的工作产物；长期记忆是跨任务保存的用户偏好、稳定事实或经验。Artifact不能自动写成长期记忆，是否保留仍要经过[《Agent的记忆》](./agent_memory.md)里讲的写入门槛、过期和冲突治理。
+Artifact是当前任务产生、可版本化和可验收的工作产物；长期记忆是跨任务保存的用户偏好、稳定事实或经验。Artifact不能自动写成长期记忆，是否保留仍要经过[《Agent的记忆》](docs/llm/app/agent_memory.md)里讲的写入门槛、过期和冲突治理。
 
 ### 为什么不能让Agent自己决定还剩多少预算
 

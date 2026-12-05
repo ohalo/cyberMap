@@ -11,7 +11,7 @@ GPT-6 Astra 需求过大，导致 OpenAI 停售 pro 20X。
 
 ![](https://file1.kamacoder.com/i/web/d1ca3c402ba6cf688ef71ca01d608273.jpg?v=20261005) 
 
-前几天写 [GPT-6 Astra](./gpt-6-astra.md) 时，最现实的问题还是“什么时候轮到我的账号”。
+前几天写 [GPT-6 Astra](docs/llm/news/gpt-6-astra.md) 时，最现实的问题还是“什么时候轮到我的账号”。
 
 现在问题变成了：**就算你想花每月 200 美元，也不一定买得到最高档 Pro。**
 

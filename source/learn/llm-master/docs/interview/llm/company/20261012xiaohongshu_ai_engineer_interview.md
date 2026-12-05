@@ -9,7 +9,7 @@ tags: [小红书面经, AI研发, Agent开发, 大模型面试, 后端面试, �
 
 > 面经时间：2026年10月12日
 
-前面那篇[快手 Agent 开发一面](./20260928kuaishou_agent_interview.md)，聊到了可观测性和评测。这次小红书 AI 研发工程师一面，直接围着蚂蚁实习里的 Agent 采集、观测平台和评测回放往下问。
+前面那篇[快手 Agent 开发一面](docs/interview/llm/company/20260928kuaishou_agent_interview.md)，聊到了可观测性和评测。这次小红书 AI 研发工程师一面，直接围着蚂蚁实习里的 Agent 采集、观测平台和评测回放往下问。
 
 ![](https://file1.kamacoder.com/i/web/20261026110624.jpg?v=20261005)
 
@@ -138,7 +138,7 @@ Trace 详情则要检查有没有 N+1 查询：前端要展示一组步骤，服
 
 ![Agent线上观测与评测闭环](https://file1.kamacoder.com/i/web/20260528163504_agent_evaluation_08_online_monitoring_compressed.png?v=20261005)
 
-图里从 Trace 到异常回放、再到回归评测的连接，就是这套平台的用途。具体怎么组织指标，可以接着看[Agent 评估方法](../../../llm/app/agent_evaluation.md)；采集和失败归因可以看[Agent Harness 可观测性](../agent_harness_observability_interview.md)。
+图里从 Trace 到异常回放、再到回归评测的连接，就是这套平台的用途。具体怎么组织指标，可以接着看[Agent 评估方法](docs/llm/app/agent_evaluation.md)；采集和失败归因可以看[Agent Harness 可观测性](docs/interview/llm/agent_harness_observability_interview.md)。
 
 方案可以继续被追问：数据快照不全怎么办，工具版本没保存怎么办，评分器自己不稳定怎么办？这些都是实际问题。说清楚哪里能复现、哪里只能近似复现，比一句“我们支持回放”有用多了。
 
@@ -188,7 +188,7 @@ def longest_common_subsequence(text1: str, text2: str) -> int:
 <!-- drawio源文件: ../drawio/multi_agent_06_task_packet.drawio -->
 ![多Agent任务包结构](https://file1.kamacoder.com/i/web/20260514100050_multi_agent_06_task_packet.png?v=20261005)
 
-图里的任务包解释了为什么不能只传一句“帮我查一下”。子 Agent 得知道查到什么程度、能用哪些工具，以及该怎么交付。更多通信与汇总细节，可以看[多 Agent 通信与编排](../multi_agent_communication_interview.md)。
+图里的任务包解释了为什么不能只传一句“帮我查一下”。子 Agent 得知道查到什么程度、能用哪些工具，以及该怎么交付。更多通信与汇总细节，可以看[多 Agent 通信与编排](docs/interview/llm/multi_agent_communication_interview.md)。
 
 “协议是什么”也别急着回答 MCP。要先确认问的是观测事件协议、Agent 任务消息格式，还是工具接入协议。这几个层次不同。没接过某个标准，就说项目使用自定义消息格式，把字段、状态流转和兼容方式讲明白，比硬报名字强。
 
@@ -204,13 +204,13 @@ def longest_common_subsequence(text1: str, text2: str) -> int:
 
 但过期时间到了，旧客户端不一定已经停止工作。它可能卡住后恢复，此时另一个客户端已经拿到锁。续租能减少正常长任务超时的问题，不能消除所有暂停和网络故障风险。对严格互斥的写入，还得考虑由下游校验递增的 fencing token，拒绝过期持有者的操作，并结合数据库约束等机制守住结果。
 
-再补一句主从切换：异步复制时，锁尚未复制主节点就故障，新主可能再次允许获取。**有了 Redis 锁，不等于所有故障条件下都能保证互斥。** 在评测任务示例里，锁可以减少重复启动，但任务状态更新和结果落库仍要幂等。更完整的基础可以看[Redis 分布式锁](../../../base/redis-distributed-lock.md)。
+再补一句主从切换：异步复制时，锁尚未复制主节点就故障，新主可能再次允许获取。**有了 Redis 锁，不等于所有故障条件下都能保证互斥。** 在评测任务示例里，锁可以减少重复启动，但任务状态更新和结果落库仍要幂等。更完整的基础可以看[Redis 分布式锁](docs/base/redis-distributed-lock.md)。
 
 **MySQL 索引为什么常用 B+ 树？**
 
 这里以 InnoDB 常见索引结构为前提。B+ 树内部节点主要保存用于导航的键和子节点指针，扇出较大，树可以比较矮；叶子节点按键有序并相互链接，定位到起点后适合继续做范围扫描。
 
-聚簇索引叶子保存行记录，二级索引叶子包含索引列和主键。二级索引里没有查询所需字段时，通常还要根据主键回表；字段被索引覆盖时，可以减少这部分访问。回到观测列表，为什么避免 `SELECT *`、为什么设计联合索引，这里就接得上了。结构细节可以看[MySQL B+ 树索引原理](../../../base/mysql-b-plus-tree-index.md)。
+聚簇索引叶子保存行记录，二级索引叶子包含索引列和主键。二级索引里没有查询所需字段时，通常还要根据主键回表；字段被索引覆盖时，可以减少这部分访问。回到观测列表，为什么避免 `SELECT *`、为什么设计联合索引，这里就接得上了。结构细节可以看[MySQL B+ 树索引原理](docs/base/mysql-b-plus-tree-index.md)。
 
 **索引失效有哪些场景？**
 

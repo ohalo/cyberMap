@@ -7,7 +7,7 @@ tags: [RAG, 大模型应用, 大模型面试]
 
 # RAG怎么评估?检索质量和生成质量的度量
 
-上一篇[《RAG优化思路:Query改写、混合检索、Rerank、父子块检索、Context压缩》](./rag_optimization.md)讲了Query改写、混合检索、Rerank这些常见优化手段。
+上一篇[《RAG优化思路:Query改写、混合检索、Rerank、父子块检索、Context压缩》](docs/llm/app/rag_optimization.md)讲了Query改写、混合检索、Rerank这些常见优化手段。
 
 但到了真实项目里,还有一个问题绕不开:**你怎么知道优化有没有效果?**
 

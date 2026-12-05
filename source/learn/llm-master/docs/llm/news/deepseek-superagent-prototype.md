@@ -7,7 +7,7 @@ tags: [DeepSeek, Super-agent, AI Agent, Coding Agent, Agent工程, 大模型动�
 
 # DeepSeek开源Super-agent：Agent会干活以后，谁来管这一堆Agent？
 
-前面写 [DeepSeek Harness使用教程](./deepseek-harness-guide.md) 时，我们讲的是单个 Agent 怎样读仓库、跑命令、改代码。
+前面写 [DeepSeek Harness使用教程](docs/llm/news/deepseek-harness-guide.md) 时，我们讲的是单个 Agent 怎样读仓库、跑命令、改代码。
 
 可当一个团队同时有 Bug、需求和代码评审在推进，问题就变了：**谁来接住这些任务，谁来记住它们各自的进度，什么时候才需要叫人？**
 

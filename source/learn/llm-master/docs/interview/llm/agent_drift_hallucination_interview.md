@@ -11,7 +11,7 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 大模型求职]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-之前分享了[录友四面字节Agent开发岗的面经](./company/20260506bytedance.md)，里面就有一个很不错的面试问题：“如何解决 Agent 的上下文漂移以及工具调用幻觉类问题”
+之前分享了[录友四面字节Agent开发岗的面经](docs/interview/llm/company/20260506bytedance.md)，里面就有一个很不错的面试问题：“如何解决 Agent 的上下文漂移以及工具调用幻觉类问题”
 
 有的面试官会这么问："你的 Agent 跑了10轮之后还靠谱吗" 
 
@@ -57,7 +57,7 @@ Agent 跑几步就偏了，忘了原始任务；该调工具的时候调错了�
 
 一些录友会说"Agent 跑久了会偏"，但讲不清为什么偏。要真正理解漂移，得回到 Transformer 本身。
 
-[Transformer大厂面试题汇总](./transformer_interview.md) 里讲过 Self-Attention 的核心机制：每个 Token 对所有 Token 计算注意力权重，加权求和得到表示。这个机制带来了两个直接后果：
+[Transformer大厂面试题汇总](docs/interview/llm/transformer_interview.md) 里讲过 Self-Attention 的核心机制：每个 Token 对所有 Token 计算注意力权重，加权求和得到表示。这个机制带来了两个直接后果：
 
 **第一，注意力有"近因效应"。** Self-Attention 的权重不是均匀分配的，模型倾向于给最近的 Token 更高的权重。
 

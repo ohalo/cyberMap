@@ -11,7 +11,7 @@ tags: [大模型应用, Token, 成本优化, 延迟优化, 大模型面试]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《大模型同步、异步、流式输出怎么选》](./streaming_output.md)讲了结果怎么交付。流式输出能让用户更早看到内容，但它没有让模型少算一个Token，也没有让总生成时间凭空消失。
+上一篇[《大模型同步、异步、流式输出怎么选》](docs/llm/app/streaming_output.md)讲了结果怎么交付。流式输出能让用户更早看到内容，但它没有让模型少算一个Token，也没有让总生成时间凭空消失。
 
 面试官继续问：“你们的大模型应用，怎么控制Token、成本和延迟？”
 
@@ -45,7 +45,7 @@ tags: [大模型应用, Token, 成本优化, 延迟优化, 大模型面试]
 - 缓存Token：重复前缀命中Prompt Cache后的输入，是否折价由接口决定；
 - 推理Token：部分推理模型内部使用，是否可见、是否计费、是否占窗口，要看接口说明。
 
-上一篇[《上下文窗口有多大？Context Engineering入门》](./context_engineering.md)讲过，输入和输出还要共享上下文窗口。这里再补一层：**这些Token不只占窗口，还会进入账单和延迟。**
+上一篇[《上下文窗口有多大？Context Engineering入门》](docs/llm/app/context_engineering.md)讲过，输入和输出还要共享上下文窗口。这里再补一层：**这些Token不只占窗口，还会进入账单和延迟。**
 
 <!-- drawio源文件: ./drawio/token_cost_latency_01_request_chain.drawio -->
 
@@ -66,7 +66,7 @@ tags: [大模型应用, Token, 成本优化, 延迟优化, 大模型面试]
 
 计价单位常见是百万Token，但不要写死在业务逻辑里。价格、缓存折扣和计费项都会变化，应该放在配置中心或成本平台里维护。
 
-如果想看一份带具体模型价格的完整账单计算，可以对照前文[《大模型API到底怎么计费》](../intro/llm_pricing.md)。本篇不重复比价，重点看这些费用到了真实业务里怎么被调用量、重试和多步链路放大。
+如果想看一份带具体模型价格的完整账单计算，可以对照前文[《大模型API到底怎么计费》](docs/llm/intro/llm_pricing.md)。本篇不重复比价，重点看这些费用到了真实业务里怎么被调用量、重试和多步链路放大。
 
 举个不绑定具体厂商单价的例子。一次问答用了3000输入Token、800输出Token，每天10万次请求，那么每日基础用量就是：
 
@@ -119,7 +119,7 @@ tags: [大模型应用, Token, 成本优化, 延迟优化, 大模型面试]
 - Prompt很长、回答很短：用户会在第一个字出来前等很久，TTFT高；
 - Prompt不长、回答很长：第一个字很快，但后面一直生成，总耗时高。
 
-因此，[流式输出](./streaming_output.md)主要优化的是**等待感知**。如果TTFT本身就很高，开启Streaming也救不了首字前的空白；如果TPOT很慢，用户看到的会是卡顿的“挤牙膏”。
+因此，[流式输出](docs/llm/app/streaming_output.md)主要优化的是**等待感知**。如果TTFT本身就很高，开启Streaming也救不了首字前的空白；如果TPOT很慢，用户看到的会是卡顿的“挤牙膏”。
 
 ### Token、成本、延迟为什么是三个硬约束？
 
@@ -153,7 +153,7 @@ tags: [大模型应用, Token, 成本优化, 延迟优化, 大模型面试]
 - **治理重试**：只对可恢复错误重试，使用指数退避和幂等设计，避免超时风暴；
 - **控制并发与队列**：设置超时、限流、熔断和降级，关注P95/P99而不是只看平均值。
 
-Prompt Cache要特别注意边界：它通常能减少重复输入的计算或费用，但缓存Token往往仍占上下文窗口，而且只有稳定前缀才能获得高命中。缓存的详细机制可以看[《Claude Code为什么快？Prompt Cache一篇讲明白》](../claude/claude_prompt_cache.md)。
+Prompt Cache要特别注意边界：它通常能减少重复输入的计算或费用，但缓存Token往往仍占上下文窗口，而且只有稳定前缀才能获得高命中。缓存的详细机制可以看[《Claude Code为什么快？Prompt Cache一篇讲明白》](docs/llm/claude/claude_prompt_cache.md)。
 
 ### 监控哪些指标，才能发现问题？
 

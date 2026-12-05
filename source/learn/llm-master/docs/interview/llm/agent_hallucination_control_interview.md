@@ -11,7 +11,7 @@ tags: [Agent面经, 大模型面试, LLM面试, AI求职, 大模型求职]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-之前写过 [Agent上下文漂移与工具调用幻觉](./agent_drift_hallucination_interview.md)，重点讲的是为什么会漂移、为什么会工具幻觉。
+之前写过 [Agent上下文漂移与工具调用幻觉](docs/interview/llm/agent_drift_hallucination_interview.md)，重点讲的是为什么会漂移、为什么会工具幻觉。
 
 这篇继续往下讲：**怎么系统性约束幻觉，以及约束后仍然幻觉时怎么处理。**
 
@@ -323,7 +323,7 @@ Agent Loop 里，`Observation` 必须来自真实工具执行结果，而不是�
 
 RAG 只能给模型提供外部证据，但不能保证模型一定忠实于证据。
 
-之前在 [RAG落地最难的地方在哪](./rag_hardest_parts_interview.md) 里讲过，RAG 最难的不是某一个环节，而是文档预处理、召回质量、生成忠实度三个环节级联放大。
+之前在 [RAG落地最难的地方在哪](docs/interview/llm/rag_hardest_parts_interview.md) 里讲过，RAG 最难的不是某一个环节，而是文档预处理、召回质量、生成忠实度三个环节级联放大。
 
 在 Agent 系统里，证据层至少要做五件事。
 

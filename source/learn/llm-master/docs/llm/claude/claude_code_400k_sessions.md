@@ -7,7 +7,7 @@ tags: [Claude Code, AI编程, Agent, 程序员职业, Anthropic]
 
 # 40万次Claude Code会话揭示：真正拉开差距的，不是Prompt
 
-前面我们写过[Claude Code高效使用指南](./claude_code_efficient_guide.md)，讲了CLAUDE.md、Skills、Hooks和多Agent怎么配。
+前面我们写过[Claude Code高效使用指南](docs/llm/claude/claude_code_efficient_guide.md)，讲了CLAUDE.md、Skills、Hooks和多Agent怎么配。
 
 但还有一个更扎心的问题：**大家用的是同一个Claude Code，为什么有人一句话能让它连续干十几步，有人来回聊半天，最后还是做不成？**
 
@@ -103,7 +103,7 @@ Anthropic用了一个很严格的“验证成功”指标：不只让模型判�
 
 趋势仍然很明显：**用户不再只让Agent补一段代码，而是开始把部署、数据、文档和完整工作流交给它。**
 
-这和我们在[从Prompt走向Agent Loop](./claude_code_loop.md)里讲的是同一件事。任务越完整，真正重要的越不是某一句Prompt，而是目标、工具、验证和错误恢复能不能连成闭环。
+这和我们在[从Prompt走向Agent Loop](docs/llm/claude/claude_code_loop.md)里讲的是同一件事。任务越完整，真正重要的越不是某一句Prompt，而是目标、工具、验证和错误恢复能不能连成闭环。
 
 ## 想让Claude Code更靠谱，先补这5件事
 
@@ -117,7 +117,7 @@ Anthropic用了一个很严格的“验证成功”指标：不只让模型判�
 
 **第五，出错时诊断，不要只换一种说法再问。** 看测试为什么失败、假设哪里错了、缺了什么证据。能从错误里把Agent拉回来，正是熟手和新手最明显的差距。
 
-这些经验可以继续沉淀进[CLAUDE.md](./claude_md.md)和[Skills](./claude_skills.md)。个人脑子里的专业判断，只有变成项目规则、验收脚本和失败案例，团队里的Agent才能反复用上。
+这些经验可以继续沉淀进[CLAUDE.md](docs/llm/claude/claude_md.md)和[Skills](docs/llm/claude/claude_skills.md)。个人脑子里的专业判断，只有变成项目规则、验收脚本和失败案例，团队里的Agent才能反复用上。
 
 ## 这份研究也不能被神化
 

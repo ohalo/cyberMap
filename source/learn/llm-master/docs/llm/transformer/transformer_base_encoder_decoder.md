@@ -7,7 +7,7 @@ tags: [Transformer, 大模型原理, 架构对比, 大模型面试]
 
 # Transformer 三种架构到底差在哪？从 BERT、GPT 到 T5
 
-上一篇[先看懂 Transformer 数据怎么流动](./transformer_data_flow.md)，我们跟着一段文本走完了编号、Embedding、Block 和下一枚 Token 预测。但那条生成链路用的是 Decoder-only，不能直接套到所有 Transformer 上。
+上一篇[先看懂 Transformer 数据怎么流动](docs/llm/transformer/transformer_data_flow.md)，我们跟着一段文本走完了编号、Embedding、Block 和下一枚 Token 预测。但那条生成链路用的是 Decoder-only，不能直接套到所有 Transformer 上。
 
 录友面试时可能会被问：“BERT、GPT、T5 都用了 Transformer，为什么一个常用来分类，一个用来续写，一个用来翻译？三种架构到底差在哪？”
 
@@ -75,7 +75,7 @@ tags: [Transformer, 大模型原理, 架构对比, 大模型面试]
 
 **训练时目标已知，各位置可以并行计算；生成时后续 Token 未知，必须等上一枚选出来。** 因果掩码描述的是信息依赖，不意味着训练时也要把每个位置排队算完。
 
-Decoder-only 通常也没有原版 Transformer Decoder 中读取独立编码器输出的交叉注意力子层。提示词和已生成内容都放在同一条序列里，模型通过因果自注意力使用它们。具体生成循环和 KV Cache 可回看[数据流教程](./transformer_data_flow.md)。
+Decoder-only 通常也没有原版 Transformer Decoder 中读取独立编码器输出的交叉注意力子层。提示词和已生成内容都放在同一条序列里，模型通过因果自注意力使用它们。具体生成循环和 KV Cache 可回看[数据流教程](docs/llm/transformer/transformer_data_flow.md)。
 
 ## Encoder-Decoder：Decoder 怎么读到另一段输入？
 
@@ -83,7 +83,7 @@ Decoder-only 通常也没有原版 Transformer Decoder 中读取独立编码器�
 
 Encoder 先用双向自注意力编码全部原文，保留各位置的表示。Decoder 则先用因果自注意力处理目标前缀，例如“〈起始〉我爱”，再用**交叉注意力**读取原文表示。
 
-这里“交叉”的意思是：查询和被读取的信息来自不同序列。Decoder 当前的表示提供 Q，Encoder 的输出经投影提供 K、V。Q、K、V 的直觉可对照[Attention 到底在干嘛](./qkv.md)。
+这里“交叉”的意思是：查询和被读取的信息来自不同序列。Decoder 当前的表示提供 Q，Encoder 的输出经投影提供 K、V。Q、K、V 的直觉可对照[Attention 到底在干嘛](docs/llm/transformer/qkv.md)。
 
 <!-- drawio源文件: ./drawio/transformer_base_encoder_decoder_03_cross_attention.drawio -->
 

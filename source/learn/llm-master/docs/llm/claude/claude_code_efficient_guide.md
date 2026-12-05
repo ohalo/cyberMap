@@ -15,9 +15,9 @@ tags: [Claude Code, AI编程, Agent, 大模型入门]
 
 Claude Code 真正的价值不在「它能写代码」，而在于：你能把它从一个**每次都得从头解释一遍的临时工**，调教成一个**懂你项目、能自己干活、还能并行开多线程的团队**。这中间差的，就是下面这几件事。
 
-前面我们专门讲过 [CLAUDE.md 到底怎么写](./claude_md.md)、[Claude Code 作者说"不写 Prompt，写 Loop"](./claude_code_loop.md)、[Claude Code 为什么快](./claude_prompt_cache.md)，那几篇是单点深挖。这一篇把它们串起来，给你一条「从能用到用得高效」的完整路线。
+前面我们专门讲过 [CLAUDE.md 到底怎么写](docs/llm/claude/claude_md.md)、[Claude Code 作者说"不写 Prompt，写 Loop"](docs/llm/claude/claude_code_loop.md)、[Claude Code 为什么快](docs/llm/claude/claude_prompt_cache.md)，那几篇是单点深挖。这一篇把它们串起来，给你一条「从能用到用得高效」的完整路线。
 
-如果你还分不清 CLAUDE.md、Skills、Subagents、MCP、Hooks、Plugins 各自管什么，先看这篇 [Claude Code 扩展能力完整指南](./claude_code_toolkit_guide.md)，里面给了目录、配置和组合案例。
+如果你还分不清 CLAUDE.md、Skills、Subagents、MCP、Hooks、Plugins 各自管什么，先看这篇 [Claude Code 扩展能力完整指南](docs/llm/claude/claude_code_toolkit_guide.md)，里面给了目录、配置和组合案例。
 
 <!-- drawio源文件: ./drawio/14_claude_code_solidify_ladder.drawio -->
 
@@ -33,7 +33,7 @@ Claude Code 真正的价值不在「它能写代码」，而在于：你能把�
 
 光这一步，就能把「它写出来的东西不符合我项目习惯」这类问题砍掉一大半。
 
-更省心的是，Claude 干活时还会自己攒**自动内存**——构建命令、调试发现这些东西，它会跨会话记住，不用你写。怎么把 CLAUDE.md 写得既管用又不臃肿，[这一篇](./claude_md.md)讲得很细，这里不重复。
+更省心的是，Claude 干活时还会自己攒**自动内存**——构建命令、调试发现这些东西，它会跨会话记住，不用你写。怎么把 CLAUDE.md 写得既管用又不臃肿，[这一篇](docs/llm/claude/claude_md.md)讲得很细，这里不重复。
 
 **一句话：CLAUDE.md 是你给 Claude 的「项目说明书」，写一次，每个会话都受益。**
 
@@ -45,7 +45,7 @@ CLAUDE.md 解决的是「always-on 的项目规则」，但有些活儿是**特�
 
 Skill 是**按需加载的专项能力**：平时不占上下文，Claude 判断这次任务用得上，才把它调起来，像 `/review-pr`、`/deploy-staging` 这样一键触发。而且 Skill 不是一个 markdown 文件，是一个**文件夹**——可以带脚本、带模板、带参考资料。
 
-Anthropic 内部已经在用**几百个 Skill**，他们总结的实战经验我单独写过一篇 [Claude Skills 实战](./claude_skills.md)，想认真用 Skill 的录友建议读一下。
+Anthropic 内部已经在用**几百个 Skill**，他们总结的实战经验我单独写过一篇 [Claude Skills 实战](docs/llm/claude/claude_skills.md)，想认真用 Skill 的录友建议读一下。
 
 **一句话：重复三次以上的流程，就该封成 Skill，让团队共享。**
 
@@ -68,7 +68,7 @@ Claude Code 的解法是**开一队 Claude 并行**：
 - **子代理（sub-agents）**：主代理把任务拆成几块，分给多个子代理同时干，最后自己汇总合并。每个子代理有独立上下文，互不污染。
 - **动态工作流（Dynamic Workflows）**：更进一步，Claude 针对你**当前这个任务**，现场写一套专属的编排（扇出汇总、对抗验证、锦标赛等模式），把活儿拆给一队 Claude 去跑。
 
-这套「为什么要拆、怎么拆」的工程思路，我在 [Managed Agents](./managed_agents.md) 和 [动态工作流详解](./dynamic_workflows.md) 两篇里讲透了。
+这套「为什么要拆、怎么拆」的工程思路，我在 [Managed Agents](docs/llm/claude/managed_agents.md) 和 [动态工作流详解](docs/llm/claude/dynamic_workflows.md) 两篇里讲透了。
 
 **一句话：上下文是稀缺资源，活儿大就拆开并行，别让一个 Claude 硬扛。**
 
@@ -88,7 +88,7 @@ git diff main --name-only | claude -p "审查这些改动文件有没有安全�
 
 再往上一层是**定时任务**，让重复的活儿自动发生：早晨 PR 审查、夜里跑 CI 失败分析、每周依赖审计。
 
-- 终端里临时轮询，用 [`/loop`](./claude_code_loop.md)（这背后就是「写 Loop 不写 Prompt」那套思路）；
+- 终端里临时轮询，用 [`/loop`](docs/llm/claude/claude_code_loop.md)（这背后就是「写 Loop 不写 Prompt」那套思路）；
 - 想要**电脑关机也照跑**的，用 **Routines**——它跑在 Anthropic 托管的基础设施上，还能被 API 调用或 GitHub 事件触发。
 
 **一句话：能用一句话提问，也能塞进管道和定时任务无人值守地跑——后者才是效率的天花板。**

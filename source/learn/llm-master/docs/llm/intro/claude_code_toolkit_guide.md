@@ -17,7 +17,7 @@ meta:
 
 这篇文章已经移到 Claude 学习专栏：
 
-[Claude Code完整使用指南](../claude/claude_code_toolkit_guide.md)
+[Claude Code完整使用指南](docs/llm/claude/claude_code_toolkit_guide.md)
 
 <script>
 if (typeof window !== 'undefined') {

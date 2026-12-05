@@ -19,7 +19,7 @@ tags: [DeepSeek, 多模态, 视觉模型, DeepSeek Harness, AI编程, Agent, 大
 
 好家伙，DeepSeek 终于能看图了。
 
-现在回头看，Harness 这次更新明显是在给自家模型铺路。前面那篇 [DeepSeek Harness 安装教程](./deepseek-harness-guide.md) 讲的是怎么把 Agent 跑起来，这篇直接实测它的新眼睛。
+现在回头看，Harness 这次更新明显是在给自家模型铺路。前面那篇 [DeepSeek Harness 安装教程](docs/llm/news/deepseek-harness-guide.md) 讲的是怎么把 Agent 跑起来，这篇直接实测它的新眼睛。
 
 ## 先确认一件事：这次不是第三方套壳
 
@@ -27,7 +27,7 @@ tags: [DeepSeek, 多模态, 视觉模型, DeepSeek Harness, AI编程, Agent, 大
 
 ![Vision实测环境](https://file1.kamacoder.com/i/web/20260823165020.png?v=20261005)
 
-所以这次走的是 DeepSeek 官方 API，不是外挂一个视觉模型识图，再把文字转给 [DeepSeek V4-Flash](./deepseek-v4-flash-official.md)。
+所以这次走的是 DeepSeek 官方 API，不是外挂一个视觉模型识图，再把文字转给 [DeepSeek V4-Flash](docs/llm/news/deepseek-v4-flash-official.md)。
 
 官方 8 月 21 日的[发布说明](https://api-docs.deepseek.com/zh-cn/news/news260821)也把定位写得很清楚：这是一个实验模型，纯文本能力与 V4-Flash 正式版持平，新增的是视觉理解能力。
 

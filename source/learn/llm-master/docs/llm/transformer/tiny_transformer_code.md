@@ -9,11 +9,11 @@ tags: [Transformer, 手撕代码, 面试]
 
 前面几篇文章，我们已经把 Transformer 的核心零件都手撕了一遍：
 
-- [Attention](./attention_code.md)：计算注意力权重
-- [Multi-Head Attention](./mha_code.md)：多头并行关注不同语义
-- [FFN](./fnn_code.md)：升维、激活、降维
-- [残差连接与 LayerNorm](./layernorm_residual_code.md)：稳住深层训练
-- [Transformer Block](./transformer_block_code.md)：Attention+FFN+Norm 拼成一层
+- [Attention](docs/llm/transformer/attention_code.md)：计算注意力权重
+- [Multi-Head Attention](docs/llm/transformer/mha_code.md)：多头并行关注不同语义
+- [FFN](docs/llm/transformer/fnn_code.md)：升维、激活、降维
+- [残差连接与 LayerNorm](docs/llm/transformer/layernorm_residual_code.md)：稳住深层训练
+- [Transformer Block](docs/llm/transformer/transformer_block_code.md)：Attention+FFN+Norm 拼成一层
 
 但面试官会继续问：**"这些组件怎么拼成一个完整的模型？Embedding 在哪里？位置编码怎么加？输出层怎么接？"**
 
@@ -359,7 +359,7 @@ Decoder-only 模型用"预测下一个 Token"：位置 i 的 logits 去预测第
 
 **Q5：为什么推理时需要 KV Cache？**
 
-自回归生成每多一个 Token 就要重跑一遍。前面 Token 的 K、V 不会变，缓存起来就不用重复计算，每步只算新 Token 的 Q、K、V。显存怎么被 KV Cache 吃光，可以看[《KV Cache为什么会吃光显存》](../app/kv_cache_paged_attention.md)。
+自回归生成每多一个 Token 就要重跑一遍。前面 Token 的 K、V 不会变，缓存起来就不用重复计算，每步只算新 Token 的 Q、K、V。显存怎么被 KV Cache 吃光，可以看[《KV Cache为什么会吃光显存》](docs/llm/app/kv_cache_paged_attention.md)。
 
 **Q6：面试让手撕完整 Transformer，要写到什么程度？**
 

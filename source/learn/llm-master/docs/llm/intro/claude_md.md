@@ -17,7 +17,7 @@ meta:
 
 这篇文章已经移到 Claude 学习专栏：
 
-[CLAUDE.md到底怎么写](../claude/claude_md.md)
+[CLAUDE.md到底怎么写](docs/llm/claude/claude_md.md)
 
 <script>
 if (typeof window !== 'undefined') {

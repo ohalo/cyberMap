@@ -7,7 +7,7 @@ tags: [Transformer, Attention, 大模型原理]
 
 # Attention到底在干嘛？为什么它是Transformer的核心
 
-上一篇[《Encoder-only、Decoder-only、Encoder-Decoder三种架构详解与对比》](./transformer_base_encoder_decoder.md)讲了Transformer的三种架构，提到它们的共同基础是"自注意力机制"。
+上一篇[《Encoder-only、Decoder-only、Encoder-Decoder三种架构详解与对比》](docs/llm/transformer/transformer_base_encoder_decoder.md)讲了Transformer的三种架构，提到它们的共同基础是"自注意力机制"。
 
 但到了真实项目和面试里，还有一个问题绕不开：**Attention到底在做什么？为什么它是Transformer的核心？** 不理解这一层，后面的多头注意力、位置编码、KV Cache都会觉得抽象。
 
@@ -168,4 +168,4 @@ Attention的复杂度是$O(n^2)$，n是序列长度。因为每个Token都要和
 
 ## 下一步
 
-理解了Attention的直觉和角色分工，下一篇[《Attention计算全过程：从QK转置到Softmax加权求和一步步拆解》](./qkv_cal.md)会带你手算一遍完整流程，把公式、矩阵维度、每一步的输入输出全部对齐，让你真正会算、会推、会讲。
+理解了Attention的直觉和角色分工，下一篇[《Attention计算全过程：从QK转置到Softmax加权求和一步步拆解》](docs/llm/transformer/qkv_cal.md)会带你手算一遍完整流程，把公式、矩阵维度、每一步的输入输出全部对齐，让你真正会算、会推、会讲。

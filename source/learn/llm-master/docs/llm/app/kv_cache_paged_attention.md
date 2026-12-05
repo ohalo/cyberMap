@@ -11,7 +11,7 @@ tags: [大模型应用, 大模型部署, 推理优化, KV Cache, 大模型面试
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《云API、托管推理还是自部署？大模型部署方案怎么选》](./deployment_options.md)讲了部署模式和责任边界。
+上一篇[《云API、托管推理还是自部署？大模型部署方案怎么选》](docs/llm/app/deployment_options.md)讲了部署模式和责任边界。
 
 但很多团队真正开始自部署后，会马上撞上第二个问题：**模型权重明明已经放进GPU，为什么并发几个长请求，显存还是被迅速吃光？**
 
@@ -91,7 +91,7 @@ KV Cache做的事情很直接：
 
 Prefill和Decode消耗显存的方式不一样。
 
-前文[《Token、成本与延迟：大模型应用的三个硬约束》](./token_cost_latency.md)已经拆过TTFT和TPOT，这里把它们继续落到GPU显存上。
+前文[《Token、成本与延迟：大模型应用的三个硬约束》](docs/llm/app/token_cost_latency.md)已经拆过TTFT和TPOT，这里把它们继续落到GPU显存上。
 
 长Prompt进入Prefill后，会快速建立一大段KV Cache，所以长上下文请求可能在刚入场时就申请大量KV块。Decode每轮只追加少量Token，但请求迟迟不结束，缓存会一轮一轮继续增长。
 
@@ -213,7 +213,7 @@ Prefill通常更偏计算密集，Decode更受显存带宽和逐Token调度影�
 - 抢占、重算、Swap或Cache Miss次数；
 - TTFT、TPOT或ITL、P95/P99和SLO内Goodput。
 
-这些指标怎么设计压测负载，可以继续对照[《大模型服务怎么压测？TTFT、TPOT、吞吐与Goodput》](./stress_testing.md)。
+这些指标怎么设计压测负载，可以继续对照[《大模型服务怎么压测？TTFT、TPOT、吞吐与Goodput》](docs/llm/app/stress_testing.md)。
 
 然后按下面的顺序处理：
 

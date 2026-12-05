@@ -42,7 +42,7 @@ tags: [GLM, 智谱, 大模型发布, AI编程, Agent, 开源大模型]
 
 先甩一张大表，自己的模型某几项第一，标红加粗。
 
-我们前面写 [Claude Opus 4.8](./claude-opus-4-8.md) 那篇就吐槽过：**大表负责传播，脚注负责真相。** 一个模型换个 harness、换个工具链，分数能差好几个点。
+我们前面写 [Claude Opus 4.8](docs/llm/news/claude-opus-4-8.md) 那篇就吐槽过：**大表负责传播，脚注负责真相。** 一个模型换个 harness、换个工具链，分数能差好几个点。
 
 GLM-5.2 这次干脆把表撤了。
 
@@ -90,7 +90,7 @@ GLM-5.2 反过来：先让付费用户用上 → 一周后放权重和 API → �
 
 这种留有余地的说法，通常说明内部自己也清楚：**1M 上下文能塞进去，和 1M 上下文里每个 token 都管用，是两回事。**
 
-我们在 [MiniMax M3 评测](./minimax-m3.md) 里反复强调过这点：长上下文的"能装"和"装了还准"差很远。
+我们在 [MiniMax M3 评测](docs/llm/news/minimax-m3.md) 里反复强调过这点：长上下文的"能装"和"装了还准"差很远。
 
 所以我的态度是：
 
@@ -157,7 +157,7 @@ GLM-5.2 现在的入口就是 [GLM Coding Plan](https://www.bigmodel.cn/glm-codi
 
 **这套订阅制的性价比，是 GLM 这条线最能打的地方。**
 
-我在 [DeepSeek V4 降价](./deepseek-v4-price.md) 那篇就提过，目前我写代码性价比最高的组合之一，就是 Claude 的 Agent + CLI，配 GLM 的 Coding Plan 兜底。
+我在 [DeepSeek V4 降价](docs/llm/news/deepseek-v4-price.md) 那篇就提过，目前我写代码性价比最高的组合之一，就是 Claude 的 Agent + CLI，配 GLM 的 Coding Plan 兜底。
 
 逻辑很简单：
 

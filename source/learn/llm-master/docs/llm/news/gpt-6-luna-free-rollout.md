@@ -7,7 +7,7 @@ tags: [GPT-6, GPT-6 Luna, OpenAI, ChatGPT, Codex, AI数学, 大模型动态]
 
 # GPT-6 Luna开始给免费用户推送了，但你打开ChatGPT可能还看不到
 
-> **如果你还没有体验过 GPT顶尖模型的能力，建议冲一个GPT会员，可以看[国内充值ChatGPT会员](../../ai/chatgpt/recharge.md)**
+> **如果你还没有体验过 GPT顶尖模型的能力，建议冲一个GPT会员，可以看[国内充值ChatGPT会员](docs/ai/chatgpt/recharge.md)**
 
 
 最近 OpenAI 的帖文截图给出了新信号：GPT-6 和新的交互界面开始扩大推送范围，Free、Go 用户也被列入其中。

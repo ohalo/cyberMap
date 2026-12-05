@@ -11,7 +11,7 @@ tags: [大模型应用, Prompt工程, 大模型面试, LLM推理, AI求职]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《Prompt Engineering不是“写提示词”》](./prompt_engineering.md)讲了结构化Prompt：System放规则，User放请求，动态数据用变量注入，输出格式提前约束。
+上一篇[《Prompt Engineering不是“写提示词”》](docs/llm/app/prompt_engineering.md)讲了结构化Prompt：System放规则，User放请求，动态数据用变量注入，输出格式提前约束。
 
 但结构写对了，不代表模型就一定能按你的方式完成任务。
 
@@ -142,7 +142,7 @@ CoT常见两种方式：
 - **外部信号**：测试、编译器、数据库约束、检索证据、人工反馈，能接就接；
 - **停止条件**：通过校验就停，或者最多修改1到2轮，防止死循环和Token失控。
 
-这和Agent里的Reflection思路是相通的，但范围不同。这里讲的是一次Prompt调用或短链路里的“生成—批评—修改”；Agent还要处理工具执行、任务状态和多轮记忆，完整模式可以看[《ReAct、Reflection、规划执行》](./react_reflection_planning.md)。
+这和Agent里的Reflection思路是相通的，但范围不同。这里讲的是一次Prompt调用或短链路里的“生成—批评—修改”；Agent还要处理工具执行、任务状态和多轮记忆，完整模式可以看[《ReAct、Reflection、规划执行》](docs/llm/app/react_reflection_planning.md)。
 
 ### 生产环境怎么组合？
 

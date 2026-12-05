@@ -7,7 +7,7 @@ tags: [RAG, 大模型应用, 大模型面试, LLM工程, AI求职]
 
 # 面试官怎么问RAG？高频问题与回答框架
 
-上一篇[《RAG怎么评估？检索质量和生成质量的度量》](./rag_evaluation.md)讲了怎么用检索指标和生成指标判断效果。
+上一篇[《RAG怎么评估？检索质量和生成质量的度量》](docs/llm/app/rag_evaluation.md)讲了怎么用检索指标和生成指标判断效果。
 
 到这里，RAG这一章从链路、切片、Embedding、向量数据库，一直讲到了排障、优化和评估。
 
@@ -99,7 +99,7 @@ RAG项目面试，可以抓住五个落点：
 
 这里要说清楚：**RAG解决的是外部知识接入，不是给所有模型问题贴创可贴。**
 
-场景边界可以回看[《为什么有了大模型还需要RAG》](./why_rag.md)和[《什么时候微调、什么时候RAG》](./finetuning_vs_rag.md)。
+场景边界可以回看[《为什么有了大模型还需要RAG》](docs/llm/app/why_rag.md)和[《什么时候微调、什么时候RAG》](docs/llm/app/finetuning_vs_rag.md)。
 
 ### Q2：从用户提问到最终回答，完整链路是什么？
 
@@ -115,7 +115,7 @@ RAG项目面试，可以抓住五个落点：
 
 面试官继续追问时，再展开你项目里真正负责的环节。
 
-完整流程可以回看[《RAG完整链路拆解》](./chain_of_rag.md)。不要在这里重新背一篇百科。
+完整流程可以回看[《RAG完整链路拆解》](docs/llm/app/chain_of_rag.md)。不要在这里重新背一篇百科。
 
 ### Q3：Chunk多大？Overlap多少？为什么？
 
@@ -131,7 +131,7 @@ RAG项目面试，可以抓住五个落点：
 
 **好回答不是报出一个神奇数字，而是说清数字怎么来的。**
 
-具体切法可以回看[《Chunk怎么切？切片策略直接决定检索效果》](./how_to_chunking.md)。
+具体切法可以回看[《Chunk怎么切？切片策略直接决定检索效果》](docs/llm/app/how_to_chunking.md)。
 
 ### Q4：Embedding模型和向量数据库怎么选？
 
@@ -196,7 +196,7 @@ Rerank发生在候选池之后。它用更精细的相关性模型重新排序�
 
 这张图回答的是：RAG答案错误时，怎么用Top-K证据把问题分流到检索侧或生成侧，再通过单变量实验和指标形成优化闭环。
 
-完整问题清单可以回看[《RAG为什么总是答不准？常见问题排查》](./rag_problems.md)。
+完整问题清单可以回看[《RAG为什么总是答不准？常见问题排查》](docs/llm/app/rag_problems.md)。
 
 ### Q7：你们做了哪些优化？
 
@@ -215,7 +215,7 @@ Rerank发生在候选池之后。它用更精细的相关性模型重新排序�
 3. 为什么选择这个方案；
 4. 哪些指标发生了变化。
 
-优化手段本身可以回看[《RAG优化不是“加个Rerank”就完了》](./rag_optimization.md)。
+优化手段本身可以回看[《RAG优化不是“加个Rerank”就完了》](docs/llm/app/rag_optimization.md)。
 
 ### Q8：怎么证明RAG真的有效？
 
@@ -289,7 +289,7 @@ Chunk大小、Overlap、Top-K和阈值都依赖数据与任务。
 
 **诚实地讲清边界，比虚构一个生产项目更像工程师。**
 
-如果还想集中刷更细的原理题，可以继续看[《RAG大厂面试题汇总》](../../interview/llm/rag_interview.md)；如果面试官追问“RAG落地最难的地方”，可以看[《RAG落地最难的地方在哪》](../../interview/llm/rag_hardest_parts_interview.md)。
+如果还想集中刷更细的原理题，可以继续看[《RAG大厂面试题汇总》](docs/interview/llm/rag_interview.md)；如果面试官追问“RAG落地最难的地方”，可以看[《RAG落地最难的地方在哪》](docs/interview/llm/rag_hardest_parts_interview.md)。
 
 ## 知识拓展
 

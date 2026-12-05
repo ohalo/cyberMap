@@ -11,7 +11,7 @@ tags: [大模型应用, 大模型部署, 模型量化, 推理优化, 大模型�
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《KV Cache为什么会吃光显存？从PagedAttention到Prefix Cache》](./kv_cache_paged_attention.md)讲了：模型权重装进GPU，只是拿到了入场券。上下文变长、并发升高以后，KV Cache照样可能把剩余显存吃光。
+上一篇[《KV Cache为什么会吃光显存？从PagedAttention到Prefix Cache》](docs/llm/app/kv_cache_paged_attention.md)讲了：模型权重装进GPU，只是拿到了入场券。上下文变长、并发升高以后，KV Cache照样可能把剩余显存吃光。
 
 于是很多录友会继续追问：**把模型量化成4bit，是不是权重和KV Cache都会一起缩小，速度也一定更快？**
 
@@ -216,7 +216,7 @@ PTQ是在模型训练完成后做量化，成本低、部署常用，AWQ和GPTQ�
 
 **Q2：量化模型还能继续微调吗？**
 
-可以，但要区分“更新全部量化权重”和“冻结量化基座，只训练额外参数”。[QLoRA](./lora_qlora.md)走的是后者：4bit基座主要用来省显存，训练的是LoRA参数，不等于直接对INT4权重做普通全参训练。
+可以，但要区分“更新全部量化权重”和“冻结量化基座，只训练额外参数”。[QLoRA](docs/llm/app/lora_qlora.md)走的是后者：4bit基座主要用来省显存，训练的是LoRA参数，不等于直接对INT4权重做普通全参训练。
 
 **Q3：为什么4bit文件不是BF16文件的四分之一？**
 

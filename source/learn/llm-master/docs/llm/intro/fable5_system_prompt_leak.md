@@ -11,7 +11,7 @@ tags: [Claude, 系统提示词, Context Engineering, Prompt Cache, 大模型成�
 
 录友们好。
 
-Anthropic 刚发了 [Claude Fable 5](../news/claude-fable-5.md)，号称目前最强的公开模型。
+Anthropic 刚发了 [Claude Fable 5](docs/llm/news/claude-fable-5.md)，号称目前最强的公开模型。
 
 结果发布没几天，圈子里就炸了一条消息：
 
@@ -213,7 +213,7 @@ Fable 5 网页版有很大的上下文窗口，但再大也是有限的。开场
 
 这张图回答的是：同一段固定的 3 万 token 前缀，会同时压上三笔账——钱按每次请求累乘、延迟被读完整段拖着、窗口开场就被占掉一块。
 
-其中上下文窗口这笔账，我们在之前聊 [上下文窗口](../../interview/llm/claude_code_context_window_interview.md) 的时候也强调过：**窗口是预算，不是仓库。** 任何固定占用，都是从你和模型的有效对话空间里扣的。
+其中上下文窗口这笔账，我们在之前聊 [上下文窗口](docs/interview/llm/claude_code_context_window_interview.md) 的时候也强调过：**窗口是预算，不是仓库。** 任何固定占用，都是从你和模型的有效对话空间里扣的。
 
 3 万 token 的固定开销，听起来很奢侈。
 
@@ -245,7 +245,7 @@ Fable 5 网页版有很大的上下文窗口，但再大也是有限的。开场
 
 **正因为系统提示词长且稳定，它才特别适合被缓存。** 长度本身不是问题，"长而不变"反而是缓存最喜欢的形状。
 
-这也是为什么 Claude Code 这类产品，会把 Prompt Cache 当成核心架构约束——这部分我专门写过一篇 [Claude Code 为什么快](./claude_prompt_cache.md)，里面讲了前缀匹配、工具定义稳定性这些细节，感兴趣的录友可以接着看。
+这也是为什么 Claude Code 这类产品，会把 Prompt Cache 当成核心架构约束——这部分我专门写过一篇 [Claude Code 为什么快](docs/llm/intro/claude_prompt_cache.md)，里面讲了前缀匹配、工具定义稳定性这些细节，感兴趣的录友可以接着看。
 
 一句话总结大厂的算盘：
 
@@ -267,7 +267,7 @@ Fable 5 网页版有很大的上下文窗口，但再大也是有限的。开场
 
 系统提示词敢写长，前提是它"长而稳定"，能吃到缓存红利。如果你自己的 prompt 每次都在变、东加一句西改一句，那就既享受不到缓存，又白白增加成本。
 
-**写 prompt、写 [CLAUDE.md](./claude_md.md)，要追求的是"稳定的结构"，不是"华丽的长度"。**
+**写 prompt、写 [CLAUDE.md](docs/llm/intro/claude_md.md)，要追求的是"稳定的结构"，不是"华丽的长度"。**
 
 **第三，别把上下文窗口当垃圾桶。**
 

@@ -7,7 +7,7 @@ tags: [Transformer, MoE, PyTorch, 手撕代码, 大模型面试]
 
 # 手撕一个极简 MoE-FFN
 
-上一篇[《MoE：稀疏模型为什么越来越流行》](./moe.md)讲了，总参数决定要存多少权重，激活参数帮助估算每个 Token 的计算。现在把视角缩到一个 MoE 层：**选出专家以后，Token 怎么送过去，输出怎么合回来？**
+上一篇[《MoE：稀疏模型为什么越来越流行》](docs/llm/transformer/moe.md)讲了，总参数决定要存多少权重，激活参数帮助估算每个 Token 的计算。现在把视角缩到一个 MoE 层：**选出专家以后，Token 怎么送过去，输出怎么合回来？**
 
 面试官让录友手写 MoE，常见做法是“先算所有专家，再乘一个 Top-K mask”。数值可能对，但所有专家都算了，稀疏计算的目的就没达到。应该先分组，再只计算选中的 Token。
 
@@ -38,7 +38,7 @@ y = 0.625 × Expert-1(x) + 0.375 × Expert-2(x)
 
 下面代码和后一节验证代码按顺序放进同一个 Python 文件即可运行，需要先安装 PyTorch。
 
-专家沿用[《手撕 FFN》](./fnn_code.md)的两层线性层，这里选 GELU 激活，方便专注路由。它不是对 Qwen3.5 或 DeepSeek 架构的复刻，现代模型也常使用 SwiGLU 等门控 FFN。
+专家沿用[《手撕 FFN》](docs/llm/transformer/fnn_code.md)的两层线性层，这里选 GELU 激活，方便专注路由。它不是对 Qwen3.5 或 DeepSeek 架构的复刻，现代模型也常使用 SwiGLU 等门控 FFN。
 
 ```python
 import torch
@@ -143,7 +143,7 @@ if __name__ == "__main__":
                 expert_id = info["indices"][t, slot].item()
                 reference[t] += (
                     info["weights"][t, slot]
-                    * moe.experts[expert_id](flat[t:t + 1])[0]
+                    * moe.experts[expert_id](docs/llm/transformer/flat[t:t + 1])[0]
                 )
         torch.testing.assert_close(y, reference.reshape_as(y))
 

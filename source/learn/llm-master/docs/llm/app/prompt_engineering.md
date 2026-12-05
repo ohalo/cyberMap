@@ -11,7 +11,7 @@ tags: ["大模型应用", "Prompt工程"]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇[《大模型怎么接入真实应用》](./model_integration.html)里，我们把一个AI请求的完整链路拆成了四步：用户请求→Prompt构造→模型调用→输出处理。当时我说"Prompt构造是最关键的一步"，但只用了一小段带过。
+上一篇[《大模型怎么接入真实应用》](docs/llm/app/model_integration.html)里，我们把一个AI请求的完整链路拆成了四步：用户请求→Prompt构造→模型调用→输出处理。当时我说"Prompt构造是最关键的一步"，但只用了一小段带过。
 
 这一篇，我们就把这一步单独拎出来，放大了讲。
 
@@ -136,7 +136,7 @@ Prompt设计的最后一块，是约束输出。
 
 这是结构化输出的入门写法。但你可能已经想到了：光靠在Prompt里"请求"模型守规矩，它并不是每次都听话——它本质是概率生成，格式随时可能漂移。
 
-所以在Prompt层约束之外，工程上还有更硬的手段：JSON Schema校验、模型原生的结构化输出接口（`response_format`）、Pydantic做反序列化验证……这些属于"怎么保证输出一定合法"的范畴，我在[《大模型结构化输出》](./structured_output.html)那一篇里专门讲了，这里不展开。
+所以在Prompt层约束之外，工程上还有更硬的手段：JSON Schema校验、模型原生的结构化输出接口（`response_format`）、Pydantic做反序列化验证……这些属于"怎么保证输出一定合法"的范畴，我在[《大模型结构化输出》](docs/llm/app/structured_output.html)那一篇里专门讲了，这里不展开。
 
 这一篇你只要记住一点：**在设计Prompt时，就要把"输出格式"当成Prompt的一个固定组成部分写进去，而不是等模型输出乱了再回头补救。**
 

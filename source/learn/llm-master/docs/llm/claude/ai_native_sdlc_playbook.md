@@ -23,7 +23,7 @@ Anthropic 发布了一篇博客《The AI-Native SDLC Playbook》。
 
 **只给编码阶段装上 Agent，等于给高速列车接了一段泥巴路，产出越快，堵得越明显。**
 
-前面我们写过[从Prompt走向Agent Loop](./claude_code_loop.md)和[Loop Engineering实战](./loop_engineering_guide.md)，讲的是单个任务怎么跑稳，而这份手册解决的是整个软件开发生命周期怎么跟上 Agent 的速度。
+前面我们写过[从Prompt走向Agent Loop](docs/llm/claude/claude_code_loop.md)和[Loop Engineering实战](docs/llm/claude/loop_engineering_guide.md)，讲的是单个任务怎么跑稳，而这份手册解决的是整个软件开发生命周期怎么跟上 Agent 的速度。
 
 ## AI原生SDLC的核心，不是把六个阶段都交给AI
 
@@ -61,7 +61,7 @@ AI 原生的做法是让提出者直接和 Claude 把问题、用户、约束、
 
 工程师不应该拿到`spec.md`就让 Agent 直接改代码，而要先在 Plan Mode 里让 Claude 列出修改文件、实施顺序、风险和验证方式。
 
-计划应该具体到一个没看过聊天记录的人也能照着`plan.md`完成任务，随后 Claude 再依据[CLAUDE.md](./claude_md.md)、[Skills](./claude_skills.md)和 Hooks 执行。
+计划应该具体到一个没看过聊天记录的人也能照着`plan.md`完成任务，随后 Claude 再依据[CLAUDE.md](docs/llm/claude/claude_md.md)、[Skills](docs/llm/claude/claude_skills.md)和 Hooks 执行。
 
 计划越扎实，普通改动越适合自动执行和多 worktree 并行，但并行上限永远是人还能不能认真审完这些工件。
 

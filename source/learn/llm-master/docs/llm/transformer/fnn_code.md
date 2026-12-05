@@ -7,7 +7,7 @@ tags: [Transformer, 手撕代码, 面试]
 
 # 手撕FFN：升维、激活、降维三步走
 
-上一篇[《手撕Multi-Head Attention》](./mha_code.md)把 MHA 从零手撕了一遍，走完了拆分 → 并行 → 拼接 → 投影的完整五步流程。
+上一篇[《手撕Multi-Head Attention》](docs/llm/transformer/mha_code.md)把 MHA 从零手撕了一遍，走完了拆分 → 并行 → 拼接 → 投影的完整五步流程。
 
 但面试官会继续问：**"Transformer Block 里除了 Attention，还有什么？FFN 为什么要扩 4 倍维度？激活函数有什么作用？"**
 

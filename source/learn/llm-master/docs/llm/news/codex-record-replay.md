@@ -137,7 +137,7 @@ Record & Replay 真正的想象空间在**复用和共享**。
 
 熟悉的录友应该看出来了——**“Skill”和“Computer Use”这两个词，不是 OpenAI 先喊的。**
 
-Anthropic 那边 [Claude Skills](../claude/claude_skills.md) 早就有 Skill 的概念，Computer Use 也做了挺久。两家其实在同一个方向上较劲：**让 Agent 不只是聊天和写代码，而是能真的去操作软件、把活干完。**
+Anthropic 那边 [Claude Skills](docs/llm/claude/claude_skills.md) 早就有 Skill 的概念，Computer Use 也做了挺久。两家其实在同一个方向上较劲：**让 Agent 不只是聊天和写代码，而是能真的去操作软件、把活干完。**
 
 Record & Replay 的差异化，在于它把“**怎么教 Agent 一个新技能**”这件事，从“写 Skill 文档 / 配工具”简化成了“**录一遍**”。这一步降门槛降得挺狠。
 
@@ -148,9 +148,9 @@ Record & Replay 的差异化，在于它把“**怎么教 Agent 一个新技能*
 | 用 Mac、有大量固定重复的桌面/网页流程（报销、填表、拉报表） | 值得现在就录一个试试，正好是它的主场 |
 | 流程分支多、异常多、出错代价高（碰钱、碰生产数据） | 先用低风险的活儿试水，别一上来就让它跑关键流程 |
 | 在欧洲/英国/瑞士，或者主力是 Windows/Linux | 暂时还轮不到你，等后续放开 |
-| 本来就在用 [Claude 的 Skills](../claude/claude_skills.md) / Computer Use | 拿同一个流程两边各跑一遍，看谁在你的活上更稳 |
+| 本来就在用 [Claude 的 Skills](docs/llm/claude/claude_skills.md) / Computer Use | 拿同一个流程两边各跑一遍，看谁在你的活上更稳 |
 
-跟选模型一个道理，[Claude Opus 4.8](./claude-opus-4-8.md) 那篇我们聊过：**别追新，看哪个在你手头的活上真能干成。**
+跟选模型一个道理，[Claude Opus 4.8](docs/llm/news/claude-opus-4-8.md) 那篇我们聊过：**别追新，看哪个在你手头的活上真能干成。**
 
 ## 写在最后
 

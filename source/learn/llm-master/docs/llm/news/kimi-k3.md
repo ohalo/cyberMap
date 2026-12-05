@@ -11,7 +11,7 @@ tags: [Kimi, 月之暗面, 大模型发布, AI编程, 前端开发, 多模态, �
   <img src="https://file1.kamacoder.com/i/web/2026-07-17_15-06-45.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-前面写 [Kimi K2.7-Code](./kimi-k2-7-code.md) 时，我说月之暗面开始卷一件很实际的事：**让模型少想废话，把代码更快交出来。**
+前面写 [Kimi K2.7-Code](docs/llm/news/kimi-k2-7-code.md) 时，我说月之暗面开始卷一件很实际的事：**让模型少想废话，把代码更快交出来。**
 
 现在 K3 来了。
 
@@ -279,7 +279,7 @@ API 价格是每百万 Token 输入 3 美元、输出 15 美元，缓存命中�
 
 单价低于顶级闭源模型，但 K3 如果为了一个任务输出更多思考 Token，最终账单未必像看起来那么便宜。
 
-我们在 [Kimi K2.7-Code](./kimi-k2-7-code.md) 里刚聊过“少想废话”，K3 首发阶段反而又回到了“能力优先、先把思考拉满”。
+我们在 [Kimi K2.7-Code](docs/llm/news/kimi-k2-7-code.md) 里刚聊过“少想废话”，K3 首发阶段反而又回到了“能力优先、先把思考拉满”。
 
 这两个模型定位不同，别混着看。
 
@@ -303,7 +303,7 @@ K3 在 Frontend Code Arena 拿到第一，AA 综合智能指数则排第三，�
 
 精准执行、复杂软件工程、写作、数学、长程 Agent，本来就是不同赛道。
 
-在 [GPT-5.6](./gpt-5-6.md) 那篇里我们也说过，Sol 在终端任务和单位成本上很强，但 SWE-Bench Pro 仍然会输给 Claude。
+在 [GPT-5.6](docs/llm/news/gpt-5-6.md) 那篇里我们也说过，Sol 在终端任务和单位成本上很强，但 SWE-Bench Pro 仍然会输给 Claude。
 
 模型没有一个总分能解释全部。
 

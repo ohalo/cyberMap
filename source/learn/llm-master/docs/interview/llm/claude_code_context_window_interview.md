@@ -11,12 +11,12 @@ tags: [Claude Code面经, AI编程面试, 大模型面试, Context Engineering, 
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](/ai/claude/recharge.md)
+> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](docs/ai/claude/recharge.md)
 
 前面我们已经写过两篇 Claude Code 文章：
 
-- [Claude Code大厂面试题汇总](./claude_code_deep_dive.md)：从 Agent Loop、工具链、系统提示词、安全机制整体拆了一遍
-- [Claude Code为什么不用RAG检索代码](./claude_code_grep_rag_interview.md)：重点讲 Grep、Glob、Read、子 Agent 和代码检索的关系
+- [Claude Code大厂面试题汇总](docs/interview/llm/claude_code_deep_dive.md)：从 Agent Loop、工具链、系统提示词、安全机制整体拆了一遍
+- [Claude Code为什么不用RAG检索代码](docs/interview/llm/claude_code_grep_rag_interview.md)：重点讲 Grep、Glob、Read、子 Agent 和代码检索的关系
 
 但还有一个问题，面试官特别爱追问：
 

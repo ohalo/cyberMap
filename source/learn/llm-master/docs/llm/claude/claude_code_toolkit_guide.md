@@ -7,9 +7,9 @@ tags: [Claude Code, AI编程, Agent, MCP, 大模型入门]
 
 # Claude Code完整使用指南：CLAUDE.md、Skills、Subagents、MCP、Hooks、Plugins怎么用
 
-前面我们讲过 [Claude Code 和 Claude.ai 的区别](../intro/ai-coding-three-layers.md)：**模型负责思考，Agent 内核负责读文件、改代码、跑命令和验证结果。**
+前面我们讲过 [Claude Code 和 Claude.ai 的区别](docs/llm/intro/ai-coding-three-layers.md)：**模型负责思考，Agent 内核负责读文件、改代码、跑命令和验证结果。**
 
-也单独拆过 [CLAUDE.md 到底怎么写](./claude_md.md)、[Claude Code 怎么读懂大代码库](./claude_code_large_codebase.md)。
+也单独拆过 [CLAUDE.md 到底怎么写](docs/llm/claude/claude_md.md)、[Claude Code 怎么读懂大代码库](docs/llm/claude/claude_code_large_codebase.md)。
 
 但很多录友学到这里，又被一串新名词卡住了：
 
@@ -157,7 +157,7 @@ README 面向人，重点是项目是什么、怎么启动。
 
 如果 Claude 没按规则做，先运行 `/memory`，确认文件是否真的加载，再检查是不是规则太模糊、太长或者彼此冲突。
 
-更完整的拆分方法，可以继续看 [CLAUDE.md 项目记忆与上下文管理](./claude_md.md)。
+更完整的拆分方法，可以继续看 [CLAUDE.md 项目记忆与上下文管理](docs/llm/claude/claude_md.md)。
 
 ## 三、Skills：把重复方法做成“按需工具箱”
 
@@ -243,7 +243,7 @@ Skill 不是越多越好。
 
 描述写得过宽，会在不相关任务里乱触发；内容太大，加载后一样会挤占上下文。
 
-关于 Skill 的分类、渐进式披露和团队实践，可以继续看 [Claude Skills 实战](./claude_skills.md)。
+关于 Skill 的分类、渐进式披露和团队实践，可以继续看 [Claude Skills 实战](docs/llm/claude/claude_skills.md)。
 
 ## 四、Subagents：把复杂工作交给独立角色
 
@@ -397,7 +397,7 @@ MCP 只负责“能连接、能调用”。
 
 **MCP 提供手和眼，Skill 提供做事方法。**
 
-想继续理解协议层，可以看 [MCP 协议详解](../app/mcp_protocol.md)。
+想继续理解协议层，可以看 [MCP 协议详解](docs/llm/app/mcp_protocol.md)。
 
 ## 六、Hooks：让关键动作不再依赖“记得”
 

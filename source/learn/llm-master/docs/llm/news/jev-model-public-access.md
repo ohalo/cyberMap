@@ -7,7 +7,7 @@ tags: [Jev, TypeSafe AI, System One, AI Agent, AI工作流, 大模型发布]
 
 # Jev正式开放：这个模型不陪你聊天，只负责替软件做决定
 
-前面写 [GPT-6 Astra](./gpt-6-astra.md) 时，我们聊的是模型怎样操作电脑、调用工具，把一条长任务真正做完。
+前面写 [GPT-6 Astra](docs/llm/news/gpt-6-astra.md) 时，我们聊的是模型怎样操作电脑、调用工具，把一条长任务真正做完。
 
 Jev 走的是另一条路。
 
@@ -118,7 +118,7 @@ Jev 不负责把整项任务做完，它适合站在关键岔路口。
 
 Jev 的思路是把复杂判断拆成原子问题，并行问完，再由代码组合。
 
-这和 [Codex Record & Replay](./codex-record-replay.md) 代表的“让 Agent 学会操作软件”并不冲突。前者教 Agent 怎么做，Jev 更像是在每个路口帮它决定接下来该走哪条路。
+这和 [Codex Record & Replay](docs/llm/news/codex-record-replay.md) 代表的“让 Agent 学会操作软件”并不冲突。前者教 Agent 怎么做，Jev 更像是在每个路口帮它决定接下来该走哪条路。
 
 ## 194倍快、445倍便宜，先看脚注
 
@@ -135,7 +135,7 @@ TypeSafe 在四套内部工作流评测中，报告 Jev 最多比对比 LLM 快 
 - 官方自己也承认，193.6 倍和 444.6 倍很可能处于真实收益的高端；
 - Jev 放弃了文本生成，只在适合自己的封闭决策题上比较。
 
-这组数据能证明“**高频、窄答案空间的判断没必要每次都调用旗舰 LLM 写一段话**”，但不能证明 Jev 的综合能力超过 [GPT-6 Astra](./gpt-6-astra.md) 或 Claude Fable 5.1。
+这组数据能证明“**高频、窄答案空间的判断没必要每次都调用旗舰 LLM 写一段话**”，但不能证明 Jev 的综合能力超过 [GPT-6 Astra](docs/llm/news/gpt-6-astra.md) 或 Claude Fable 5.1。
 
 Vercel 给出的另一个数据更接近真实采用情况：Jev 上线 AI Gateway 24 小时内，被近 13% 的付费团队调用，成为该平台历史上采用最快的新模型。
 
@@ -174,7 +174,7 @@ TypeSafe 宣传 Jev “Zero Hallucinations”，官方图里结构化输出错�
 
 | 你的任务 | 优先选择 | 原因 |
 |---|---|---|
-| 写文章、代码、分析报告 | GPT-6 Astra / Claude Fable 5.1 / [DeepSeek V4](./deepseek-v4.md) | 需要自由文本生成和长链路推理 |
+| 写文章、代码、分析报告 | GPT-6 Astra / Claude Fable 5.1 / [DeepSeek V4](docs/llm/news/deepseek-v4.md) | 需要自由文本生成和长链路推理 |
 | 操作电脑、浏览器、终端完成复杂任务 | GPT-6 Astra 等 Agent 模型 | Jev 不直接操作界面，也不会规划完整长任务 |
 | 工单分类、风险评分、意图路由 | Jev | 输出空间固定，快、便宜、可直接进代码 |
 | Agent 选择下一工具或是否继续 | Jev + 生成式模型 | Jev 做路由，生成式模型负责真正执行 |

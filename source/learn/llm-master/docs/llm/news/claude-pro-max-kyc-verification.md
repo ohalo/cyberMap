@@ -31,9 +31,9 @@ tags: [Claude, Claude Pro, Claude Max, Claude Code, 身份认证, 大模型动�
 
 ## 无法使用Claude，可以看这里
 
-之前我们写过 [Claude Code 账号风控问题](./claude_code_china_ip_ban.md)。这次 Pro 用户的认证反馈，又给账号可用性增加了一层不确定性。
+之前我们写过 [Claude Code 账号风控问题](docs/llm/news/claude_code_china_ip_ban.md)。这次 Pro 用户的认证反馈，又给账号可用性增加了一层不确定性。
 
-如果目前你也无法使用 Claude，可以看这里：**[国内如何使用 Claude Code？安装与接入教程](../../ai/claude/code-china-guide.md)**。
+如果目前你也无法使用 Claude，可以看这里：**[国内如何使用 Claude Code？安装与接入教程](docs/ai/claude/code-china-guide.md)**。
 
 ![Claude Code国内接入教程](https://file1.kamacoder.com/i/web/20261027170310.jpg?v=20261005)
 

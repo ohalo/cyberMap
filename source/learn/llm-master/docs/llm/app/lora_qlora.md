@@ -11,7 +11,7 @@ tags: [大模型应用, 大模型微调, LoRA, QLoRA, PEFT, 大模型面试]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇我们讲了 [SFT、RLHF、DPO 微调方法全景认知](./finetuning_sft_rlhf_dpo.md)。
+上一篇我们讲了 [SFT、RLHF、DPO 微调方法全景认知](docs/llm/app/finetuning_sft_rlhf_dpo.md)。
 
 那一篇解决的是“微调要做什么”的问题。
 

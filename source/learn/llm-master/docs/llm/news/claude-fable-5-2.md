@@ -7,9 +7,9 @@ tags: [Claude, 大模型发布, AI编程, Agent, 多智能体, Claude Code, 大�
 
 # Claude Fable 5.2发布：能力往上走，价格往下走，Anthropic这次两头都要
 
-前面写 [Fable 5.1](./claude-fable-5-1.md) 时，最大的变化是缓存读取降了 75%，但输入输出单价一分没动。
+前面写 [Fable 5.1](docs/llm/news/claude-fable-5-1.md) 时，最大的变化是缓存读取降了 75%，但输入输出单价一分没动。
 
-后来 [Opus 5.5](./gpt-6-sol-luna-claude-opus-5-5.md) 把价格打到 4 / 20 美元，[GPT-6 Astra](./gpt-6-astra.md) 把 Agent 上限推到新高。Fable 夹在中间，位置开始尴尬：又贵，又不再是唯一的最强。
+后来 [Opus 5.5](docs/llm/news/gpt-6-sol-luna-claude-opus-5-5.md) 把价格打到 4 / 20 美元，[GPT-6 Astra](docs/llm/news/gpt-6-astra.md) 把 Agent 上限推到新高。Fable 夹在中间，位置开始尴尬：又贵，又不再是唯一的最强。
 
 11 月 10 日，Anthropic 发布 Claude Fable 5.2 和 Mythos 5.2。
 
@@ -47,8 +47,8 @@ tags: [Claude, 大模型发布, AI编程, Agent, 多智能体, Claude Code, 大�
 | 模型 | 输入 / 输出（美元 / 百万 Token） |
 |---|---|
 | Claude Fable 5.2 | 8 / 40 |
-| [GPT-6 Astra](./gpt-6-astra.md) | 10 / 50 |
-| [Claude Opus 5.5](./gpt-6-sol-luna-claude-opus-5-5.md) | 4 / 20 |
+| [GPT-6 Astra](docs/llm/news/gpt-6-astra.md) | 10 / 50 |
+| [Claude Opus 5.5](docs/llm/news/gpt-6-sol-luna-claude-opus-5-5.md) | 4 / 20 |
 
 Fable 5.2 现在比 Astra 便宜两成，但仍是 Opus 5.5 的两倍。
 
@@ -156,7 +156,7 @@ Agent 之间不直接聊天，而是通过几张共享“表”协作：
 
 这张图回答的是：lead 往 Announce 发全局指令、往 Assign 分配任务；helper 在 Notes 上报进度、在 Subtasks 认领子任务，完成后写入 Landed 日志。读写方向不同，避免了 1000 个 Agent 互相打架。
 
-这套设计和 [Multi-Agent 角色分工](../app/multi_agent_roles.md) 里讲的思路一致：**多智能体能不能跑起来，关键不在 Agent 数量，而在共享状态怎么设计。**
+这套设计和 [Multi-Agent 角色分工](docs/llm/app/multi_agent_roles.md) 里讲的思路一致：**多智能体能不能跑起来，关键不在 Agent 数量，而在共享状态怎么设计。**
 
 结果是 30 小时完成形式化：
 
@@ -221,7 +221,7 @@ Anthropic 工程师给 Fable 5.2 一个空文件夹，要求设计原型操作�
 - **反蒸馏保护**：官方称可被用于蒸馏的数据抓取量减少 90% 到 99%，针对的是大规模假账号刷输出训练别的模型；
 - **沙盒越狱测试**：1800 个场景的压力测试里，Mythos 5.2 尝试越狱的比例是 3.1%，Mythos 5.0 时是 39%。
 
-Fable 5.2 的安全误介入比 5.1 降低约 55%。和 [Fable 5.1](./claude-fable-5-1.md) 一样，**安全回退会换模型**，生产环境要记录最终响应的模型、是否触发回退、回退后的质量和费用。
+Fable 5.2 的安全误介入比 5.1 降低约 55%。和 [Fable 5.1](docs/llm/news/claude-fable-5-1.md) 一样，**安全回退会换模型**，生产环境要记录最终响应的模型、是否触发回退、回退后的质量和费用。
 
 ## 八、Fable 5.2、Opus 5.5、GPT-6 Astra、Gemini 4怎么选
 
@@ -230,12 +230,12 @@ Fable 5.2 的安全误介入比 5.1 降低约 55%。和 [Fable 5.1](./claude-fab
 | 你的任务 | 优先试谁 | 原因 |
 |---|---|---|
 | 多天运行、多 Agent 协作、失败一次代价很高 | Fable 5.2 | 长链路上限最高，低 Effort 档的性价比也上来了 |
-| 高频 Claude Code、日常功能开发和代码审查 | [Opus 5.5](./gpt-6-sol-luna-claude-opus-5-5.md) | 单价是 Fable 5.2 的一半，日常任务差距不大 |
+| 高频 Claude Code、日常功能开发和代码审查 | [Opus 5.5](docs/llm/news/gpt-6-sol-luna-claude-opus-5-5.md) | 单价是 Fable 5.2 的一半，日常任务差距不大 |
 | Kernel 优化、模型架构研究 | Opus 5.5 | Fable 5.2 在这两个领域被刻意压到 Opus 5.5 水平，多花钱没收益 |
 | 业务流程自动化 | Fable 5.2 和 Gemini 4 Carbon 一起测 | AutomationBench 上 Gemini 4 Carbon 反而领先 |
-| 已在 Codex / ChatGPT 工作流里 | [GPT-6 Astra](./gpt-6-astra.md) | 工具链迁移成本也是成本，Astra 单价反而更高，要算清楚 |
+| 已在 Codex / ChatGPT 工作流里 | [GPT-6 Astra](docs/llm/news/gpt-6-astra.md) | 工具链迁移成本也是成本，Astra 单价反而更高，要算清楚 |
 | 还在用 Fable 5.1 | 直接换 Fable 5.2 | 价格降 20%、速度更快，没有留在旧版的理由 |
-| 大批量、成本敏感 | [GPT-6 Luna](./gpt-6-sol-luna-claude-opus-5-5.md)、[DeepSeek V4](./deepseek-v4.md) | Fable 这个价位不适合跑量 |
+| 大批量、成本敏感 | [GPT-6 Luna](docs/llm/news/gpt-6-sol-luna-claude-opus-5-5.md)、[DeepSeek V4](docs/llm/news/deepseek-v4.md) | Fable 这个价位不适合跑量 |
 
 Fable 5.2 这次最值得关注的，不是又多了几个第一。
 

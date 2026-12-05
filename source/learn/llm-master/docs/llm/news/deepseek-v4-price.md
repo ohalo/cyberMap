@@ -13,7 +13,7 @@ tags: [DeepSeek, 大模型价格, AI编程, 大模型动态]
 </a>
 
 
-前几天[DeepSeek V4发布](./deepseek-v4.md)那篇，卡哥写的时候还在吐槽："V4-Pro输出24元/百万token，这不像DeepSeek的风格。"
+前几天[DeepSeek V4发布](docs/llm/news/deepseek-v4.md)那篇，卡哥写的时候还在吐槽："V4-Pro输出24元/百万token，这不像DeepSeek的风格。"
 
 结果文章发出去不到一天，DeepSeek官网直接挂了2.5折——输出砍到6元。
 
@@ -43,7 +43,7 @@ V4-Pro特惠价确实炸裂——输出6元/百万token，缓存命中输入0.25
 
 具体表现：第一步读文件、分析结构，做得很好。第二步改代码，也还行。到第三步发现要调整之前的改动，就开始"忘"之前做了什么，改着改着就跑偏了。
 
-这不是V4独有的问题。在[DeepSeek V4发布那篇](./deepseek-v4.md)里我们聊过，Terminal Bench 2.0（测Agent长任务能力）V4-Pro只有67.9，GPT-5.5是82.7。**数字上的差距，到了真实使用里就是"跑着跑着就飞了"。**
+这不是V4独有的问题。在[DeepSeek V4发布那篇](docs/llm/news/deepseek-v4.md)里我们聊过，Terminal Bench 2.0（测Agent长任务能力）V4-Pro只有67.9，GPT-5.5是82.7。**数字上的差距，到了真实使用里就是"跑着跑着就飞了"。**
 
 所以我现在对V4-Pro的定位很清晰：**干粗活的性价比之王，但不适合跑复杂的Agent长链路。**
 
@@ -53,7 +53,7 @@ V4-Pro特惠价确实炸裂——输出6元/百万token，缓存命中输入0.25
 
 ## 一个实用的搭配思路
 
-[Opus 4.7那篇](./claude-opus-4-7.md)结尾我说过，目前我写代码性价比最高的是Claude Agent + CLI + [GLM-5.1](https://www.bigmodel.cn/glm-coding?ic=L9I20DKWAG)。V4降价后，这个思路可以扩展一下：
+[Opus 4.7那篇](docs/llm/news/claude-opus-4-7.md)结尾我说过，目前我写代码性价比最高的是Claude Agent + CLI + [GLM-5.1](https://www.bigmodel.cn/glm-coding?ic=L9I20DKWAG)。V4降价后，这个思路可以扩展一下：
 
 **便宜模型打前站，贵模型把关。**
 
@@ -95,7 +95,7 @@ DeepSeek不但不涨，反手一刀砍75%。凭什么？
 
 DeepSeek V4这次降价，放在全行业涨价的背景下，确实震撼。但卡哥还是那句话：**别被价格冲昏头。**
 
-V4-Flash日常用，性价比无敌，这个没什么好犹豫的。V4-Pro特惠期做代码扫描、批量分析，成本几乎忽略，也很香。**但Agent长任务，还是Claude和GPT更稳。** benchmark上的"编码天花板"，到了真实开发场景里，可能只是"编码中等偏上"。这个在[DeepSeek V4发布那篇](./deepseek-v4.md)里我说得很直白了。
+V4-Flash日常用，性价比无敌，这个没什么好犹豫的。V4-Pro特惠期做代码扫描、批量分析，成本几乎忽略，也很香。**但Agent长任务，还是Claude和GPT更稳。** benchmark上的"编码天花板"，到了真实开发场景里，可能只是"编码中等偏上"。这个在[DeepSeek V4发布那篇](docs/llm/news/deepseek-v4.md)里我说得很直白了。
 
 趁2.5折充点余额，先把简单任务切过去，省下来的钱够你跑很多次Opus了。
 

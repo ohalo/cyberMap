@@ -11,7 +11,7 @@ tags: ["大模型应用", "AI Agent", "MCP", "工具调用", "大模型面试"]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇我们讲了 [工具设计决定 Agent 上限](./agent_tool_design.md)。
+上一篇我们讲了 [工具设计决定 Agent 上限](docs/llm/app/agent_tool_design.md)。
 
 核心就一句话：**工具不是 API 列表，而是 Agent 的行动边界。**
 

@@ -17,7 +17,7 @@ meta:
 
 这篇文章已经移到 Claude 学习专栏：
 
-[Claude Code为什么快](../claude/claude_prompt_cache.md)
+[Claude Code为什么快](docs/llm/claude/claude_prompt_cache.md)
 
 <script>
 if (typeof window !== 'undefined') {

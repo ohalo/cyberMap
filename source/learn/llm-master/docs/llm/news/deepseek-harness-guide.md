@@ -7,7 +7,7 @@ tags: [DeepSeek, DeepSeek Harness, AI Agent, AI编程, Agent工程]
 
 # DeepSeek官方Harness怎么用：从安装到让它真正改完一个项目
 
-前面写 [DeepSeek招聘Agent Harness工程师](./deepseek-agent-harness-hiring.md) 时，我们讲的是一个行业变化：**模型负责推理，Harness负责把推理接到文件、命令、状态、权限和验证上。**
+前面写 [DeepSeek招聘Agent Harness工程师](docs/llm/news/deepseek-agent-harness-hiring.md) 时，我们讲的是一个行业变化：**模型负责推理，Harness负责把推理接到文件、命令、状态、权限和验证上。**
 
 当时不少录友问：概念我懂了，但 Harness 到底长什么样？普通人能不能直接用？
 
@@ -226,7 +226,7 @@ Agent 可以自己规划步骤，但不能替你猜业务目标。
 
 明确要求运行单元测试、集成测试、Lint 或构建。没有自动化测试时，至少让它给出可重复的手工验证步骤和证据。
 
-**Agent说完成，不算完成；验证器通过，才算完成。** 这也是 [Agent为什么容易翻车](../app/agent_failure_modes.md) 里一直强调的问题。
+**Agent说完成，不算完成；验证器通过，才算完成。** 这也是 [Agent为什么容易翻车](docs/llm/app/agent_failure_modes.md) 里一直强调的问题。
 
 ### 5. 缩小工作区，比塞满上下文更有用
 
@@ -246,7 +246,7 @@ Agent 可以自己规划步骤，但不能替你猜业务目标。
 
 仓库搜索、日志归类、文档整理，不一定每一步都需要最强模型。复杂跨模块修复、架构决策和高风险审查，再切到更强模型。
 
-不是站队，是算账：**先按任务难度分流，再看失败一次要返工多少。** 关于模型和 Harness 的关系，可以接着看 [DeepSeek V4](./deepseek-v4.md)。
+不是站队，是算账：**先按任务难度分流，再看失败一次要返工多少。** 关于模型和 Harness 的关系，可以接着看 [DeepSeek V4](docs/llm/news/deepseek-v4.md)。
 
 ### 8. 审批不是弹窗障碍，是最后一道边界
 

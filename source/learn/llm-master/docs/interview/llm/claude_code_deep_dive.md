@@ -24,7 +24,7 @@ faq:
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](/ai/claude/recharge.md)
+> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](docs/ai/claude/recharge.md)
 
 录友们好，今天写一篇硬核长文。
 
@@ -667,7 +667,7 @@ Claude Code不是只用一个模型，而是用两个模型配合工作。这是
 
 如果你在做Agent开发，不要过度设计。先把最简单的循环跑起来，再逐步加规则、加工具、加安全检查。**简单的架构+丰富的规则，比复杂的架构+稀疏的规则更可靠。**
 
-而所谓"逐步加规则"，加的就是循环这个控制结构上的工程治理——上下文、状态、预算、工具、终止判断，这套东西现在有个专门的名字叫 Loop Engineering，系统讲解见 [从 ReAct 到 Loop Engineering：Agent 到底在循环什么](./loop_engineering_interview.md)。
+而所谓"逐步加规则"，加的就是循环这个控制结构上的工程治理——上下文、状态、预算、工具、终止判断，这套东西现在有个专门的名字叫 Loop Engineering，系统讲解见 [从 ReAct 到 Loop Engineering：Agent 到底在循环什么](docs/interview/llm/loop_engineering_interview.md)。
 
 ### 启示二：提示词工程是真正的产品壁垒
 
@@ -822,7 +822,7 @@ Claude Code 是 while 循环的 Agent 模式，模型决定调用工具、执行
 
 理解这些原理，你不仅能更好地使用Claude Code，还能更好地理解所有AI编程工具——Cursor、Windsurf、Copilot，底层逻辑大同小异。
 
-这篇是整体拆解，几个模块还有专门的深挖：它为什么用 Grep 而不是 RAG 检索代码看 [Claude Code 为什么不用 RAG 检索代码](./claude_code_grep_rag_interview.md)，200K 上下文窗口怎么压缩和管理看 [Claude Code 上下文窗口面试详解](./claude_code_context_window_interview.md)，它和 Hermes Agent、OpenClaw 的架构对比看 [Agent 框架横评](./agent_framework_comparison.md)。想从"程序员怎么用好 AI 编程"这个角度看，可以读 [Vibe Coding 大厂面试题汇总](./vibe_coding_interview.md)。
+这篇是整体拆解，几个模块还有专门的深挖：它为什么用 Grep 而不是 RAG 检索代码看 [Claude Code 为什么不用 RAG 检索代码](docs/interview/llm/claude_code_grep_rag_interview.md)，200K 上下文窗口怎么压缩和管理看 [Claude Code 上下文窗口面试详解](docs/interview/llm/claude_code_context_window_interview.md)，它和 Hermes Agent、OpenClaw 的架构对比看 [Agent 框架横评](docs/interview/llm/agent_framework_comparison.md)。想从"程序员怎么用好 AI 编程"这个角度看，可以读 [Vibe Coding 大厂面试题汇总](docs/interview/llm/vibe_coding_interview.md)。
 
 再次感谢 learn-claude-code：https://github.com/shareAI-lab/learn-claude-code 仓库的整理，让我们有机会看到一个产品级AI编程工具的完整内部结构。
 

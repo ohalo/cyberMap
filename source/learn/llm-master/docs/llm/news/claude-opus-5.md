@@ -7,7 +7,7 @@ tags: [Claude, Claude Code, AI编程, Agent, 大模型发布]
 
 # Claude Opus 5发布：不是Fable 5平替，是Claude Code的日常主力
 
-> **国内用户想用上 Opus 5，具体怎么接、模型名怎么填、封号后怎么办，我单独写了一篇：[国内如何丝滑使用Claude Opus 5？Claude Code接入、API调用与封号后替代方案](/qita/0024.claude-opus-5-china-guide.md)**
+> **国内用户想用上 Opus 5，具体怎么接、模型名怎么填、封号后怎么办，我单独写了一篇：[国内如何丝滑使用Claude Opus 5？Claude Code接入、API调用与封号后替代方案](docs/qita/0024.claude-opus-5-china-guide.md)**
 
 
 opus5 在7月25日凌晨正式发布：
@@ -30,7 +30,7 @@ Opus 5 的 API 模型名是 `claude-opus-5`，输入价格 $5 / 百万 Token，�
 | 标准模式 | $5 / 百万 Token | $25 / 百万 Token | 日常 Claude Code、复杂开发、知识工作 |
 | Fast mode | $10 / 百万 Token | $50 / 百万 Token | 线上故障、演示前修复、必须快速拿结果的任务 |
 
-Fast mode 约为默认速度的 2.5 倍，价格也翻倍。这个逻辑和 [Opus 4.8](./claude-opus-4-8.md) 一样：**它卖的是等待时间，不是性价比。**
+Fast mode 约为默认速度的 2.5 倍，价格也翻倍。这个逻辑和 [Opus 4.8](docs/llm/news/claude-opus-4-8.md) 一样：**它卖的是等待时间，不是性价比。**
 
 这里补一个边界：Fast mode 目前是 Claude API 的研究预览，不能想当然地认为 Bedrock、Google Cloud、Microsoft Foundry 都能直接开。上线前先查你使用的平台能力，别把压测环境跑通了，生产环境才发现没有这个档位。
 
@@ -118,7 +118,7 @@ Opus 5 的一个变化很反直觉：它本来就会主动验证和修正自己�
 | 超长链路攻坚、复杂根因分析、失败代价极高 | Fable 5 | 为能力上限付费 |
 | 高风险安全相关请求 | 按平台安全策略与回退链路处理 | 不要假定模型会稳定输出 |
 
-上一篇 [Fable 5](./claude-fable-5.md) 我把它定义成“攻坚模型”。这个判断现在依然成立。
+上一篇 [Fable 5](docs/llm/news/claude-fable-5.md) 我把它定义成“攻坚模型”。这个判断现在依然成立。
 
 Opus 5 则更像团队里的主力工程师：价格可控，覆盖面广，愿意多做几轮检查。只要你别把它当成免验收的自动驾驶，它很可能会成为 Claude Code 用户最常用的那个模型。
 
@@ -126,7 +126,7 @@ Opus 5 则更像团队里的主力工程师：价格可控，覆盖面广，愿�
 
 **能把成功率、Token、等待时间和人工复核一起算进去，才是会用模型。**
 
-国内录友想用上 Opus 5，具体怎么接、模型名怎么填、封号后怎么办，我单独写了一篇：[国内如何丝滑使用Claude Opus 5？Claude Code接入、API调用与封号后替代方案](/qita/0024.claude-opus-5-china-guide.md)。
+国内录友想用上 Opus 5，具体怎么接、模型名怎么填、封号后怎么办，我单独写了一篇：[国内如何丝滑使用Claude Opus 5？Claude Code接入、API调用与封号后替代方案](docs/qita/0024.claude-opus-5-china-guide.md)。
 
 ## 参考来源
 

@@ -16,7 +16,7 @@ faq:
 
 # Graph Engineering详解：Loop还没学完，Graph又来了，Agent图编排到底是什么
 
-前面在 [Loop Engineering 详解](./loop_engineering_interview.md) 里，我们把 Agent 那个 `while` 循环拆开了：上下文、状态、预算、工具、终止条件，缺一个都可能线上翻车；在 [GraphRAG 与 LightRAG](./graphrag_interview.md) 里，又讲过知识图谱怎么帮 RAG 找实体关系。
+前面在 [Loop Engineering 详解](docs/interview/llm/loop_engineering_interview.md) 里，我们把 Agent 那个 `while` 循环拆开了：上下文、状态、预算、工具、终止条件，缺一个都可能线上翻车；在 [GraphRAG 与 LightRAG](docs/interview/llm/graphrag_interview.md) 里，又讲过知识图谱怎么帮 RAG 找实体关系。
 
 现在，又来了一个新词：**Graph Engineering**。
 
@@ -30,7 +30,7 @@ AI 时代新词出现得太快。之前 Loop Engineering 还没学完，现在�
 
 这篇不带你追名词，直接把面试官真正关心的几件事讲透：Graph Engineering 到底是什么、Loop 为什么会长成图、什么时候该用、和 GraphRAG 到底有什么关系、落地时怎么避免把自己编排进坑里。
 
-想继续练工程追问，可以接着看[Agent Harness 可观测性面试详解](./agent_harness_observability_interview.md)：执行过程怎么追踪、失败怎么归因，以及修复后怎么做评测回归。
+想继续练工程追问，可以接着看[Agent Harness 可观测性面试详解](docs/interview/llm/agent_harness_observability_interview.md)：执行过程怎么追踪、失败怎么归因，以及修复后怎么做评测回归。
 
 ## 目录
 
@@ -62,7 +62,7 @@ LangGraph 官方把它概括为一种状态机：节点做事，边决定下一�
 
 ## 2. 为什么一个 Loop 会长成一张图
 
-在 [Loop Engineering](./loop_engineering_interview.md) 里，最常见的 Agent 是这样转的：模型思考 → 调工具 → 观察结果 → 再思考。它很适合一件目标明确、步骤大致线性的事。
+在 [Loop Engineering](docs/interview/llm/loop_engineering_interview.md) 里，最常见的 Agent 是这样转的：模型思考 → 调工具 → 观察结果 → 再思考。它很适合一件目标明确、步骤大致线性的事。
 
 但真实任务一复杂，问题马上不是“这一圈怎么转”，而是“**下一件事该由谁做、能不能同时做、失败后从哪接着做**”。
 
@@ -167,7 +167,7 @@ Graph Engineering 不是“把 if else 换成一个框架”。它真正解决�
 
 ### 4.4 预算与安全：把闸门放在边上
 
-在 [Loop Engineering](./loop_engineering_interview.md) 里讲过步数、Token、时间预算。图时代这些仍然存在，只是预算不再只盯一个 Loop，而是整个 state 的一部分：
+在 [Loop Engineering](docs/interview/llm/loop_engineering_interview.md) 里讲过步数、Token、时间预算。图时代这些仍然存在，只是预算不再只盯一个 Loop，而是整个 state 的一部分：
 
 - fan-out 前，检查剩余预算是否够开 N 个 worker；
 - 进入昂贵模型节点前，决定是否先走便宜模型或缓存；
@@ -180,7 +180,7 @@ Graph Engineering 不是“把 if else 换成一个框架”。它真正解决�
 
 用户只看最终答案，工程师不能只看最终答案。一个回答答对了，但它绕了 20 次路、重复调了 5 次昂贵工具、跳过了本该有的校验，下一次就会出事故。
 
-因此图系统要评估轨迹：经过哪些节点、每条边为何被选中、耗时和成本、重试次数、最后是否走过关键校验。这和 [Agent Harness 可观测性](./agent_harness_observability_interview.md) 讲的 Trace 是一件事：**输出评估告诉你结果好不好，轨迹评估告诉你系统靠不靠谱。**
+因此图系统要评估轨迹：经过哪些节点、每条边为何被选中、耗时和成本、重试次数、最后是否走过关键校验。这和 [Agent Harness 可观测性](docs/interview/llm/agent_harness_observability_interview.md) 讲的 Trace 是一件事：**输出评估告诉你结果好不好，轨迹评估告诉你系统靠不靠谱。**
 
 ## 5. Graph Engineering、GraphRAG、工作流、Harness 怎么区分
 

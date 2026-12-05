@@ -11,7 +11,7 @@ tags: ["大模型应用", "AI Agent", "Agent记忆", "RAG", "大模型面试"]
   <img src="../../assets/images/kama-claude.jpg?v=20261005" style="width:100%;cursor:pointer;" alt="KamaClaude">
 </a>
 
-上一篇我们讲了 [Agent 为什么容易翻车](./agent_failure_modes.md)。
+上一篇我们讲了 [Agent 为什么容易翻车](docs/llm/app/agent_failure_modes.md)。
 
 核心就一句话：**Agent 能自主行动，就必须有工程护栏。**
 

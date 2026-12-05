@@ -11,9 +11,9 @@ tags: [Claude Code, Prompt Cache, AI编程, Agent架构, 大模型成本优化]
 
 前面我们写过两篇：
 
-[CLAUDE.md到底怎么写](./claude_md.md)，讲的是项目规则、团队规范、上下文管理怎么沉淀。
+[CLAUDE.md到底怎么写](docs/llm/claude/claude_md.md)，讲的是项目规则、团队规范、上下文管理怎么沉淀。
 
-[Claude Code怎么读懂大代码库](./claude_code_large_codebase.md)，讲的是大代码库里 Claude Code 怎么靠 Agentic Search、Hooks、Skills、MCP、LSP 这些工程支架跑起来。
+[Claude Code怎么读懂大代码库](docs/llm/claude/claude_code_large_codebase.md)，讲的是大代码库里 Claude Code 怎么靠 Agentic Search、Hooks、Skills、MCP、LSP 这些工程支架跑起来。
 
 今天这篇，继续往底层挖一层。
 
@@ -37,7 +37,7 @@ Claude Code 为什么能在一个长会话里反复读代码、调用工具、�
 
 这件事听起来简单。
 
-> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](/ai/claude/recharge.md)
+> 不少读者问我，如何充值Claude会员，我在这里篇单独讲一下：[国内Claude充值会员的方法](docs/ai/claude/recharge.md)
 
 但 Anthropic 这篇文章最有价值的地方在于，它把几个反直觉的工程结论讲出来了：
 

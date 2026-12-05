@@ -7,7 +7,7 @@ tags: [AI编程面经, Vibe Coding, Agent工程化, 大模型面试, AI求职]
 
 # Vibe Coding避坑指南：Git提交、数据库备份、模块拆分、线上回滚怎么做
 
-前面我们讲过 [Vibe Coding](./vibe_coding_interview.md)，也讲过 [AI 增强开发三件套](./ai_enhanced_development_openspec_superpowers_gstack.md)。
+前面我们讲过 [Vibe Coding](docs/interview/llm/vibe_coding_interview.md)，也讲过 [AI 增强开发三件套](docs/interview/llm/ai_enhanced_development_openspec_superpowers_gstack.md)。
 
 这篇不讲概念，讲卡哥自己在 Vibe Coding 里提炼出来的经验之谈。
 

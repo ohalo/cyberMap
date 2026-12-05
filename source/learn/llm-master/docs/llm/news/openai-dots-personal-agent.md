@@ -29,9 +29,9 @@ tags:
 
 # OpenAI Dots发布：ChatGPT不等你提问了，个人Agent开始24小时替你干活
 
-> 国内充值ChatGPT会员，推荐看这里 [ChatGPT充值服务](../../ai/chatgpt/recharge.md)
+> 国内充值ChatGPT会员，推荐看这里 [ChatGPT充值服务](docs/ai/chatgpt/recharge.md)
 
-前几天写 [GPT-6 Astra](./gpt-6-astra.md) 的时候，我说这代模型最值得注意的，不是跑分又涨了多少，而是它开始真正接管鼠标、浏览器和工作流。
+前几天写 [GPT-6 Astra](docs/llm/news/gpt-6-astra.md) 的时候，我说这代模型最值得注意的，不是跑分又涨了多少，而是它开始真正接管鼠标、浏览器和工作流。
 
 现在 OpenAI 把这件事往前推了一大步。
 
@@ -107,7 +107,7 @@ Dots 由 GPT-6 Astra 驱动。它负责理解目标、拆解任务、判断什�
 
 Dot 可以把工作拆给多个后台 Agent，同时继续和你沟通。比如一条线查供应商报价，一条线核对日历，一条线整理风险，最后由 Dot 收结果、找冲突、给你结论。
 
-这和前面写过的 [Codex Record & Replay](./codex-record-replay.md) 正好接上：Skill 负责教 Agent 某件事怎么做，Dot 负责判断这件事什么时候该做、做完以后下一步是什么。
+这和前面写过的 [Codex Record & Replay](docs/llm/news/codex-record-replay.md) 正好接上：Skill 负责教 Agent 某件事怎么做，Dot 负责判断这件事什么时候该做、做完以后下一步是什么。
 
 **第五层，插件和真实工作环境。**
 
