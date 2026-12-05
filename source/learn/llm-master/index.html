@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <title>LLM Master · 程序员的大模型全栈学习路线</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="description" content="LLM Master：从模型 API 到 RAG、Agent、微调部署、Transformer 与大厂面试的中文全栈学习路线，200+ 篇教程在线阅读。">
+  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+  <style>
+    :root {
+      --theme-color: #2563eb;
+      --dark-bg: #0b121b;
+      --dark-text: #d6e4f0;
+      --dark-sidebar: #0b121b;
+      --dark-code-bg: #16202d;
+      --dark-border: #1d3a4d;
+    }
+    body.dark-mode { background: var(--dark-bg); color: var(--dark-text); }
+    body.dark-mode .sidebar { background: var(--dark-sidebar); color: var(--dark-text); border-right: 1px solid var(--dark-border); }
+    body.dark-mode .sidebar-nav li a { color: #9bb2c4; }
+    body.dark-mode .sidebar-nav li.active > a { color: #00e5ff; border-right: 2px solid #00e5ff; }
+    body.dark-mode .markdown-section { color: var(--dark-text); }
+    body.dark-mode .markdown-section h1,
+    body.dark-mode .markdown-section h2,
+    body.dark-mode .markdown-section h3,
+    body.dark-mode .markdown-section h4 { color: #e6f5ff; border-bottom-color: var(--dark-border); }
+    body.dark-mode .markdown-section p,
+    body.dark-mode .markdown-section li { color: var(--dark-text); }
+    body.dark-mode .markdown-section code { background: var(--dark-code-bg); color: #ff8fbe; }
+    body.dark-mode .markdown-section pre { background: var(--dark-code-bg) !important; }
+    body.dark-mode .markdown-section table th,
+    body.dark-mode .markdown-section table td { border-color: var(--dark-border); }
+    body.dark-mode .markdown-section blockquote { border-left-color: #00e5ff; color: #9bb2c4; }
+    body.dark-mode .markdown-section a { color: #00e5ff; }
+    body.dark-mode .app-name-link { color: #00e5ff !important; }
+
+    .sidebar-toggle-btn {
+      padding: 10px 14px;
+      margin: 0 0 12px;
+      text-align: center;
+      font-size: 13px;
+      color: #fff;
+      background: var(--theme-color);
+      border-radius: 4px;
+      cursor: pointer;
+      user-select: none;
+      transition: background .2s;
+    }
+    .sidebar-toggle-btn:hover { background: #1d4ed8; }
+  </style>
+</head>
+
+<body>
+  <div id="app"></div>
+
+  <script>
+    window.$docsify = {
+      name: 'LLM Master',
+      nameLink: '#/',
+      repo: 'https://github.com/youngyangyang04/llm-master',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      maxLevel: 4,
+      auto2top: true,
+      homepage: 'README.md',
+      search: {
+        paths: 'auto',
+        placeholder: '搜索教程 / 面试题 / 关键词',
+        noData: '没有找到结果',
+        depth: 3
+      },
+      pagination: {
+        previousText: '上一篇',
+        nextText: '下一篇',
+        crossChapter: false
+      },
+      copyCode: {
+        buttonText: '复制',
+        successText: '已复制'
+      },
+      plugins: [
+        function (hook) {
+          hook.doneEach(function () {
+            var sidebar = document.querySelector('.sidebar-nav');
+            if (!sidebar || document.querySelector('.sidebar-toggle-btn')) return;
+            var btn = document.createElement('div');
+            btn.className = 'sidebar-toggle-btn';
+            var saved = localStorage.getItem('cybermap-llm-master-theme');
+            if (saved === 'dark') {
+              document.body.classList.add('dark-mode');
+              btn.textContent = '切换到浅色';
+            } else {
+              btn.textContent = '切换到深色';
+            }
+            btn.onclick = function () {
+              var dark = document.body.classList.toggle('dark-mode');
+              localStorage.setItem('cybermap-llm-master-theme', dark ? 'dark' : 'light');
+              btn.textContent = dark ? '切换到浅色' : '切换到深色';
+            };
+            sidebar.insertBefore(btn, sidebar.firstChild);
+          });
+        }
+      ]
+    };
+  </script>
+
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-pagination@2/dist/docsify-pagination.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify-copy-code@2/dist/docsify-copy-code.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@4/lib/plugins/zoom-image.min.js"></script>
+</body>
+
+</html>
