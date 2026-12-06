@@ -546,6 +546,25 @@
         }
       ],
       "review": 1
+    },
+    "2026-12-06": {
+      "added": 10,
+      "checked": 15,
+      "fail": 2,
+      "pass": 13,
+      "rejected": [
+        {
+          "reason": "站点不可达：ConnectionError: HTTPSConnectionPool(host='baocut.com', port=443): Read timed out.；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://baocut.com/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -623,6 +642,22 @@
       "pushed_at": null,
       "stars": null,
       "title": "Denizen Blu One: flat-rate AI, no per-token billing",
+      "verdict": "pass"
+    },
+    "docsie.io/": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-06T09:16:56+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "stars": null,
+      "title": "Agentic AI Knowledge Base Platform | Docsie",
       "verdict": "pass"
     },
     "enter.software/": {
@@ -1139,6 +1174,21 @@
       "title": "GitHub - beenuar/AiSOC: Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent ",
       "verdict": "pass"
     },
+    "github.com/bilibili/index-translate": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "llm",
+        "multimodal"
+      ],
+      "checked_at": "2026-12-06T09:16:14+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-02T06:08:15Z",
+      "stars": 2275,
+      "title": "GitHub - bilibili/Index-Translate: A Multilingual, Multimodal Translation Model Family · GitHub",
+      "verdict": "pass"
+    },
     "github.com/browser-use/browser-use": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1254,6 +1304,21 @@
       "pushed_at": "2026-11-27T11:25:14Z",
       "stars": 18425,
       "title": "GitHub - Canner/WrenAI: GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted d",
+      "verdict": "pass"
+    },
+    "github.com/chenxiachan/textfold": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "llm"
+      ],
+      "checked_at": "2026-12-06T09:16:52+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-29T15:54:23Z",
+      "stars": 1674,
+      "title": "GitHub - chenxiachan/textfold: Fold papers, web pages, files, and AI replies into five levels of detail. Zoom from an overview to the original text. · GitHub",
       "verdict": "pass"
     },
     "github.com/chesterra/cccc": {
@@ -1461,6 +1526,20 @@
       "title": "GitHub - D4Vinci/Scrapling: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy, join here: https://discord.gg/",
       "verdict": "pass"
     },
+    "github.com/datalab-to/indra": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "checked_at": "2026-12-06T09:16:16+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-04T02:08:11Z",
+      "stars": 2093,
+      "title": "GitHub - datalab-to/indra: 1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy · GitHub",
+      "verdict": "pass"
+    },
     "github.com/datawhalechina/hello-agents": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -1643,6 +1722,22 @@
       "pushed_at": "2026-11-24T19:00:33Z",
       "stars": 460,
       "title": "GitHub - eduwxyz/tucano: Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on the Claude Code, ",
+      "verdict": "pass"
+    },
+    "github.com/edwardxlai/easyread": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "llm"
+      ],
+      "checked_at": "2026-12-06T09:16:17+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-04T09:52:59Z",
+      "stars": 1484,
+      "title": "GitHub - Edwardxlai/easyread: 把英文论文读成舒服的中文：本地 PDF 论文翻译、原文对照、边读边问 AI、文献管理。Read English papers in comfortable Chinese. · GitHub",
       "verdict": "pass"
     },
     "github.com/eliasbiondo/antirion": {
@@ -1974,6 +2069,20 @@
       "pushed_at": "2026-11-13T15:14:28Z",
       "stars": 143590,
       "title": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/haziqahmedqasmi/peakcut": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "checked_at": "2026-12-06T09:16:18+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-05T14:25:11Z",
+      "stars": 2209,
+      "title": "GitHub - haziqahmedqasmi/PeakCut: AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full ver",
       "verdict": "pass"
     },
     "github.com/headroomlabs-ai/headroom": {
@@ -2333,6 +2442,21 @@
       "pushed_at": "2026-11-23T00:33:50Z",
       "stars": 1840,
       "title": "GitHub - JosssphZhou/poki: Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your",
+      "verdict": "pass"
+    },
+    "github.com/jtydhr88/screenwriting-skills": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "checked_at": "2026-12-06T09:16:54+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-24T10:49:52Z",
+      "stars": 2262,
+      "title": "GitHub - jtydhr88/screenwriting-skills: Professional agent skills for screenwriting, television writing and dramaturgy · GitHub",
       "verdict": "pass"
     },
     "github.com/jundot/omlx": {
@@ -2902,13 +3026,13 @@
         "agent",
         "llm"
       ],
-      "checked_at": "2026-11-28T10:41:10+08:00",
-      "date": "2026-11-28",
+      "checked_at": "2026-12-06T09:16:53+08:00",
+      "date": "2026-12-06",
       "http_status": 200,
       "license": "MIT",
-      "pushed_at": "2026-11-27T06:30:50Z",
-      "stars": 76399,
-      "title": "GitHub - mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary · GitHub",
+      "pushed_at": "2026-12-05T06:27:41Z",
+      "stars": 81070,
+      "title": "GitHub - mvanhorn/last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ source",
       "verdict": "pass"
     },
     "github.com/mw00/project-maya": {
@@ -3750,6 +3874,22 @@
       "title": "GitHub - rohitg00/agentmemory: #1 Persistent memory for AI coding agents based on real-world benchmarks · GitHub",
       "verdict": "pass"
     },
+    "github.com/runanywhereai/trnrt": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "inference",
+        "llm",
+        "openai"
+      ],
+      "checked_at": "2026-12-06T09:16:49+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-02T09:45:32Z",
+      "stars": 1659,
+      "title": "GitHub - RunanywhereAI/trnrt: The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/ruvnet/ruflo": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -3977,6 +4117,22 @@
       "title": "GitHub - StarTrail-org/PixelRAG: https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/ · GitHub",
       "verdict": "pass"
     },
+    "github.com/strands-labs/strands-decider": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-06T09:16:50+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-04T21:26:40Z",
+      "stars": 1336,
+      "title": "GitHub - strands-labs/strands-decider: A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a ",
+      "verdict": "pass"
+    },
     "github.com/sybil-solutions/inference-optimisation-skill": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -4125,6 +4281,25 @@
       "pushed_at": "2026-11-13T18:56:42Z",
       "stars": 116909,
       "title": "GitHub - thedotmack/claude-mem: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevan",
+      "verdict": "pass"
+    },
+    "github.com/thesysdev/open-intelligent-ui": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "generative",
+        "gpt",
+        "llm"
+      ],
+      "checked_at": "2026-12-06T09:16:51+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-26T11:29:08Z",
+      "stars": 1121,
+      "title": "GitHub - thesysdev/open-intelligent-ui: An open-source take on ChatGPT&#39;s Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Bu",
       "verdict": "pass"
     },
     "github.com/thirdlayerinc/autoagent": {
@@ -4349,6 +4524,21 @@
       "pushed_at": "2026-11-28T21:19:30Z",
       "stars": 40833,
       "title": "GitHub - VectifyAI/PageIndex: 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/vectorize-io/hindsight": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "checked_at": "2026-12-06T09:16:46+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-05T20:07:48Z",
+      "stars": 65138,
+      "title": "GitHub - hindsightai/hindsight: Hindsight: Agent Memory That Learns · GitHub",
       "verdict": "pass"
     },
     "github.com/vercel-labs/agent-browser": {
@@ -4824,6 +5014,20 @@
       "title": "Hydrilla | Production-Ready 3D Assets, Generated Fast",
       "verdict": "pass"
     },
+    "leadde.ai/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "checked_at": "2026-12-06T09:16:45+08:00",
+      "date": "2026-12-06",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "stars": null,
+      "title": "Leadde: AI Business Video Platform Trusted by Fortune 500 Companies",
+      "verdict": "pass"
+    },
     "merchantfloor.com/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -5080,13 +5284,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 199,
-    "checked": 359,
-    "days": 23,
-    "fail": 38,
-    "pass": 291,
+    "added": 209,
+    "checked": 374,
+    "days": 24,
+    "fail": 40,
+    "pass": 304,
     "review": 30,
-    "verified_sites": 283
+    "verified_sites": 295
   },
   "warnings": []
 }
