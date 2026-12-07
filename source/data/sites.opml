@@ -7,6 +7,7 @@
   <body>
     <outline text="AI 工具箱">
       <outline text="对话与搜索" title="对话与搜索">
+        <outline type="link" text="sqfcyily/deva" title="sqfcyily/deva" url="https://github.com/sqfcyily/deva" htmlUrl="https://github.com/sqfcyily/deva" description="对话式 AI 助手，把多种智能体能力装进聊天界面，支持飞书与 Telegram 机器人接入，无需复杂配置。" />
         <outline type="link" text="miurla/morphic" title="miurla/morphic" url="https://github.com/miurla/morphic" htmlUrl="https://github.com/miurla/morphic" description="AI 驱动的搜索引擎，检索后以生成式界面呈现带引用的答案，支持接入本地模型。" />
         <outline type="link" text="Denizen Blu One" title="Denizen Blu One" url="https://denizenblu.com" htmlUrl="https://denizenblu.com" description="提供多模型统一订阅与 OpenAI 兼容 API 的在线 AI 服务，按年计费、不按 token 收费。" />
         <outline type="link" text="GlobalGPT" title="GlobalGPT" url="https://glbgpt.com" htmlUrl="https://glbgpt.com" description="聚合 ChatGPT、Claude、Gemini 及图像视频模型的一站式订阅平台，用一个账号访问多款主流 AI 服务。" />
@@ -112,6 +113,7 @@
         <outline type="link" text="Hocoos" title="Hocoos" url="http://Hocoos.com" htmlUrl="http://Hocoos.com" description="这是一个AI网站生成工具,可以自动设计和生成网站。" />
       </outline>
       <outline text="办公与效率" title="办公与效率">
+        <outline type="link" text="freestylefly/WeChatBridge" title="freestylefly/WeChatBridge" url="https://github.com/freestylefly/WeChatBridge" htmlUrl="https://github.com/freestylefly/WeChatBridge" description="macOS 原生工具，一键把微信聊天记录转发给 AI 智能体或 Obsidian，便于整理与检索对话内容。" />
         <outline type="link" text="Edwardxlai/easyread" title="Edwardxlai/easyread" url="https://github.com/Edwardxlai/easyread" htmlUrl="https://github.com/Edwardxlai/easyread" description="本地 PDF 论文翻译工具，提供原文对照、边读边问与文献管理，方便中文读者阅读英文论文。" />
         <outline type="link" text="Open-Less/openless" title="Open-Less/openless" url="https://github.com/Open-Less/openless" htmlUrl="https://github.com/Open-Less/openless" description="开源本地语音输入工具，按住键说话松开后，AI 润色过的文字即出现在任意应用光标处，不采集用户数据。" />
         <outline type="link" text="joeseesun/subcast" title="joeseesun/subcast" url="https://github.com/joeseesun/subcast" htmlUrl="https://github.com/joeseesun/subcast" description="为海外播客与 YouTube 视频生成双语字幕和精读笔记的桌面应用，支持基于原文时间点的 AI 问答与本地转录。" />
@@ -138,6 +140,8 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="onehumanbeing/esp32-iphone-agent" title="onehumanbeing/esp32-iphone-agent" url="https://github.com/onehumanbeing/esp32-iphone-agent" htmlUrl="https://github.com/onehumanbeing/esp32-iphone-agent" description="用 7 美元 ESP32 让视觉模型操作真实 iPhone 的开源方案，借 AirPlay 取画面、USB HID 执行触控，无需越狱。" />
+        <outline type="link" text="rociiu/talorys" title="rociiu/talorys" url="https://github.com/rociiu/talorys" htmlUrl="https://github.com/rociiu/talorys" description="部署在个人 Cloudflare 账户里的单用户 AI 智能体，集成聊天、记忆、任务、笔记与定时提醒，一条命令完成部署。" />
         <outline type="link" text="xiaofang142/hivemtk" title="xiaofang142/hivemtk" url="https://github.com/xiaofang142/hivemtk" htmlUrl="https://github.com/xiaofang142/hivemtk" description="自托管私域营销 AI 系统，用 ReAct 智能体连接多渠道并管理客户触达。" />
         <outline type="link" text="LearningCircuit/local-deep-research" title="LearningCircuit/local-deep-research" url="https://github.com/LearningCircuit/local-deep-research" htmlUrl="https://github.com/LearningCircuit/local-deep-research" description="本地深度研究工具，结合多搜索引擎与本地或云端大模型检索论文和私有文档。" />
         <outline type="link" text="HarnessMD/munder-difflin" title="HarnessMD/munder-difflin" url="https://github.com/HarnessMD/munder-difflin" htmlUrl="https://github.com/HarnessMD/munder-difflin" description="本地开源的多供应商 AI 智能体应用，可为 Claude Code、Codex 等构建自定义协作环境，作为 Grok 机器人替代方案。" />
@@ -260,6 +264,9 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="xerj-org/xerj" title="xerj-org/xerj" url="https://github.com/xerj-org/xerj" htmlUrl="https://github.com/xerj-org/xerj" description="面向 AI 智能体的本地搜索引擎与 MCP 服务，单 Rust 二进制索引代码、文档与日志，支持 BM25、向量与混合检索。" />
+        <outline type="link" text="FengZhenfei/carrel" title="FengZhenfei/carrel" url="https://github.com/FengZhenfei/carrel" htmlUrl="https://github.com/FengZhenfei/carrel" description="基于本体增强生成的智能体知识层，结合知识图谱、Neo4j 与向量检索，为文档问答提供结构化上下文。" />
+        <outline type="link" text="FuRongJun-1999/dsh-memory" title="FuRongJun-1999/dsh-memory" url="https://github.com/FuRongJun-1999/dsh-memory" htmlUrl="https://github.com/FuRongJun-1999/dsh-memory" description="灵枢 LINGSHU 为 AI 智能体提供可追溯的本地长期记忆，用 Markdown 存储并支持分层复核与带证据召回。" />
         <outline type="link" text="datalab-to/indra" title="datalab-to/indra" url="https://github.com/datalab-to/indra" htmlUrl="https://github.com/datalab-to/indra" description="百万参数轻量 OCR 模型，可在 CPU 上运行，用于 PDF 与图片文字提取并为 RAG 准备输入。" />
         <outline type="link" text="Docsie" title="Docsie" url="https://docsie.io/" htmlUrl="https://docsie.io/" description="智能体知识库平台，把录屏、文件与 Claude Code 内容整理成门户、帮助中心与课程。" />
         <outline type="link" text="Zleap-AI/SAG-Wiki" title="Zleap-AI/SAG-Wiki" url="https://github.com/Zleap-AI/SAG-Wiki" htmlUrl="https://github.com/Zleap-AI/SAG-Wiki" description="Rust 编写的轻量级知识库，为人与智能体提供极速索引与精准检索，支持知识图谱与 RAG 问答。" />
@@ -291,6 +298,8 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="wrong-nebula/forma" title="wrong-nebula/forma" url="https://github.com/wrong-nebula/forma" htmlUrl="https://github.com/wrong-nebula/forma" description="纯 Rust 编写的无头 3D 建模引擎，面向 AI 智能体提供 CLI 与 MCP 接口，可生成 B-rep 模型及 STEP/GLB 文件。" />
+        <outline type="link" text="openai/mcpfs" title="openai/mcpfs" url="https://github.com/openai/mcpfs" htmlUrl="https://github.com/openai/mcpfs" description="OpenAI 开源的 MCP 文件系统工具，把 MCP 服务器暴露为只读文件系统，便于智能体安全访问文件。" />
         <outline type="link" text="hindsightai/hindsight" title="hindsightai/hindsight" url="https://github.com/vectorize-io/hindsight" htmlUrl="https://github.com/vectorize-io/hindsight" description="开源智能体长期记忆系统，通过 retain、recall 与 reflect 学习事实，提供 MCP 端点与多语言客户端。" />
         <outline type="link" text="mvanhorn/last30days-skill" title="mvanhorn/last30days-skill" url="https://github.com/mvanhorn/last30days-skill" htmlUrl="https://github.com/mvanhorn/last30days-skill" description="智能体社交搜索技能，聚合 Reddit、X、YouTube 与 Hacker News 等来源生成带引用的调研简报。" />
         <outline type="link" text="microsoft/FreeHand" title="microsoft/FreeHand" url="https://github.com/microsoft/FreeHand" htmlUrl="https://github.com/microsoft/FreeHand" description="微软研究院开源智能体 harness，约 200 词提示与单个 bash 工具，把任务拆分与上下文管理交给模型自主决定。" />
@@ -357,6 +366,7 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="calmrocks/ai-engineer-notebooks" title="calmrocks/ai-engineer-notebooks" url="https://github.com/calmrocks/ai-engineer-notebooks" htmlUrl="https://github.com/calmrocks/ai-engineer-notebooks" description="无框架依赖的 Colab 实操笔记，覆盖模型调用、结构化输出、工具调用、RAG、评测与智能体开发。" />
         <outline type="link" text="youngyangyang04/llm-master" title="youngyangyang04/llm-master" url="https://github.com/youngyangyang04/llm-master" htmlUrl="https://github.com/youngyangyang04/llm-master" description="中文大模型全栈学习路线与教程，覆盖提示工程、RAG、智能体、微调、部署与面试，从入门到生产实践。" />
         <outline type="link" text="amitshekhariitbhu/ai-system-design" title="amitshekhariitbhu/ai-system-design" url="https://github.com/amitshekhariitbhu/ai-system-design" htmlUrl="https://github.com/amitshekhariitbhu/ai-system-design" description="分步骤讲解 LLM、RAG 与智能体系统设计的教程仓库，覆盖架构权衡与工程落地要点。" />
         <outline type="link" text="datawhalechina/hello-agents" title="datawhalechina/hello-agents" url="https://github.com/datawhalechina/hello-agents" htmlUrl="https://github.com/datawhalechina/hello-agents" description="Datawhale 开源智能体教程，从原理到实践系统讲解如何从头构建 AI 智能体。" />

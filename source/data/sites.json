@@ -1,7 +1,7 @@
 {
   "categories": [
     {
-      "count": 19,
+      "count": 20,
       "group": "AI 工具箱",
       "key": "aiChat",
       "name": "对话与搜索"
@@ -25,13 +25,13 @@
       "name": "编程与开发"
     },
     {
-      "count": 24,
+      "count": 25,
       "group": "AI 工具箱",
       "key": "aiOffice",
       "name": "办公与效率"
     },
     {
-      "count": 27,
+      "count": 29,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -55,19 +55,19 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 29,
+      "count": 32,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 62,
+      "count": 64,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 20,
+      "count": 21,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 338,
-    "sites": 368,
-    "verified": 210
+    "sites": 378,
+    "verified": 220
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 148,
+      "count": 152,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 176,
+      "count": 181,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 40,
+      "count": 41,
       "name": "学习与资源"
     },
     {
@@ -160,6 +160,42 @@
     "url": "https://cybermap.halo26812.eu.org/"
   },
   "sites": [
+    {
+      "category": "aiChat",
+      "category_name": "对话与搜索",
+      "date": "2026-12-07",
+      "description": "对话式 AI 助手，把多种智能体能力装进聊天界面，支持飞书与 Telegram 机器人接入，无需复杂配置。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "sqfcyily/deva",
+      "tags": [
+        "前端 UI"
+      ],
+      "url": "https://github.com/sqfcyily/deva",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-07T11:16:42+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-07T11:16:42+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-03T14:25:26Z",
+          "source": "verify-report",
+          "stars": 1935,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 1935
+      }
+    },
     {
       "category": "aiChat",
       "category_name": "对话与搜索",
@@ -2647,6 +2683,42 @@
     {
       "category": "aiOffice",
       "category_name": "办公与效率",
+      "date": "2026-12-07",
+      "description": "macOS 原生工具，一键把微信聊天记录转发给 AI 智能体或 Obsidian，便于整理与检索对话内容。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "freestylefly/WeChatBridge",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/freestylefly/WeChatBridge",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-07T11:16:28+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-07T11:16:28+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-03T10:21:22Z",
+          "source": "verify-report",
+          "stars": 2706,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 2706
+      }
+    },
+    {
+      "category": "aiOffice",
+      "category_name": "办公与效率",
       "date": "2026-12-06",
       "description": "本地 PDF 论文翻译工具，提供原文对照、边读边问与文献管理，方便中文读者阅读英文论文。",
       "group": "AI 工具箱",
@@ -3178,6 +3250,81 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-07",
+      "description": "用 7 美元 ESP32 让视觉模型操作真实 iPhone 的开源方案，借 AirPlay 取画面、USB HID 执行触控，无需越狱。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "onehumanbeing/esp32-iphone-agent",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-07T11:15:59+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm",
+            "openai"
+          ],
+          "checked_at": "2026-12-07T11:15:59+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-06T18:38:51Z",
+          "source": "verify-report",
+          "stars": 5929,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 5929
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-07",
+      "description": "部署在个人 Cloudflare 账户里的单用户 AI 智能体，集成聊天、记忆、任务、笔记与定时提醒，一条命令完成部署。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "rociiu/talorys",
+      "tags": [
+        "记忆"
+      ],
+      "url": "https://github.com/rociiu/talorys",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-07T11:17:11+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-07T11:17:11+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-06T11:08:58Z",
+          "source": "verify-report",
+          "stars": 1503,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 1503
+      }
     },
     {
       "category": "aiAgent",
@@ -6485,6 +6632,122 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-07",
+      "description": "面向 AI 智能体的本地搜索引擎与 MCP 服务，单 Rust 二进制索引代码、文档与日志，支持 BM25、向量与混合检索。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "xerj-org/xerj",
+      "tags": [
+        "办公文档",
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://github.com/xerj-org/xerj",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-07T11:15:01+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-07T11:15:01+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-07T02:28:09Z",
+          "source": "verify-report",
+          "stars": 25139,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 25139
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-07",
+      "description": "基于本体增强生成的智能体知识层，结合知识图谱、Neo4j 与向量检索，为文档问答提供结构化上下文。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "FengZhenfei/carrel",
+      "tags": [
+        "办公文档",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/FengZhenfei/carrel",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-07T11:18:09+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-07T11:18:09+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-06T12:23:58Z",
+          "source": "verify-report",
+          "stars": 770,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 770
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-07",
+      "description": "灵枢 LINGSHU 为 AI 智能体提供可追溯的本地长期记忆，用 Markdown 存储并支持分层复核与带证据召回。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "FuRongJun-1999/dsh-memory",
+      "tags": [
+        "记忆",
+        "本地运行"
+      ],
+      "url": "https://github.com/FuRongJun-1999/dsh-memory",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-07T11:17:55+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-07T11:17:55+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-07T00:53:39Z",
+          "source": "verify-report",
+          "stars": 781,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 781
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-06",
       "description": "百万参数轻量 OCR 模型，可在 CPU 上运行，用于 PDF 与图片文字提取并为 RAG 准备输入。",
       "group": "模型与开源",
@@ -7432,6 +7695,80 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-07",
+      "description": "纯 Rust 编写的无头 3D 建模引擎，面向 AI 智能体提供 CLI 与 MCP 接口，可生成 B-rep 模型及 STEP/GLB 文件。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "wrong-nebula/forma",
+      "tags": [
+        "视频图像",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/wrong-nebula/forma",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-07T11:15:16+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-07T11:15:16+08:00",
+          "http_status": 0,
+          "license": "GPL-3.0",
+          "pushed_at": "2026-12-06T19:17:18Z",
+          "source": "verify-report",
+          "stars": 11407,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 11407
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-07",
+      "description": "OpenAI 开源的 MCP 文件系统工具，把 MCP 服务器暴露为只读文件系统，便于智能体安全访问文件。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "openai/mcpfs",
+      "tags": [
+        "安全审计",
+        "MCP"
+      ],
+      "url": "https://github.com/openai/mcpfs",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-07T11:15:45+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "openai"
+          ],
+          "checked_at": "2026-12-07T11:15:45+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-01T22:52:24Z",
+          "source": "verify-report",
+          "stars": 2604,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 2604
+      }
     },
     {
       "category": "agentFrameworks",
@@ -9702,6 +10039,48 @@
       ],
       "url": "https://github.com/langgenius/dify",
       "verified": null
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2026-12-07",
+      "description": "无框架依赖的 Colab 实操笔记，覆盖模型调用、结构化输出、工具调用、RAG、评测与智能体开发。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "calmrocks/ai-engineer-notebooks",
+      "tags": [
+        "RAG 检索",
+        "代码开发"
+      ],
+      "url": "https://github.com/calmrocks/ai-engineer-notebooks",
+      "verified": {
+        "ai_hits": 7,
+        "checked_at": "2026-12-07T11:18:24+08:00",
+        "date": "2026-12-07",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 7,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "fine[- ]?tun",
+            "generative",
+            "llm",
+            "prompt",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-07T11:18:24+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-11-28T21:46:24Z",
+          "source": "verify-report",
+          "stars": 776,
+          "verdict": "pass",
+          "verified_date": "2026-12-07"
+        },
+        "stars": 776
+      }
     },
     {
       "category": "studyGPT",
