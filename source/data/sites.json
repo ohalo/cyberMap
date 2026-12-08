@@ -13,7 +13,7 @@
       "name": "图像与设计"
     },
     {
-      "count": 26,
+      "count": 28,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 29,
+      "count": 31,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -55,19 +55,19 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 32,
+      "count": 33,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 64,
+      "count": 68,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 21,
+      "count": 22,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 338,
-    "sites": 378,
-    "verified": 220
+    "sites": 388,
+    "verified": 230
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 152,
+      "count": 156,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 181,
+      "count": 186,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 41,
+      "count": 42,
       "name": "学习与资源"
     },
     {
@@ -1089,6 +1089,82 @@
       ],
       "url": "https://segment-anything.com/",
       "verified": null
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-08",
+      "description": "开源本地优先的对话式 AI 视频编辑器，提供多轨时间线与 Agent Skills/MCP 集成，用 Remotion 渲染成片。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "0xsline/OpenChatCut",
+      "tags": [
+        "视频图像",
+        "MCP",
+        "技能生态"
+      ],
+      "url": "https://github.com/0xsline/OpenChatCut",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-08T10:48:28+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-08T10:48:28+08:00",
+          "http_status": 200,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-02T13:36:25Z",
+          "source": "verify-report",
+          "stars": 3531,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 3531
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-08",
+      "description": "面向 Claude Code 的开源 AI 视频剪辑工具，输入口播原片即可自动加字幕、去废弃片段并输出成片。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "kurbaitaev/ghost-editor",
+      "tags": [
+        "视频图像"
+      ],
+      "url": "https://github.com/kurbaitaev/ghost-editor",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-08T10:48:29+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-08T10:48:29+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-01T04:02:05Z",
+          "source": "verify-report",
+          "stars": 1195,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 1195
+      }
     },
     {
       "category": "aiVideo",
@@ -3250,6 +3326,84 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-08",
+      "description": "开源个人 AI 助手，单二进制集成 LLM、自建 RAG 知识库与智能体循环，支持电脑操作、浏览器与编码，可自托管。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "the-open-agent/openagent",
+      "tags": [
+        "浏览器自动化",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/the-open-agent/openagent",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-08T10:48:22+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "gpt",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-08T10:48:22+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-04T10:34:18Z",
+          "source": "verify-report",
+          "stars": 5775,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 5775
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-08",
+      "description": "开源微信与企业微信推送网关（Server酱/PushPlus 替代），让 Claude Code 等智能体一条 HTTP 直达个人微信。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "xuliang2024/wechat-notify-agent",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-08T10:48:37+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-08T10:48:37+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-01T11:52:53Z",
+          "source": "verify-report",
+          "stars": 494,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 494
+      }
     },
     {
       "category": "aiAgent",
@@ -6632,6 +6786,46 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-08",
+      "description": "可私有部署的多租户企业智能体基座，统一 RAG、知识图谱、多智能体与 MCP/Skills，含沙盒隔离与权限管理。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "xerrors/Yuxi-Know",
+      "tags": [
+        "RAG 检索",
+        "多智能体",
+        "MCP"
+      ],
+      "url": "https://github.com/xerrors/Yuxi-Know",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-08T10:48:24+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "rag\\b",
+            "智能体"
+          ],
+          "checked_at": "2026-12-08T10:48:24+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-07T17:44:57Z",
+          "source": "verify-report",
+          "stars": 7800,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 7800
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-07",
       "description": "面向 AI 智能体的本地搜索引擎与 MCP 服务，单 Rust 二进制索引代码、文档与日志，支持 BM25、向量与混合检索。",
       "group": "模型与开源",
@@ -7695,6 +7889,164 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-08",
+      "description": "ComfyUI 本地优先智能体控制平面，以 MCP 服务和侧栏智能体用自然语言生成图像、视频、音频并编排工作流。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "artokun/comfyui-mcp",
+      "tags": [
+        "视频图像",
+        "多智能体",
+        "MCP"
+      ],
+      "url": "https://github.com/artokun/comfyui-mcp",
+      "verified": {
+        "ai_hits": 7,
+        "checked_at": "2026-12-08T10:48:27+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 7,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "claude",
+            "gpt",
+            "llm",
+            "ollama"
+          ],
+          "checked_at": "2026-12-08T10:48:27+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-07T09:25:56Z",
+          "source": "verify-report",
+          "stars": 986,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 986
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-08",
+      "description": "香港大学开源的游戏智能体研究框架，让 AI 智能体在玩游戏过程中学习并泛化到各类任务场景。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "HKUDS/Game-Anything",
+      "tags": [
+        "教育课堂"
+      ],
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-08T10:48:32+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "checked_at": "2026-12-08T10:48:32+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-07T16:57:24Z",
+          "source": "verify-report",
+          "stars": 2547,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 2547
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-08",
+      "description": "Rust 编写的 Blender MCP 服务，工具调用速度提升约 20 倍，供 AI 智能体直接操控 Blender 建模。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "EL4CTEO/rust-blender-mcp",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-08T10:48:34+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "checked_at": "2026-12-08T10:48:34+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-07T16:16:12Z",
+          "source": "verify-report",
+          "stars": 778,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 778
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-08",
+      "description": "精选网站设计灵感画廊，同时提供零鉴权的开放 MCP 服务，供 AI 智能体检索设计参考与生成情绪板。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "ethanplusai/designtaste",
+      "tags": [
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://github.com/ethanplusai/designtaste",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-08T10:48:35+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "claude",
+            "gpt"
+          ],
+          "checked_at": "2026-12-08T10:48:35+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-08T01:51:44Z",
+          "source": "verify-report",
+          "stars": 209,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 209
+      }
     },
     {
       "category": "agentFrameworks",
@@ -10039,6 +10391,44 @@
       ],
       "url": "https://github.com/langgenius/dify",
       "verified": null
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2026-12-08",
+      "description": "《How to Train Your GPT》中文版教程，从零手写 GPT 覆盖分词、注意力、训练推理与 LoRA/DPO 微调。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "tags": [
+        "推理引擎",
+        "训练微调"
+      ],
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-08T10:48:36+08:00",
+        "date": "2026-12-08",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "gpt",
+            "llm",
+            "transformer"
+          ],
+          "checked_at": "2026-12-08T10:48:36+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-04T08:29:01Z",
+          "source": "verify-report",
+          "stars": 570,
+          "verdict": "pass",
+          "verified_date": "2026-12-08"
+        },
+        "stars": 570
+      }
     },
     {
       "category": "studyGPT",

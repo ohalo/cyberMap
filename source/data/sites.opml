@@ -51,6 +51,8 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="0xsline/OpenChatCut" title="0xsline/OpenChatCut" url="https://github.com/0xsline/OpenChatCut" htmlUrl="https://github.com/0xsline/OpenChatCut" description="开源本地优先的对话式 AI 视频编辑器，提供多轨时间线与 Agent Skills/MCP 集成，用 Remotion 渲染成片。" />
+        <outline type="link" text="kurbaitaev/ghost-editor" title="kurbaitaev/ghost-editor" url="https://github.com/kurbaitaev/ghost-editor" htmlUrl="https://github.com/kurbaitaev/ghost-editor" description="面向 Claude Code 的开源 AI 视频剪辑工具，输入口播原片即可自动加字幕、去废弃片段并输出成片。" />
         <outline type="link" text="haziqahmedqasmi/PeakCut" title="haziqahmedqasmi/PeakCut" url="https://github.com/haziqahmedqasmi/PeakCut" htmlUrl="https://github.com/haziqahmedqasmi/PeakCut" description="开源视频剪辑工具，把长视频与直播切成带字幕的竖屏短片，支持自托管与自有 API Key。" />
         <outline type="link" text="Leadde" title="Leadde" url="https://leadde.ai/" htmlUrl="https://leadde.ai/" description="面向企业团队的 AI 视频平台，可把文档与幻灯片转为数字人讲解视频并做多语言翻译。" />
         <outline type="link" text="Vincentwei1021/video-shotcraft" title="Vincentwei1021/video-shotcraft" url="https://github.com/Vincentwei1021/video-shotcraft" htmlUrl="https://github.com/Vincentwei1021/video-shotcraft" description="基于 Remotion 的 AI 视频技能，用 124 张分镜卡与运动预览生成可编辑的产品宣传片，支持卡点配乐。" />
@@ -140,6 +142,8 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="the-open-agent/openagent" title="the-open-agent/openagent" url="https://github.com/the-open-agent/openagent" htmlUrl="https://github.com/the-open-agent/openagent" description="开源个人 AI 助手，单二进制集成 LLM、自建 RAG 知识库与智能体循环，支持电脑操作、浏览器与编码，可自托管。" />
+        <outline type="link" text="xuliang2024/wechat-notify-agent" title="xuliang2024/wechat-notify-agent" url="https://github.com/xuliang2024/wechat-notify-agent" htmlUrl="https://github.com/xuliang2024/wechat-notify-agent" description="开源微信与企业微信推送网关（Server酱/PushPlus 替代），让 Claude Code 等智能体一条 HTTP 直达个人微信。" />
         <outline type="link" text="onehumanbeing/esp32-iphone-agent" title="onehumanbeing/esp32-iphone-agent" url="https://github.com/onehumanbeing/esp32-iphone-agent" htmlUrl="https://github.com/onehumanbeing/esp32-iphone-agent" description="用 7 美元 ESP32 让视觉模型操作真实 iPhone 的开源方案，借 AirPlay 取画面、USB HID 执行触控，无需越狱。" />
         <outline type="link" text="rociiu/talorys" title="rociiu/talorys" url="https://github.com/rociiu/talorys" htmlUrl="https://github.com/rociiu/talorys" description="部署在个人 Cloudflare 账户里的单用户 AI 智能体，集成聊天、记忆、任务、笔记与定时提醒，一条命令完成部署。" />
         <outline type="link" text="xiaofang142/hivemtk" title="xiaofang142/hivemtk" url="https://github.com/xiaofang142/hivemtk" htmlUrl="https://github.com/xiaofang142/hivemtk" description="自托管私域营销 AI 系统，用 ReAct 智能体连接多渠道并管理客户触达。" />
@@ -264,6 +268,7 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="xerrors/Yuxi-Know" title="xerrors/Yuxi-Know" url="https://github.com/xerrors/Yuxi-Know" htmlUrl="https://github.com/xerrors/Yuxi-Know" description="可私有部署的多租户企业智能体基座，统一 RAG、知识图谱、多智能体与 MCP/Skills，含沙盒隔离与权限管理。" />
         <outline type="link" text="xerj-org/xerj" title="xerj-org/xerj" url="https://github.com/xerj-org/xerj" htmlUrl="https://github.com/xerj-org/xerj" description="面向 AI 智能体的本地搜索引擎与 MCP 服务，单 Rust 二进制索引代码、文档与日志，支持 BM25、向量与混合检索。" />
         <outline type="link" text="FengZhenfei/carrel" title="FengZhenfei/carrel" url="https://github.com/FengZhenfei/carrel" htmlUrl="https://github.com/FengZhenfei/carrel" description="基于本体增强生成的智能体知识层，结合知识图谱、Neo4j 与向量检索，为文档问答提供结构化上下文。" />
         <outline type="link" text="FuRongJun-1999/dsh-memory" title="FuRongJun-1999/dsh-memory" url="https://github.com/FuRongJun-1999/dsh-memory" htmlUrl="https://github.com/FuRongJun-1999/dsh-memory" description="灵枢 LINGSHU 为 AI 智能体提供可追溯的本地长期记忆，用 Markdown 存储并支持分层复核与带证据召回。" />
@@ -298,6 +303,10 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="artokun/comfyui-mcp" title="artokun/comfyui-mcp" url="https://github.com/artokun/comfyui-mcp" htmlUrl="https://github.com/artokun/comfyui-mcp" description="ComfyUI 本地优先智能体控制平面，以 MCP 服务和侧栏智能体用自然语言生成图像、视频、音频并编排工作流。" />
+        <outline type="link" text="HKUDS/Game-Anything" title="HKUDS/Game-Anything" url="https://github.com/HKUDS/Game-Anything" htmlUrl="https://github.com/HKUDS/Game-Anything" description="香港大学开源的游戏智能体研究框架，让 AI 智能体在玩游戏过程中学习并泛化到各类任务场景。" />
+        <outline type="link" text="EL4CTEO/rust-blender-mcp" title="EL4CTEO/rust-blender-mcp" url="https://github.com/EL4CTEO/rust-blender-mcp" htmlUrl="https://github.com/EL4CTEO/rust-blender-mcp" description="Rust 编写的 Blender MCP 服务，工具调用速度提升约 20 倍，供 AI 智能体直接操控 Blender 建模。" />
+        <outline type="link" text="ethanplusai/designtaste" title="ethanplusai/designtaste" url="https://github.com/ethanplusai/designtaste" htmlUrl="https://github.com/ethanplusai/designtaste" description="精选网站设计灵感画廊，同时提供零鉴权的开放 MCP 服务，供 AI 智能体检索设计参考与生成情绪板。" />
         <outline type="link" text="wrong-nebula/forma" title="wrong-nebula/forma" url="https://github.com/wrong-nebula/forma" htmlUrl="https://github.com/wrong-nebula/forma" description="纯 Rust 编写的无头 3D 建模引擎，面向 AI 智能体提供 CLI 与 MCP 接口，可生成 B-rep 模型及 STEP/GLB 文件。" />
         <outline type="link" text="openai/mcpfs" title="openai/mcpfs" url="https://github.com/openai/mcpfs" htmlUrl="https://github.com/openai/mcpfs" description="OpenAI 开源的 MCP 文件系统工具，把 MCP 服务器暴露为只读文件系统，便于智能体安全访问文件。" />
         <outline type="link" text="hindsightai/hindsight" title="hindsightai/hindsight" url="https://github.com/vectorize-io/hindsight" htmlUrl="https://github.com/vectorize-io/hindsight" description="开源智能体长期记忆系统，通过 retain、recall 与 reflect 学习事实，提供 MCP 端点与多语言客户端。" />
@@ -366,6 +375,7 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="l0K1ngg/how-to-train-your-gpt-zh" title="l0K1ngg/how-to-train-your-gpt-zh" url="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" htmlUrl="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" description="《How to Train Your GPT》中文版教程，从零手写 GPT 覆盖分词、注意力、训练推理与 LoRA/DPO 微调。" />
         <outline type="link" text="calmrocks/ai-engineer-notebooks" title="calmrocks/ai-engineer-notebooks" url="https://github.com/calmrocks/ai-engineer-notebooks" htmlUrl="https://github.com/calmrocks/ai-engineer-notebooks" description="无框架依赖的 Colab 实操笔记，覆盖模型调用、结构化输出、工具调用、RAG、评测与智能体开发。" />
         <outline type="link" text="youngyangyang04/llm-master" title="youngyangyang04/llm-master" url="https://github.com/youngyangyang04/llm-master" htmlUrl="https://github.com/youngyangyang04/llm-master" description="中文大模型全栈学习路线与教程，覆盖提示工程、RAG、智能体、微调、部署与面试，从入门到生产实践。" />
         <outline type="link" text="amitshekhariitbhu/ai-system-design" title="amitshekhariitbhu/ai-system-design" url="https://github.com/amitshekhariitbhu/ai-system-design" htmlUrl="https://github.com/amitshekhariitbhu/ai-system-design" description="分步骤讲解 LLM、RAG 与智能体系统设计的教程仓库，覆盖架构权衡与工程落地要点。" />

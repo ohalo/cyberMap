@@ -573,6 +573,30 @@
       "pass": 15,
       "rejected": [],
       "review": 0
+    },
+    "2026-12-08": {
+      "added": 10,
+      "checked": 15,
+      "fail": 1,
+      "pass": 12,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/andrewyng/openworker",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/synvia-corp/Open-Higgsfield",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/tobi/dgx-station-autoresearch",
+          "verdict": "review"
+        }
+      ],
+      "review": 2
     }
   },
   "evidence": {
@@ -743,6 +767,22 @@
       "pushed_at": "2026-11-30T02:22:59Z",
       "stars": 4516,
       "title": "GitHub - 0xShug0/audio.cpp: An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with h",
+      "verdict": "pass"
+    },
+    "github.com/0xsline/openchatcut": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-08T10:48:28+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-02T13:36:25Z",
+      "stars": 3531,
+      "title": "GitHub - 0xsline/OpenChatCut: Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion renderin",
       "verdict": "pass"
     },
     "github.com/aaif-goose/goose": {
@@ -1066,6 +1106,26 @@
       "pushed_at": "2026-11-28T19:45:56Z",
       "stars": 18391,
       "title": "GitHub - arc53/DocsGPT: Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API con",
+      "verdict": "pass"
+    },
+    "github.com/artokun/comfyui-mcp": {
+      "ai_hits": 7,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt",
+        "llm",
+        "ollama"
+      ],
+      "checked_at": "2026-12-08T10:48:27+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-07T09:25:56Z",
+      "stars": 986,
+      "title": "GitHub - artokun/comfyui-mcp: Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video &amp; audio, authors and runs workflows,",
       "verdict": "pass"
     },
     "github.com/ashhart/tensorfold": {
@@ -1784,6 +1844,23 @@
       "title": "GitHub - Edwardxlai/easyread: 把英文论文读成舒服的中文：本地 PDF 论文翻译、原文对照、边读边问 AI、文献管理。Read English papers in comfortable Chinese. · GitHub",
       "verdict": "pass"
     },
+    "github.com/el4cteo/rust-blender-mcp": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "checked_at": "2026-12-08T10:48:34+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-07T16:16:12Z",
+      "stars": 778,
+      "title": "GitHub - EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/eliasbiondo/antirion": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -1799,6 +1876,24 @@
       "pushed_at": "2026-11-21T11:33:43Z",
       "stars": 429,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/ethanplusai/designtaste": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt"
+      ],
+      "checked_at": "2026-12-08T10:48:35+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-08T01:51:44Z",
+      "stars": 209,
+      "title": "GitHub - ethanplusai/designtaste: Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists. · GitHub",
       "verdict": "pass"
     },
     "github.com/evomap/evolver": {
@@ -2271,6 +2366,22 @@
       "title": "GitHub - HKUDS/DeepTutor: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. · GitHub",
       "verdict": "pass"
     },
+    "github.com/hkuds/game-anything": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-08T10:48:32+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-07T16:57:24Z",
+      "stars": 2547,
+      "title": "GitHub - HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything · GitHub",
+      "verdict": "pass"
+    },
     "github.com/hkuds/nanobot": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2738,6 +2849,22 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/kurbaitaev/ghost-editor": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-08T10:48:29+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-01T04:02:05Z",
+      "stars": 1195,
+      "title": "GitHub - kurbaitaev/ghost-editor: Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 19 styles. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/kvcache-ai/agentenv": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -2751,6 +2878,22 @@
       "pushed_at": "2026-11-26T01:49:56Z",
       "stars": 3785,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/l0k1ngg/how-to-train-your-gpt-zh": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "gpt",
+        "llm",
+        "transformer"
+      ],
+      "checked_at": "2026-12-08T10:48:36+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-04T08:29:01Z",
+      "stars": 570,
+      "title": "GitHub - l0K1ngg/how-to-train-your-gpt-zh: How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 · GitHub",
       "verdict": "pass"
     },
     "github.com/langflow-ai/langflow": {
@@ -2857,6 +3000,21 @@
       "pushed_at": "2026-12-04T12:29:10Z",
       "stars": 6487,
       "title": "GitHub - Marker-Inc-Korea/AutoRAG: Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/martindelophy/ai-video-editor": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "checked_at": "2026-12-08T10:48:31+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-05T01:04:54Z",
+      "stars": 1045,
+      "title": "GitHub - MartinDelophy/ai-video-editor: Open-source, local-first video editor where creators and AI agents edit the same real timeline. · GitHub",
       "verdict": "pass"
     },
     "github.com/mastra-ai/mastra": {
@@ -4462,6 +4620,25 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/the-open-agent/openagent": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "gpt",
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-08T10:48:22+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-04T10:34:18Z",
+      "stars": 5775,
+      "title": "GitHub - the-open-agent/openagent: ⚡️next-generation personal AI assistant powered by LLM, RAG and agent loops, supporting computer-use, browser-use and coding agent, demo: https:/",
+      "verdict": "pass"
+    },
     "github.com/the-pr-agent/pr-agent": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -4962,6 +5139,23 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/weftcut/weftcut": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "checked_at": "2026-12-08T10:48:30+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-08T02:26:25Z",
+      "stars": 597,
+      "title": "GitHub - WeftCut/WeftCut: Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/winstonkoh87/athena-public": {
       "ai_hits": 7,
       "ai_keywords": [
@@ -5029,6 +5223,23 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/xerrors/yuxi-know": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "rag\\b",
+        "智能体"
+      ],
+      "checked_at": "2026-12-08T10:48:24+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-07T17:44:57Z",
+      "stars": 7800,
+      "title": "GitHub - xerrors/Yuxi: 可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and ",
+      "verdict": "pass"
+    },
     "github.com/xiaofang142/hivemtk": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -5045,6 +5256,22 @@
       "pushed_at": "2026-12-04T12:52:28Z",
       "stars": 256,
       "title": "GitHub - xiaofang142/hivemtk: 开源私域营销 AI 系统 | ReAct 智能体 · 10+ 渠道触达 · 数据零出域 | Go + Vue3 + pgvector | Self-hosted AI Marketing OS · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/xuliang2024/wechat-notify-agent": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-08T10:48:37+08:00",
+      "date": "2026-12-08",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-01T11:52:53Z",
+      "stars": 494,
+      "title": "GitHub - xuliang2024/wechat-notify-agent: 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification &amp; push gate",
       "verdict": "pass"
     },
     "github.com/yetone/magpie": {
@@ -5531,13 +5758,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 219,
-    "checked": 389,
-    "days": 25,
-    "fail": 40,
-    "pass": 319,
-    "review": 30,
-    "verified_sites": 310
+    "added": 229,
+    "checked": 404,
+    "days": 26,
+    "fail": 41,
+    "pass": 331,
+    "review": 32,
+    "verified_sites": 322
   },
   "warnings": []
 }

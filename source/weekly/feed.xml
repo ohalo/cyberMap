@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-07（10 个站点）</title>
+      <title>AI 收录周报 · 2026-12-07（20 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-      <description>sqfcyily/deva［对话与搜索］对话式 AI 助手，把多种智能体能力装进聊天界面，支持飞书与 Telegram 机器人接入，无需复杂配置。 — https://github.com/sqfcyily/deva
+      <description>0xsline/OpenChatCut［视频与音频］开源本地优先的对话式 AI 视频编辑器，提供多轨时间线与 Agent Skills/MCP 集成，用 Remotion 渲染成片。 — https://github.com/0xsline/OpenChatCut
+kurbaitaev/ghost-editor［视频与音频］面向 Claude Code 的开源 AI 视频剪辑工具，输入口播原片即可自动加字幕、去废弃片段并输出成片。 — https://github.com/kurbaitaev/ghost-editor
+the-open-agent/openagent［智能体与自动化］开源个人 AI 助手，单二进制集成 LLM、自建 RAG 知识库与智能体循环，支持电脑操作、浏览器与编码，可自托管。 — https://github.com/the-open-agent/openagent
+xuliang2024/wechat-notify-agent［智能体与自动化］开源微信与企业微信推送网关（Server酱/PushPlus 替代），让 Claude Code 等智能体一条 HTTP 直达个人微信。 — https://github.com/xuliang2024/wechat-notify-agent
+xerrors/Yuxi-Know［RAG 与知识库］可私有部署的多租户企业智能体基座，统一 RAG、知识图谱、多智能体与 MCP/Skills，含沙盒隔离与权限管理。 — https://github.com/xerrors/Yuxi-Know
+artokun/comfyui-mcp［智能体框架］ComfyUI 本地优先智能体控制平面，以 MCP 服务和侧栏智能体用自然语言生成图像、视频、音频并编排工作流。 — https://github.com/artokun/comfyui-mcp
+HKUDS/Game-Anything［智能体框架］香港大学开源的游戏智能体研究框架，让 AI 智能体在玩游戏过程中学习并泛化到各类任务场景。 — https://github.com/HKUDS/Game-Anything
+EL4CTEO/rust-blender-mcp［智能体框架］Rust 编写的 Blender MCP 服务，工具调用速度提升约 20 倍，供 AI 智能体直接操控 Blender 建模。 — https://github.com/EL4CTEO/rust-blender-mcp
+ethanplusai/designtaste［智能体框架］精选网站设计灵感画廊，同时提供零鉴权的开放 MCP 服务，供 AI 智能体检索设计参考与生成情绪板。 — https://github.com/ethanplusai/designtaste
+l0K1ngg/how-to-train-your-gpt-zh［提示词与教程］《How to Train Your GPT》中文版教程，从零手写 GPT 覆盖分词、注意力、训练推理与 LoRA/DPO 微调。 — https://github.com/l0K1ngg/how-to-train-your-gpt-zh
+sqfcyily/deva［对话与搜索］对话式 AI 助手，把多种智能体能力装进聊天界面，支持飞书与 Telegram 机器人接入，无需复杂配置。 — https://github.com/sqfcyily/deva
 freestylefly/WeChatBridge［办公与效率］macOS 原生工具，一键把微信聊天记录转发给 AI 智能体或 Obsidian，便于整理与检索对话内容。 — https://github.com/freestylefly/WeChatBridge
 onehumanbeing/esp32-iphone-agent［智能体与自动化］用 7 美元 ESP32 让视觉模型操作真实 iPhone 的开源方案，借 AirPlay 取画面、USB HID 执行触控，无需越狱。 — https://github.com/onehumanbeing/esp32-iphone-agent
 rociiu/talorys［智能体与自动化］部署在个人 Cloudflare 账户里的单用户 AI 智能体，集成聊天、记忆、任务、笔记与定时提醒，一条命令完成部署。 — https://github.com/rociiu/talorys
