@@ -56,7 +56,7 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     """收集 URL 清单。返回 (url 记录, 警告, 分类计数)。"""
     urls: list[dict] = []
     warnings: list[str] = []
-    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0}
+    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "constellation": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0}
 
     def add(path: str, src: Path, priority: str, freq: str, kind: str):
         if not src.is_file():
@@ -89,6 +89,8 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     add("/timeline/", repo / "source/timeline/index.html", "0.7", "daily", "timeline")
     # 版图缺口雷达 /coverage/，由 build_coverage.py 从分类结构与站内证据构建期聚合生成
     add("/coverage/", repo / "source/coverage/index.html", "0.7", "daily", "coverage")
+    # AI 版图星图 /constellation/，由 build_constellation.py 从分类 × 标签共现构建期算好
+    add("/constellation/", repo / "source/constellation/index.html", "0.7", "daily", "constellation")
     # 自研小工具：列表页 + 每个工具的详情页（静态手写，不随每日流水线重建）
     add("/tools/", repo / "source/tools/index.html", "0.7", "monthly", "tools")
     add("/tools/syscontrol/", repo / "source/tools/syscontrol/index.html", "0.7", "monthly", "tools")
