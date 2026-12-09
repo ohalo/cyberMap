@@ -13,13 +13,13 @@
       "name": "图像与设计"
     },
     {
-      "count": 28,
+      "count": 29,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
     },
     {
-      "count": 32,
+      "count": 33,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -43,25 +43,25 @@
       "name": "大语言模型"
     },
     {
-      "count": 26,
+      "count": 27,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
     },
     {
-      "count": 39,
+      "count": 40,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 33,
+      "count": 35,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 68,
+      "count": 70,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 338,
-    "sites": 388,
-    "verified": 230
+    "sites": 396,
+    "verified": 238
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 156,
+      "count": 158,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 186,
+      "count": 192,
       "name": "模型与开源"
     },
     {
@@ -1093,6 +1093,45 @@
     {
       "category": "aiVideo",
       "category_name": "视频与音频",
+      "date": "2026-12-09",
+      "description": "面向编程智能体的产品宣传片技能，自动调研产品、生成样图与旁白、按节拍剪辑并交付 4K 商业视频与在线网页版。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "liyupi/ai-promo-video-maker",
+      "tags": [
+        "视频图像",
+        "技能生态"
+      ],
+      "url": "https://github.com/liyupi/ai-promo-video-maker",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-09T10:54:50+08:00",
+        "date": "2026-12-09",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "aigc",
+            "claude"
+          ],
+          "checked_at": "2026-12-09T10:54:50+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-10-09T08:44:49Z",
+          "source": "verify-report",
+          "stars": 532,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": 532
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
       "date": "2026-12-08",
       "description": "开源本地优先的对话式 AI 视频编辑器，提供多轨时间线与 Agent Skills/MCP 集成，用 Remotion 渲染成片。",
       "group": "AI 工具箱",
@@ -1874,6 +1913,41 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-09",
+      "description": "AI 编程平台，提供智能代码补全、对话式编程与自动代码生成，支持 VS Code 和 JetBrains 等主流 IDE 免费使用。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "Qoder",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://qoder.com/",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-09T10:54:51+08:00",
+        "date": "2026-12-09",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "checked_at": "2026-12-09T10:54:51+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": null
+      }
     },
     {
       "category": "aiCode",
@@ -4708,6 +4782,42 @@
     {
       "category": "githubGPT",
       "category_name": "GitHub 项目",
+      "date": "2026-12-09",
+      "description": "用 AI 管理 GitHub Star 的桌面应用，提供语义搜索、自动分类、仓库问答与 Release 跟踪，并可作为 MCP 服务供智能体调用。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "AmintaCCCP/GithubStarsManager",
+      "tags": [
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/AmintaCCCP/GithubStarsManager",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-09T10:53:52+08:00",
+        "date": "2026-12-09",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "checked_at": "2026-12-09T10:53:52+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-09T00:48:03Z",
+          "source": "verify-report",
+          "stars": 4024,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": 4024
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
       "date": "2026-11-28",
       "description": "科研智能体技能库，覆盖实验设计、数据分析与科研流程自动化，配套 arXiv 技术报告。",
       "group": "模型与开源",
@@ -5549,6 +5659,43 @@
       ],
       "url": "https://github.com/yetone/openai-translator",
       "verified": null
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-09",
+      "description": "基于 ncnn 的 MiniMax-H3 本地推理实现，借 Vulkan 在多种显卡上从文本或关键帧生成带立体声音频的视频，无需 CUDA 与 PyTorch。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nihui/h3-ncnn-vulkan",
+      "tags": [
+        "视频图像",
+        "推理引擎",
+        "本地运行"
+      ],
+      "url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-09T10:54:06+08:00",
+        "date": "2026-12-09",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "multimodal"
+          ],
+          "checked_at": "2026-12-09T10:54:06+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-08T12:13:24Z",
+          "source": "verify-report",
+          "stars": 2299,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": 2299
+      }
     },
     {
       "category": "aiFrameworks",
@@ -6786,6 +6933,84 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-09",
+      "description": "用 Tree-sitter 把多语言代码库解析成知识图谱，支持自然语言查询、AST 编辑与 MCP 接入，适合大型 monorepo 的代码理解。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "vitali87/code-graph-rag",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/vitali87/code-graph-rag",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-09T10:53:09+08:00",
+        "date": "2026-12-09",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "claude",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-09T10:53:09+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-09T02:35:58Z",
+          "source": "verify-report",
+          "stars": 5473,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": 5473
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-09",
+      "description": "本地优先的 RAG 服务器，一条命令为 PDF、DOCX 与 Markdown 建索引，语义加关键词混合检索，可接 MCP 客户端与 CLI，无需 API Key。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "shinpr/mcp-local-rag",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/shinpr/mcp-local-rag",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-09T10:53:23+08:00",
+        "date": "2026-12-09",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "agent",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-09T10:53:23+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-07T09:22:52Z",
+          "source": "verify-report",
+          "stars": 440,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": 440
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-08",
       "description": "可私有部署的多租户企业智能体基座，统一 RAG、知识图谱、多智能体与 MCP/Skills，含沙盒隔离与权限管理。",
       "group": "模型与开源",
@@ -7889,6 +8114,81 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-09",
+      "description": "生成式 UI 开放标准，为模型动态生成界面提供通用规范，支持 React 与主流智能体框架，帮助构建 AI 原生前端。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "thesysdev/openui",
+      "tags": [
+        "前端 UI"
+      ],
+      "url": "https://github.com/thesysdev/openui",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-09T10:54:21+08:00",
+        "date": "2026-12-09",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "generative",
+            "llm"
+          ],
+          "checked_at": "2026-12-09T10:54:21+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-08T21:43:00Z",
+          "source": "verify-report",
+          "stars": 21622,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": 21622
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-09",
+      "description": "Claude Code 技能包，用 three.js 与 Remotion 在本机制作竖屏动画短片，含脚本、配音、分镜与渲染流程，无需视频生成模型。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mromidev/claude-animated-shorts",
+      "tags": [
+        "视频图像",
+        "技能生态",
+        "语音"
+      ],
+      "url": "https://github.com/mromidev/claude-animated-shorts",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-09T10:54:35+08:00",
+        "date": "2026-12-09",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "claude"
+          ],
+          "checked_at": "2026-12-09T10:54:35+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-11-01T05:57:14Z",
+          "source": "verify-report",
+          "stars": 6591,
+          "verdict": "pass",
+          "verified_date": "2026-12-09"
+        },
+        "stars": 6591
+      }
     },
     {
       "category": "agentFrameworks",

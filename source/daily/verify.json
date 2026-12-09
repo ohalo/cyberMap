@@ -597,6 +597,30 @@
         }
       ],
       "review": 2
+    },
+    "2026-12-09": {
+      "added": 8,
+      "checked": 13,
+      "fail": 2,
+      "pass": 10,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://joyai.com/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/CyberStrikeus/bolt",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/spindriftpapilio/icesky",
+          "verdict": "review"
+        }
+      ],
+      "review": 1
     }
   },
   "evidence": {
@@ -994,6 +1018,20 @@
       "pushed_at": "2026-11-30T02:30:50Z",
       "stars": 1645,
       "title": "GitHub - amd/gaia: Build AI agents for your PC · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/amintacccp/githubstarsmanager": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "checked_at": "2026-12-09T10:53:52+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-09T00:48:03Z",
+      "stars": 4024,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/amitshekhariitbhu/ai-system-design": {
@@ -1925,6 +1963,21 @@
       "pushed_at": "2026-11-16T10:23:21Z",
       "stars": 12209,
       "title": "GitHub - FareedKhan-dev/kimi-k3-in-c: A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/farion1231/cc-switch": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude"
+      ],
+      "checked_at": "2026-12-09T10:55:05+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-08T15:38:03Z",
+      "stars": 159969,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/fengzhenfei/carrel": {
@@ -2963,6 +3016,23 @@
       "title": "GitHub - letta-ai/letta-code: Agents that self-improve with experience · GitHub",
       "verdict": "pass"
     },
+    "github.com/liyupi/ai-promo-video-maker": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "aigc",
+        "claude"
+      ],
+      "checked_at": "2026-12-09T10:54:50+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-10-09T08:44:49Z",
+      "stars": 532,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/lnyo-cly/ai4j": {
       "ai_hits": 9,
       "ai_keywords": [
@@ -2982,6 +3052,22 @@
       "pushed_at": "2026-12-04T12:48:00Z",
       "stars": 444,
       "title": "GitHub - LnYo-Cly/ai4j: Java 8+ agentic SDK: unified LLM access (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...),unified AI service(image/video/audio...), Tool Calling, MCP, RAG, SK",
+      "verdict": "pass"
+    },
+    "github.com/lyonzin/knowledge-rag": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-09T10:53:38+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-04T15:54:55Z",
+      "stars": 315,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/marker-inc-korea/autorag": {
@@ -3269,6 +3355,20 @@
       "title": "GitHub - MODSetter/SurfSense: Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg",
       "verdict": "pass"
     },
+    "github.com/mromidev/claude-animated-shorts": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "claude"
+      ],
+      "checked_at": "2026-12-09T10:54:35+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-01T05:57:14Z",
+      "stars": 6591,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/mttydev/miao": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -3495,6 +3595,20 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-12-01T02:15:39Z",
       "stars": 13032,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/nihui/h3-ncnn-vulkan": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "multimodal"
+      ],
+      "checked_at": "2026-12-09T10:54:06+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-08T12:13:24Z",
+      "stars": 2299,
       "title": "",
       "verdict": "pass"
     },
@@ -4312,6 +4426,21 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/shinpr/mcp-local-rag": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-09T10:53:23+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-07T09:22:52Z",
+      "stars": 440,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/shootthesound/fizgig": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -4694,6 +4823,23 @@
       "title": "GitHub - thesysdev/open-intelligent-ui: An open-source take on ChatGPT&#39;s Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Bu",
       "verdict": "pass"
     },
+    "github.com/thesysdev/openui": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "llm"
+      ],
+      "checked_at": "2026-12-09T10:54:21+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-08T21:43:00Z",
+      "stars": 21622,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/thirdlayerinc/autoagent": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -5023,6 +5169,23 @@
       "pushed_at": "2026-12-02T08:39:53Z",
       "stars": 24310,
       "title": "GitHub - Vincentwei1021/video-shotcraft: AI video skill for Claude Code &amp; Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, ",
+      "verdict": "pass"
+    },
+    "github.com/vitali87/code-graph-rag": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-09T10:53:09+08:00",
+      "date": "2026-12-09",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-09T02:35:58Z",
+      "stars": 5473,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/volcengine/openviking": {
@@ -5592,6 +5755,20 @@
       "title": "Kimi API 开放平台",
       "verdict": "pass"
     },
+    "qoder.com/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "checked_at": "2026-12-09T10:54:51+08:00",
+      "date": "2026-12-09",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "stars": null,
+      "title": "Qoder - AI Coding Assistant | Autonomous Development IDE",
+      "verdict": "pass"
+    },
     "quantumheaps.com/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -5758,13 +5935,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 229,
-    "checked": 404,
-    "days": 26,
-    "fail": 41,
-    "pass": 331,
-    "review": 32,
-    "verified_sites": 322
+    "added": 237,
+    "checked": 417,
+    "days": 27,
+    "fail": 43,
+    "pass": 341,
+    "review": 33,
+    "verified_sites": 332
   },
   "warnings": []
 }

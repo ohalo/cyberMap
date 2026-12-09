@@ -385,6 +385,10 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: liyupi/ai-promo-video-maker
+    url: https://github.com/liyupi/ai-promo-video-maker
+    img: https://github.com/favicon.ico
+    description: "面向编程智能体的产品宣传片技能，自动调研产品、生成样图与旁白、按节拍剪辑并交付 4K 商业视频与在线网页版。 · 2026-12-09 收录"
   - name: 0xsline/OpenChatCut
     url: https://github.com/0xsline/OpenChatCut
     img: https://github.com/favicon.ico
@@ -499,6 +503,10 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: Qoder
+    url: https://qoder.com/
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "AI 编程平台，提供智能代码补全、对话式编程与自动代码生成，支持 VS Code 和 JetBrains 等主流 IDE 免费使用。 · 2026-12-09 收录"
   - name: thesysdev/open-intelligent-ui
     url: https://github.com/thesysdev/open-intelligent-ui
     img: https://github.com/favicon.ico
@@ -938,6 +946,10 @@ GPTModels:
     description: Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。
 
 githubGPT:
+  - name: AmintaCCCP/GithubStarsManager
+    url: https://github.com/AmintaCCCP/GithubStarsManager
+    img: https://github.com/favicon.ico
+    description: "用 AI 管理 GitHub Star 的桌面应用，提供语义搜索、自动分类、仓库问答与 Release 跟踪，并可作为 MCP 服务供智能体调用。 · 2026-12-09 收录"
   - name: K-Dense-AI/scientific-agent-skills
     url: https://github.com/K-Dense-AI/scientific-agent-skills
     img: https://github.com/favicon.ico
@@ -1044,6 +1056,10 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: nihui/h3-ncnn-vulkan
+    url: https://github.com/nihui/h3-ncnn-vulkan
+    img: https://github.com/favicon.ico
+    description: "基于 ncnn 的 MiniMax-H3 本地推理实现，借 Vulkan 在多种显卡上从文本或关键帧生成带立体声音频的视频，无需 CUDA 与 PyTorch。 · 2026-12-09 收录"
   - name: RunanywhereAI/trnrt
     url: https://github.com/RunanywhereAI/trnrt
     img: https://github.com/favicon.ico
@@ -1399,6 +1415,14 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: vitali87/code-graph-rag
+    url: https://github.com/vitali87/code-graph-rag
+    img: https://github.com/favicon.ico
+    description: "用 Tree-sitter 把多语言代码库解析成知识图谱，支持自然语言查询、AST 编辑与 MCP 接入，适合大型 monorepo 的代码理解。 · 2026-12-09 收录"
+  - name: shinpr/mcp-local-rag
+    url: https://github.com/shinpr/mcp-local-rag
+    img: https://github.com/favicon.ico
+    description: "本地优先的 RAG 服务器，一条命令为 PDF、DOCX 与 Markdown 建索引，语义加关键词混合检索，可接 MCP 客户端与 CLI，无需 API Key。 · 2026-12-09 收录"
   - name: xerrors/Yuxi-Know
     url: https://github.com/xerrors/Yuxi-Know
     img: https://github.com/favicon.ico
@@ -1533,6 +1557,14 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: thesysdev/openui
+    url: https://github.com/thesysdev/openui
+    img: https://github.com/favicon.ico
+    description: "生成式 UI 开放标准，为模型动态生成界面提供通用规范，支持 React 与主流智能体框架，帮助构建 AI 原生前端。 · 2026-12-09 收录"
+  - name: mromidev/claude-animated-shorts
+    url: https://github.com/mromidev/claude-animated-shorts
+    img: https://github.com/favicon.ico
+    description: "Claude Code 技能包，用 three.js 与 Remotion 在本机制作竖屏动画短片，含脚本、配音、分镜与渲染流程，无需视频生成模型。 · 2026-12-09 收录"
   - name: artokun/comfyui-mcp
     url: https://github.com/artokun/comfyui-mcp
     img: https://github.com/favicon.ico

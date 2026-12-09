@@ -51,6 +51,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="liyupi/ai-promo-video-maker" title="liyupi/ai-promo-video-maker" url="https://github.com/liyupi/ai-promo-video-maker" htmlUrl="https://github.com/liyupi/ai-promo-video-maker" description="面向编程智能体的产品宣传片技能，自动调研产品、生成样图与旁白、按节拍剪辑并交付 4K 商业视频与在线网页版。" />
         <outline type="link" text="0xsline/OpenChatCut" title="0xsline/OpenChatCut" url="https://github.com/0xsline/OpenChatCut" htmlUrl="https://github.com/0xsline/OpenChatCut" description="开源本地优先的对话式 AI 视频编辑器，提供多轨时间线与 Agent Skills/MCP 集成，用 Remotion 渲染成片。" />
         <outline type="link" text="kurbaitaev/ghost-editor" title="kurbaitaev/ghost-editor" url="https://github.com/kurbaitaev/ghost-editor" htmlUrl="https://github.com/kurbaitaev/ghost-editor" description="面向 Claude Code 的开源 AI 视频剪辑工具，输入口播原片即可自动加字幕、去废弃片段并输出成片。" />
         <outline type="link" text="haziqahmedqasmi/PeakCut" title="haziqahmedqasmi/PeakCut" url="https://github.com/haziqahmedqasmi/PeakCut" htmlUrl="https://github.com/haziqahmedqasmi/PeakCut" description="开源视频剪辑工具，把长视频与直播切成带字幕的竖屏短片，支持自托管与自有 API Key。" />
@@ -81,6 +82,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="Qoder" title="Qoder" url="https://qoder.com/" htmlUrl="https://qoder.com/" description="AI 编程平台，提供智能代码补全、对话式编程与自动代码生成，支持 VS Code 和 JetBrains 等主流 IDE 免费使用。" />
         <outline type="link" text="thesysdev/open-intelligent-ui" title="thesysdev/open-intelligent-ui" url="https://github.com/thesysdev/open-intelligent-ui" htmlUrl="https://github.com/thesysdev/open-intelligent-ui" description="开源生成式 UI 项目，把模型回答流式渲染成地图、图表与可交互组件，基于 OpenUI 构建。" />
         <outline type="link" text="OrchestratorInc/agent-orchestrator" title="OrchestratorInc/agent-orchestrator" url="https://github.com/Untrivial-ai/agent-orchestrator" htmlUrl="https://github.com/Untrivial-ai/agent-orchestrator" description="桌面与移动端智能体编排工具，负责规划、运行和监督编码智能体直至合并 PR。" />
         <outline type="link" text="nexu-io/opengame" title="nexu-io/opengame" url="https://github.com/nexu-io/opengame" htmlUrl="https://github.com/nexu-io/opengame" description="面向 Unity 与 Unreal 的游戏开发智能体，提供可二次创作的游戏模板与多平台发布流程。" />
@@ -199,6 +201,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="AmintaCCCP/GithubStarsManager" title="AmintaCCCP/GithubStarsManager" url="https://github.com/AmintaCCCP/GithubStarsManager" htmlUrl="https://github.com/AmintaCCCP/GithubStarsManager" description="用 AI 管理 GitHub Star 的桌面应用，提供语义搜索、自动分类、仓库问答与 Release 跟踪，并可作为 MCP 服务供智能体调用。" />
         <outline type="link" text="K-Dense-AI/scientific-agent-skills" title="K-Dense-AI/scientific-agent-skills" url="https://github.com/K-Dense-AI/scientific-agent-skills" htmlUrl="https://github.com/K-Dense-AI/scientific-agent-skills" description="科研智能体技能库，覆盖实验设计、数据分析与科研流程自动化，配套 arXiv 技术报告。" />
         <outline type="link" text="google/skills" title="google/skills" url="https://github.com/google/skills" htmlUrl="https://github.com/google/skills" description="Google 官方智能体技能集，为 Google 产品与技术提供遵循 Agent Skills 开放标准的可复用技能。" />
         <outline type="link" text="cloudflare/kitesurf" title="cloudflare/kitesurf" url="https://github.com/cloudflare/kitesurf" htmlUrl="https://github.com/cloudflare/kitesurf" description="Cloudflare 开源的实验性浏览器引擎，运行于 Workers，为 AI 智能体提供低资源网页自动化。" />
@@ -227,6 +230,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="nihui/h3-ncnn-vulkan" title="nihui/h3-ncnn-vulkan" url="https://github.com/nihui/h3-ncnn-vulkan" htmlUrl="https://github.com/nihui/h3-ncnn-vulkan" description="基于 ncnn 的 MiniMax-H3 本地推理实现，借 Vulkan 在多种显卡上从文本或关键帧生成带立体声音频的视频，无需 CUDA 与 PyTorch。" />
         <outline type="link" text="RunanywhereAI/trnrt" title="RunanywhereAI/trnrt" url="https://github.com/RunanywhereAI/trnrt" htmlUrl="https://github.com/RunanywhereAI/trnrt" description="面向 AWS Trainium 的开源大模型推理引擎，支持百万 token 上下文与 OpenAI 兼容 API。" />
         <outline type="link" text="gufo-org/gufo" title="gufo-org/gufo" url="https://github.com/gufo-org/gufo" htmlUrl="https://github.com/gufo-org/gufo" description="面向 AMD Strix Halo 的开源本地 AI 引擎，单二进制集成文本、嵌入、语音、图像与视频模型，提供 OpenAI 兼容接口。" />
         <outline type="link" text="timmyy123/LLM-Hub" title="timmyy123/LLM-Hub" url="https://github.com/timmyy123/LLM-Hub" htmlUrl="https://github.com/timmyy123/LLM-Hub" description="本地多模态模型运行器，可在手机等设备上运行大语言模型及图像、视频、音乐生成。" />
@@ -268,6 +272,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="vitali87/code-graph-rag" title="vitali87/code-graph-rag" url="https://github.com/vitali87/code-graph-rag" htmlUrl="https://github.com/vitali87/code-graph-rag" description="用 Tree-sitter 把多语言代码库解析成知识图谱，支持自然语言查询、AST 编辑与 MCP 接入，适合大型 monorepo 的代码理解。" />
+        <outline type="link" text="shinpr/mcp-local-rag" title="shinpr/mcp-local-rag" url="https://github.com/shinpr/mcp-local-rag" htmlUrl="https://github.com/shinpr/mcp-local-rag" description="本地优先的 RAG 服务器，一条命令为 PDF、DOCX 与 Markdown 建索引，语义加关键词混合检索，可接 MCP 客户端与 CLI，无需 API Key。" />
         <outline type="link" text="xerrors/Yuxi-Know" title="xerrors/Yuxi-Know" url="https://github.com/xerrors/Yuxi-Know" htmlUrl="https://github.com/xerrors/Yuxi-Know" description="可私有部署的多租户企业智能体基座，统一 RAG、知识图谱、多智能体与 MCP/Skills，含沙盒隔离与权限管理。" />
         <outline type="link" text="xerj-org/xerj" title="xerj-org/xerj" url="https://github.com/xerj-org/xerj" htmlUrl="https://github.com/xerj-org/xerj" description="面向 AI 智能体的本地搜索引擎与 MCP 服务，单 Rust 二进制索引代码、文档与日志，支持 BM25、向量与混合检索。" />
         <outline type="link" text="FengZhenfei/carrel" title="FengZhenfei/carrel" url="https://github.com/FengZhenfei/carrel" htmlUrl="https://github.com/FengZhenfei/carrel" description="基于本体增强生成的智能体知识层，结合知识图谱、Neo4j 与向量检索，为文档问答提供结构化上下文。" />
@@ -303,6 +309,8 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="thesysdev/openui" title="thesysdev/openui" url="https://github.com/thesysdev/openui" htmlUrl="https://github.com/thesysdev/openui" description="生成式 UI 开放标准，为模型动态生成界面提供通用规范，支持 React 与主流智能体框架，帮助构建 AI 原生前端。" />
+        <outline type="link" text="mromidev/claude-animated-shorts" title="mromidev/claude-animated-shorts" url="https://github.com/mromidev/claude-animated-shorts" htmlUrl="https://github.com/mromidev/claude-animated-shorts" description="Claude Code 技能包，用 three.js 与 Remotion 在本机制作竖屏动画短片，含脚本、配音、分镜与渲染流程，无需视频生成模型。" />
         <outline type="link" text="artokun/comfyui-mcp" title="artokun/comfyui-mcp" url="https://github.com/artokun/comfyui-mcp" htmlUrl="https://github.com/artokun/comfyui-mcp" description="ComfyUI 本地优先智能体控制平面，以 MCP 服务和侧栏智能体用自然语言生成图像、视频、音频并编排工作流。" />
         <outline type="link" text="HKUDS/Game-Anything" title="HKUDS/Game-Anything" url="https://github.com/HKUDS/Game-Anything" htmlUrl="https://github.com/HKUDS/Game-Anything" description="香港大学开源的游戏智能体研究框架，让 AI 智能体在玩游戏过程中学习并泛化到各类任务场景。" />
         <outline type="link" text="EL4CTEO/rust-blender-mcp" title="EL4CTEO/rust-blender-mcp" url="https://github.com/EL4CTEO/rust-blender-mcp" htmlUrl="https://github.com/EL4CTEO/rust-blender-mcp" description="Rust 编写的 Blender MCP 服务，工具调用速度提升约 20 倍，供 AI 智能体直接操控 Blender 建模。" />
