@@ -14,6 +14,8 @@
 设计取舍：
   * sitemap 只列「值得被索引」的页面。Hexo 自动生成的 archives/、示例文章
     hello-world、about 页都是薄内容，不进 sitemap（不等于禁止抓取）。
+  * /learn/ 学习中心是独立 docsify 课件站（非薄内容），与已落地的课件壳
+    一起登记；不存在的课件目录不登记，避免死链进 sitemap。
   * fragment（#day-YYYY-MM-DD）不是独立 URL，不进 sitemap。
   * rank 详情页由独立流水线维护，这里只读不写。
 """
@@ -54,7 +56,7 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     """收集 URL 清单。返回 (url 记录, 警告, 分类计数)。"""
     urls: list[dict] = []
     warnings: list[str] = []
-    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "tools": 0, "feed": 0, "rank": 0, "rank_detail": 0}
+    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0}
 
     def add(path: str, src: Path, priority: str, freq: str, kind: str):
         if not src.is_file():
@@ -90,6 +92,15 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     # 自研小工具：列表页 + 每个工具的详情页（静态手写，不随每日流水线重建）
     add("/tools/", repo / "source/tools/index.html", "0.7", "monthly", "tools")
     add("/tools/syscontrol/", repo / "source/tools/syscontrol/index.html", "0.7", "monthly", "tools")
+    # 学习中心 /learn/：独立 docsify 课件站，不是薄内容。只登记实际存在壳页的课件，
+    # index.html 里列出但尚未落地的课件（如外部托管）不写入 sitemap，避免死链。
+    add("/learn/", repo / "source/learn/index.html", "0.8", "weekly", "learn")
+    learn_root = repo / "source" / "learn"
+    if learn_root.is_dir():
+        for course in sorted(learn_root.iterdir()):
+            if course.is_dir() and (course / "index.html").is_file():
+                add("/learn/" + course.name + "/", course / "index.html",
+                    "0.7", "weekly", "learn")
     # RSS：全量流 + 三个分类流 + 项目动态流。feed.xml 是主订阅源，
     # 分类流按 lastmod 更新，feed-updates.xml 汇总已收录项目的最近动态。
     # feed-learn.xml 是学习与资源流；周报独立流在 /weekly/feed.xml。

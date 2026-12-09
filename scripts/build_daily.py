@@ -1729,6 +1729,7 @@ def build_html(entries: list[dict], days, undated, site_url: str, generated: dat
         '<span class="dy-brand">每日 AI 速递</span>',
         '<span class="dy-top-spacer"></span>',
         '<span class="cm-u-util">',
+        '<a class="dy-top-link" href="/weekly/" title="每周收录周报：本周新增 / 验证漏斗 / 活跃项目 / 方向分布">周报</a>',
         f'<a class="dy-top-link" href="/daily/feed.xml" title="RSS 2.0 订阅源">{ICON_RSS}<span>RSS 订阅</span></a>',
         f'<button class="dy-theme" id="dy-theme" type="button" title="切换外观：经典模式 / 赛博模式" aria-label="切换外观：经典模式或赛博模式">{ICON_MOON}</button>',
         "</span></header>",
