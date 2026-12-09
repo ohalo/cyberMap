@@ -8,11 +8,17 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-07（28 个站点）</title>
+      <title>AI 收录周报 · 2026-12-07（34 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-      <description>liyupi/ai-promo-video-maker［视频与音频］面向编程智能体的产品宣传片技能，自动调研产品、生成样图与旁白、按节拍剪辑并交付 4K 商业视频与在线网页版。 — https://github.com/liyupi/ai-promo-video-maker
+      <description>luka0x12/Lyra［GitHub 项目］用单张 RTX 3060 Ti 从零训练的 3.26 亿参数 Transformer，含完整预训练、SFT 与推理流水线，可作自建小模型参考。 — https://github.com/luka0x12/Lyra
+opendataloader-project/opendataloader-pdf［RAG 与知识库］把 PDF 解析为 AI 可用的结构化数据，支持 OCR、表格提取与无障碍标签，为 RAG 提供干净的文档输入。 — https://github.com/opendataloader-project/opendataloader-pdf
+microsoft/graphrag［RAG 与知识库］微软开源的图结构检索增强生成框架，用知识图谱组织文档上下文，提升大模型检索与推理质量。 — https://github.com/microsoft/graphrag
+zylon-ai/private-gpt［RAG 与知识库］为本地模型提供完整 API 层的私有 AI 应用框架，支持 RAG、技能工具、MCP 与 text-to-SQL。 — https://github.com/zylon-ai/private-gpt
+erkamyaman/safe-anything［智能体框架］面向代码与 AI 编码智能体的安全审查工具，内置 110 条规则覆盖 9 种语言，提供 MCP 服务与 CLI。 — https://github.com/erkamyaman/safe-anything
+Southclaws/storyden［社区与问卷］自托管的现代社区论坛与共享知识库平台，支持线程讨论、协作文档，并可配置 AI 助手整理与打标内容。 — https://github.com/Southclaws/storyden
+liyupi/ai-promo-video-maker［视频与音频］面向编程智能体的产品宣传片技能，自动调研产品、生成样图与旁白、按节拍剪辑并交付 4K 商业视频与在线网页版。 — https://github.com/liyupi/ai-promo-video-maker
 Qoder［编程与开发］AI 编程平台，提供智能代码补全、对话式编程与自动代码生成，支持 VS Code 和 JetBrains 等主流 IDE 免费使用。 — https://qoder.com/
 AmintaCCCP/GithubStarsManager［GitHub 项目］用 AI 管理 GitHub Star 的桌面应用，提供语义搜索、自动分类、仓库问答与 Release 跟踪，并可作为 MCP 服务供智能体调用。 — https://github.com/AmintaCCCP/GithubStarsManager
 nihui/h3-ncnn-vulkan［推理与训练框架］基于 ncnn 的 MiniMax-H3 本地推理实现，借 Vulkan 在多种显卡上从文本或关键帧生成带立体声音频的视频，无需 CUDA 与 PyTorch。 — https://github.com/nihui/h3-ncnn-vulkan

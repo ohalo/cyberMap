@@ -296,7 +296,7 @@ def unified_nav(active: str = "/timeline/") -> tuple[str, str]:
     links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
              ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
-             ('/timeline/', '采纳时间线'), ('/coverage/', '版图缺口雷达'),
+             ('/timeline/', '采纳时间线'), ('/coverage/', '版图缺口雷达'), ('/constellation/', 'AI 版图星图'),
              ('/tools/', '自研工具'), ('/learn/', '学习中心'), ('/about/', '关于')]
     parts = []
     for href, label in links:

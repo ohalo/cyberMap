@@ -201,6 +201,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="luka0x12/Lyra" title="luka0x12/Lyra" url="https://github.com/luka0x12/Lyra" htmlUrl="https://github.com/luka0x12/Lyra" description="用单张 RTX 3060 Ti 从零训练的 3.26 亿参数 Transformer，含完整预训练、SFT 与推理流水线，可作自建小模型参考。" />
         <outline type="link" text="AmintaCCCP/GithubStarsManager" title="AmintaCCCP/GithubStarsManager" url="https://github.com/AmintaCCCP/GithubStarsManager" htmlUrl="https://github.com/AmintaCCCP/GithubStarsManager" description="用 AI 管理 GitHub Star 的桌面应用，提供语义搜索、自动分类、仓库问答与 Release 跟踪，并可作为 MCP 服务供智能体调用。" />
         <outline type="link" text="K-Dense-AI/scientific-agent-skills" title="K-Dense-AI/scientific-agent-skills" url="https://github.com/K-Dense-AI/scientific-agent-skills" htmlUrl="https://github.com/K-Dense-AI/scientific-agent-skills" description="科研智能体技能库，覆盖实验设计、数据分析与科研流程自动化，配套 arXiv 技术报告。" />
         <outline type="link" text="google/skills" title="google/skills" url="https://github.com/google/skills" htmlUrl="https://github.com/google/skills" description="Google 官方智能体技能集，为 Google 产品与技术提供遵循 Agent Skills 开放标准的可复用技能。" />
@@ -272,6 +273,9 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="opendataloader-project/opendataloader-pdf" title="opendataloader-project/opendataloader-pdf" url="https://github.com/opendataloader-project/opendataloader-pdf" htmlUrl="https://github.com/opendataloader-project/opendataloader-pdf" description="把 PDF 解析为 AI 可用的结构化数据，支持 OCR、表格提取与无障碍标签，为 RAG 提供干净的文档输入。" />
+        <outline type="link" text="microsoft/graphrag" title="microsoft/graphrag" url="https://github.com/microsoft/graphrag" htmlUrl="https://github.com/microsoft/graphrag" description="微软开源的图结构检索增强生成框架，用知识图谱组织文档上下文，提升大模型检索与推理质量。" />
+        <outline type="link" text="zylon-ai/private-gpt" title="zylon-ai/private-gpt" url="https://github.com/zylon-ai/private-gpt" htmlUrl="https://github.com/zylon-ai/private-gpt" description="为本地模型提供完整 API 层的私有 AI 应用框架，支持 RAG、技能工具、MCP 与 text-to-SQL。" />
         <outline type="link" text="vitali87/code-graph-rag" title="vitali87/code-graph-rag" url="https://github.com/vitali87/code-graph-rag" htmlUrl="https://github.com/vitali87/code-graph-rag" description="用 Tree-sitter 把多语言代码库解析成知识图谱，支持自然语言查询、AST 编辑与 MCP 接入，适合大型 monorepo 的代码理解。" />
         <outline type="link" text="shinpr/mcp-local-rag" title="shinpr/mcp-local-rag" url="https://github.com/shinpr/mcp-local-rag" htmlUrl="https://github.com/shinpr/mcp-local-rag" description="本地优先的 RAG 服务器，一条命令为 PDF、DOCX 与 Markdown 建索引，语义加关键词混合检索，可接 MCP 客户端与 CLI，无需 API Key。" />
         <outline type="link" text="xerrors/Yuxi-Know" title="xerrors/Yuxi-Know" url="https://github.com/xerrors/Yuxi-Know" htmlUrl="https://github.com/xerrors/Yuxi-Know" description="可私有部署的多租户企业智能体基座，统一 RAG、知识图谱、多智能体与 MCP/Skills，含沙盒隔离与权限管理。" />
@@ -309,6 +313,7 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="erkamyaman/safe-anything" title="erkamyaman/safe-anything" url="https://github.com/erkamyaman/safe-anything" htmlUrl="https://github.com/erkamyaman/safe-anything" description="面向代码与 AI 编码智能体的安全审查工具，内置 110 条规则覆盖 9 种语言，提供 MCP 服务与 CLI。" />
         <outline type="link" text="thesysdev/openui" title="thesysdev/openui" url="https://github.com/thesysdev/openui" htmlUrl="https://github.com/thesysdev/openui" description="生成式 UI 开放标准，为模型动态生成界面提供通用规范，支持 React 与主流智能体框架，帮助构建 AI 原生前端。" />
         <outline type="link" text="mromidev/claude-animated-shorts" title="mromidev/claude-animated-shorts" url="https://github.com/mromidev/claude-animated-shorts" htmlUrl="https://github.com/mromidev/claude-animated-shorts" description="Claude Code 技能包，用 three.js 与 Remotion 在本机制作竖屏动画短片，含脚本、配音、分镜与渲染流程，无需视频生成模型。" />
         <outline type="link" text="artokun/comfyui-mcp" title="artokun/comfyui-mcp" url="https://github.com/artokun/comfyui-mcp" htmlUrl="https://github.com/artokun/comfyui-mcp" description="ComfyUI 本地优先智能体控制平面，以 MCP 服务和侧栏智能体用自然语言生成图像、视频、音频并编排工作流。" />
@@ -430,6 +435,7 @@
         <outline type="link" text="无聊Ai工具导航 | —发现全球优质AIGC工具" title="无聊Ai工具导航 | —发现全球优质AIGC工具" url="https://www.wuliaoai.com/" htmlUrl="https://www.wuliaoai.com/" description="AIGC工具导航.探索全球1240+AI工具，里面有包含国内的一些免费的chatgpt工具" />
       </outline>
       <outline text="社区与问卷" title="社区与问卷">
+        <outline type="link" text="Southclaws/storyden" title="Southclaws/storyden" url="https://github.com/Southclaws/storyden" htmlUrl="https://github.com/Southclaws/storyden" description="自托管的现代社区论坛与共享知识库平台，支持线程讨论、协作文档，并可配置 AI 助手整理与打标内容。" />
         <outline type="link" text="填写你最喜欢使用的AI地址" title="填写你最喜欢使用的AI地址" url="https://fmhitm4i2c.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c" htmlUrl="https://fmhitm4i2c.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c" description="填写你最喜欢使用的AI地址" />
       </outline>
     </outline>

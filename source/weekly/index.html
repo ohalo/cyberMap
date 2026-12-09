@@ -91,7 +91,7 @@ body.night .hero .eyebrow{font-family:"CM Mono",monospace}
 <div class="cm-hudbar cm-design-only cm-u-hud cm-u-only"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.11</span><span class="cm-hudbar-metrics">LAT 27.4ms · ISO WEEK · AUTO AGGREGATED · SYNC https://cybermap.halo26812.eu.org</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="navbar user-info-navbar cm-u-nav cm-u-only">
 <a class="cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
-<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/">首页</a><a href="/daily/" class="is-active">每日速递</a><a href="/rank/">插件榜</a><a href="/data/">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a><a href="/picker/">选型罗盘</a><a href="/timeline/">采纳时间线</a><a href="/coverage/">版图缺口雷达</a><a href="/tools/">自研工具</a><a href="/learn/">学习中心</a><a href="/about/">关于</a></nav>
+<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/">首页</a><a href="/daily/" class="is-active">每日速递</a><a href="/rank/">插件榜</a><a href="/data/">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a><a href="/picker/">选型罗盘</a><a href="/timeline/">采纳时间线</a><a href="/coverage/">版图缺口雷达</a><a href="/constellation/">AI 版图星图</a><a href="/tools/">自研工具</a><a href="/learn/">学习中心</a><a href="/about/">关于</a></nav>
 <span class="cm-u-util"><a href="/weekly/feed.xml">RSS</a><button type="button" onclick="t()">切换主题</button></span>
 </header>
 <div class="wrap">
@@ -107,8 +107,8 @@ body.night .hero .eyebrow{font-family:"CM Mono",monospace}
   </div>
 </section>
 <div class="stats">
-  <div class="stat"><div class="n">28</div><div class="l">本周新增站点</div></div>
-  <div class="stat"><div class="n">237</div><div class="l">累计 · 近 5 周</div></div>
+  <div class="stat"><div class="n">34</div><div class="l">本周新增站点</div></div>
+  <div class="stat"><div class="n">243</div><div class="l">累计 · 近 5 周</div></div>
   <div class="stat"><div class="n">10</div><div class="l">活跃项目 · 雷达</div></div>
   <div class="stat"><div class="n">40</div><div class="l">近期变更记录</div></div>
 </div>
@@ -116,15 +116,45 @@ body.night .hero .eyebrow{font-family:"CM Mono",monospace}
 <section class="panel">
   <h2><span class="dot"></span>按周收录回顾</h2><div class="week-block">
   <div class="week-head"><h3>2026-12-07 ~ 2026-12-13 · 本周</h3>
-    <span class="meta">28 个站点</span></div>
+    <span class="meta">34 个站点</span></div>
   <div class="funnel">
-    <span>候选 <b>43</b></span>
-    <span>通过 <b>37</b></span>
-    <span>收录 <b>28</b></span>
+    <span>候选 <b>55</b></span>
+    <span>通过 <b>43</b></span>
+    <span>收录 <b>34</b></span>
     <span>复核 <b>3</b></span>
-    <span>未过 <b>3</b></span>
+    <span>未过 <b>9</b></span>
   </div>
   <ul class="sites"><li>
+      <div class="row1"><a class="nm" href="https://github.com/luka0x12/Lyra" target="_blank" rel="noopener">luka0x12/Lyra</a>
+        <span class="cat">GitHub 项目</span></div>
+      <div class="ds">用单张 RTX 3060 Ti 从零训练的 3.26 亿参数 Transformer，含完整预训练、SFT 与推理流水线，可作自建小模型参考。</div>
+      <div class="tags"><span class="tag">推理引擎</span><span class="tag">训练微调</span></div>
+    </li><li>
+      <div class="row1"><a class="nm" href="https://github.com/opendataloader-project/opendataloader-pdf" target="_blank" rel="noopener">opendataloader-project/opendataloader-pdf</a>
+        <span class="cat">RAG 与知识库</span></div>
+      <div class="ds">把 PDF 解析为 AI 可用的结构化数据，支持 OCR、表格提取与无障碍标签，为 RAG 提供干净的文档输入。</div>
+      <div class="tags"><span class="tag">办公文档</span><span class="tag">浏览器自动化</span><span class="tag">RAG 检索</span></div>
+    </li><li>
+      <div class="row1"><a class="nm" href="https://github.com/microsoft/graphrag" target="_blank" rel="noopener">microsoft/graphrag</a>
+        <span class="cat">RAG 与知识库</span></div>
+      <div class="ds">微软开源的图结构检索增强生成框架，用知识图谱组织文档上下文，提升大模型检索与推理质量。</div>
+      <div class="tags"><span class="tag">办公文档</span><span class="tag">推理引擎</span><span class="tag">RAG 检索</span></div>
+    </li><li>
+      <div class="row1"><a class="nm" href="https://github.com/zylon-ai/private-gpt" target="_blank" rel="noopener">zylon-ai/private-gpt</a>
+        <span class="cat">RAG 与知识库</span></div>
+      <div class="ds">为本地模型提供完整 API 层的私有 AI 应用框架，支持 RAG、技能工具、MCP 与 text-to-SQL。</div>
+      <div class="tags"><span class="tag">RAG 检索</span><span class="tag">MCP</span><span class="tag">技能生态</span></div>
+    </li><li>
+      <div class="row1"><a class="nm" href="https://github.com/erkamyaman/safe-anything" target="_blank" rel="noopener">erkamyaman/safe-anything</a>
+        <span class="cat">智能体框架</span></div>
+      <div class="ds">面向代码与 AI 编码智能体的安全审查工具，内置 110 条规则覆盖 9 种语言，提供 MCP 服务与 CLI。</div>
+      <div class="tags"><span class="tag">安全审计</span><span class="tag">MCP</span><span class="tag">代码开发</span></div>
+    </li><li>
+      <div class="row1"><a class="nm" href="https://github.com/Southclaws/storyden" target="_blank" rel="noopener">Southclaws/storyden</a>
+        <span class="cat">社区与问卷</span></div>
+      <div class="ds">自托管的现代社区论坛与共享知识库平台，支持线程讨论、协作文档，并可配置 AI 助手整理与打标内容。</div>
+      <div class="tags"><span class="tag">办公文档</span><span class="tag">RAG 检索</span></div>
+    </li><li>
       <div class="row1"><a class="nm" href="https://github.com/liyupi/ai-promo-video-maker" target="_blank" rel="noopener">liyupi/ai-promo-video-maker</a>
         <span class="cat">视频与音频</span></div>
       <div class="ds">面向编程智能体的产品宣传片技能，自动调研产品、生成样图与旁白、按节拍剪辑并交付 4K 商业视频与在线网页版。</div>
@@ -1353,55 +1383,55 @@ body.night .hero .eyebrow{font-family:"CM Mono",monospace}
 <aside>
 <section class="panel">
   <h2><span class="dot"></span>最活跃项目 Top10</h2><ol class="rank"><li>
+        <a class="rn" href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener">jesdga95/basalt</a>
+        <span class="delta">+2008 星</span>
+      </li><li>
+        <a class="rn" href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unslothai/unsloth</a>
+        <span class="delta">+1628 星</span>
+      </li><li>
+        <a class="rn" href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">alesha-pro/llm.asm</a>
+        <span class="delta">+739 星</span>
+      </li><li>
+        <a class="rn" href="https://github.com/JustVugg/colibri" target="_blank" rel="noopener">JustVugg/colibri</a>
+        <span class="delta">+687 星</span>
+      </li><li>
         <a class="rn" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">firecrawl/firecrawl</a>
-        <span class="delta">+381 星</span>
-      </li><li>
-        <a class="rn" href="https://github.com/THU-MAIC/OpenMAIC" target="_blank" rel="noopener">THU-MAIC/OpenMAIC</a>
-        <span class="delta">+322 星</span>
-      </li><li>
-        <a class="rn" href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank" rel="noopener">ZhuLinsen/daily_stock_analysis</a>
-        <span class="delta">+239 星</span>
-      </li><li>
-        <a class="rn" href="https://github.com/ZhuLinsen/daily_stock_analysis" target="_blank" rel="noopener">ZhuLinsen/daily_stock_analysis</a>
-        <span class="delta">+221 星</span>
+        <span class="delta">+664 星</span>
       </li><li>
         <a class="rn" href="https://github.com/github/spec-kit" target="_blank" rel="noopener">github/spec-kit</a>
-        <span class="delta">+217 星</span>
+        <span class="delta">+417 星</span>
       </li><li>
-        <a class="rn" href="https://github.com/beenuar/AiSOC" target="_blank" rel="noopener">beenuar/AiSOC</a>
-        <span class="delta">+119 星</span>
-      </li><li>
-        <a class="rn" href="https://github.com/K-Dense-AI/scientific-agent-skills" target="_blank" rel="noopener">K-Dense-AI/scientific-agent-skills</a>
-        <span class="delta">+119 星</span>
-      </li><li>
-        <a class="rn" href="https://github.com/beenuar/AiSOC" target="_blank" rel="noopener">beenuar/AiSOC</a>
-        <span class="delta">+118 星</span>
-      </li><li>
-        <a class="rn" href="https://github.com/K-Dense-AI/scientific-agent-skills" target="_blank" rel="noopener">K-Dense-AI/scientific-agent-skills</a>
-        <span class="delta">+118 星</span>
+        <a class="rn" href="https://github.com/cactus-compute/cactus" target="_blank" rel="noopener">cactus-compute/cactus</a>
+        <span class="delta">+270 星</span>
       </li><li>
         <a class="rn" href="https://github.com/THU-MAIC/OpenMAIC" target="_blank" rel="noopener">THU-MAIC/OpenMAIC</a>
-        <span class="delta">+111 星</span>
+        <span class="delta">+187 星</span>
+      </li><li>
+        <a class="rn" href="https://github.com/TauricResearch/TradingAgents" target="_blank" rel="noopener">TauricResearch/TradingAgents</a>
+        <span class="delta">+184 星</span>
+      </li><li>
+        <a class="rn" href="https://github.com/open-webui/open-webui" target="_blank" rel="noopener">open-webui/open-webui</a>
+        <span class="delta">+177 星</span>
       </li></ol></section>
 <section class="panel">
-  <h2><span class="dot"></span>本周方向分布</h2><div class="bars"><div class="bar"><div class="bl"><span>MCP</span><span>11</span></div>
-        <div class="track"><div class="fill" style="width:100%"></div></div></div><div class="bar"><div class="bl"><span>RAG 检索</span><span>9</span></div>
-        <div class="track"><div class="fill" style="width:81%"></div></div></div><div class="bar"><div class="bl"><span>视频图像</span><span>7</span></div>
-        <div class="track"><div class="fill" style="width:63%"></div></div></div><div class="bar"><div class="bl"><span>代码开发</span><span>5</span></div>
-        <div class="track"><div class="fill" style="width:45%"></div></div></div><div class="bar"><div class="bl"><span>技能生态</span><span>3</span></div>
-        <div class="track"><div class="fill" style="width:27%"></div></div></div><div class="bar"><div class="bl"><span>本地运行</span><span>3</span></div>
-        <div class="track"><div class="fill" style="width:27%"></div></div></div><div class="bar"><div class="bl"><span>推理引擎</span><span>2</span></div>
-        <div class="track"><div class="fill" style="width:18%"></div></div></div><div class="bar"><div class="bl"><span>前端 UI</span><span>2</span></div>
-        <div class="track"><div class="fill" style="width:18%"></div></div></div><div class="bar"><div class="bl"><span>AI 应用</span><span>2</span></div>
-        <div class="track"><div class="fill" style="width:18%"></div></div></div><div class="bar"><div class="bl"><span>多智能体</span><span>2</span></div>
-        <div class="track"><div class="fill" style="width:18%"></div></div></div><div class="bar"><div class="bl"><span>记忆</span><span>2</span></div>
-        <div class="track"><div class="fill" style="width:18%"></div></div></div><div class="bar"><div class="bl"><span>办公文档</span><span>2</span></div>
-        <div class="track"><div class="fill" style="width:18%"></div></div></div><div class="bar"><div class="bl"><span>语音</span><span>1</span></div>
-        <div class="track"><div class="fill" style="width:9%"></div></div></div><div class="bar"><div class="bl"><span>浏览器自动化</span><span>1</span></div>
-        <div class="track"><div class="fill" style="width:9%"></div></div></div><div class="bar"><div class="bl"><span>教育课堂</span><span>1</span></div>
-        <div class="track"><div class="fill" style="width:9%"></div></div></div><div class="bar"><div class="bl"><span>训练微调</span><span>1</span></div>
-        <div class="track"><div class="fill" style="width:9%"></div></div></div><div class="bar"><div class="bl"><span>安全审计</span><span>1</span></div>
-        <div class="track"><div class="fill" style="width:9%"></div></div></div></div></section>
+  <h2><span class="dot"></span>本周方向分布</h2><div class="bars"><div class="bar"><div class="bl"><span>RAG 检索</span><span>13</span></div>
+        <div class="track"><div class="fill" style="width:100%"></div></div></div><div class="bar"><div class="bl"><span>MCP</span><span>13</span></div>
+        <div class="track"><div class="fill" style="width:100%"></div></div></div><div class="bar"><div class="bl"><span>视频图像</span><span>7</span></div>
+        <div class="track"><div class="fill" style="width:53%"></div></div></div><div class="bar"><div class="bl"><span>代码开发</span><span>6</span></div>
+        <div class="track"><div class="fill" style="width:46%"></div></div></div><div class="bar"><div class="bl"><span>办公文档</span><span>5</span></div>
+        <div class="track"><div class="fill" style="width:38%"></div></div></div><div class="bar"><div class="bl"><span>推理引擎</span><span>4</span></div>
+        <div class="track"><div class="fill" style="width:30%"></div></div></div><div class="bar"><div class="bl"><span>技能生态</span><span>4</span></div>
+        <div class="track"><div class="fill" style="width:30%"></div></div></div><div class="bar"><div class="bl"><span>本地运行</span><span>3</span></div>
+        <div class="track"><div class="fill" style="width:23%"></div></div></div><div class="bar"><div class="bl"><span>训练微调</span><span>2</span></div>
+        <div class="track"><div class="fill" style="width:15%"></div></div></div><div class="bar"><div class="bl"><span>浏览器自动化</span><span>2</span></div>
+        <div class="track"><div class="fill" style="width:15%"></div></div></div><div class="bar"><div class="bl"><span>安全审计</span><span>2</span></div>
+        <div class="track"><div class="fill" style="width:15%"></div></div></div><div class="bar"><div class="bl"><span>前端 UI</span><span>2</span></div>
+        <div class="track"><div class="fill" style="width:15%"></div></div></div><div class="bar"><div class="bl"><span>AI 应用</span><span>2</span></div>
+        <div class="track"><div class="fill" style="width:15%"></div></div></div><div class="bar"><div class="bl"><span>多智能体</span><span>2</span></div>
+        <div class="track"><div class="fill" style="width:15%"></div></div></div><div class="bar"><div class="bl"><span>记忆</span><span>2</span></div>
+        <div class="track"><div class="fill" style="width:15%"></div></div></div><div class="bar"><div class="bl"><span>语音</span><span>1</span></div>
+        <div class="track"><div class="fill" style="width:7%"></div></div></div><div class="bar"><div class="bl"><span>教育课堂</span><span>1</span></div>
+        <div class="track"><div class="fill" style="width:7%"></div></div></div></div></section>
 </aside>
 </div>
 <div class="foot">数据来源：每日收录核验记录 · 上游变更雷达 · 每周一自动聚合 · https://cybermap.halo26812.eu.org/weekly/</div>

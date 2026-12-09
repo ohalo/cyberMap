@@ -43,7 +43,7 @@
       "name": "大语言模型"
     },
     {
-      "count": 27,
+      "count": 28,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
@@ -55,13 +55,13 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 35,
+      "count": 38,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 70,
+      "count": 71,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -85,7 +85,7 @@
       "name": "AI 导航站"
     },
     {
-      "count": 1,
+      "count": 2,
       "group": "学习与资源",
       "key": "likeGPT",
       "name": "社区与问卷"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 338,
-    "sites": 396,
-    "verified": 238
+    "sites": 402,
+    "verified": 244
   },
   "group_index": [
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 192,
+      "count": 197,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 42,
+      "count": 43,
       "name": "学习与资源"
     },
     {
@@ -4782,6 +4782,43 @@
     {
       "category": "githubGPT",
       "category_name": "GitHub 项目",
+      "date": "2026-12-10",
+      "description": "用单张 RTX 3060 Ti 从零训练的 3.26 亿参数 Transformer，含完整预训练、SFT 与推理流水线，可作自建小模型参考。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "luka0x12/Lyra",
+      "tags": [
+        "推理引擎",
+        "训练微调"
+      ],
+      "url": "https://github.com/luka0x12/Lyra",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-10T07:49:44+08:00",
+        "date": "2026-12-10",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "inference",
+            "transformer"
+          ],
+          "checked_at": "2026-12-10T07:49:44+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-03T20:44:32Z",
+          "source": "verify-report",
+          "stars": 1920,
+          "verdict": "pass",
+          "verified_date": "2026-12-10"
+        },
+        "stars": 1920
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
       "date": "2026-12-09",
       "description": "用 AI 管理 GitHub Star 的桌面应用，提供语义搜索、自动分类、仓库问答与 Release 跟踪，并可作为 MCP 服务供智能体调用。",
       "group": "模型与开源",
@@ -6933,6 +6970,124 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-10",
+      "description": "把 PDF 解析为 AI 可用的结构化数据，支持 OCR、表格提取与无障碍标签，为 RAG 提供干净的文档输入。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "opendataloader-project/opendataloader-pdf",
+      "tags": [
+        "办公文档",
+        "浏览器自动化",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-10T07:48:18+08:00",
+        "date": "2026-12-10",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "checked_at": "2026-12-10T07:48:18+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-09T07:32:18Z",
+          "source": "verify-report",
+          "stars": 30441,
+          "verdict": "pass",
+          "verified_date": "2026-12-10"
+        },
+        "stars": 30441
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-10",
+      "description": "微软开源的图结构检索增强生成框架，用知识图谱组织文档上下文，提升大模型检索与推理质量。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "microsoft/graphrag",
+      "tags": [
+        "办公文档",
+        "推理引擎",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/microsoft/graphrag",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-10T07:49:30+08:00",
+        "date": "2026-12-10",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "gpt",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-10T07:49:30+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-08T22:57:06Z",
+          "source": "verify-report",
+          "stars": 36989,
+          "verdict": "pass",
+          "verified_date": "2026-12-10"
+        },
+        "stars": 36989
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-10",
+      "description": "为本地模型提供完整 API 层的私有 AI 应用框架，支持 RAG、技能工具、MCP 与 text-to-SQL。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "zylon-ai/private-gpt",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "技能生态"
+      ],
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-10T07:50:13+08:00",
+        "date": "2026-12-10",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "gpt",
+            "inference",
+            "openai",
+            "rag\\b",
+            "text[- ]to[- ]"
+          ],
+          "checked_at": "2026-12-10T07:50:13+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-08T10:20:54Z",
+          "source": "verify-report",
+          "stars": 57669,
+          "verdict": "pass",
+          "verified_date": "2026-12-10"
+        },
+        "stars": 57669
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-09",
       "description": "用 Tree-sitter 把多语言代码库解析成知识图谱，支持自然语言查询、AST 编辑与 MCP 接入，适合大型 monorepo 的代码理解。",
       "group": "模型与开源",
@@ -8114,6 +8269,45 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-10",
+      "description": "面向代码与 AI 编码智能体的安全审查工具，内置 110 条规则覆盖 9 种语言，提供 MCP 服务与 CLI。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "erkamyaman/safe-anything",
+      "tags": [
+        "安全审计",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-10T07:48:47+08:00",
+        "date": "2026-12-10",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-10T07:48:47+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-09T14:42:28Z",
+          "source": "verify-report",
+          "stars": 1079,
+          "verdict": "pass",
+          "verified_date": "2026-12-10"
+        },
+        "stars": 1079
+      }
     },
     {
       "category": "agentFrameworks",
@@ -11459,6 +11653,43 @@
       ],
       "url": "https://www.wuliaoai.com/",
       "verified": null
+    },
+    {
+      "category": "likeGPT",
+      "category_name": "社区与问卷",
+      "date": "2026-12-10",
+      "description": "自托管的现代社区论坛与共享知识库平台，支持线程讨论、协作文档，并可配置 AI 助手整理与打标内容。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Southclaws/storyden",
+      "tags": [
+        "办公文档",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/Southclaws/storyden",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-10T07:48:03+08:00",
+        "date": "2026-12-10",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-10T07:48:03+08:00",
+          "http_status": 0,
+          "license": "MPL-2.0",
+          "pushed_at": "2026-12-09T23:31:09Z",
+          "source": "verify-report",
+          "stars": 354,
+          "verdict": "pass",
+          "verified_date": "2026-12-10"
+        },
+        "stars": 354
+      }
     },
     {
       "category": "likeGPT",

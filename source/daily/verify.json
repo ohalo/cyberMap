@@ -621,6 +621,45 @@
         }
       ],
       "review": 1
+    },
+    "2026-12-10": {
+      "added": 6,
+      "checked": 12,
+      "fail": 6,
+      "pass": 6,
+      "rejected": [
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/openai/mcpfs",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/xerj-org/xerj",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /okimesem1983/blender-ai-mcp-addon (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x108c09f90>, 'Connection to github.com timed out. (connect timeout=14)'))；GitHub 仓库不存在或已删除",
+          "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/VectifyAI/PageIndex",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/apache/answer",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -1916,6 +1955,22 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/erkamyaman/safe-anything": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-10T07:48:47+08:00",
+      "date": "2026-12-10",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-09T14:42:28Z",
+      "stars": 1079,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/ethanplusai/designtaste": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -3054,6 +3109,21 @@
       "title": "GitHub - LnYo-Cly/ai4j: Java 8+ agentic SDK: unified LLM access (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...),unified AI service(image/video/audio...), Tool Calling, MCP, RAG, SK",
       "verdict": "pass"
     },
+    "github.com/luka0x12/lyra": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "inference",
+        "transformer"
+      ],
+      "checked_at": "2026-12-10T07:49:44+08:00",
+      "date": "2026-12-10",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-03T20:44:32Z",
+      "stars": 1920,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/lyonzin/knowledge-rag": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -3212,6 +3282,22 @@
       "license": "MIT",
       "pushed_at": "2026-12-04T18:53:53Z",
       "stars": 1736,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/microsoft/graphrag": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "gpt",
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-10T07:49:30+08:00",
+      "date": "2026-12-10",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-08T22:57:06Z",
+      "stars": 36989,
       "title": "",
       "verdict": "pass"
     },
@@ -3923,6 +4009,20 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/opendataloader-project/opendataloader-pdf": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "checked_at": "2026-12-10T07:48:18+08:00",
+      "date": "2026-12-10",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-09T07:32:18Z",
+      "stars": 30441,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/openhands/openhands": {
       "ai_hits": 7,
       "ai_keywords": [
@@ -4555,6 +4655,21 @@
       "pushed_at": "2026-11-27T23:32:22Z",
       "stars": 927,
       "title": "GitHub - sous-labs/songe: A training engine for your local model, using your idle compute · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/southclaws/storyden": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "checked_at": "2026-12-10T07:48:03+08:00",
+      "date": "2026-12-10",
+      "http_status": 0,
+      "license": "MPL-2.0",
+      "pushed_at": "2026-12-09T23:31:09Z",
+      "stars": 354,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/southleft/figma-console-mcp": {
@@ -5605,6 +5720,25 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/zylon-ai/private-gpt": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "gpt",
+        "inference",
+        "openai",
+        "rag\\b",
+        "text[- ]to[- ]"
+      ],
+      "checked_at": "2026-12-10T07:50:13+08:00",
+      "date": "2026-12-10",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-08T10:20:54Z",
+      "stars": 57669,
+      "title": "",
+      "verdict": "pass"
+    },
     "glbgpt.com/": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -5935,13 +6069,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 237,
-    "checked": 417,
-    "days": 27,
-    "fail": 43,
-    "pass": 341,
+    "added": 243,
+    "checked": 429,
+    "days": 28,
+    "fail": 49,
+    "pass": 347,
     "review": 33,
-    "verified_sites": 332
+    "verified_sites": 338
   },
   "warnings": []
 }
