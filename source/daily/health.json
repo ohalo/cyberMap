@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T10:10:35+08:00",
+  "generated_at": "2026-12-10T12:05:14+08:00",
   "note": "三态：ok=在线 / down=疑似失效 / unverified=本机网络不可判定（不算失效）。并入每日收录、脚本内 7 天降频复检。",
   "schema": 1,
   "sites": {
     "39.104.72.229/": {
       "category": "hotTools",
-      "checked_at": "2026-12-03T10:10:34+08:00",
+      "checked_at": "2026-12-10T12:05:14+08:00",
       "http_status": null,
       "name": "xmind转化xls工具",
       "note": "本机网络策略不可判定：ConnectTimeout",
@@ -14,7 +14,7 @@
     },
     "adobe.com/products/firefly.html": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:16+08:00",
+      "checked_at": "2026-12-10T12:04:13+08:00",
       "http_status": 403,
       "name": "Adobe Firefly",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -23,7 +23,7 @@
     },
     "agpt.co/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:49+08:00",
+      "checked_at": "2026-12-10T12:04:38+08:00",
       "final_url": "https://agpt.co/",
       "http_status": 200,
       "name": "AutoGPT",
@@ -34,7 +34,7 @@
     },
     "ai-bot.cn/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:18+08:00",
+      "checked_at": "2026-12-10T12:05:01+08:00",
       "final_url": "https://ai-bot.cn/",
       "http_status": 200,
       "name": "AI工具集导航",
@@ -45,7 +45,7 @@
     },
     "ai.planet.com/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:14+08:00",
+      "checked_at": "2026-12-10T12:04:11+08:00",
       "final_url": "https://ai.planet.com/",
       "http_status": 200,
       "name": "Planet AI",
@@ -56,7 +56,7 @@
     },
     "aibase.com/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:13+08:00",
+      "checked_at": "2026-12-10T12:04:59+08:00",
       "final_url": "https://www.aibase.com/",
       "http_status": 200,
       "name": "AIbase",
@@ -67,7 +67,7 @@
     },
     "aihub.cn/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:14+08:00",
+      "checked_at": "2026-12-10T12:05:00+08:00",
       "final_url": "https://www.aihub.cn/",
       "http_status": 200,
       "name": "AIHub",
@@ -78,7 +78,7 @@
     },
     "anthropic.com/research": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:12+08:00",
+      "checked_at": "2026-12-10T12:04:58+08:00",
       "final_url": "https://www.anthropic.com/research",
       "http_status": 200,
       "name": "Anthropic Research",
@@ -89,7 +89,7 @@
     },
     "app.vricko.app/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:47+08:00",
+      "checked_at": "2026-12-10T12:04:37+08:00",
       "final_url": "https://app.vricko.app/en",
       "http_status": 200,
       "name": "Vricko",
@@ -100,7 +100,7 @@
     },
     "appicons.ai/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:17+08:00",
+      "checked_at": "2026-12-10T12:04:14+08:00",
       "final_url": "https://appicons.ai/",
       "http_status": 200,
       "name": "AppIcons.ai",
@@ -111,7 +111,7 @@
     },
     "arxiv.org/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:08+08:00",
+      "checked_at": "2026-12-10T12:04:56+08:00",
       "final_url": "https://arxiv.org/",
       "http_status": 200,
       "name": "arXiv",
@@ -122,7 +122,7 @@
     },
     "atlassc.net/": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:17+08:00",
+      "checked_at": "2026-12-10T12:04:59+08:00",
       "final_url": "https://atlassc.net/",
       "http_status": 200,
       "name": "ShinChven's Blog",
@@ -133,7 +133,7 @@
     },
     "atlassc.net/2023/03/24/stable-diffusion-prompt": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:33+08:00",
+      "checked_at": "2026-12-10T12:05:00+08:00",
       "final_url": "https://atlassc.net/2023/03/24/stable-diffusion-prompt",
       "http_status": 200,
       "name": "Stable Diffusion Prompt Note",
@@ -144,7 +144,7 @@
     },
     "aws.amazon.com/cn/codewhisperer/resources": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:35+08:00",
+      "checked_at": "2026-12-10T12:04:25+08:00",
       "final_url": "https://aws.amazon.com/cn/q/developer/#Getting_started",
       "http_status": 200,
       "name": "AWS - codewhisperer",
@@ -155,25 +155,29 @@
     },
     "beautiful.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:10:04+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "final_url": "https://www.beautiful.ai",
+      "http_status": 200,
       "name": "制作PPT的工具",
-      "note": "本机网络策略不可判定：SSLError",
-      "status": "unverified",
+      "note": "HTTP 200 在线 · AI Presentation Software for Teams",
+      "status": "ok",
+      "title": "AI Presentation Software for Teams",
       "url": "http://Beautiful.ai"
     },
     "blog.csdn.net/ohalo": {
       "category": "myBlog",
-      "checked_at": "2026-12-03T10:10:26+08:00",
-      "http_status": 521,
+      "checked_at": "2026-12-10T12:05:04+08:00",
+      "final_url": "https://blog.csdn.net/ohalo",
+      "http_status": 200,
       "name": "彷徨的蜗牛的博客",
-      "note": "HTTP 521，待核对",
-      "status": "unverified",
+      "note": "HTTP 200 在线 · 彷徨的蜗牛-CSDN博客",
+      "status": "ok",
+      "title": "彷徨的蜗牛-CSDN博客",
       "url": "https://blog.csdn.net/ohalo"
     },
     "bolt.new/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:29+08:00",
+      "checked_at": "2026-12-10T12:04:23+08:00",
       "final_url": "https://bolt.new/",
       "http_status": 200,
       "name": "Bolt.new",
@@ -184,7 +188,7 @@
     },
     "canva.com/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:14+08:00",
+      "checked_at": "2026-12-10T12:04:12+08:00",
       "http_status": 403,
       "name": "Canva",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -193,7 +197,7 @@
     },
     "capcut.com/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:23+08:00",
+      "checked_at": "2026-12-10T12:04:18+08:00",
       "final_url": "https://www.capcut.com/",
       "http_status": 200,
       "name": "CapCut",
@@ -204,7 +208,7 @@
     },
     "chat.deepseek.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:10+08:00",
+      "checked_at": "2026-12-10T12:04:08+08:00",
       "final_url": "https://chat.deepseek.com/",
       "http_status": 200,
       "name": "DeepSeek 对话",
@@ -215,7 +219,7 @@
     },
     "chatglm.cn/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://chatglm.cn/",
       "http_status": 200,
       "name": "智谱清言",
@@ -226,7 +230,7 @@
     },
     "chatguide.plexpt.com/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:10+08:00",
+      "checked_at": "2026-12-10T12:04:58+08:00",
       "http_status": null,
       "name": "ChatGPT 中文调教指南",
       "note": "本机网络策略不可判定：ConnectionError",
@@ -235,7 +239,7 @@
     },
     "chatmind.tech/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:40+08:00",
+      "checked_at": "2026-12-10T12:04:29+08:00",
       "final_url": "https://mapify.so:443/",
       "http_status": 200,
       "name": "ChatMind - 智能后台系统",
@@ -246,7 +250,7 @@
     },
     "chatpdf.com/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": null,
       "name": "ChatPDF - 与PDF聊天",
       "note": "本机网络策略不可判定：ConnectTimeout",
@@ -255,7 +259,7 @@
     },
     "claude.ai/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:11+08:00",
+      "checked_at": "2026-12-10T12:04:09+08:00",
       "final_url": "https://claude.com/app-unavailable-in-region#_",
       "http_status": 200,
       "name": "Claude",
@@ -266,7 +270,7 @@
     },
     "clipwright.io/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:20+08:00",
+      "checked_at": "2026-12-10T12:04:17+08:00",
       "final_url": "https://clipwright.io/",
       "http_status": 200,
       "name": "Clipwright",
@@ -277,7 +281,7 @@
     },
     "codeium.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:41+08:00",
+      "checked_at": "2026-12-10T12:04:34+08:00",
       "http_status": null,
       "name": "Codeium",
       "note": "本机网络策略不可判定：ConnectTimeout",
@@ -286,16 +290,18 @@
     },
     "cognee.ai/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:10:10+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:04:48+08:00",
+      "final_url": "https://www.cognee.ai/",
+      "http_status": 200,
       "name": "Cognee",
-      "note": "本机网络策略不可判定：ConnectTimeout",
-      "status": "unverified",
+      "note": "HTTP 200 在线 · Cognee - Open-Source Agent Memory Platform",
+      "status": "ok",
+      "title": "Cognee - Open-Source Agent Memory Platform",
       "url": "https://www.cognee.ai"
     },
     "continue.dev/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:32+08:00",
+      "checked_at": "2026-12-10T12:04:24+08:00",
       "final_url": "https://continue.dev/",
       "http_status": 200,
       "name": "Continue",
@@ -306,7 +312,7 @@
     },
     "copy.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:41+08:00",
+      "checked_at": "2026-12-10T12:04:31+08:00",
       "final_url": "https://www.copy.ai/",
       "http_status": 200,
       "name": "文案生成AI",
@@ -317,7 +323,7 @@
     },
     "coze.com/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:48+08:00",
+      "checked_at": "2026-12-10T12:04:38+08:00",
       "final_url": "https://www.coze.com/",
       "http_status": 200,
       "name": "Coze",
@@ -328,7 +334,7 @@
     },
     "crewai.com/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:40+08:00",
       "final_url": "https://crewai.com/",
       "http_status": 200,
       "name": "CrewAI",
@@ -339,7 +345,7 @@
     },
     "cursor.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:27+08:00",
+      "checked_at": "2026-12-10T12:04:22+08:00",
       "final_url": "https://cursor.com/",
       "http_status": 200,
       "name": "Cursor",
@@ -350,7 +356,7 @@
     },
     "deeplearning.ai/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:08+08:00",
+      "checked_at": "2026-12-10T12:04:56+08:00",
       "final_url": "https://www.deeplearning.ai/",
       "http_status": 200,
       "name": "DeepLearning.AI",
@@ -361,7 +367,7 @@
     },
     "deeplearning.ai/the-batch": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:13+08:00",
+      "checked_at": "2026-12-10T12:04:59+08:00",
       "final_url": "https://www.deeplearning.ai/the-batch",
       "http_status": 200,
       "name": "The Batch",
@@ -372,7 +378,7 @@
     },
     "deepseek.com/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "final_url": "https://www.deepseek.com/",
       "http_status": 200,
       "name": "DeepSeek",
@@ -383,7 +389,7 @@
     },
     "denizenblu.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://www.denizenblu.com/",
       "http_status": 200,
       "name": "Denizen Blu One",
@@ -394,7 +400,7 @@
     },
     "descript.com/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:23+08:00",
+      "checked_at": "2026-12-10T12:04:19+08:00",
       "final_url": "https://www.descript.com/",
       "http_status": 200,
       "name": "Descript",
@@ -405,7 +411,7 @@
     },
     "dify.ai/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "final_url": "https://dify.ai/",
       "http_status": 200,
       "name": "Dify",
@@ -416,7 +422,7 @@
     },
     "docs.anthropic.com/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:12+08:00",
+      "checked_at": "2026-12-10T12:04:59+08:00",
       "final_url": "https://claude.com/app-unavailable-in-region#_",
       "http_status": 200,
       "name": "Anthropic 文档",
@@ -427,7 +433,7 @@
     },
     "docs.qq.com/doc/dwhl3am5zb05qbgvs": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:09+08:00",
+      "checked_at": "2026-12-10T12:04:57+08:00",
       "final_url": "https://docs.qq.com/doc/DWHl3am5Zb05QbGVs",
       "http_status": 200,
       "name": "元素法典——Novel AI 元素魔法全收录",
@@ -436,9 +442,20 @@
       "title": "元素法典——Novel AI 元素魔法全收录",
       "url": "https://docs.qq.com/doc/DWHl3am5Zb05QbGVs"
     },
+    "docsie.io/": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "final_url": "https://www.docsie.io/",
+      "http_status": 200,
+      "name": "Docsie",
+      "note": "HTTP 200 在线 · Agentic AI Knowledge Base Platform | Docsie",
+      "status": "ok",
+      "title": "Agentic AI Knowledge Base Platform | Docsie",
+      "url": "https://docsie.io/"
+    },
     "domoai.app/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:22+08:00",
+      "checked_at": "2026-12-10T12:04:18+08:00",
       "final_url": "https://www.domoai.app/",
       "http_status": 200,
       "name": "DomoAI",
@@ -449,7 +466,7 @@
     },
     "doubao.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:11+08:00",
+      "checked_at": "2026-12-10T12:04:08+08:00",
       "final_url": "https://www.doubao.com/chat/",
       "http_status": 200,
       "name": "豆包",
@@ -460,18 +477,16 @@
     },
     "elai.io/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:24+08:00",
-      "final_url": "https://elai.io/",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:21+08:00",
+      "http_status": 403,
       "name": "Elai",
-      "note": "HTTP 200 在线 · Elai.io - The Most Advanced and Intuitive AI Video Generator",
-      "status": "ok",
-      "title": "Elai.io - The Most Advanced and Intuitive AI Video Generator",
+      "note": "HTTP 403（反爬/需鉴权/限流），待核对",
+      "status": "unverified",
       "url": "http://Elai.io"
     },
     "elevenlabs.io/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:21+08:00",
+      "checked_at": "2026-12-10T12:04:17+08:00",
       "final_url": "https://elevenlabs.io/",
       "http_status": 200,
       "name": "ElevenLabs",
@@ -482,7 +497,7 @@
     },
     "fairw.ai/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:49+08:00",
+      "checked_at": "2026-12-10T12:04:37+08:00",
       "final_url": "https://fairw.ai/",
       "http_status": 200,
       "name": "Fairwai",
@@ -493,7 +508,7 @@
     },
     "fireflies.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:42+08:00",
+      "checked_at": "2026-12-10T12:04:31+08:00",
       "final_url": "https://fireflies.ai/",
       "http_status": 200,
       "name": "Fireflies.ai",
@@ -504,7 +519,7 @@
     },
     "flowiseai.com/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:48+08:00",
+      "checked_at": "2026-12-10T12:04:38+08:00",
       "final_url": "https://flowiseai.com/",
       "http_status": 200,
       "name": "Flowise",
@@ -515,8 +530,8 @@
     },
     "fmhitm4i2c.feishu.cn/share/base/form/shrcnvmzxgaoljwdf84a8fstb7c": {
       "category": "likeGPT",
-      "checked_at": "2026-12-03T10:10:22+08:00",
-      "final_url": "https://my.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c?auth_token=U7CK1RF-0cclea9b-c748-48b1-a0b4-cf47187be8b0-NN5W4",
+      "checked_at": "2026-12-10T12:05:05+08:00",
+      "final_url": "https://my.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c?auth_token=U7CK1RF-2d8t0c90-d3e4-45b0-b686-d1b23dc16a86-NN5W4",
       "http_status": 200,
       "name": "填写你最喜欢使用的AI地址",
       "note": "HTTP 200 在线 · ‎",
@@ -526,7 +541,7 @@
     },
     "futurepedia.io/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:19+08:00",
+      "checked_at": "2026-12-10T12:05:02+08:00",
       "final_url": "https://www.futurepedia.io/",
       "http_status": 200,
       "name": "Futurepedia",
@@ -537,7 +552,7 @@
     },
     "futuretools.io/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:17+08:00",
+      "checked_at": "2026-12-10T12:05:02+08:00",
       "final_url": "https://futuretools.io/",
       "http_status": 200,
       "name": "Future Tools",
@@ -548,7 +563,7 @@
     },
     "github.com/0xplaygrounds/rig": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "0xPlaygrounds/rig",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -558,17 +573,28 @@
     },
     "github.com/0xshug0/audio.cpp": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "0xShug0/audio.cpp",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
       "target": "0xShug0/audio.cpp",
       "url": "https://github.com/0xShug0/audio.cpp"
     },
+    "github.com/0xsline/openchatcut": {
+      "category": "aiVideo",
+      "checked_at": "2026-12-10T12:04:14+08:00",
+      "http_status": 200,
+      "name": "0xsline/OpenChatCut",
+      "note": "GitHub 仓库在线 · ★3559 · 最近推送 2026-12-02",
+      "stars": 3559,
+      "status": "ok",
+      "target": "0xsline/OpenChatCut",
+      "url": "https://github.com/0xsline/OpenChatCut"
+    },
     "github.com/aaif-goose/goose": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "aaif-goose/goose",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -578,7 +604,7 @@
     },
     "github.com/activepieces/activepieces": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:46+08:00",
+      "checked_at": "2026-12-10T12:04:36+08:00",
       "http_status": 403,
       "name": "Activepieces/activepieces",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -588,7 +614,7 @@
     },
     "github.com/ag-ui-protocol/ag-ui": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "ag-ui-protocol/ag-ui",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -598,7 +624,7 @@
     },
     "github.com/agnesai-labs/agnes-harness": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "AgnesAI-Labs/agnes-harness",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -608,19 +634,19 @@
     },
     "github.com/aldegad/sprite-gen": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:11+08:00",
+      "checked_at": "2026-12-10T12:04:09+08:00",
       "http_status": 200,
       "name": "aldegad/sprite-gen",
-      "note": "GitHub 仓库在线 · ★4439 · 最近推送 2026-12-01",
-      "stars": 4439,
+      "note": "GitHub 仓库在线 · ★4604 · 最近推送 2026-12-05",
+      "stars": 4604,
       "status": "ok",
       "target": "aldegad/sprite-gen",
       "url": "https://github.com/aldegad/sprite-gen"
     },
     "github.com/alesha-pro/llm.asm": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "alesha-pro/llm.asm",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -629,8 +655,8 @@
     },
     "github.com/algorithmicsuperintelligence/optillm": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "algorithmicsuperintelligence/optillm",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -639,18 +665,18 @@
     },
     "github.com/alibaba/open-code-review": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:26+08:00",
+      "checked_at": "2026-12-10T12:04:21+08:00",
       "http_status": 200,
       "name": "alibaba/open-code-review",
-      "note": "GitHub 仓库在线 · ★57912 · 最近推送 2026-12-02",
-      "stars": 57912,
+      "note": "GitHub 仓库在线 · ★59111 · 最近推送 2026-12-09",
+      "stars": 59111,
       "status": "ok",
       "target": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review"
     },
     "github.com/alibaba/zvec": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "alibaba/zvec",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -658,9 +684,19 @@
       "target": "alibaba/zvec",
       "url": "https://github.com/alibaba/zvec"
     },
+    "github.com/amintacccp/githubstarsmanager": {
+      "category": "githubGPT",
+      "checked_at": "2026-12-10T12:04:41+08:00",
+      "http_status": 403,
+      "name": "AmintaCCCP/GithubStarsManager",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "AmintaCCCP/GithubStarsManager",
+      "url": "https://github.com/AmintaCCCP/GithubStarsManager"
+    },
     "github.com/amitshekhariitbhu/ai-system-design": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "amitshekhariitbhu/ai-system-design",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -668,9 +704,19 @@
       "target": "amitshekhariitbhu/ai-system-design",
       "url": "https://github.com/amitshekhariitbhu/ai-system-design"
     },
+    "github.com/apify/apify-mcp-server": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:52+08:00",
+      "http_status": 429,
+      "name": "apify/apify-mcp-server",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "apify/apify-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server"
+    },
     "github.com/ar9av/obsidian-wiki": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "Ar9av/obsidian-wiki",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -680,7 +726,7 @@
     },
     "github.com/arc53/docsgpt": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "arc53/DocsGPT",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -688,20 +734,29 @@
       "target": "arc53/DocsGPT",
       "url": "https://github.com/arc53/DocsGPT"
     },
+    "github.com/artokun/comfyui-mcp": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "artokun/comfyui-mcp",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "artokun/comfyui-mcp",
+      "url": "https://github.com/artokun/comfyui-mcp"
+    },
     "github.com/assafelovic/gpt-researcher": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:46+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "assafelovic/gpt-researcher",
-      "note": "GitHub 仓库在线 · ★31044 · 最近推送 2026-11-28",
-      "stars": 31044,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "assafelovic/gpt-researcher",
       "url": "https://github.com/assafelovic/gpt-researcher"
     },
     "github.com/automatic1111/stable-diffusion-webui": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "AUTOMATIC1111/stable-diffusion-webui",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -711,18 +766,17 @@
     },
     "github.com/avibe-bot/avibe": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:45+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "avibe-bot/avibe",
-      "note": "GitHub 仓库在线 · ★659 · 最近推送 2026-12-03",
-      "stars": 659,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "avibe-bot/avibe",
       "url": "https://github.com/avibe-bot/avibe"
     },
     "github.com/baarai/artex": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "BaaRai/ARTEX",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -732,7 +786,7 @@
     },
     "github.com/beenuar/aisoc": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "beenuar/AiSOC",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -742,7 +796,7 @@
     },
     "github.com/bhaskatripathi/pdfgpt": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "集成GPT,开始跟PDF文档聊天",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -750,9 +804,19 @@
       "target": "bhaskatripathi/pdfGPT",
       "url": "https://github.com/bhaskatripathi/pdfGPT"
     },
+    "github.com/bilibili/index-translate": {
+      "category": "GPTModels",
+      "checked_at": "2026-12-10T12:04:39+08:00",
+      "http_status": 403,
+      "name": "bilibili/Index-Translate",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "bilibili/Index-Translate",
+      "url": "https://github.com/bilibili/Index-Translate"
+    },
     "github.com/browser-use/browser-use": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "browser-use/browser-use",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -762,18 +826,18 @@
     },
     "github.com/browser-use/video-use": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:19+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "http_status": 200,
       "name": "browser-use/video-use",
-      "note": "GitHub 仓库在线 · ★31868 · 最近推送 2026-10-08",
-      "stars": 31868,
+      "note": "GitHub 仓库在线 · ★32131 · 最近推送 2026-10-08",
+      "stars": 32131,
       "status": "ok",
       "target": "browser-use/video-use",
       "url": "https://github.com/browser-use/video-use"
     },
     "github.com/browseros-ai/browseros": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:46+08:00",
+      "checked_at": "2026-12-10T12:04:36+08:00",
       "http_status": 403,
       "name": "browseros-ai/BrowserOS",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -783,7 +847,7 @@
     },
     "github.com/bytedance/deer-flow": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "bytedance/deer-flow",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -793,8 +857,8 @@
     },
     "github.com/cactus-compute/cactus": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "cactus-compute/cactus",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -803,29 +867,38 @@
     },
     "github.com/calesthio/openmontage": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:19+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "http_status": 200,
       "name": "calesthio/OpenMontage",
-      "note": "GitHub 仓库在线 · ★85127 · 最近推送 2026-12-01",
-      "stars": 85127,
+      "note": "GitHub 仓库在线 · ★86695 · 最近推送 2026-12-09",
+      "stars": 86695,
       "status": "ok",
       "target": "calesthio/OpenMontage",
       "url": "https://github.com/calesthio/OpenMontage"
     },
+    "github.com/calmrocks/ai-engineer-notebooks": {
+      "category": "studyGPT",
+      "checked_at": "2026-12-10T12:04:55+08:00",
+      "http_status": 429,
+      "name": "calmrocks/ai-engineer-notebooks",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "calmrocks/ai-engineer-notebooks",
+      "url": "https://github.com/calmrocks/ai-engineer-notebooks"
+    },
     "github.com/canner/wrenai": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:37+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:27+08:00",
+      "http_status": 403,
       "name": "Canner/WrenAI",
-      "note": "GitHub 仓库在线 · ★18464 · 最近推送 2026-12-02",
-      "stars": 18464,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "Canner/WrenAI",
       "url": "https://github.com/Canner/WrenAI"
     },
     "github.com/cherryhq/cherry-studio": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:43+08:00",
       "http_status": 403,
       "name": "CherryHQ/cherry-studio",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -835,7 +908,7 @@
     },
     "github.com/chesterra/cccc": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "ChesterRa/cccc",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -845,7 +918,7 @@
     },
     "github.com/chroma-core/chroma": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:02+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "chroma-core/chroma",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -855,7 +928,7 @@
     },
     "github.com/chromedevtools/chrome-devtools-mcp": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -865,7 +938,7 @@
     },
     "github.com/cloudflare/kitesurf": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "cloudflare/kitesurf",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -875,7 +948,7 @@
     },
     "github.com/cloudflare/security-audit-skill": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "cloudflare/security-audit-skill",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -885,7 +958,7 @@
     },
     "github.com/comfyanonymous/comfyui": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "comfyanonymous/ComfyUI",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -895,7 +968,7 @@
     },
     "github.com/conorbronsdon/avoid-ai-writing": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "conorbronsdon/avoid-ai-writing",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -905,7 +978,7 @@
     },
     "github.com/copilotkit/copilotkit": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "CopilotKit/CopilotKit",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -915,7 +988,7 @@
     },
     "github.com/cotal-ai/cotal": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "Cotal-AI/Cotal",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -925,7 +998,7 @@
     },
     "github.com/cvi-szu/linly": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -933,9 +1006,19 @@
       "target": "CVI-SZU/Linly",
       "url": "https://github.com/CVI-SZU/Linly"
     },
+    "github.com/datalab-to/indra": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "datalab-to/indra",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "datalab-to/indra",
+      "url": "https://github.com/datalab-to/indra"
+    },
     "github.com/datawhalechina/hello-agents": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "datawhalechina/hello-agents",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -945,8 +1028,8 @@
     },
     "github.com/datawhalechina/prompt-engineering-for-developers": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:11+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:57+08:00",
+      "http_status": 429,
       "name": "ChatGPT Prompt Engineering for Developers 中文版",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -955,18 +1038,18 @@
     },
     "github.com/debpalash/voicestudio": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:19+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "http_status": 200,
       "name": "debpalash/VoiceStudio",
-      "note": "GitHub 仓库在线 · ★121857 · 最近推送 2026-12-03",
-      "stars": 121857,
+      "note": "GitHub 仓库在线 · ★125277 · 最近推送 2026-12-10",
+      "stars": 125277,
       "status": "ok",
       "target": "debpalash/VoiceStudio",
       "url": "https://github.com/debpalash/VoiceStudio"
     },
     "github.com/deepseek-ai/deepseek-harness": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "deepseek-ai/deepseek-harness",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -976,7 +1059,7 @@
     },
     "github.com/deepseek-ai/dsh-superagent-prototype": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "deepseek-ai/dsh-superagent-prototype",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -986,7 +1069,7 @@
     },
     "github.com/didi/helixharness": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "didi/helixharness",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -996,7 +1079,7 @@
     },
     "github.com/diygod/pinky": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "DIYgod/Pinky",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1006,7 +1089,7 @@
     },
     "github.com/docling-project/docling": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "docling-project/docling",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1016,41 +1099,40 @@
     },
     "github.com/dograh-hq/dograh": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:19+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "http_status": 200,
       "name": "dograh-hq/dograh",
-      "note": "GitHub 仓库在线 · ★6318 · 最近推送 2026-12-02",
-      "stars": 6318,
+      "note": "GitHub 仓库在线 · ★6364 · 最近推送 2026-12-09",
+      "stars": 6364,
       "status": "ok",
       "target": "dograh-hq/dograh",
       "url": "https://github.com/dograh-hq/dograh"
     },
     "github.com/dream-num/univer": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:38+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:28+08:00",
+      "http_status": 403,
       "name": "dream-num/univer",
-      "note": "GitHub 仓库在线 · ★32426 · 最近推送 2026-12-02",
-      "stars": 32426,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "dream-num/univer",
       "url": "https://github.com/dream-num/univer"
     },
     "github.com/duixcom/duix-avatar": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:19+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "http_status": 200,
       "name": "duixcom/Duix-Avatar",
-      "note": "GitHub 仓库在线 · ★16538 · 最近推送 2026-04-21",
-      "stars": 16538,
+      "note": "GitHub 仓库在线 · ★16730 · 最近推送 2026-04-21",
+      "stars": 16730,
       "status": "ok",
       "target": "duixcom/Duix-Avatar",
       "url": "https://github.com/duixcom/Duix-Avatar"
     },
     "github.com/edge0-ai/edge0": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "Edge0-AI/Edge0",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -1059,7 +1141,7 @@
     },
     "github.com/eduwxyz/tucano": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "eduwxyz/tucano",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1067,9 +1149,30 @@
       "target": "eduwxyz/tucano",
       "url": "https://github.com/eduwxyz/tucano"
     },
+    "github.com/edwardxlai/easyread": {
+      "category": "aiOffice",
+      "checked_at": "2026-12-10T12:04:26+08:00",
+      "http_status": 200,
+      "name": "Edwardxlai/easyread",
+      "note": "GitHub 仓库在线 · ★1502 · 最近推送 2026-12-07",
+      "stars": 1502,
+      "status": "ok",
+      "target": "Edwardxlai/easyread",
+      "url": "https://github.com/Edwardxlai/easyread"
+    },
+    "github.com/el4cteo/rust-blender-mcp": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "EL4CTEO/rust-blender-mcp",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    },
     "github.com/eliasbiondo/antirion": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:58+08:00",
+      "checked_at": "2026-12-10T12:04:45+08:00",
       "http_status": 429,
       "name": "eliasbiondo/antirion",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1077,9 +1180,29 @@
       "target": "eliasbiondo/antirion",
       "url": "https://github.com/eliasbiondo/antirion"
     },
+    "github.com/erkamyaman/safe-anything": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "erkamyaman/safe-anything",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything"
+    },
+    "github.com/ethanplusai/designtaste": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "ethanplusai/designtaste",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "ethanplusai/designtaste",
+      "url": "https://github.com/ethanplusai/designtaste"
+    },
     "github.com/evomap/evolver": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "EvoMap/evolver",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1089,7 +1212,7 @@
     },
     "github.com/facebookresearch/faiss": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "facebookresearch/faiss",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1099,7 +1222,7 @@
     },
     "github.com/facebookresearch/llama": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "facebookresearch/llama",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1109,7 +1232,7 @@
     },
     "github.com/facebookresearch/segment-anything": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:43+08:00",
       "http_status": 403,
       "name": "Segment Anything Model(SAM)",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1119,17 +1242,27 @@
     },
     "github.com/fareedkhan-dev/kimi-k3-in-c": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:45+08:00",
+      "http_status": 429,
       "name": "FareedKhan-dev/kimi-k3-in-c",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
       "target": "FareedKhan-dev/kimi-k3-in-c",
       "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c"
     },
+    "github.com/fengzhenfei/carrel": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "FengZhenfei/carrel",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "FengZhenfei/carrel",
+      "url": "https://github.com/FengZhenfei/carrel"
+    },
     "github.com/firecrawl/firecrawl": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:43+08:00",
       "http_status": 403,
       "name": "firecrawl/firecrawl",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1139,7 +1272,7 @@
     },
     "github.com/firecrawl/firecrawl-mcp-server": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:00+08:00",
+      "checked_at": "2026-12-10T12:04:48+08:00",
       "http_status": 429,
       "name": "firecrawl/firecrawl-mcp-server",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1149,17 +1282,38 @@
     },
     "github.com/flashml-org/freetoken": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:45+08:00",
+      "http_status": 429,
       "name": "flashml-org/FreeToken",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
       "target": "flashml-org/FreeToken",
       "url": "https://github.com/flashml-org/FreeToken"
     },
+    "github.com/freestylefly/wechatbridge": {
+      "category": "aiOffice",
+      "checked_at": "2026-12-10T12:04:26+08:00",
+      "http_status": 200,
+      "name": "freestylefly/WeChatBridge",
+      "note": "GitHub 仓库在线 · ★2785 · 最近推送 2026-12-08",
+      "stars": 2785,
+      "status": "ok",
+      "target": "freestylefly/WeChatBridge",
+      "url": "https://github.com/freestylefly/WeChatBridge"
+    },
+    "github.com/furongjun-1999/dsh-memory": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "FuRongJun-1999/dsh-memory",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "FuRongJun-1999/dsh-memory",
+      "url": "https://github.com/FuRongJun-1999/dsh-memory"
+    },
     "github.com/get-bb/bb": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "get-bb/bb",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1169,7 +1323,7 @@
     },
     "github.com/ggml-org/llama.cpp": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:58+08:00",
+      "checked_at": "2026-12-10T12:04:45+08:00",
       "http_status": 429,
       "name": "ggml-org/llama.cpp",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1179,7 +1333,7 @@
     },
     "github.com/ggml-org/whisper.cpp": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:10:00+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "ggml-org/whisper.cpp",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1189,18 +1343,18 @@
     },
     "github.com/github/gh-aw": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:25+08:00",
+      "checked_at": "2026-12-10T12:04:20+08:00",
       "http_status": 200,
       "name": "github/gh-aw",
-      "note": "GitHub 仓库在线 · ★5772 · 最近推送 2026-12-03",
-      "stars": 5772,
+      "note": "GitHub 仓库在线 · ★5816 · 最近推送 2026-12-10",
+      "stars": 5816,
       "status": "ok",
       "target": "github/gh-aw",
       "url": "https://github.com/github/gh-aw"
     },
     "github.com/github/spec-kit": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "github/spec-kit",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1210,7 +1364,7 @@
     },
     "github.com/google-gemini/gemini-cli": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "google-gemini/gemini-cli",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1220,7 +1374,7 @@
     },
     "github.com/google/skills": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "google/skills",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1230,18 +1384,18 @@
     },
     "github.com/googlechrome/modern-web-guidance-src": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:25+08:00",
+      "checked_at": "2026-12-10T12:04:20+08:00",
       "http_status": 200,
       "name": "GoogleChrome/modern-web-guidance-src",
-      "note": "GitHub 仓库在线 · ★12417 · 最近推送 2026-12-03",
-      "stars": 12417,
+      "note": "GitHub 仓库在线 · ★12816 · 最近推送 2026-12-09",
+      "stars": 12816,
       "status": "ok",
       "target": "GoogleChrome/modern-web-guidance-src",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
     },
     "github.com/gradio-app/gradio": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:43+08:00",
       "http_status": 403,
       "name": "gradio-app/gradio",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1249,31 +1403,51 @@
       "target": "gradio-app/gradio",
       "url": "https://github.com/gradio-app/gradio"
     },
+    "github.com/gufo-org/gufo": {
+      "category": "aiFrameworks",
+      "checked_at": "2026-12-10T12:04:43+08:00",
+      "http_status": 429,
+      "name": "gufo-org/gufo",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "gufo-org/gufo",
+      "url": "https://github.com/gufo-org/gufo"
+    },
     "github.com/harnessmd/munder-difflin": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:44+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "http_status": 403,
       "name": "HarnessMD/munder-difflin",
-      "note": "GitHub 仓库在线 · ★10378 · 最近推送 2026-12-03",
-      "stars": 10378,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "HarnessMD/munder-difflin",
       "url": "https://github.com/HarnessMD/munder-difflin"
     },
     "github.com/harry0703/moneyprinterturbo": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:20+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "http_status": 200,
       "name": "harry0703/MoneyPrinterTurbo",
-      "note": "GitHub 仓库在线 · ★147300 · 最近推送 2026-12-03",
-      "stars": 147300,
+      "note": "GitHub 仓库在线 · ★148609 · 最近推送 2026-12-09",
+      "stars": 148609,
       "status": "ok",
       "target": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo"
     },
+    "github.com/haziqahmedqasmi/peakcut": {
+      "category": "aiVideo",
+      "checked_at": "2026-12-10T12:04:15+08:00",
+      "http_status": 200,
+      "name": "haziqahmedqasmi/PeakCut",
+      "note": "GitHub 仓库在线 · ★2290 · 最近推送 2026-12-06",
+      "stars": 2290,
+      "status": "ok",
+      "target": "haziqahmedqasmi/PeakCut",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut"
+    },
     "github.com/headroomlabs-ai/headroom": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:02+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "headroomlabs-ai/headroom",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1283,18 +1457,18 @@
     },
     "github.com/heygen-com/hyperframes": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:20+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "http_status": 200,
       "name": "heygen-com/hyperframes",
-      "note": "GitHub 仓库在线 · ★94817 · 最近推送 2026-12-03",
-      "stars": 94817,
+      "note": "GitHub 仓库在线 · ★98045 · 最近推送 2026-12-10",
+      "stars": 98045,
       "status": "ok",
       "target": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes"
     },
     "github.com/higurashi-ai/haru": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "http_status": 403,
       "name": "higurashi-ai/Haru",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1304,18 +1478,27 @@
     },
     "github.com/hkuds/cli-anything": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:46+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "HKUDS/CLI-Anything",
-      "note": "GitHub 仓库在线 · ★70017 · 最近推送 2026-11-20",
-      "stars": 70017,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
+    "github.com/hkuds/game-anything": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "HKUDS/Game-Anything",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
     "github.com/homeassistant-ai/ha-mcp": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "homeassistant-ai/ha-mcp",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1325,8 +1508,8 @@
     },
     "github.com/huawei-csl/macaq": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "huawei-csl/MACaQ",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -1335,7 +1518,7 @@
     },
     "github.com/huggingface/transformers": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "huggingface/transformers",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1345,51 +1528,48 @@
     },
     "github.com/hugohe3/ppt-master": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:39+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:28+08:00",
+      "http_status": 403,
       "name": "hugohe3/ppt-master",
-      "note": "GitHub 仓库在线 · ★82014 · 最近推送 2026-12-03",
-      "stars": 82014,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "hugohe3/ppt-master",
       "url": "https://github.com/hugohe3/ppt-master"
     },
     "github.com/hypit-ai/hypit": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:18+08:00",
+      "checked_at": "2026-12-10T12:04:15+08:00",
       "http_status": 200,
       "name": "hypit-ai/hypit",
-      "note": "GitHub 仓库在线 · ★32185 · 最近推送 2026-12-02",
-      "stars": 32185,
+      "note": "GitHub 仓库在线 · ★33008 · 最近推送 2026-12-09",
+      "stars": 33008,
       "status": "ok",
       "target": "hypit-ai/hypit",
       "url": "https://github.com/hypit-ai/hypit"
     },
     "github.com/ifixai-ai/ifixai": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:45+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "http_status": 403,
       "name": "ifixai-ai/iFixAi",
-      "note": "GitHub 仓库在线 · ★47607 · 最近推送 2026-12-01",
-      "stars": 47607,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "ifixai-ai/iFixAi",
       "url": "https://github.com/ifixai-ai/iFixAi"
     },
     "github.com/iflytek/astron-rpa": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:46+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "iflytek/astron-rpa",
-      "note": "GitHub 仓库在线 · ★5248 · 最近推送 2026-11-27",
-      "stars": 5248,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "iflytek/astron-rpa",
       "url": "https://github.com/iflytek/astron-rpa"
     },
     "github.com/iflytek/skillhub": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "iflytek/skillhub",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1399,7 +1579,7 @@
     },
     "github.com/infiniflow/ragflow": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:02+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "infiniflow/ragflow",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1409,7 +1589,7 @@
     },
     "github.com/ink-q/agy-fast": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "INK-Q/agy-fast",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1419,8 +1599,8 @@
     },
     "github.com/interactive-active-ai/nexttransformer": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "Interactive-Active-AI/NextTransformer",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -1429,7 +1609,7 @@
     },
     "github.com/internlm/lmdeploy": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "InternLM/lmdeploy",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1439,8 +1619,8 @@
     },
     "github.com/jesdga95/basalt": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "jesdga95/basalt",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -1449,8 +1629,8 @@
     },
     "github.com/jingyaogong/minimind": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:45+08:00",
+      "http_status": 429,
       "name": "jingyaogong/minimind",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -1459,18 +1639,18 @@
     },
     "github.com/joeseesun/subcast": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:37+08:00",
+      "checked_at": "2026-12-10T12:04:28+08:00",
       "http_status": 200,
       "name": "joeseesun/subcast",
-      "note": "GitHub 仓库在线 · ★398 · 最近推送 2026-12-02",
-      "stars": 398,
+      "note": "GitHub 仓库在线 · ★417 · 最近推送 2026-12-10",
+      "stars": 417,
       "status": "ok",
       "target": "joeseesun/subcast",
       "url": "https://github.com/joeseesun/subcast"
     },
     "github.com/josssphzhou/poki": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "JosssphZhou/poki",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1480,8 +1660,8 @@
     },
     "github.com/jundot/omlx": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "jundot/omlx",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -1490,7 +1670,7 @@
     },
     "github.com/juneo-lab/decision-forge": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "Juneo-Lab/decision-forge",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1500,17 +1680,27 @@
     },
     "github.com/justvugg/colibri": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "JustVugg/colibri",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
       "target": "JustVugg/colibri",
       "url": "https://github.com/JustVugg/colibri"
     },
+    "github.com/jzjzzzzzzz/agent-me": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:52+08:00",
+      "http_status": 429,
+      "name": "jzjzzzzzzz/agent-me",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "jzjzzzzzzz/agent-me",
+      "url": "https://github.com/jzjzzzzzzz/agent-me"
+    },
     "github.com/k-dense-ai/scientific-agent-skills": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "K-Dense-AI/scientific-agent-skills",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1520,7 +1710,7 @@
     },
     "github.com/kajisho5/ffmpeg-skill": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "kajisho5/ffmpeg-skill",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1530,7 +1720,7 @@
     },
     "github.com/karakeep-app/karakeep": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "karakeep-app/karakeep",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1540,7 +1730,7 @@
     },
     "github.com/karpathy/nanochat": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "karpathy/nanochat",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1548,9 +1738,20 @@
       "target": "karpathy/nanochat",
       "url": "https://github.com/karpathy/nanochat"
     },
+    "github.com/kurbaitaev/ghost-editor": {
+      "category": "aiVideo",
+      "checked_at": "2026-12-10T12:04:15+08:00",
+      "http_status": 200,
+      "name": "kurbaitaev/ghost-editor",
+      "note": "GitHub 仓库在线 · ★1248 · 最近推送 2026-12-01",
+      "stars": 1248,
+      "status": "ok",
+      "target": "kurbaitaev/ghost-editor",
+      "url": "https://github.com/kurbaitaev/ghost-editor"
+    },
     "github.com/kvcache-ai/agentenv": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "kvcache-ai/AgentENV",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1558,9 +1759,19 @@
       "target": "kvcache-ai/AgentENV",
       "url": "https://github.com/kvcache-ai/AgentENV"
     },
+    "github.com/l0k1ngg/how-to-train-your-gpt-zh": {
+      "category": "studyGPT",
+      "checked_at": "2026-12-10T12:04:55+08:00",
+      "http_status": 429,
+      "name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "l0K1ngg/how-to-train-your-gpt-zh",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
+    },
     "github.com/lamini-ai/lamini": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "lamini-ai/lamini",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1570,7 +1781,7 @@
     },
     "github.com/langchain-ai/langchain": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "langchain-ai/langchain",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1580,7 +1791,7 @@
     },
     "github.com/langflow-ai/langflow": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "langflow-ai/langflow",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1590,7 +1801,7 @@
     },
     "github.com/langgenius/dify": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "langgenius/dify",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1598,9 +1809,19 @@
       "target": "langgenius/dify",
       "url": "https://github.com/langgenius/dify"
     },
+    "github.com/learningcircuit/local-deep-research": {
+      "category": "aiAgent",
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "http_status": 403,
+      "name": "LearningCircuit/local-deep-research",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "LearningCircuit/local-deep-research",
+      "url": "https://github.com/LearningCircuit/local-deep-research"
+    },
     "github.com/leonxlnx/taste-skill": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "Leonxlnx/taste-skill",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1608,9 +1829,20 @@
       "target": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill"
     },
+    "github.com/liyupi/ai-promo-video-maker": {
+      "category": "aiVideo",
+      "checked_at": "2026-12-10T12:04:14+08:00",
+      "http_status": 200,
+      "name": "liyupi/ai-promo-video-maker",
+      "note": "GitHub 仓库在线 · ★535 · 最近推送 2026-10-09",
+      "stars": 535,
+      "status": "ok",
+      "target": "liyupi/ai-promo-video-maker",
+      "url": "https://github.com/liyupi/ai-promo-video-maker"
+    },
     "github.com/lm-sys/fastchat": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:52+08:00",
+      "checked_at": "2026-12-10T12:04:40+08:00",
       "http_status": 403,
       "name": "lm-sys/FastChat",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1618,9 +1850,39 @@
       "target": "lm-sys/FastChat",
       "url": "https://github.com/lm-sys/FastChat"
     },
+    "github.com/lnyo-cly/ai4j": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:52+08:00",
+      "http_status": 429,
+      "name": "LnYo-Cly/ai4j",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "LnYo-Cly/ai4j",
+      "url": "https://github.com/LnYo-Cly/ai4j"
+    },
+    "github.com/luka0x12/lyra": {
+      "category": "githubGPT",
+      "checked_at": "2026-12-10T12:04:41+08:00",
+      "http_status": 403,
+      "name": "luka0x12/Lyra",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    "github.com/marker-inc-korea/autorag": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:48+08:00",
+      "http_status": 429,
+      "name": "Marker-Inc-Korea/AutoRAG",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "Marker-Inc-Korea/AutoRAG",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG"
+    },
     "github.com/mastra-ai/mastra": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "mastra-ai/mastra",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1630,7 +1892,7 @@
     },
     "github.com/max-sixty/worktrunk": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "max-sixty/worktrunk",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1640,18 +1902,18 @@
     },
     "github.com/mdiri-ai/soduwork": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:25+08:00",
+      "checked_at": "2026-12-10T12:04:20+08:00",
       "http_status": 200,
       "name": "mdiri-ai/SoduWork",
-      "note": "GitHub 仓库在线 · ★9608 · 最近推送 2026-12-02",
-      "stars": 9608,
+      "note": "GitHub 仓库在线 · ★10394 · 最近推送 2026-12-10",
+      "stars": 10394,
       "status": "ok",
       "target": "mdiri-ai/SoduWork",
       "url": "https://github.com/mdiri-ai/SoduWork"
     },
     "github.com/mem0ai/mem0": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "mem0ai/mem0",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1661,7 +1923,7 @@
     },
     "github.com/microsoft/deepspeed": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "microsoft/DeepSpeed",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1669,20 +1931,40 @@
       "target": "microsoft/DeepSpeed",
       "url": "https://github.com/microsoft/DeepSpeed"
     },
+    "github.com/microsoft/freehand": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:52+08:00",
+      "http_status": 429,
+      "name": "microsoft/FreeHand",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand"
+    },
+    "github.com/microsoft/graphrag": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "microsoft/graphrag",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag"
+    },
     "github.com/microsoft/tokeneconomizer": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:25+08:00",
+      "checked_at": "2026-12-10T12:04:20+08:00",
       "http_status": 200,
       "name": "microsoft/TokenEconomizer",
-      "note": "GitHub 仓库在线 · ★8330 · 最近推送 2026-12-01",
-      "stars": 8330,
+      "note": "GitHub 仓库在线 · ★8508 · 最近推送 2026-12-01",
+      "stars": 8508,
       "status": "ok",
       "target": "microsoft/TokenEconomizer",
       "url": "https://github.com/microsoft/TokenEconomizer"
     },
     "github.com/microsoft/vibevoice": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "http_status": 403,
       "name": "microsoft/VibeVoice",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1692,7 +1974,7 @@
     },
     "github.com/milvus-io/milvus": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:02+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "milvus-io/milvus",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1702,7 +1984,7 @@
     },
     "github.com/mintplex-labs/anything-llm": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "Mintplex-Labs/anything-llm",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1712,18 +1994,18 @@
     },
     "github.com/miurla/morphic": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "http_status": 200,
       "name": "miurla/morphic",
-      "note": "GitHub 仓库在线 · ★9386 · 最近推送 2026-12-03",
-      "stars": 9386,
+      "note": "GitHub 仓库在线 · ★9407 · 最近推送 2026-12-05",
+      "stars": 9407,
       "status": "ok",
       "target": "miurla/morphic",
       "url": "https://github.com/miurla/morphic"
     },
     "github.com/modelflare-ai/anymodelbot": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "modelflare-ai/AnyModelBot",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1733,7 +2015,7 @@
     },
     "github.com/modsetter/surfsense": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:00+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "MODSetter/SurfSense",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1741,9 +2023,19 @@
       "target": "MODSetter/SurfSense",
       "url": "https://github.com/MODSetter/SurfSense"
     },
+    "github.com/mromidev/claude-animated-shorts": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "mromidev/claude-animated-shorts",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "mromidev/claude-animated-shorts",
+      "url": "https://github.com/mromidev/claude-animated-shorts"
+    },
     "github.com/mvanhorn/cli-printing-press": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "mvanhorn/cli-printing-press",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1751,10 +2043,20 @@
       "target": "mvanhorn/cli-printing-press",
       "url": "https://github.com/mvanhorn/cli-printing-press"
     },
+    "github.com/mvanhorn/last30days-skill": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "mvanhorn/last30days-skill",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    },
     "github.com/mw00/project-maya": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "mw00/project-maya",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -1763,7 +2065,7 @@
     },
     "github.com/n8n-io/n8n": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "n8n-io/n8n",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1773,18 +2075,17 @@
     },
     "github.com/n8n-io/nod": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:46+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "n8n-io/nod",
-      "note": "GitHub 仓库在线 · ★6287 · 最近推送 2026-12-03",
-      "stars": 6287,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "n8n-io/nod",
       "url": "https://github.com/n8n-io/nod"
     },
     "github.com/nanocodexyz/nanocode": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "nanocodexyz/nanocode",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1794,7 +2095,7 @@
     },
     "github.com/neo4j/neo4j-graphrag-python": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:00+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "neo4j/neo4j-graphrag-python",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1804,40 +2105,49 @@
     },
     "github.com/nexu-io/opengame": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:23+08:00",
+      "checked_at": "2026-12-10T12:04:19+08:00",
       "http_status": 200,
       "name": "nexu-io/opengame",
-      "note": "GitHub 仓库在线 · ★4956 · 最近推送 2026-12-03",
-      "stars": 4956,
+      "note": "GitHub 仓库在线 · ★6498 · 最近推送 2026-12-10",
+      "stars": 6498,
       "status": "ok",
       "target": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame"
     },
     "github.com/nexu-io/openmotion": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:18+08:00",
+      "checked_at": "2026-12-10T12:04:15+08:00",
       "http_status": 200,
       "name": "nexu-io/openmotion",
-      "note": "GitHub 仓库在线 · ★18373 · 最近推送 2026-12-03",
-      "stars": 18373,
+      "note": "GitHub 仓库在线 · ★19425 · 最近推送 2026-12-10",
+      "stars": 19425,
       "status": "ok",
       "target": "nexu-io/openmotion",
       "url": "https://github.com/nexu-io/openmotion"
     },
     "github.com/nightly-labs/openbot": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:46+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "nightly-labs/openbot",
-      "note": "GitHub 仓库在线 · ★13776 · 最近推送 2026-12-03",
-      "stars": 13776,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "nightly-labs/openbot",
       "url": "https://github.com/nightly-labs/openbot"
     },
+    "github.com/nihui/h3-ncnn-vulkan": {
+      "category": "aiFrameworks",
+      "checked_at": "2026-12-10T12:04:43+08:00",
+      "http_status": 429,
+      "name": "nihui/h3-ncnn-vulkan",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "nihui/h3-ncnn-vulkan",
+      "url": "https://github.com/nihui/h3-ncnn-vulkan"
+    },
     "github.com/nimbleway/webrouter": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "Nimbleway/webrouter",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1847,7 +2157,7 @@
     },
     "github.com/nv-tlabs/lyra": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "nv-tlabs/lyra",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1857,7 +2167,7 @@
     },
     "github.com/nvidia-nemo/switchyard": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:58+08:00",
+      "checked_at": "2026-12-10T12:04:45+08:00",
       "http_status": 429,
       "name": "NVIDIA-NeMo/Switchyard",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1867,7 +2177,7 @@
     },
     "github.com/nvidia/auto-ontology": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "NVIDIA/auto-ontology",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1877,7 +2187,7 @@
     },
     "github.com/nvidia/openshell": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "NVIDIA/OpenShell",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1887,7 +2197,7 @@
     },
     "github.com/nvidia/skillevaluator": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "NVIDIA/SkillEvaluator",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1897,7 +2207,7 @@
     },
     "github.com/nvidia/tensorrt-llm": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "NVIDIA/TensorRT-LLM",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1907,18 +2217,18 @@
     },
     "github.com/oldcircle/geo-sleuth": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:11+08:00",
+      "checked_at": "2026-12-10T12:04:09+08:00",
       "http_status": 200,
       "name": "Oldcircle/geo-sleuth",
-      "note": "GitHub 仓库在线 · ★8093 · 最近推送 2026-12-02",
-      "stars": 8093,
+      "note": "GitHub 仓库在线 · ★8387 · 最近推送 2026-12-02",
+      "stars": 8387,
       "status": "ok",
       "target": "Oldcircle/geo-sleuth",
       "url": "https://github.com/Oldcircle/geo-sleuth"
     },
     "github.com/ollama/ollama": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:58+08:00",
+      "checked_at": "2026-12-10T12:04:45+08:00",
       "http_status": 429,
       "name": "ollama/ollama",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1926,9 +2236,19 @@
       "target": "ollama/ollama",
       "url": "https://github.com/ollama/ollama"
     },
+    "github.com/onehumanbeing/esp32-iphone-agent": {
+      "category": "aiAgent",
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "http_status": 403,
+      "name": "onehumanbeing/esp32-iphone-agent",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "onehumanbeing/esp32-iphone-agent",
+      "url": "https://github.com/onehumanbeing/esp32-iphone-agent"
+    },
     "github.com/ontos-ai/knowhere": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:00+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "Ontos-AI/knowhere",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1938,7 +2258,7 @@
     },
     "github.com/onyx-dot-app/onyx": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "onyx-dot-app/onyx",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1948,7 +2268,7 @@
     },
     "github.com/open-compass/opencompass": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "open-compass/opencompass",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1958,18 +2278,18 @@
     },
     "github.com/open-less/openless": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:36+08:00",
+      "checked_at": "2026-12-10T12:04:27+08:00",
       "http_status": 200,
       "name": "Open-Less/openless",
-      "note": "GitHub 仓库在线 · ★4220 · 最近推送 2026-12-03",
-      "stars": 4220,
+      "note": "GitHub 仓库在线 · ★4256 · 最近推送 2026-12-09",
+      "stars": 4256,
       "status": "ok",
       "target": "Open-Less/openless",
       "url": "https://github.com/Open-Less/openless"
     },
     "github.com/open-webui/open-webui": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:43+08:00",
       "http_status": 403,
       "name": "open-webui/open-webui",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1977,9 +2297,19 @@
       "target": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui"
     },
+    "github.com/openai/mcpfs": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "openai/mcpfs",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs"
+    },
     "github.com/openclaw/openclaw": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "openclaw/openclaw",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -1987,20 +2317,30 @@
       "target": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw"
     },
+    "github.com/opendataloader-project/opendataloader-pdf": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "opendataloader-project/opendataloader-pdf",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "opendataloader-project/opendataloader-pdf",
+      "url": "https://github.com/opendataloader-project/opendataloader-pdf"
+    },
     "github.com/openhands/openhands": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:24+08:00",
+      "checked_at": "2026-12-10T12:04:20+08:00",
       "http_status": 200,
       "name": "OpenHands/OpenHands",
-      "note": "GitHub 仓库在线 · ★94772 · 最近推送 2026-12-03",
-      "stars": 94772,
+      "note": "GitHub 仓库在线 · ★95254 · 最近推送 2026-12-10",
+      "stars": 95254,
       "status": "ok",
       "target": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands"
     },
     "github.com/openlmlab/moss": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:40+08:00",
       "http_status": 403,
       "name": "OpenLMLab/MOSS",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2008,21 +2348,32 @@
       "target": "OpenLMLab/MOSS",
       "url": "https://github.com/OpenLMLab/MOSS"
     },
+    "github.com/openmoss/moss-image": {
+      "category": "aiImage",
+      "checked_at": "2026-12-10T12:04:09+08:00",
+      "http_status": 200,
+      "name": "OpenMOSS/MOSS-Image",
+      "note": "GitHub 仓库在线 · ★3243 · 最近推送 2026-12-01",
+      "stars": 3243,
+      "status": "ok",
+      "target": "OpenMOSS/MOSS-Image",
+      "url": "https://github.com/OpenMOSS/MOSS-Image"
+    },
     "github.com/openmoss/moss-tts-nano": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:18+08:00",
+      "checked_at": "2026-12-10T12:04:15+08:00",
       "http_status": 200,
       "name": "OpenMOSS/MOSS-TTS-Nano",
-      "note": "GitHub 仓库在线 · ★4744 · 最近推送 2026-11-28",
-      "stars": 4744,
+      "note": "GitHub 仓库在线 · ★4777 · 最近推送 2026-11-28",
+      "stars": 4777,
       "status": "ok",
       "target": "OpenMOSS/MOSS-TTS-Nano",
       "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano"
     },
     "github.com/opensetlabs/openset-llm": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:43+08:00",
+      "http_status": 429,
       "name": "opensetlabs/openset-llm",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -2031,7 +2382,7 @@
     },
     "github.com/orkas-ai/orkas": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "Orkas-AI/Orkas",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2041,41 +2392,51 @@
     },
     "github.com/pbakaus/impeccable": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:26+08:00",
+      "checked_at": "2026-12-10T12:04:21+08:00",
       "http_status": 200,
       "name": "pbakaus/impeccable",
-      "note": "GitHub 仓库在线 · ★121006 · 最近推送 2026-12-03",
-      "stars": 121006,
+      "note": "GitHub 仓库在线 · ★124647 · 最近推送 2026-12-10",
+      "stars": 124647,
       "status": "ok",
       "target": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable"
     },
     "github.com/pierridotite/mobile-agent-testers": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:25+08:00",
+      "checked_at": "2026-12-10T12:04:20+08:00",
       "http_status": 200,
       "name": "pierridotite/mobile-agent-testers",
-      "note": "GitHub 仓库在线 · ★3225 · 最近推送 2026-12-02",
-      "stars": 3225,
+      "note": "GitHub 仓库在线 · ★4225 · 最近推送 2026-12-09",
+      "stars": 4225,
       "status": "ok",
       "target": "pierridotite/mobile-agent-testers",
       "url": "https://github.com/pierridotite/mobile-agent-testers"
     },
     "github.com/pingdotgg/t3code": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:26+08:00",
+      "checked_at": "2026-12-10T12:04:20+08:00",
       "http_status": 200,
       "name": "pingdotgg/t3code",
-      "note": "GitHub 仓库在线 · ★87461 · 最近推送 2026-12-03",
-      "stars": 87461,
+      "note": "GitHub 仓库在线 · ★94862 · 最近推送 2026-12-10",
+      "stars": 94862,
       "status": "ok",
       "target": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code"
     },
+    "github.com/pipeshub-ai/pipeshub-ai": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:48+08:00",
+      "http_status": 429,
+      "name": "pipeshub-ai/pipeshub-ai",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "pipeshub-ai/pipeshub-ai",
+      "url": "https://github.com/pipeshub-ai/pipeshub-ai"
+    },
     "github.com/plexpt/awesome-chatgpt-prompts-zh": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:09+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:56+08:00",
+      "http_status": 429,
       "name": "PlexPt/awesome-chatgpt-prompts-zh",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -2084,7 +2445,7 @@
     },
     "github.com/pydantic/pydantic-ai": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "pydantic/pydantic-ai",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2094,7 +2455,7 @@
     },
     "github.com/pytorch/pytorch": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:10:00+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "pytorch/pytorch",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2104,7 +2465,7 @@
     },
     "github.com/qdrant/qdrant": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "qdrant/qdrant",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2112,9 +2473,19 @@
       "target": "qdrant/qdrant",
       "url": "https://github.com/qdrant/qdrant"
     },
+    "github.com/qwenlm/qwen-code": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:52+08:00",
+      "http_status": 429,
+      "name": "QwenLM/qwen-code",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "qwenlm/qwen-code",
+      "url": "https://github.com/qwenlm/qwen-code"
+    },
     "github.com/rasbt/llms-from-scratch": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "http_status": 429,
       "name": "rasbt/LLMs-from-scratch",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2124,17 +2495,27 @@
     },
     "github.com/raullenchai/rapid-mlx": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "raullenchai/Rapid-MLX",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
       "target": "raullenchai/Rapid-MLX",
       "url": "https://github.com/raullenchai/Rapid-MLX"
     },
+    "github.com/rociiu/talorys": {
+      "category": "aiAgent",
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "http_status": 403,
+      "name": "rociiu/talorys",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "rociiu/talorys",
+      "url": "https://github.com/rociiu/talorys"
+    },
     "github.com/run-llama/llama_index": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:02+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "run-llama/llama_index",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2142,9 +2523,19 @@
       "target": "run-llama/llama_index",
       "url": "https://github.com/run-llama/llama_index"
     },
+    "github.com/runanywhereai/trnrt": {
+      "category": "aiFrameworks",
+      "checked_at": "2026-12-10T12:04:43+08:00",
+      "http_status": 429,
+      "name": "RunanywhereAI/trnrt",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "RunanywhereAI/trnrt",
+      "url": "https://github.com/RunanywhereAI/trnrt"
+    },
     "github.com/ruvnet/ruflo": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "ruvnet/ruflo",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2154,18 +2545,29 @@
     },
     "github.com/scanaislop/aislop": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:24+08:00",
+      "checked_at": "2026-12-10T12:04:19+08:00",
       "http_status": 200,
       "name": "scanaislop/aislop",
-      "note": "GitHub 仓库在线 · ★802 · 最近推送 2026-11-30",
-      "stars": 802,
+      "note": "GitHub 仓库在线 · ★816 · 最近推送 2026-12-09",
+      "stars": 816,
       "status": "ok",
       "target": "scanaislop/aislop",
       "url": "https://github.com/scanaislop/aislop"
     },
+    "github.com/scenario-labs/blender-plugin": {
+      "category": "aiImage",
+      "checked_at": "2026-12-10T12:04:09+08:00",
+      "http_status": 200,
+      "name": "scenario-labs/blender-plugin",
+      "note": "GitHub 仓库在线 · ★1930 · 最近推送 2026-12-04",
+      "stars": 1930,
+      "status": "ok",
+      "target": "scenario-labs/blender-plugin",
+      "url": "https://github.com/scenario-labs/blender-plugin"
+    },
     "github.com/sgl-project/sglang": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "http_status": 429,
       "name": "sgl-project/sglang",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2173,10 +2575,20 @@
       "target": "sgl-project/sglang",
       "url": "https://github.com/sgl-project/sglang"
     },
+    "github.com/shinpr/mcp-local-rag": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "shinpr/mcp-local-rag",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "shinpr/mcp-local-rag",
+      "url": "https://github.com/shinpr/mcp-local-rag"
+    },
     "github.com/shootthesound/fizgig": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "shootthesound/Fizgig",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -2185,7 +2597,7 @@
     },
     "github.com/simplexai-labs/linger": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "simplexai-labs/linger",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2195,7 +2607,7 @@
     },
     "github.com/skyzh/tiny-llm": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:43+08:00",
       "http_status": 403,
       "name": "skyzh/tiny-llm",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2205,17 +2617,27 @@
     },
     "github.com/sous-labs/songe": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "sous-labs/songe",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
       "target": "sous-labs/songe",
       "url": "https://github.com/sous-labs/songe"
     },
+    "github.com/southclaws/storyden": {
+      "category": "likeGPT",
+      "checked_at": "2026-12-10T12:05:02+08:00",
+      "http_status": 429,
+      "name": "Southclaws/storyden",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "Southclaws/storyden",
+      "url": "https://github.com/Southclaws/storyden"
+    },
     "github.com/southleft/figma-console-mcp": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "southleft/figma-console-mcp",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2223,10 +2645,31 @@
       "target": "southleft/figma-console-mcp",
       "url": "https://github.com/southleft/figma-console-mcp"
     },
+    "github.com/sqfcyily/deva": {
+      "category": "aiChat",
+      "checked_at": "2026-12-10T12:04:07+08:00",
+      "http_status": 200,
+      "name": "sqfcyily/deva",
+      "note": "GitHub 仓库在线 · ★1991 · 最近推送 2026-12-08",
+      "stars": 1991,
+      "status": "ok",
+      "target": "sqfcyily/deva",
+      "url": "https://github.com/sqfcyily/deva"
+    },
+    "github.com/startrail-org/pixelrag": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:48+08:00",
+      "http_status": 429,
+      "name": "StarTrail-org/PixelRAG",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "StarTrail-org/PixelRAG",
+      "url": "https://github.com/StarTrail-org/PixelRAG"
+    },
     "github.com/streamlit/streamlit": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:43+08:00",
+      "http_status": 429,
       "name": "streamlit/streamlit",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -2235,7 +2678,7 @@
     },
     "github.com/sybil-solutions/inference-optimisation-skill": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:57+08:00",
+      "checked_at": "2026-12-10T12:04:45+08:00",
       "http_status": 429,
       "name": "sybil-solutions/inference-optimisation-skill",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2245,7 +2688,7 @@
     },
     "github.com/tauricresearch/tradingagents": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:55+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "TauricResearch/TradingAgents",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2255,7 +2698,7 @@
     },
     "github.com/taylorwilsdon/google_workspace_mcp": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "taylorwilsdon/google_workspace_mcp",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2265,7 +2708,7 @@
     },
     "github.com/tencent/loopforge": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "Tencent/LoopForge",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2275,7 +2718,7 @@
     },
     "github.com/tencent/weknora": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "Tencent/WeKnora",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2283,20 +2726,51 @@
       "target": "Tencent/WeKnora",
       "url": "https://github.com/Tencent/WeKnora"
     },
+    "github.com/the-open-agent/openagent": {
+      "category": "aiAgent",
+      "checked_at": "2026-12-10T12:04:34+08:00",
+      "http_status": 403,
+      "name": "the-open-agent/openagent",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "the-open-agent/openagent",
+      "url": "https://github.com/the-open-agent/openagent"
+    },
     "github.com/the-pr-agent/pr-agent": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:27+08:00",
+      "checked_at": "2026-12-10T12:04:21+08:00",
       "http_status": 200,
       "name": "The-PR-Agent/pr-agent",
-      "note": "GitHub 仓库在线 · ★16833 · 最近推送 2026-12-02",
-      "stars": 16833,
+      "note": "GitHub 仓库在线 · ★16985 · 最近推送 2026-12-07",
+      "stars": 16985,
       "status": "ok",
       "target": "The-PR-Agent/pr-agent",
       "url": "https://github.com/The-PR-Agent/pr-agent"
     },
+    "github.com/thesysdev/open-intelligent-ui": {
+      "category": "aiCode",
+      "checked_at": "2026-12-10T12:04:19+08:00",
+      "http_status": 200,
+      "name": "thesysdev/open-intelligent-ui",
+      "note": "GitHub 仓库在线 · ★1146 · 最近推送 2026-11-26",
+      "stars": 1146,
+      "status": "ok",
+      "target": "thesysdev/open-intelligent-ui",
+      "url": "https://github.com/thesysdev/open-intelligent-ui"
+    },
+    "github.com/thesysdev/openui": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "thesysdev/openui",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui"
+    },
     "github.com/thirdlayerinc/autoagent": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:04+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "thirdlayerinc/autoagent",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2306,7 +2780,7 @@
     },
     "github.com/thu-maic/openmaic": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "THU-MAIC/OpenMAIC",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2316,7 +2790,7 @@
     },
     "github.com/thudm/chatglm-6b": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "THUDM/ChatGLM-6B",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2324,20 +2798,29 @@
       "target": "THUDM/ChatGLM-6B",
       "url": "https://github.com/THUDM/ChatGLM-6B"
     },
+    "github.com/timmyy123/llm-hub": {
+      "category": "aiFrameworks",
+      "checked_at": "2026-12-10T12:04:43+08:00",
+      "http_status": 429,
+      "name": "timmyy123/LLM-Hub",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "timmyy123/LLM-Hub",
+      "url": "https://github.com/timmyy123/LLM-Hub"
+    },
     "github.com/tracer-cloud/opensre": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:45+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "Tracer-Cloud/opensre",
-      "note": "GitHub 仓库在线 · ★17631 · 最近推送 2026-12-03",
-      "stars": 17631,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "Tracer-Cloud/opensre",
       "url": "https://github.com/Tracer-Cloud/opensre"
     },
     "github.com/trpc-group/trpc-agent-go": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "trpc-group/trpc-agent-go",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2347,7 +2830,7 @@
     },
     "github.com/unclecode/crawl4ai": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:02+08:00",
+      "checked_at": "2026-12-10T12:04:50+08:00",
       "http_status": 429,
       "name": "unclecode/crawl4ai",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2357,17 +2840,28 @@
     },
     "github.com/unslothai/unsloth": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:44+08:00",
+      "http_status": 429,
       "name": "unslothai/unsloth",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
       "target": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth"
     },
+    "github.com/untrivial-ai/agent-orchestrator": {
+      "category": "aiCode",
+      "checked_at": "2026-12-10T12:04:19+08:00",
+      "http_status": 200,
+      "name": "OrchestratorInc/agent-orchestrator",
+      "note": "GitHub 仓库在线 · ★15710 · 最近推送 2026-12-10",
+      "stars": 15710,
+      "status": "ok",
+      "target": "Untrivial-ai/agent-orchestrator",
+      "url": "https://github.com/Untrivial-ai/agent-orchestrator"
+    },
     "github.com/vectifyai/pageindex": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "VectifyAI/PageIndex",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2375,9 +2869,19 @@
       "target": "VectifyAI/PageIndex",
       "url": "https://github.com/VectifyAI/PageIndex"
     },
+    "github.com/vectorize-io/hindsight": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "hindsightai/hindsight",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "vectorize-io/hindsight",
+      "url": "https://github.com/vectorize-io/hindsight"
+    },
     "github.com/vercel-labs/agent-browser": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "vercel-labs/agent-browser",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2387,7 +2891,7 @@
     },
     "github.com/vercel-labs/agent-desktop": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:54+08:00",
       "http_status": 429,
       "name": "vercel-labs/agent-desktop",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2397,7 +2901,7 @@
     },
     "github.com/vercel-labs/ui": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "vercel-labs/ui",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2405,20 +2909,30 @@
       "target": "vercel-labs/ui",
       "url": "https://github.com/vercel-labs/ui"
     },
+    "github.com/veyliss/ai-localbase": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:48+08:00",
+      "http_status": 429,
+      "name": "veyliss/ai-localbase",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "veyliss/ai-localbase",
+      "url": "https://github.com/veyliss/ai-localbase"
+    },
     "github.com/vincentwei1021/video-shotcraft": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:18+08:00",
+      "checked_at": "2026-12-10T12:04:15+08:00",
       "http_status": 200,
       "name": "Vincentwei1021/video-shotcraft",
-      "note": "GitHub 仓库在线 · ★24310 · 最近推送 2026-12-02",
-      "stars": 24310,
+      "note": "GitHub 仓库在线 · ★26147 · 最近推送 2026-12-09",
+      "stars": 26147,
       "status": "ok",
       "target": "Vincentwei1021/video-shotcraft",
       "url": "https://github.com/Vincentwei1021/video-shotcraft"
     },
     "github.com/vision-cair/minigpt-4": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "MiniGPT-4",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2426,9 +2940,19 @@
       "target": "Vision-CAIR/MiniGPT-4",
       "url": "https://github.com/Vision-CAIR/MiniGPT-4"
     },
+    "github.com/vitali87/code-graph-rag": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "vitali87/code-graph-rag",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "vitali87/code-graph-rag",
+      "url": "https://github.com/vitali87/code-graph-rag"
+    },
     "github.com/vllm-project/vllm": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:59+08:00",
+      "checked_at": "2026-12-10T12:04:45+08:00",
       "http_status": 429,
       "name": "vllm-project/vllm",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2438,7 +2962,7 @@
     },
     "github.com/volcengine/openviking": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "volcengine/OpenViking",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2446,9 +2970,19 @@
       "target": "volcengine/OpenViking",
       "url": "https://github.com/volcengine/OpenViking"
     },
+    "github.com/vstorm-co/agenticos": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:52+08:00",
+      "http_status": 429,
+      "name": "vstorm-co/agenticos",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "vstorm-co/agenticos",
+      "url": "https://github.com/vstorm-co/agenticos"
+    },
     "github.com/w01fb0ss/pibot": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:03+08:00",
+      "checked_at": "2026-12-10T12:04:52+08:00",
       "http_status": 429,
       "name": "w01fb0ss/PiBot",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2458,18 +2992,17 @@
     },
     "github.com/wangzan101/mika": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:45+08:00",
-      "http_status": 200,
+      "checked_at": "2026-12-10T12:04:36+08:00",
+      "http_status": 403,
       "name": "wangzan101/Mika",
-      "note": "GitHub 仓库在线 · ★10656 · 最近推送 2026-12-02",
-      "stars": 10656,
-      "status": "ok",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
       "target": "wangzan101/Mika",
       "url": "https://github.com/wangzan101/Mika"
     },
     "github.com/withcoral/coral": {
       "category": "agentFrameworks",
-      "checked_at": "2026-12-03T10:10:05+08:00",
+      "checked_at": "2026-12-10T12:04:53+08:00",
       "http_status": 429,
       "name": "withcoral/coral",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2477,10 +3010,60 @@
       "target": "withcoral/coral",
       "url": "https://github.com/withcoral/coral"
     },
+    "github.com/wrong-nebula/forma": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:51+08:00",
+      "http_status": 429,
+      "name": "wrong-nebula/forma",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    "github.com/xerj-org/xerj": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "xerj-org/xerj",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "xerj-org/xerj",
+      "url": "https://github.com/xerj-org/xerj"
+    },
+    "github.com/xerrors/yuxi-know": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "xerrors/Yuxi-Know",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "xerrors/Yuxi-Know",
+      "url": "https://github.com/xerrors/Yuxi-Know"
+    },
+    "github.com/xiaofang142/hivemtk": {
+      "category": "aiAgent",
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "http_status": 403,
+      "name": "xiaofang142/hivemtk",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "xiaofang142/hivemtk",
+      "url": "https://github.com/xiaofang142/hivemtk"
+    },
+    "github.com/xuliang2024/wechat-notify-agent": {
+      "category": "aiAgent",
+      "checked_at": "2026-12-10T12:04:35+08:00",
+      "http_status": 403,
+      "name": "xuliang2024/wechat-notify-agent",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent"
+    },
     "github.com/yetone/openai-translator": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:56+08:00",
-      "http_status": 403,
+      "checked_at": "2026-12-10T12:04:43+08:00",
+      "http_status": 429,
       "name": "yetone/openai-translator",
       "note": "GitHub API 限流/拒绝，待核对",
       "status": "unverified",
@@ -2489,7 +3072,7 @@
     },
     "github.com/yjid/kensaku": {
       "category": "ragKnowledge",
-      "checked_at": "2026-12-03T10:10:01+08:00",
+      "checked_at": "2026-12-10T12:04:49+08:00",
       "http_status": 429,
       "name": "yjid/kensaku",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2499,7 +3082,7 @@
     },
     "github.com/ymcui/chinese-llama-alpaca": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "http_status": 403,
       "name": "中文LLaMA&Alpaca大语言模型",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2507,12 +3090,22 @@
       "target": "ymcui/Chinese-LLaMA-Alpaca.git",
       "url": "https://github.com/ymcui/Chinese-LLaMA-Alpaca.git"
     },
+    "github.com/youngyangyang04/llm-master": {
+      "category": "studyGPT",
+      "checked_at": "2026-12-10T12:04:55+08:00",
+      "http_status": 429,
+      "name": "youngyangyang04/llm-master",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "youngyangyang04/llm-master",
+      "url": "https://github.com/youngyangyang04/llm-master"
+    },
     "github.com/zhnt/loushang": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:24+08:00",
+      "checked_at": "2026-12-10T12:04:19+08:00",
       "http_status": 200,
       "name": "zhnt/loushang",
-      "note": "GitHub 仓库在线 · ★2108 · 最近推送 2026-12-02",
+      "note": "GitHub 仓库在线 · ★2108 · 最近推送 2026-12-10",
       "stars": 2108,
       "status": "ok",
       "target": "zhnt/loushang",
@@ -2520,7 +3113,7 @@
     },
     "github.com/zhulinsen/daily_stock_analysis": {
       "category": "githubGPT",
-      "checked_at": "2026-12-03T10:09:54+08:00",
+      "checked_at": "2026-12-10T12:04:42+08:00",
       "http_status": 403,
       "name": "ZhuLinsen/daily_stock_analysis",
       "note": "GitHub API 限流/拒绝，待核对",
@@ -2528,9 +3121,39 @@
       "target": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
     },
+    "github.com/zj-unicom-ai/uniemployee": {
+      "category": "agentFrameworks",
+      "checked_at": "2026-12-10T12:04:52+08:00",
+      "http_status": 429,
+      "name": "zj-unicom-ai/UniEmployee",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "zj-unicom-ai/UniEmployee",
+      "url": "https://github.com/zj-unicom-ai/UniEmployee"
+    },
+    "github.com/zleap-ai/sag-wiki": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:48+08:00",
+      "http_status": 429,
+      "name": "Zleap-AI/SAG-Wiki",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "Zleap-AI/SAG-Wiki",
+      "url": "https://github.com/Zleap-AI/SAG-Wiki"
+    },
+    "github.com/zylon-ai/private-gpt": {
+      "category": "ragKnowledge",
+      "checked_at": "2026-12-10T12:04:47+08:00",
+      "http_status": 429,
+      "name": "zylon-ai/private-gpt",
+      "note": "GitHub API 限流/拒绝，待核对",
+      "status": "unverified",
+      "target": "zylon-ai/private-gpt",
+      "url": "https://github.com/zylon-ai/private-gpt"
+    },
     "glbgpt.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:10+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://www.glbgpt.com:443/",
       "http_status": 200,
       "name": "GlobalGPT",
@@ -2541,7 +3164,7 @@
     },
     "grammarly.com/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:39+08:00",
+      "checked_at": "2026-12-10T12:04:29+08:00",
       "final_url": "https://www.grammarly.com/",
       "http_status": 200,
       "name": "Grammarly",
@@ -2552,7 +3175,7 @@
     },
     "groq.com/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "final_url": "https://groq.com/",
       "http_status": 200,
       "name": "Groq",
@@ -2563,7 +3186,7 @@
     },
     "hailuoai.com/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:21+08:00",
+      "checked_at": "2026-12-10T12:04:18+08:00",
       "final_url": "https://hailuoai.com/",
       "http_status": 200,
       "name": "海螺 AI",
@@ -2574,7 +3197,7 @@
     },
     "hao.logosc.cn/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:18+08:00",
+      "checked_at": "2026-12-10T12:05:01+08:00",
       "http_status": null,
       "name": "发现最酷的互联网产品工具和智能神器!",
       "note": "本机网络策略不可判定：ConnectionError",
@@ -2583,7 +3206,7 @@
     },
     "hocoos.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:36+08:00",
+      "checked_at": "2026-12-10T12:04:28+08:00",
       "final_url": "https://hocoos.com/",
       "http_status": 200,
       "name": "Hocoos",
@@ -2594,7 +3217,7 @@
     },
     "hydrilla.ai/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:16+08:00",
+      "checked_at": "2026-12-10T12:04:13+08:00",
       "final_url": "https://www.hydrilla.ai/",
       "http_status": 200,
       "name": "Hydrilla",
@@ -2605,7 +3228,7 @@
     },
     "jalammar.github.io/": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:13+08:00",
+      "checked_at": "2026-12-10T12:04:59+08:00",
       "final_url": "https://jalammar.github.io/",
       "http_status": 200,
       "name": "The Illustrated Transformer",
@@ -2616,7 +3239,7 @@
     },
     "jasper.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:39+08:00",
+      "checked_at": "2026-12-10T12:04:29+08:00",
       "final_url": "https://www.jasper.ai/",
       "http_status": 200,
       "name": "Jasper",
@@ -2627,7 +3250,7 @@
     },
     "jimeng.jianying.com/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:13+08:00",
+      "checked_at": "2026-12-10T12:04:11+08:00",
       "final_url": "https://jimeng.jianying.com/",
       "http_status": 200,
       "name": "即梦 AI",
@@ -2638,7 +3261,7 @@
     },
     "kaggle.com/learn": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:08+08:00",
+      "checked_at": "2026-12-10T12:04:56+08:00",
       "final_url": "https://www.kaggle.com/learn",
       "http_status": 200,
       "name": "Kaggle Learn",
@@ -2649,7 +3272,7 @@
     },
     "kaiber.ai/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:23+08:00",
+      "checked_at": "2026-12-10T12:04:18+08:00",
       "final_url": "https://kaiber.ai/",
       "http_status": 200,
       "name": "kaiber.ai",
@@ -2660,7 +3283,7 @@
     },
     "kimi.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://www.kimi.com/",
       "http_status": 200,
       "name": "Kimi",
@@ -2671,7 +3294,7 @@
     },
     "klingai.com/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:20+08:00",
+      "checked_at": "2026-12-10T12:04:17+08:00",
       "final_url": "https://klingai.com/",
       "http_status": 200,
       "name": "可灵 AI",
@@ -2682,7 +3305,7 @@
     },
     "langchain.com/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:50+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "final_url": "https://www.langchain.com/",
       "http_status": 200,
       "name": "LangChain",
@@ -2693,7 +3316,7 @@
     },
     "langflow.org/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:50+08:00",
+      "checked_at": "2026-12-10T12:04:38+08:00",
       "final_url": "https://www.langflow.org/",
       "http_status": 200,
       "name": "Langflow",
@@ -2702,27 +3325,42 @@
       "title": "Langflow | Low-code AI builder for agentic and RAG applications",
       "url": "https://www.langflow.org"
     },
+    "leadde.ai/": {
+      "category": "aiVideo",
+      "checked_at": "2026-12-10T12:04:15+08:00",
+      "final_url": "https://leadde.ai/",
+      "http_status": 200,
+      "name": "Leadde",
+      "note": "HTTP 200 在线 · Leadde: AI Business Video Platform Trusted by Fortune 500 Companies",
+      "status": "ok",
+      "title": "Leadde: AI Business Video Platform Trusted by Fortune 500 Companies",
+      "url": "https://leadde.ai/"
+    },
     "learningprompt.wiki/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:27+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:05:04+08:00",
+      "final_url": "https://peciku.com/",
+      "http_status": 200,
       "name": "Hello from Learning Prompt",
-      "note": "本机网络策略不可判定：ReadTimeout",
-      "status": "unverified",
+      "note": "HTTP 200 在线 · HABANERO188: Link Situs Game Gacor Hari Ini dengan Akses Aman dan Cepat",
+      "status": "ok",
+      "title": "HABANERO188: Link Situs Game Gacor Hari Ini dengan Akses Aman dan Cepat",
       "url": "https://learningprompt.wiki/"
     },
     "learningprompt.wiki/docs/midjourney-learning-path": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:35+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:05:01+08:00",
+      "final_url": "https://peciku.com/",
+      "http_status": 200,
       "name": "指南针- Midjourney 学习导航",
-      "note": "本机网络策略不可判定：ReadTimeout",
-      "status": "unverified",
+      "note": "HTTP 200 在线 · HABANERO188: Link Situs Game Gacor Hari Ini dengan Akses Aman dan Cepat",
+      "status": "ok",
+      "title": "HABANERO188: Link Situs Game Gacor Hari Ini dengan Akses Aman dan Cepat",
       "url": "https://learningprompt.wiki/docs/midjourney-learning-path"
     },
     "learnprompting.org/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:11+08:00",
+      "checked_at": "2026-12-10T12:04:57+08:00",
       "final_url": "https://learnprompting.org/",
       "http_status": 200,
       "name": "Learn Prompting",
@@ -2733,7 +3371,7 @@
     },
     "lilianweng.github.io/": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:12+08:00",
+      "checked_at": "2026-12-10T12:04:58+08:00",
       "final_url": "https://lilianweng.github.io/",
       "http_status": 200,
       "name": "Lil'Log",
@@ -2744,7 +3382,7 @@
     },
     "lovable.dev/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:34+08:00",
+      "checked_at": "2026-12-10T12:04:25+08:00",
       "http_status": 403,
       "name": "Lovable",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -2753,7 +3391,7 @@
     },
     "lowff.net/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:12+08:00",
+      "checked_at": "2026-12-10T12:04:11+08:00",
       "http_status": null,
       "name": "ChatGPT - 用GPT实现聊天机器人",
       "note": "本机网络策略不可判定：ConnectionError",
@@ -2762,7 +3400,7 @@
     },
     "make.com/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:40+08:00",
+      "checked_at": "2026-12-10T12:04:30+08:00",
       "final_url": "https://www.make.com/",
       "http_status": 200,
       "name": "Make",
@@ -2773,7 +3411,7 @@
     },
     "merchantfloor.com/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:14+08:00",
+      "checked_at": "2026-12-10T12:04:11+08:00",
       "final_url": "https://www.merchantfloor.com/",
       "http_status": 200,
       "name": "MerchantFloor",
@@ -2784,7 +3422,7 @@
     },
     "metaso.cn/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://metaso.cn/",
       "http_status": 200,
       "name": "秘塔 AI 搜索",
@@ -2795,7 +3433,7 @@
     },
     "midjourney.com/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:17+08:00",
+      "checked_at": "2026-12-10T12:04:14+08:00",
       "http_status": 403,
       "name": "Midjourney",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -2804,7 +3442,7 @@
     },
     "modelscope.cn/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "final_url": "https://modelscope.cn/home",
       "http_status": 200,
       "name": "魔搭 ModelScope",
@@ -2815,7 +3453,7 @@
     },
     "n8n.io/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:49+08:00",
+      "checked_at": "2026-12-10T12:04:38+08:00",
       "final_url": "https://n8n.io/",
       "http_status": 200,
       "name": "n8n",
@@ -2826,7 +3464,7 @@
     },
     "napkin.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:40+08:00",
+      "checked_at": "2026-12-10T12:04:30+08:00",
       "final_url": "https://www.napkin.ai/",
       "http_status": 200,
       "name": "Napkin AI",
@@ -2837,7 +3475,7 @@
     },
     "notion.so/product/ai": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:40+08:00",
+      "checked_at": "2026-12-10T12:04:31+08:00",
       "final_url": "https://www.notion.com/product/ai",
       "http_status": 200,
       "name": "Notion AI",
@@ -2848,7 +3486,7 @@
     },
     "ollama.com/": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:09:58+08:00",
+      "checked_at": "2026-12-10T12:04:46+08:00",
       "final_url": "https://ollama.com/",
       "http_status": 200,
       "name": "Ollama",
@@ -2859,7 +3497,7 @@
     },
     "olva.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:38+08:00",
+      "checked_at": "2026-12-10T12:04:28+08:00",
       "final_url": "https://olva.ai/",
       "http_status": 200,
       "name": "OLVA",
@@ -2870,7 +3508,7 @@
     },
     "openai.com/news": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:13+08:00",
+      "checked_at": "2026-12-10T12:04:59+08:00",
       "final_url": "https://openai.com/news/",
       "http_status": 200,
       "name": "OpenAI News",
@@ -2881,7 +3519,7 @@
     },
     "openrouter.ai/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:52+08:00",
+      "checked_at": "2026-12-10T12:04:40+08:00",
       "final_url": "https://openrouter.ai/",
       "http_status": 200,
       "name": "OpenRouter",
@@ -2892,7 +3530,7 @@
     },
     "otter.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:44+08:00",
+      "checked_at": "2026-12-10T12:04:35+08:00",
       "final_url": "https://otter.ai:443/",
       "http_status": 200,
       "name": "Otter.ai",
@@ -2903,7 +3541,7 @@
     },
     "pangram.com/": {
       "category": "hotTools",
-      "checked_at": "2026-12-03T10:10:21+08:00",
+      "checked_at": "2026-12-10T12:05:02+08:00",
       "final_url": "https://www.pangram.com/",
       "http_status": 200,
       "name": "Pangram AI Detector",
@@ -2914,7 +3552,7 @@
     },
     "perplexity.ai/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:34+08:00",
+      "checked_at": "2026-12-10T12:04:32+08:00",
       "http_status": null,
       "name": "perplexity",
       "note": "本机网络策略不可判定：ConnectTimeout",
@@ -2923,7 +3561,7 @@
     },
     "phind.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:11+08:00",
+      "checked_at": "2026-12-10T12:04:10+08:00",
       "http_status": 403,
       "name": "Phind",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -2932,7 +3570,7 @@
     },
     "platform.kimi.com/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:50+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "final_url": "https://platform.kimi.com/",
       "http_status": 200,
       "name": "Kimi API 开放平台",
@@ -2943,7 +3581,7 @@
     },
     "platform.openai.com/docs": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:09+08:00",
+      "checked_at": "2026-12-10T12:04:56+08:00",
       "http_status": 403,
       "name": "OpenAI 文档",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -2952,7 +3590,7 @@
     },
     "promptingguide.ai/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:07+08:00",
+      "checked_at": "2026-12-10T12:04:55+08:00",
       "final_url": "https://www.promptingguide.ai/",
       "http_status": 200,
       "name": "Prompt Engineering Guide",
@@ -2963,7 +3601,7 @@
     },
     "prompttool.com/novelai": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:11+08:00",
+      "checked_at": "2026-12-10T12:04:56+08:00",
       "http_status": null,
       "name": "词图PromptTool - AI绘画资料管理网站",
       "note": "本机网络策略不可判定：ConnectionError",
@@ -2972,7 +3610,7 @@
     },
     "python.langchain.com/": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:09+08:00",
+      "checked_at": "2026-12-10T12:04:57+08:00",
       "final_url": "https://docs.langchain.com/oss/python/langchain/overview",
       "http_status": 200,
       "name": "LangChain 文档",
@@ -2981,9 +3619,20 @@
       "title": "LangChain overview - Docs by LangChain",
       "url": "https://python.langchain.com"
     },
+    "qoder.com/": {
+      "category": "aiCode",
+      "checked_at": "2026-12-10T12:04:18+08:00",
+      "final_url": "https://qoder.com/",
+      "http_status": 200,
+      "name": "Qoder",
+      "note": "HTTP 200 在线 · Qoder - AI Coding Assistant | Autonomous Development IDE",
+      "status": "ok",
+      "title": "Qoder - AI Coding Assistant | Autonomous Development IDE",
+      "url": "https://qoder.com/"
+    },
     "qwenlm.github.io/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:51+08:00",
+      "checked_at": "2026-12-10T12:04:39+08:00",
       "final_url": "https://qwenlm.github.io/",
       "http_status": 200,
       "name": "Qwen",
@@ -2994,16 +3643,18 @@
     },
     "recraft.ai/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:26+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:04:12+08:00",
+      "final_url": "https://www.recraft.ai/",
+      "http_status": 200,
       "name": "Recraft",
-      "note": "本机网络策略不可判定：ConnectTimeout",
-      "status": "unverified",
+      "note": "HTTP 200 在线 · Recraft | AI for designers, creatives, sellers, and teams",
+      "status": "ok",
+      "title": "Recraft | AI for designers, creatives, sellers, and teams",
       "url": "https://www.recraft.ai"
     },
     "remail.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:45+08:00",
+      "checked_at": "2026-12-10T12:04:37+08:00",
       "final_url": "https://www.remail.ai/",
       "http_status": 200,
       "name": "Remail",
@@ -3014,7 +3665,7 @@
     },
     "remove.bg/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:15+08:00",
+      "checked_at": "2026-12-10T12:04:13+08:00",
       "http_status": 403,
       "name": "Remove.bg",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -3023,7 +3674,7 @@
     },
     "replicate.com/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:52+08:00",
+      "checked_at": "2026-12-10T12:04:40+08:00",
       "final_url": "https://replicate.com/",
       "http_status": 200,
       "name": "Replicate",
@@ -3034,7 +3685,7 @@
     },
     "replit.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:33+08:00",
+      "checked_at": "2026-12-10T12:04:25+08:00",
       "http_status": 403,
       "name": "Replit",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -3043,7 +3694,7 @@
     },
     "rigspark.si/": {
       "category": "aiFrameworks",
-      "checked_at": "2026-12-03T10:10:06+08:00",
+      "checked_at": "2026-12-10T12:04:51+08:00",
       "final_url": "https://www.rigspark.si/",
       "http_status": 200,
       "name": "RigSpark",
@@ -3054,16 +3705,18 @@
     },
     "runwayml.com/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:32+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:04:17+08:00",
+      "final_url": "https://runway.com/",
+      "http_status": 200,
       "name": "Runway",
-      "note": "本机网络策略不可判定：ConnectTimeout",
-      "status": "unverified",
+      "note": "HTTP 200 在线",
+      "status": "ok",
+      "title": "",
       "url": "https://runwayml.com"
     },
     "scenetra.com/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:12+08:00",
+      "checked_at": "2026-12-10T12:04:11+08:00",
       "final_url": "https://www.scenetra.com/",
       "http_status": 200,
       "name": "Scenetra",
@@ -3074,7 +3727,7 @@
     },
     "segment-anything.com/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:17+08:00",
+      "checked_at": "2026-12-10T12:04:14+08:00",
       "http_status": null,
       "name": "Segment Anything | Meta AI",
       "note": "请求异常：ConnectionError",
@@ -3083,7 +3736,7 @@
     },
     "sendsteps.com/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:45+08:00",
+      "checked_at": "2026-12-10T12:04:35+08:00",
       "final_url": "https://www.sendsteps.com/en/",
       "http_status": 200,
       "name": "Sendsteps",
@@ -3094,7 +3747,7 @@
     },
     "softsync.ai/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:38+08:00",
+      "checked_at": "2026-12-10T12:04:29+08:00",
       "final_url": "https://softsync.ai/",
       "http_status": 200,
       "name": "SoftSync AI",
@@ -3105,7 +3758,7 @@
     },
     "sourcegraph.com/cody": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:31+08:00",
+      "checked_at": "2026-12-10T12:04:23+08:00",
       "final_url": "https://sourcegraph.com/docs/cody",
       "http_status": 200,
       "name": "Sourcegraph Cody",
@@ -3116,7 +3769,7 @@
     },
     "spring-cloud-gateway.lowff.net/": {
       "category": "hotTools",
-      "checked_at": "2026-12-03T10:10:25+08:00",
+      "checked_at": "2026-12-10T12:05:06+08:00",
       "http_status": null,
       "name": "Spring-cloud-gateway 中文文档",
       "note": "本机网络策略不可判定：ConnectionError",
@@ -3125,7 +3778,7 @@
     },
     "stability.ai/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:15+08:00",
+      "checked_at": "2026-12-10T12:04:13+08:00",
       "final_url": "https://stability.ai/",
       "http_status": 200,
       "name": "Stability AI",
@@ -3136,7 +3789,7 @@
     },
     "stackblitz.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:31+08:00",
+      "checked_at": "2026-12-10T12:04:24+08:00",
       "final_url": "https://stackblitz.com/",
       "http_status": 200,
       "name": "StackBlitz",
@@ -3147,27 +3800,27 @@
     },
     "stockimg.ai/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:17+08:00",
+      "checked_at": "2026-12-10T12:04:15+08:00",
       "final_url": "http://stockimg.ai/",
       "http_status": 200,
       "name": "StockImg.ai",
-      "note": "HTTP 200 在线 · Stockimg AI",
+      "note": "HTTP 200 在线 · Stockimg AI - AI Stock Photos, Logos &amp; Thumbnails",
       "status": "ok",
-      "title": "Stockimg AI",
+      "title": "Stockimg AI - AI Stock Photos, Logos &amp; Thumbnails",
       "url": "http://StockImg.ai"
     },
     "supermaven.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:43+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:04:24+08:00",
+      "http_status": 402,
       "name": "Supermaven",
-      "note": "本机网络策略不可判定：ConnectTimeout",
+      "note": "HTTP 402，待核对",
       "status": "unverified",
       "url": "https://supermaven.com"
     },
     "synthesia.io/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:21+08:00",
+      "checked_at": "2026-12-10T12:04:17+08:00",
       "final_url": "https://www.synthesia.io/",
       "http_status": 200,
       "name": "Synthesia",
@@ -3178,7 +3831,7 @@
     },
     "tabnine.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:29+08:00",
+      "checked_at": "2026-12-10T12:04:25+08:00",
       "final_url": "https://www.tricentis.com/products?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect",
       "http_status": 200,
       "name": "Tabnine",
@@ -3189,7 +3842,7 @@
     },
     "teleporthq.io/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:37+08:00",
+      "checked_at": "2026-12-10T12:04:27+08:00",
       "final_url": "https://teleporthq.io/",
       "http_status": 200,
       "name": "TelePortHQ",
@@ -3200,16 +3853,18 @@
     },
     "testsy.dev/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:39+08:00",
-      "http_status": null,
+      "checked_at": "2026-12-10T12:04:22+08:00",
+      "final_url": "https://testsy.dev/",
+      "http_status": 200,
       "name": "Testsy",
-      "note": "本机网络策略不可判定：ReadTimeout",
-      "status": "unverified",
+      "note": "HTTP 200 在线 · Testsy — Your AI agent says it works. Make it prove it.",
+      "status": "ok",
+      "title": "Testsy — Your AI agent says it works. Make it prove it.",
       "url": "https://testsy.dev"
     },
     "textblaze.me/ai": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:43+08:00",
+      "checked_at": "2026-12-10T12:04:34+08:00",
       "final_url": "https://blaze.today/?ref=UKK9X5DL",
       "http_status": 200,
       "name": "Textblaze",
@@ -3220,7 +3875,7 @@
     },
     "theresanaiforthat.com/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:18+08:00",
+      "checked_at": "2026-12-10T12:05:01+08:00",
       "http_status": 403,
       "name": "There's An AI For That",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -3229,7 +3884,7 @@
     },
     "three-recorder-52a.notion.site/autogpt-4-11-7b4bc7a71f8d4d4b940abc9b3232954a": {
       "category": "studyGPT",
-      "checked_at": "2026-12-03T10:10:12+08:00",
+      "checked_at": "2026-12-10T12:04:57+08:00",
       "final_url": "https://three-recorder-52a.notion.site/AutoGPT-4-11-7b4bc7a71f8d4d4b940abc9b3232954a",
       "http_status": 200,
       "name": "AutoGPT 4.11",
@@ -3240,7 +3895,7 @@
     },
     "tiangong.cn/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://www.tiangong.cn/",
       "http_status": 200,
       "name": "天工 AI",
@@ -3251,7 +3906,7 @@
     },
     "together.ai/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:53+08:00",
+      "checked_at": "2026-12-10T12:04:41+08:00",
       "final_url": "https://www.together.ai/",
       "http_status": 200,
       "name": "Together AI",
@@ -3262,7 +3917,7 @@
     },
     "tongyi.aliyun.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:10+08:00",
+      "checked_at": "2026-12-10T12:04:08+08:00",
       "final_url": "https://www.aliyun.com/benefit",
       "http_status": 200,
       "name": "通义千问",
@@ -3273,7 +3928,7 @@
     },
     "toolify.ai/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:18+08:00",
+      "checked_at": "2026-12-10T12:05:02+08:00",
       "http_status": 403,
       "name": "Toolify",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -3282,7 +3937,7 @@
     },
     "topai.tools/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:16+08:00",
+      "checked_at": "2026-12-10T12:05:01+08:00",
       "final_url": "https://topai.tools/",
       "http_status": 200,
       "name": "TopAI.tools",
@@ -3293,7 +3948,7 @@
     },
     "trae.ai/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:28+08:00",
+      "checked_at": "2026-12-10T12:04:22+08:00",
       "final_url": "https://www.trae.ai/",
       "http_status": 200,
       "name": "TRAE",
@@ -3304,7 +3959,7 @@
     },
     "turbofy.com/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:48+08:00",
+      "checked_at": "2026-12-10T12:04:37+08:00",
       "final_url": "https://turbofy.com/en",
       "http_status": 200,
       "name": "Turbofy",
@@ -3315,7 +3970,7 @@
     },
     "udio.com/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:23+08:00",
+      "checked_at": "2026-12-10T12:04:18+08:00",
       "final_url": "https://www.udio.com/",
       "http_status": 200,
       "name": "Udio",
@@ -3326,7 +3981,7 @@
     },
     "upscayl.org/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:18+08:00",
+      "checked_at": "2026-12-10T12:04:14+08:00",
       "final_url": "https://upscayl.org/",
       "http_status": 200,
       "name": "Upscayl",
@@ -3337,7 +3992,7 @@
     },
     "usemagpie.ai/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://usemagpie.ai/",
       "http_status": 200,
       "name": "magpie",
@@ -3348,7 +4003,7 @@
     },
     "v0.dev/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:28+08:00",
+      "checked_at": "2026-12-10T12:04:22+08:00",
       "final_url": "https://v0.app/",
       "http_status": 200,
       "name": "v0",
@@ -3359,18 +4014,18 @@
     },
     "viggle.ai/": {
       "category": "aiVideo",
-      "checked_at": "2026-12-03T10:09:18+08:00",
+      "checked_at": "2026-12-10T12:04:16+08:00",
       "final_url": "https://viggle.ai/",
       "http_status": 200,
       "name": "Viggle",
-      "note": "HTTP 200 在线 · Viggle | Turn your imagination into 3D motion",
+      "note": "HTTP 200 在线 · Viggle | Star in Iconic Moments. Get Attention.",
       "status": "ok",
-      "title": "Viggle | Turn your imagination into 3D motion",
+      "title": "Viggle | Star in Iconic Moments. Get Attention.",
       "url": "https://viggle.ai"
     },
     "volnet.hashnode.dev/gpt-prompt-dev-deeplearningai": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:15+08:00",
+      "checked_at": "2026-12-10T12:05:01+08:00",
       "final_url": "https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai",
       "http_status": 200,
       "name": "跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）",
@@ -3381,7 +4036,7 @@
     },
     "webai.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:10+08:00",
+      "checked_at": "2026-12-10T12:04:08+08:00",
       "final_url": "https://www.webai.com/",
       "http_status": 200,
       "name": "webAI",
@@ -3392,7 +4047,7 @@
     },
     "whimsical.com/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:41+08:00",
+      "checked_at": "2026-12-10T12:04:31+08:00",
       "final_url": "https://whimsical.com/",
       "http_status": 200,
       "name": "Whimsical",
@@ -3403,7 +4058,7 @@
     },
     "windsurf.com/": {
       "category": "aiCode",
-      "checked_at": "2026-12-03T10:09:38+08:00",
+      "checked_at": "2026-12-10T12:04:33+08:00",
       "http_status": null,
       "name": "Windsurf",
       "note": "本机网络策略不可判定：ConnectTimeout",
@@ -3412,16 +4067,16 @@
     },
     "wuliaoai.com/": {
       "category": "aiNav",
-      "checked_at": "2026-12-03T10:10:31+08:00",
+      "checked_at": "2026-12-10T12:05:14+08:00",
       "http_status": null,
       "name": "无聊Ai工具导航 | —发现全球优质AIGC工具",
-      "note": "本机网络策略不可判定：ConnectTimeout",
+      "note": "请求异常：ConnectionError",
       "status": "unverified",
       "url": "https://www.wuliaoai.com/"
     },
     "xinghuo.xfyun.cn/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://xinghuo.xfyun.cn/",
       "http_status": 200,
       "name": "讯飞星火",
@@ -3432,7 +4087,7 @@
     },
     "yiyan.baidu.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:10+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://wenxin.baidu.com/?enter_type=yiyan_site",
       "http_status": 200,
       "name": "文心一言",
@@ -3443,7 +4098,7 @@
     },
     "youart.ai/": {
       "category": "aiImage",
-      "checked_at": "2026-12-03T10:09:12+08:00",
+      "checked_at": "2026-12-10T12:04:12+08:00",
       "final_url": "https://youart.ai/",
       "http_status": 200,
       "name": "YouArt",
@@ -3454,7 +4109,7 @@
     },
     "yuanbao.tencent.com/": {
       "category": "aiChat",
-      "checked_at": "2026-12-03T10:09:09+08:00",
+      "checked_at": "2026-12-10T12:04:07+08:00",
       "final_url": "https://yuanbao.tencent.com/",
       "http_status": 200,
       "name": "腾讯元宝",
@@ -3465,7 +4120,7 @@
     },
     "yuncehub.com/": {
       "category": "aiAgent",
-      "checked_at": "2026-12-03T10:09:47+08:00",
+      "checked_at": "2026-12-10T12:04:36+08:00",
       "final_url": "https://www.yuncehub.com/",
       "http_status": 200,
       "name": "云策 Omni",
@@ -3476,7 +4131,7 @@
     },
     "zapier.com/": {
       "category": "aiOffice",
-      "checked_at": "2026-12-03T10:09:39+08:00",
+      "checked_at": "2026-12-10T12:04:29+08:00",
       "final_url": "https://zapier.com/",
       "http_status": 200,
       "name": "Zapier",
@@ -3487,7 +4142,7 @@
     },
     "zhipuai.cn/": {
       "category": "GPTModels",
-      "checked_at": "2026-12-03T10:09:52+08:00",
+      "checked_at": "2026-12-10T12:04:40+08:00",
       "final_url": "https://www.zhipuai.cn/zh",
       "http_status": 200,
       "name": "智谱 AI",
@@ -3498,7 +4153,7 @@
     },
     "zhuanlan.zhihu.com/p/613155165": {
       "category": "techBlog",
-      "checked_at": "2026-12-03T10:10:12+08:00",
+      "checked_at": "2026-12-10T12:04:57+08:00",
       "http_status": 403,
       "name": "llama-index(gpt-index):后chatgpt时代的对话式文档问答解决方案",
       "note": "HTTP 403（反爬/需鉴权/限流），待核对",
@@ -3508,10 +4163,10 @@
   },
   "source": "source/_data/webstack.yml :: 全部分类",
   "summary": {
-    "checked": 338,
+    "checked": 402,
     "down": 0,
-    "ok": 154,
-    "unverified": 184
+    "ok": 162,
+    "unverified": 240
   },
   "warnings": []
 }

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>站点可用性账本 · cyberMap</title>
+<meta name="description" content="cyberMap 站点可用性账本：累积每周健康复检快照，呈现三态趋势、长期异常观察名单与逐站热力带，零新增探测、静态发布。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/uptime/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-style:normal;font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --online:#16a34a;--idle:#d97706;--bad:#dc2626;
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --online:#39ff88;--idle:#ffb020;--bad:#ff2ea6;
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:860px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 30px}
+.stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:14px 16px}
+.stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted)}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:20px 22px;margin:0 0 22px}
+.panel h2{font-size:19px;margin:0 0 6px;font-weight:600}
+.panel .note{margin:0 0 14px;color:var(--muted);font-size:12px}
+.trend{display:flex;flex-direction:column;gap:9px}
+.trow{display:grid;grid-template-columns:104px 1fr 250px;gap:12px;align-items:center;font-size:12px}
+.trow .day{font-family:var(--mono);color:var(--soft)}
+.bar{display:flex;height:15px;border:1px solid var(--border2);border-radius:3px;overflow:hidden;background:var(--solid)}
+.bar i{display:block;height:100%}
+.bar .s-ok{background:var(--online)}
+.bar .s-down{background:var(--bad)}
+.bar .s-unverified{background:var(--idle)}
+.tnum{font-family:var(--mono);color:var(--muted);font-size:11px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{border:1px solid var(--border);border-radius:11px;background:var(--solid);padding:13px 15px;min-width:0}
+.tile h3{margin:0 0 5px;font-size:14px}
+.tile p{margin:0;font-size:11.5px;color:var(--soft);line-height:1.55}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:middle}
+th{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}
+td.name a{color:var(--accent)}
+.pill{display:inline-block;padding:1px 7px;border-radius:11px;border:1px solid var(--border2);
+ font-family:var(--mono);font-size:10px;white-space:nowrap}
+.pill.down{color:var(--bad);border-color:var(--bad)}
+.pill.unverified{color:var(--idle);border-color:var(--idle)}
+.pill.ok{color:var(--online);border-color:var(--online)}
+.heat{display:flex;gap:3px;align-items:center}
+.cell{width:18px;height:18px;border-radius:2px;border:1px solid var(--border2);background:var(--solid)}
+.cell.s-ok{background:var(--online)}
+.cell.s-down{background:var(--bad)}
+.cell.s-unverified{background:var(--idle)}
+.cell.s-none{opacity:.35}
+.foot{padding:30px 0 50px;color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:30px}
+.empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.tiles{grid-template-columns:1fr}
+ .trow{grid-template-columns:88px 1fr}.trow .tnum{grid-column:1/-1;text-align:right}}
+/* ---- 设计稿 05 号板：可用性账本赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-up-design-only{display:none!important}
+body.night .dy-up-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .hero h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(30px,3.4vw,44px);letter-spacing:-.02em}
+body.night .hero p{font-size:13px;color:var(--muted)}
+body.night .stat,body.night section.panel{border-radius:3px;border-color:#12303f}
+body.night .stat b{font-family:"CM Orbitron",sans-serif;font-weight:900}
+body.night .panel h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .note,body.night th,body.night td,body.night .tnum{font-family:"CM Chakra","Chakra Petch",sans-serif}
+body.night .pill{border-radius:2px;font-family:var(--mono)}
+body.night .cell{border-radius:0}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-up-design-only cm-u-hud cm-u-only" id="dyUpHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.14</span><span class="cm-hudbar-metrics">SECTION 11 // UPTIME LEDGER · 2 SNAP · 402 NODES · 0 WATCH · LAST 2026-12-10</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+  <div class="brand">cyberMap / uptime</div>
+  <a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+  <nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/">首页</a><a href="/daily/">每日速递</a><a href="/rank/">插件榜</a><a href="/data/">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a><a href="/picker/">选型罗盘</a><a href="/timeline/">采纳时间线</a><a href="/coverage/">版图缺口雷达</a><a href="/constellation/">AI 版图星图</a><a href="/uptime/" class="is-active">可用性账本</a><a href="/tools/">自研工具</a><a href="/learn/">学习中心</a><a href="/about/">关于</a></nav>
+  <div class="spacer"></div>
+  <span class="cm-u-util">
+  <a class="btn" href="/daily/">看每日速递</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+  </span>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="tag">Uptime Ledger · 每周健康快照累积 · 随每日收录自动重建</div>
+    <h1>站点可用性账本</h1>
+    <p>健康看板回答「现在能不能打开」，账本回答「长期看谁一直不稳」。每次 health_check 的新快照按核验时间归档一次（7 天降频），构建期算出三态趋势条、观察名单与逐站热力带。全部读自站内既有证据，零新增网络探测、前端零请求，前后台都可复算。</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><b>2</b><span>已归档快照</span></div>
+    <div class="stat"><b>2026-12-10</b><span>最近核验日</span></div>
+    <div class="stat"><b>162 / 402</b><span>最近一次在线数 / 复检数</span></div>
+    <div class="stat"><b>0</b><span>观察名单条目</span></div>
+  </section>
+  <section class="panel" id="up-trend">
+    <h2>三态趋势</h2>
+    <p class="note">按归档时间从旧到新排列，最近 2 次周检。绿=在线、橙=待核对、洋红=疑似失效；宽度按当次复检总数归一化。</p>
+    <div class="trend">
+<div class="trow"><span class="day">2026-12-03</span><div class="bar"><i class="s-ok" style="width:45.6%"><title>ok 45.6%</title></i><i class="s-unverified" style="width:54.4%"><title>unverified 54.4%</title></i></div><span class="tnum">ok=154 · down=0 · unverified=184</span></div>
+<div class="trow"><span class="day">2026-12-10</span><div class="bar"><i class="s-ok" style="width:40.3%"><title>ok 40.3%</title></i><i class="s-unverified" style="width:59.7%"><title>unverified 59.7%</title></i></div><span class="tnum">ok=162 · down=0 · unverified=240</span></div>
+    </div>
+  </section>
+  <section class="panel" id="up-watch">
+    <h2>长期异常观察名单</h2>
+    <p class="note">判定：最近窗口内「当前仍 down 且累计 down ≥ 2 次」或「累计 down ≥ 3 次」记疑似失效；连续 ≥ 4 次且全部为 unverified 记长期待核对（不是失效）。名单是人工复核线索，不自动下架任何站点。</p>
+    <div class="empty">当前没有满足「持续 / 反复失效」或「长期待核对」阈值的站点；这不代表全站都在线，只表示历史样本尚未触发观察条件。</div>
+  </section>
+  <section class="panel" id="up-heat">
+    <h2>逐站热力带</h2>
+    <p class="note">仅展示观察名单站点；灰格表示当次未采样（如新收录站点），不按在线处理。悬停格可看原始状态。</p>
+    <div class="empty">观察名单为空，热力带暂不渲染。样本累积后自动生成。</div>
+  </section>
+  <section class="panel" id="up-method">
+    <h2>口径与边界</h2>
+    <p class="note">快照源为 source/daily/health.json，由 health_check.py 每周实探生成；账本按 generated_at 去重归档到 skill state，不改动任何站点数据。三态沿用健康看板定义：ok=HTTP 2xx/3xx 或 GitHub API 200 未归档；down=404/410、域名停放、仓库归档等明确失效；unverified=本机网络策略导致的超时、代理 502/403/429，绝不算失效。窗口为最近 8 次快照、名单上限 24 条，按「持续失效→反复失效→长期待核对」排序。历史不足 2 次时不下长期结论。想看当前状态请前往每日速递的健康看板，想看全量目录请前往开放数据层。</p>
+  </section>
+  <section class="foot">
+    可用性账本只做站内既有健康证据的历史聚合，不新增网络请求、不改写任何数据源；与当前三态看板、上游活跃度、涨星曲线各自独立。
+  </section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';
+    apply();
+  });
+})();
+</script>
+</body>
+</html>
