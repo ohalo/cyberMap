@@ -6,3 +6,7 @@ node_modules/
 public/
 .deploy*/
 _multiconfig.yml
+
+# 外联工具的本地状态与凭据（勿提交）
+outreach/.token
+outreach/issue-log.jsonl

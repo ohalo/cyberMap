@@ -946,6 +946,10 @@ GPTModels:
     description: Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。
 
 githubGPT:
+  - name: luka0x12/Lyra
+    url: https://github.com/luka0x12/Lyra
+    img: https://github.com/favicon.ico
+    description: "用单张 RTX 3060 Ti 从零训练的 3.26 亿参数 Transformer，含完整预训练、SFT 与推理流水线，可作自建小模型参考。 · 2026-12-10 收录"
   - name: AmintaCCCP/GithubStarsManager
     url: https://github.com/AmintaCCCP/GithubStarsManager
     img: https://github.com/favicon.ico
@@ -1389,6 +1393,10 @@ aiNav:
     description: AIGC工具导航.探索全球1240+AI工具，里面有包含国内的一些免费的chatgpt工具
 
 likeGPT:
+  - name: Southclaws/storyden
+    url: https://github.com/Southclaws/storyden
+    img: https://github.com/favicon.ico
+    description: "自托管的现代社区论坛与共享知识库平台，支持线程讨论、协作文档，并可配置 AI 助手整理与打标内容。 · 2026-12-10 收录"
   - name: 填写你最喜欢使用的AI地址
     url: https://fmhitm4i2c.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c
     img: https://sf3-scmcdn2-cn.feishucdn.com/ccm/pc/web/resource/bear/src/common/assets/favicons/icon_file_bitable_nor-32x32.0e0cacddafbc7fd2d308.png
@@ -1415,6 +1423,18 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: opendataloader-project/opendataloader-pdf
+    url: https://github.com/opendataloader-project/opendataloader-pdf
+    img: https://github.com/favicon.ico
+    description: "把 PDF 解析为 AI 可用的结构化数据，支持 OCR、表格提取与无障碍标签，为 RAG 提供干净的文档输入。 · 2026-12-10 收录"
+  - name: microsoft/graphrag
+    url: https://github.com/microsoft/graphrag
+    img: https://github.com/favicon.ico
+    description: "微软开源的图结构检索增强生成框架，用知识图谱组织文档上下文，提升大模型检索与推理质量。 · 2026-12-10 收录"
+  - name: zylon-ai/private-gpt
+    url: https://github.com/zylon-ai/private-gpt
+    img: https://github.com/favicon.ico
+    description: "为本地模型提供完整 API 层的私有 AI 应用框架，支持 RAG、技能工具、MCP 与 text-to-SQL。 · 2026-12-10 收录"
   - name: vitali87/code-graph-rag
     url: https://github.com/vitali87/code-graph-rag
     img: https://github.com/favicon.ico
@@ -1557,6 +1577,10 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: erkamyaman/safe-anything
+    url: https://github.com/erkamyaman/safe-anything
+    img: https://github.com/favicon.ico
+    description: "面向代码与 AI 编码智能体的安全审查工具，内置 110 条规则覆盖 9 种语言，提供 MCP 服务与 CLI。 · 2026-12-10 收录"
   - name: thesysdev/openui
     url: https://github.com/thesysdev/openui
     img: https://github.com/favicon.ico
