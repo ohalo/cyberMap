@@ -239,7 +239,7 @@ def unified_nav(active: str = "/constellation/") -> tuple[str, str]:
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
              ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
              ('/timeline/', '采纳时间线'), ('/coverage/', '版图缺口雷达'),
-             ('/constellation/', 'AI 版图星图'),
+             ('/constellation/', 'AI 版图星图'), ('/uptime/', '可用性账本'),
              ('/tools/', '自研工具'), ('/learn/', '学习中心'), ('/about/', '关于')]
     parts = []
     for href, label in links:
