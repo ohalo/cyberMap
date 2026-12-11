@@ -399,8 +399,12 @@ def page_shell(title: str, description: str, hud_mid: str, body_inner: str,
 <body>
 <div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="dyPsHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">{hud}</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="top navbar user-info-navbar cm-u-nav">
-{brand}<span class="spacer"></span>{nav}
-<span class="cm-u-util"><a class="btn" href="/daily/">看每日速递</a><button class="btn" id="themeBtn" type="button">切换主题</button></span>
+{brand}
+{nav}
+<div class="spacer"></div>
+<span class="cm-u-util">
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+</span>
 </header>
 <div class="wrap">
 """
@@ -444,10 +448,12 @@ def render_index(posts: list[dict]) -> tuple[str, list[str]]:
 <body>
 <div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="psHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // TECH ARTICLES · {len(posts)} POSTS · {len(set(p['category'] for p in posts))} CATS · LATEST {posts[-1]['date'] if posts else '—'}</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="top navbar user-info-navbar cm-u-nav">
-{brand}<span class="spacer"></span>
-<a class="btn" href="/daily/">看每日速递</a>
-<button class="btn" id="themeBtn" type="button">切换主题</button>
+{brand}
 {nav}
+<div class="spacer"></div>
+<span class="cm-u-util">
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+</span>
 </header>
 <div class="wrap">
   <section class="hero">
@@ -530,10 +536,13 @@ def render_detail(post: dict, prev: dict | None, nxt: dict | None) -> str:
 <body>
 <div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="dyPsHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // ARTICLE · {e(post['category'])} · {post['reading_min']} MIN · {e(post['date'])}</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="top navbar user-info-navbar cm-u-nav">
-{brand}<span class="spacer"></span>
-<a class="btn" href="/posts/">全部文章</a><a class="btn" href="/daily/">每日速递</a>
-<button class="btn" id="themeBtn" type="button">切换主题</button>
+{brand}
 {nav}
+<div class="spacer"></div>
+<span class="cm-u-util">
+  <a class="btn" href="/posts/">全部文章</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+</span>
 </header>
 <div class="wrap">
 <section class="article">

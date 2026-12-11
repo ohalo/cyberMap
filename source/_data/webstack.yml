@@ -115,6 +115,8 @@ custom:
   body: |- # 以下内容插入到</body>标签之前，可设置多行，注意每行开头至少四个空格
     <!-- cyberMap 重设计交互增强 -->
     <script src="/js/cybermap.js"></script>
+    <!-- 赛博态分组导航：3 常驻 + 全部栏目下拉 + ⌘K 面板（经典态零改动，幂等） -->
+    <script src="/js/cm-unified-header.js"></script>
     <!-- 可设置多行 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGLB3LVYFC"></script>
     <script>
