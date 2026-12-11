@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 31,
+      "count": 32,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -49,19 +49,19 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 40,
+      "count": 41,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 38,
+      "count": 39,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 71,
+      "count": 78,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 402,
-    "sites": 402,
-    "verified": 244
+    "sites": 412,
+    "verified": 254
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 158,
+      "count": 159,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 197,
+      "count": 206,
       "name": "模型与开源"
     },
     {
@@ -3404,6 +3404,45 @@
     {
       "category": "aiAgent",
       "category_name": "智能体与自动化",
+      "date": "2026-12-11",
+      "description": "面向智能体应用的 AI 原生代理服务器与数据面，提供智能大模型路由、可观测性、编排与护栏。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "katanemo/plano",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/katanemo/archgw",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-11T09:18:14+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "generative",
+            "inference",
+            "llm"
+          ],
+          "checked_at": "2026-12-11T09:18:14+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-01T21:38:19Z",
+          "source": "verify-report",
+          "stars": 7148,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 7148
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
       "date": "2026-12-08",
       "description": "开源个人 AI 助手，单二进制集成 LLM、自建 RAG 知识库与智能体循环，支持电脑操作、浏览器与编码，可自托管。",
       "group": "AI 工具箱",
@@ -5700,6 +5739,42 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-12-11",
+      "description": "DeepSeek 开源的高性能大规模推理框架，针对 DeepSeek 系列模型提供高效部署与推理能力。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "deepseek-ai/DeepInfer",
+      "tags": [
+        "推理引擎"
+      ],
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-11T09:19:12+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "inference"
+          ],
+          "checked_at": "2026-12-11T09:19:12+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-10T03:53:47Z",
+          "source": "verify-report",
+          "stars": 27977,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 27977
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-12-09",
       "description": "基于 ncnn 的 MiniMax-H3 本地推理实现，借 Vulkan 在多种显卡上从文本或关键帧生成带立体声音频的视频，无需 CUDA 与 PyTorch。",
       "group": "模型与开源",
@@ -6966,6 +7041,46 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-11",
+      "description": "一体化 AI 框架，集成语义搜索、向量嵌入与大模型编排，可快速搭建检索增强与语言模型工作流。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "neuml/txtai",
+      "tags": [
+        "RAG 检索",
+        "多智能体"
+      ],
+      "url": "https://github.com/neuml/txtai",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-11T09:16:15+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "embedding",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-11T09:16:15+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-10T14:29:57Z",
+          "source": "verify-report",
+          "stars": 13830,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 13830
+      }
     },
     {
       "category": "ragKnowledge",
@@ -8269,6 +8384,272 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-11",
+      "description": "开源的蓝队防御 MCP 服务与命令行工具，保护 JS/TS、WASM、Python 及二进制文件免受 AI 逆向工程智能体攻击。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "qybaihe/bla",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/qybaihe/bla",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-11T09:15:32+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "checked_at": "2026-12-11T09:15:32+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-10T14:49:32Z",
+          "source": "verify-report",
+          "stars": 8656,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 8656
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-11",
+      "description": "为编码智能体提供实时消息通信的 MCP 服务，让多智能体与开发者在代码审查等场景即时协作。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Get-Concord-AI/concord-mcp",
+      "tags": [
+        "多智能体",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/Get-Concord-AI/concord-mcp",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-11T09:15:46+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-11T09:15:46+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-08T16:57:42Z",
+          "source": "verify-report",
+          "stars": 2064,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 2064
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-11",
+      "description": "只读 MCP 服务集合，让 AI 助手通过 RFC/BAPI 与 OData 查询 SAP S/4HANA 数据，调用全程可审计。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "w1ccc/sap-data-mcp",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/w1ccc/sap-data-mcp",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-11T09:16:30+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "checked_at": "2026-12-11T09:16:30+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-08T05:59:39Z",
+          "source": "verify-report",
+          "stars": 206,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 206
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-11",
+      "description": "通过 MCP 将 Zotero 文献库接入 Claude 等 AI 助手，可讨论论文、生成摘要并分析引用关系。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "54yyyu/zotero-mcp",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/54yyyu/zotero-mcp",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-11T09:16:45+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "claude",
+            "gpt"
+          ],
+          "checked_at": "2026-12-11T09:16:45+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-10T21:05:01Z",
+          "source": "verify-report",
+          "stars": 6375,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 6375
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-11",
+      "description": "通过 MCP 将 IDA Pro 与大模型桥接的逆向工程助手，辅助二进制分析与反编译工作。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mrexodia/ida-pro-mcp",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/mrexodia/ida-pro-mcp",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-11T09:17:00+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-11T09:17:00+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-02T01:21:22Z",
+          "source": "verify-report",
+          "stars": 13731,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 13731
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-11",
+      "description": "让 AI 智能体驱动 iOS 与 Android 应用的 MCP 服务，支持模拟器与真机，兼容 Claude Code 和 Cursor。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mobile-next/mobile-mcp",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-11T09:17:29+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "checked_at": "2026-12-11T09:17:29+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-10T21:07:11Z",
+          "source": "verify-report",
+          "stars": 11265,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 11265
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-11",
+      "description": "开源的 LinkedIn MCP 服务，让兼容 MCP 的 AI 智能体访问个人资料、公司、职位与消息数据。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "stickerdaniel/linkedin-mcp-server",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/stickerdaniel/linkedin-mcp-server",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-11T09:17:59+08:00",
+        "date": "2026-12-11",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "chatgpt",
+            "claude",
+            "gpt"
+          ],
+          "checked_at": "2026-12-11T09:17:59+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-10T21:46:40Z",
+          "source": "verify-report",
+          "stars": 4447,
+          "verdict": "pass",
+          "verified_date": "2026-12-11"
+        },
+        "stars": 4447
+      }
     },
     {
       "category": "agentFrameworks",

@@ -660,6 +660,25 @@
         }
       ],
       "review": 0
+    },
+    "2026-12-11": {
+      "added": 10,
+      "checked": 17,
+      "fail": 1,
+      "pass": 15,
+      "rejected": [
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/opendataloader-project/opendataloader-pdf",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/oyster-lab/ruoyi-ai",
+          "verdict": "review"
+        }
+      ],
+      "review": 1
     }
   },
   "evidence": {
@@ -846,6 +865,24 @@
       "pushed_at": "2026-12-02T13:36:25Z",
       "stars": 3531,
       "title": "GitHub - 0xsline/OpenChatCut: Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion renderin",
+      "verdict": "pass"
+    },
+    "github.com/54yyyu/zotero-mcp": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt"
+      ],
+      "checked_at": "2026-12-11T09:16:45+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-10T21:05:01Z",
+      "stars": 6375,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/aaif-goose/goose": {
@@ -1519,6 +1556,21 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/cinnamon/kotaemon": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-11T09:18:43+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-07-14T16:53:59Z",
+      "stars": 25957,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/citizenhicks/mobius": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1738,6 +1790,21 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/deepseek-ai/deepinfer": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "inference"
+      ],
+      "checked_at": "2026-12-11T09:19:12+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-10T03:53:47Z",
+      "stars": 27977,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/deepseek-ai/deepseek-harness": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -1766,6 +1833,38 @@
       "pushed_at": "2026-11-03T09:29:14Z",
       "stars": 24081,
       "title": "GitHub - deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/derrors/iphone-control": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-11T09:17:44+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-11T01:09:50Z",
+      "stars": 562,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/deusdata/codebase-memory-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-11T09:18:28+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-11T00:33:52Z",
+      "stars": 49894,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/didi/helixharness": {
@@ -2158,6 +2257,22 @@
       "pushed_at": "2026-11-25T01:30:58Z",
       "stars": 5989,
       "title": "GitHub - get-bb/bb: The agent IDE that builds itself · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/get-concord-ai/concord-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-11T09:15:46+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-08T16:57:42Z",
+      "stars": 2064,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/getpaseo/paseo": {
@@ -2926,6 +3041,24 @@
       "title": "GitHub - karpathy/nanochat: The best ChatGPT that $100 can buy. · GitHub",
       "verdict": "pass"
     },
+    "github.com/katanemo/archgw": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "inference",
+        "llm"
+      ],
+      "checked_at": "2026-12-11T09:18:14+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-01T21:38:19Z",
+      "stars": 7148,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/kaushikb11/awesome-llm-agents": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -3253,6 +3386,23 @@
       "title": "GitHub - mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. · GitHub",
       "verdict": "pass"
     },
+    "github.com/memvid/memvid": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-11T09:18:57+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-07-14T14:39:07Z",
+      "stars": 17458,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/meta/astryx": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -3408,6 +3558,22 @@
       "title": "GitHub - miurla/morphic: An AI-powered search engine with a generative UI · GitHub",
       "verdict": "pass"
     },
+    "github.com/mobile-next/mobile-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "checked_at": "2026-12-11T09:17:29+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-10T21:07:11Z",
+      "stars": 11265,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/modelflare-ai/anymodelbot": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -3439,6 +3605,21 @@
       "pushed_at": "2026-11-26T23:30:34Z",
       "stars": 17208,
       "title": "GitHub - MODSetter/SurfSense: Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg",
+      "verdict": "pass"
+    },
+    "github.com/mrexodia/ida-pro-mcp": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "checked_at": "2026-12-11T09:17:00+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-02T01:21:22Z",
+      "stars": 13731,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/mromidev/claude-animated-shorts": {
@@ -3617,6 +3798,24 @@
       "pushed_at": "2026-11-30T01:46:58Z",
       "stars": 1344,
       "title": "GitHub - neo4j/neo4j-graphrag-python: Neo4j GraphRAG for Python · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/neuml/txtai": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "embedding",
+        "llm",
+        "rag\\b"
+      ],
+      "checked_at": "2026-12-11T09:16:15+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-10T14:29:57Z",
+      "stars": 13830,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/nextlevelbuilder/ui-ux-pro-max-skill": {
@@ -4361,6 +4560,23 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/qybaihe/bla": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "checked_at": "2026-12-11T09:15:32+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-10T14:49:32Z",
+      "stars": 8656,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/rasbt/llms-from-scratch": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -4641,6 +4857,22 @@
       "title": "GitHub - skyzh/tiny-llm: learn LLM inference system on Apple Silicon for systems engineers: build a tiny vLLM + Qwen · GitHub",
       "verdict": "pass"
     },
+    "github.com/sonicloudtech/mouse-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "智能体"
+      ],
+      "checked_at": "2026-12-11T09:17:15+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-04T02:26:43Z",
+      "stars": 1080,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/sous-labs/songe": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -4732,6 +4964,25 @@
       "pushed_at": "2026-12-03T02:43:45Z",
       "stars": 11352,
       "title": "GitHub - StarTrail-org/PixelRAG: https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scalable pixel-native search. link: https://pixelrag.ai/ · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/stickerdaniel/linkedin-mcp-server": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "gpt"
+      ],
+      "checked_at": "2026-12-11T09:17:59+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-10T21:46:40Z",
+      "stars": 4447,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/strands-labs/strands-decider": {
@@ -5352,6 +5603,22 @@
       "pushed_at": "2026-12-03T01:50:46Z",
       "stars": 806,
       "title": "GitHub - w01fb0ss/PiBot: Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone.",
+      "verdict": "pass"
+    },
+    "github.com/w1ccc/sap-data-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-11T09:16:30+08:00",
+      "date": "2026-12-11",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-08T05:59:39Z",
+      "stars": 206,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/wangzan101/mika": {
@@ -6069,13 +6336,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 243,
-    "checked": 429,
-    "days": 28,
-    "fail": 49,
-    "pass": 347,
-    "review": 33,
-    "verified_sites": 338
+    "added": 253,
+    "checked": 446,
+    "days": 29,
+    "fail": 50,
+    "pass": 362,
+    "review": 34,
+    "verified_sites": 353
   },
   "warnings": []
 }

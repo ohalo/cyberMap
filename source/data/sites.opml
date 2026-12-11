@@ -144,6 +144,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="katanemo/plano" title="katanemo/plano" url="https://github.com/katanemo/archgw" htmlUrl="https://github.com/katanemo/archgw" description="面向智能体应用的 AI 原生代理服务器与数据面，提供智能大模型路由、可观测性、编排与护栏。" />
         <outline type="link" text="the-open-agent/openagent" title="the-open-agent/openagent" url="https://github.com/the-open-agent/openagent" htmlUrl="https://github.com/the-open-agent/openagent" description="开源个人 AI 助手，单二进制集成 LLM、自建 RAG 知识库与智能体循环，支持电脑操作、浏览器与编码，可自托管。" />
         <outline type="link" text="xuliang2024/wechat-notify-agent" title="xuliang2024/wechat-notify-agent" url="https://github.com/xuliang2024/wechat-notify-agent" htmlUrl="https://github.com/xuliang2024/wechat-notify-agent" description="开源微信与企业微信推送网关（Server酱/PushPlus 替代），让 Claude Code 等智能体一条 HTTP 直达个人微信。" />
         <outline type="link" text="onehumanbeing/esp32-iphone-agent" title="onehumanbeing/esp32-iphone-agent" url="https://github.com/onehumanbeing/esp32-iphone-agent" htmlUrl="https://github.com/onehumanbeing/esp32-iphone-agent" description="用 7 美元 ESP32 让视觉模型操作真实 iPhone 的开源方案，借 AirPlay 取画面、USB HID 执行触控，无需越狱。" />
@@ -231,6 +232,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="deepseek-ai/DeepInfer" title="deepseek-ai/DeepInfer" url="https://github.com/deepseek-ai/DeepInfer" htmlUrl="https://github.com/deepseek-ai/DeepInfer" description="DeepSeek 开源的高性能大规模推理框架，针对 DeepSeek 系列模型提供高效部署与推理能力。" />
         <outline type="link" text="nihui/h3-ncnn-vulkan" title="nihui/h3-ncnn-vulkan" url="https://github.com/nihui/h3-ncnn-vulkan" htmlUrl="https://github.com/nihui/h3-ncnn-vulkan" description="基于 ncnn 的 MiniMax-H3 本地推理实现，借 Vulkan 在多种显卡上从文本或关键帧生成带立体声音频的视频，无需 CUDA 与 PyTorch。" />
         <outline type="link" text="RunanywhereAI/trnrt" title="RunanywhereAI/trnrt" url="https://github.com/RunanywhereAI/trnrt" htmlUrl="https://github.com/RunanywhereAI/trnrt" description="面向 AWS Trainium 的开源大模型推理引擎，支持百万 token 上下文与 OpenAI 兼容 API。" />
         <outline type="link" text="gufo-org/gufo" title="gufo-org/gufo" url="https://github.com/gufo-org/gufo" htmlUrl="https://github.com/gufo-org/gufo" description="面向 AMD Strix Halo 的开源本地 AI 引擎，单二进制集成文本、嵌入、语音、图像与视频模型，提供 OpenAI 兼容接口。" />
@@ -273,6 +275,7 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="neuml/txtai" title="neuml/txtai" url="https://github.com/neuml/txtai" htmlUrl="https://github.com/neuml/txtai" description="一体化 AI 框架，集成语义搜索、向量嵌入与大模型编排，可快速搭建检索增强与语言模型工作流。" />
         <outline type="link" text="opendataloader-project/opendataloader-pdf" title="opendataloader-project/opendataloader-pdf" url="https://github.com/opendataloader-project/opendataloader-pdf" htmlUrl="https://github.com/opendataloader-project/opendataloader-pdf" description="把 PDF 解析为 AI 可用的结构化数据，支持 OCR、表格提取与无障碍标签，为 RAG 提供干净的文档输入。" />
         <outline type="link" text="microsoft/graphrag" title="microsoft/graphrag" url="https://github.com/microsoft/graphrag" htmlUrl="https://github.com/microsoft/graphrag" description="微软开源的图结构检索增强生成框架，用知识图谱组织文档上下文，提升大模型检索与推理质量。" />
         <outline type="link" text="zylon-ai/private-gpt" title="zylon-ai/private-gpt" url="https://github.com/zylon-ai/private-gpt" htmlUrl="https://github.com/zylon-ai/private-gpt" description="为本地模型提供完整 API 层的私有 AI 应用框架，支持 RAG、技能工具、MCP 与 text-to-SQL。" />
@@ -313,6 +316,13 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="qybaihe/bla" title="qybaihe/bla" url="https://github.com/qybaihe/bla" htmlUrl="https://github.com/qybaihe/bla" description="开源的蓝队防御 MCP 服务与命令行工具，保护 JS/TS、WASM、Python 及二进制文件免受 AI 逆向工程智能体攻击。" />
+        <outline type="link" text="Get-Concord-AI/concord-mcp" title="Get-Concord-AI/concord-mcp" url="https://github.com/Get-Concord-AI/concord-mcp" htmlUrl="https://github.com/Get-Concord-AI/concord-mcp" description="为编码智能体提供实时消息通信的 MCP 服务，让多智能体与开发者在代码审查等场景即时协作。" />
+        <outline type="link" text="w1ccc/sap-data-mcp" title="w1ccc/sap-data-mcp" url="https://github.com/w1ccc/sap-data-mcp" htmlUrl="https://github.com/w1ccc/sap-data-mcp" description="只读 MCP 服务集合，让 AI 助手通过 RFC/BAPI 与 OData 查询 SAP S/4HANA 数据，调用全程可审计。" />
+        <outline type="link" text="54yyyu/zotero-mcp" title="54yyyu/zotero-mcp" url="https://github.com/54yyyu/zotero-mcp" htmlUrl="https://github.com/54yyyu/zotero-mcp" description="通过 MCP 将 Zotero 文献库接入 Claude 等 AI 助手，可讨论论文、生成摘要并分析引用关系。" />
+        <outline type="link" text="mrexodia/ida-pro-mcp" title="mrexodia/ida-pro-mcp" url="https://github.com/mrexodia/ida-pro-mcp" htmlUrl="https://github.com/mrexodia/ida-pro-mcp" description="通过 MCP 将 IDA Pro 与大模型桥接的逆向工程助手，辅助二进制分析与反编译工作。" />
+        <outline type="link" text="mobile-next/mobile-mcp" title="mobile-next/mobile-mcp" url="https://github.com/mobile-next/mobile-mcp" htmlUrl="https://github.com/mobile-next/mobile-mcp" description="让 AI 智能体驱动 iOS 与 Android 应用的 MCP 服务，支持模拟器与真机，兼容 Claude Code 和 Cursor。" />
+        <outline type="link" text="stickerdaniel/linkedin-mcp-server" title="stickerdaniel/linkedin-mcp-server" url="https://github.com/stickerdaniel/linkedin-mcp-server" htmlUrl="https://github.com/stickerdaniel/linkedin-mcp-server" description="开源的 LinkedIn MCP 服务，让兼容 MCP 的 AI 智能体访问个人资料、公司、职位与消息数据。" />
         <outline type="link" text="erkamyaman/safe-anything" title="erkamyaman/safe-anything" url="https://github.com/erkamyaman/safe-anything" htmlUrl="https://github.com/erkamyaman/safe-anything" description="面向代码与 AI 编码智能体的安全审查工具，内置 110 条规则覆盖 9 种语言，提供 MCP 服务与 CLI。" />
         <outline type="link" text="thesysdev/openui" title="thesysdev/openui" url="https://github.com/thesysdev/openui" htmlUrl="https://github.com/thesysdev/openui" description="生成式 UI 开放标准，为模型动态生成界面提供通用规范，支持 React 与主流智能体框架，帮助构建 AI 原生前端。" />
         <outline type="link" text="mromidev/claude-animated-shorts" title="mromidev/claude-animated-shorts" url="https://github.com/mromidev/claude-animated-shorts" htmlUrl="https://github.com/mromidev/claude-animated-shorts" description="Claude Code 技能包，用 three.js 与 Remotion 在本机制作竖屏动画短片，含脚本、配音、分镜与渲染流程，无需视频生成模型。" />
