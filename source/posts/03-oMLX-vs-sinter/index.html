@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>oMLX vs sinter：115 到 215 tok/s，DFlash2 强在哪 · cyberMap 技术文章</title>
+<meta name="description" content="sinter 0.30.1 + DFlash2 实测 180–215 tok/s，比 oMLX 的 115.6 快近一倍。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/posts/03-oMLX-vs-sinter/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:860px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 30px}
+.stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:14px 16px}
+.stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.fchip{padding:6px 14px;border-radius:20px;border:1px solid var(--border2);background:var(--solid);
+ font-size:12px;color:var(--soft);cursor:pointer;transition:.15s}
+.fchip:hover,.fchip.on{color:var(--accent);border-color:var(--accent);background:var(--chip)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--border);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);
+ padding:20px 22px;min-width:0;display:flex;flex-direction:column;transition:.18s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card .cat{font-family:var(--mono);font-size:10.5px;color:var(--accent2);letter-spacing:.08em}
+.card h2{font-size:17px;line-height:1.45;margin:8px 0 10px;font-weight:600}
+.card h2 a:hover{color:var(--accent)}
+.card .sum{font-size:13px;color:var(--soft);line-height:1.7;flex:1;
+ display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;
+ font-size:11px;color:var(--muted);font-family:var(--mono)}
+.card .tagx{padding:2px 8px;border:1px solid var(--border2);border-radius:10px}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:22px 24px;margin:0 0 22px}
+.article{max-width:820px}
+.article h1{font-size:29px;line-height:1.35;margin:0 0 14px;font-weight:600;letter-spacing:-.02em}
+.article .lead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);
+ font-size:12px;font-family:var(--mono);padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:8px}
+.article .lead .tagx{padding:3px 10px;border:1px solid var(--border2);border-radius:12px}
+.article .body{font-size:15px;line-height:1.85;color:var(--soft)}
+.article .body h2{font-size:21px;color:var(--text);margin:34px 0 12px;font-weight:600;
+ padding-left:12px;border-left:3px solid var(--accent)}
+.article .body h3{font-size:17px;color:var(--text);margin:24px 0 10px;font-weight:600}
+.article .body p{margin:0 0 16px}
+.article .body strong{color:var(--text)}
+.article .body blockquote{margin:16px 0;padding:12px 18px;border-left:3px solid var(--accent2);
+ background:var(--chip);border-radius:0 8px 8px 0;font-size:13px;color:var(--soft)}
+.article .body code{font-family:var(--mono);font-size:12.5px;background:var(--chip);
+ padding:2px 6px;border-radius:4px;color:var(--accent)}
+.article .body pre{background:#070d16;border:1px solid var(--border2);border-radius:8px;
+ padding:16px;overflow:auto;margin:18px 0}
+.article .body pre code{background:none;padding:0;color:#b7c9df;line-height:1.6;font-size:12px}
+.article .body ul,.article .body ol{margin:0 0 16px;padding-left:24px}
+.article .body li{margin:6px 0}
+.article .body hr{border:0;border-top:1px solid var(--border);margin:28px 0}
+.article .body .tbl{overflow:auto;margin:18px 0}
+.article .body table{width:100%;border-collapse:collapse;font-size:13px;min-width:440px}
+.article .body th,.article .body td{padding:9px 12px;border:1px solid var(--border2);text-align:left}
+.article .body th{background:var(--chip);color:var(--accent);font-family:var(--mono);font-size:12px}
+.article .body a{color:var(--accent);text-decoration:underline;word-break:break-all}
+.crumb{font-size:12px;color:var(--muted);margin-bottom:18px;font-family:var(--mono)}
+.crumb a:hover{color:var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;padding:14px 18px;border:1px solid var(--border2);border-radius:10px;
+ background:var(--solid);font-size:13px;color:var(--soft)}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager .nx{text-align:right}
+.cta{margin-top:26px;padding:18px 20px;border:1px solid var(--border);border-radius:10px;
+ background:var(--chip);font-size:13px;color:var(--soft);line-height:1.8}
+.cta a{color:var(--accent);text-decoration:underline}
+.foot{color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:34px;padding:26px 0 50px}
+.empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}
+ .article .body{font-size:14px}.pager a{min-width:100%}}
+/* ---- 设计稿 05 号板：技术文章赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-ps-design-only{display:none!important}
+body.night .dy-ps-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .hero h1,.body.night .article h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(28px,3.4vw,44px);letter-spacing:-.02em}
+body.night .stat,body.night section.panel,body.night .card{border-radius:3px;border-color:#12303f}
+body.night .stat b{font-family:"CM Orbitron",sans-serif;font-weight:900}
+body.night .card h2,body.night .article .body h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .card .cat,body.night .card .meta,body.night .crumb,body.night .article .lead{font-family:"CM Mono",monospace}
+body.night .fchip{border-radius:2px;font-family:var(--mono)}
+body.night .article .body{border-left-color:#12303f}
+body.night .article .body th{font-family:"CM Mono",monospace}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="dyPsHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // ARTICLE · 引擎对比 · 3 MIN · 2026-12-10</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+<a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a><span class="spacer"></span>
+<a class="btn" href="/posts/">全部文章</a><a class="btn" href="/daily/">每日速递</a>
+<button class="btn" id="themeBtn" type="button">切换主题</button>
+<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/" class="">首页</a><a href="/daily/" class="">每日速递</a><a href="/rank/" class="">插件榜</a><a href="/data/" class="">开放数据</a><a href="/recipes/" class="">配方库</a><a href="/compare/" class="">对比矩阵</a><a href="/picker/" class="">选型罗盘</a><a href="/timeline/" class="">采纳时间线</a><a href="/coverage/" class="">版图缺口雷达</a><a href="/constellation/" class="">AI 版图星图</a><a href="/uptime/" class="">可用性账本</a><a href="/posts/" class="is-active">技术文章</a><a href="/tools/" class="">自研工具</a><a href="/learn/" class="">学习中心</a><a href="/about/" class="">关于</a></nav>
+</header>
+<div class="wrap">
+<section class="article">
+<div class="crumb"><a href="/">首页</a> / <a href="/posts/">技术文章</a> / 引擎对比 / oMLX vs sinter：115 到 215 tok/s，DFlash2 强在哪</div>
+<h1>oMLX vs sinter：115 到 215 tok/s，DFlash2 强在哪</h1>
+<div class="lead"><span>2026-12-10</span><span>· 引擎对比</span><span>· 3 min read</span><span class="tagx">oMLX</span><span class="tagx">sinter</span><span class="tagx">DFlash2</span></div>
+<div class="body">
+<blockquote>实测环境：Mac Studio M3 Ultra / 60 核 GPU / 256GB 统一内存<br>模型：Qwen4-35B-A3B + DFlash2 drafter（754MB，block=8）<br>测试日期：2026-12-10</blockquote>
+<h2>结论先行</h2>
+<p><strong>sinter 0.30.1 + DFlash2 实测 180–215 tok/s，比 oMLX 的 115.6 快近一倍。</strong></p>
+<p>但快不是白来的：oMLX 是图形界面 App，拖进去就能用；sinter 要手动写启动脚本、配 daemon、调防重复参数。</p>
+<h2>实测数据</h2>
+<div class="tbl"><table><thead><tr><th>引擎</th><th>单请求</th><th>JSON decode（峰值）</th><th>TTFT</th><th>内存</th></tr></thead><tbody><tr><td>oMLX 0.8.5 + MTP</td><td>115.6 tok/s</td><td>—</td><td>—</td><td>36GB</td></tr><tr><td><strong>sinter 0.30.1 + DFlash2</strong></td><td><strong>180 tok/s</strong></td><td><strong>215 tok/s</strong></td><td>~178ms</td><td>~36GB</td></tr></tbody></table></div>
+<p>sinter 缓存命中 99%，p50 TTFT 178ms。</p>
+<h2>代差在哪：MTP vs DFlash2</h2>
+<h3>MTP（oMLX 用的）</h3>
+<p>模型自带的预测头。Qwen4 的 MTP 头只有 1 层，一次猜 1 个 token，大模型验证。</p>
+<h3>DFlash2（sinter 用的）</h3>
+<p><strong>块扩散 drafter</strong>——一次猜一整块（block=8），大模型并行验证整块。猜对 8 个就收 8 个，猜错回滚。</p>
+<p>猜的块越大，并行度越高，速度上限越高。这就是 115 → 215 的来源。</p>
+<p><strong>关键点：两者都是无损的。</strong> 输出和不开投机解码完全一致，只是快慢差异。</p>
+<h2>代价是什么</h2>
+<h3>oMLX 的代价：速度天花板</h3>
+<p>MTP 头只有 1 层，猜 1 个验 1 个，上限就摆在那。官方同机基准 138.9（code_python profile），实际对话 105–139 波动。</p>
+<h3>sinter 的代价：配置复杂度</h3>
+<ul><li>要手动写 <code>daemon_start.py</code> 启动脚本</li><li>要配 <code>--frequency-penalty 0.1</code> 防乱码（下一篇文章细讲）</li><li>开机自启默认禁用，重启机器要手动拉起</li><li>没有图形界面，纯命令行</li></ul>
+<h2>怎么选</h2>
+<p><strong>选 oMLX，如果你：</strong></p>
+<ul><li>想要开箱即用，不想碰命令行</li><li>115 tok/s 够用（写代码、日常对话完全流畅）</li><li>内存紧张时还能开 PLE offload 省 13GB</li></ul>
+<p><strong>选 sinter，如果你：</strong></p>
+<ul><li>追求 180+ tok/s 的极致速度</li><li>愿意花一次时间配好 daemon</li><li>主要跑长文本 / Agent 场景（TTFT 178ms 很重要）</li></ul>
+<h2>sinter 启动命令（已固化）</h2>
+<pre><code>cd ~/workspace/sinter &amp;&amp; SINTER_NO_PROXY=1 python3 daemon_start.py start dflash</code></pre>
+<p>实际进程参数：</p>
+<pre><code>--dflash ~/Models/Qwen4-Dflash2
+--kv-int8
+--presence-penalty 1.5
+--frequency-penalty 0.1
+--max-seq 1048576</code></pre>
+<p><code>--frequency-penalty 0.1</code> 是防乱码的关键，下一篇专门讲。</p>
+<hr>
+<p><em>本文数据来自真实实测。完整实测数据与配置模板见 cyberMap（<a href="https://cybermap.halo26812.eu.org/）。" target="_blank" rel="noopener">https://cybermap.halo26812.eu.org/）。</a></em></p>
+</div>
+<div class="pager"><a href="/posts/02-Ollama-vs-oMLX/">← 上一篇：Ollama vs oMLX：同一个模型，为什么差出 45 tok/s？</a><a class="nx" href="/posts/04-llama-cpp-why-dropped/">下一篇：llama.cpp 为什么被淘汰：90 tok/s 但内存涨到 49GB →</a></div>
+<div class="cta">这篇实测的完整数据与配置模板、以及每天新收录的 AI 项目与验证回执，都在 cyberMap：<a href="/daily/">每日速递</a> · <a href="/data/">开放数据</a> · <a href="/learn/">学习中心</a></div>
+</section>
+<section class="foot">技术文章为原创实测，结论与数据可复算；与每日速递的收录流水、开放数据的结构化目录彼此独立。</section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';apply();
+  });
+})();
+</script>
+</body>
+</html>

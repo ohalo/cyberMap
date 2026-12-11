@@ -56,7 +56,7 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     """收集 URL 清单。返回 (url 记录, 警告, 分类计数)。"""
     urls: list[dict] = []
     warnings: list[str] = []
-    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "constellation": 0, "uptime": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0}
+    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "constellation": 0, "uptime": 0, "posts": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0}
 
     def add(path: str, src: Path, priority: str, freq: str, kind: str):
         if not src.is_file():
@@ -93,6 +93,14 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     add("/constellation/", repo / "source/constellation/index.html", "0.7", "daily", "constellation")
     # 站点可用性账本 /uptime/，由 build_uptime.py 从每周健康快照累积生成
     add("/uptime/", repo / "source/uptime/index.html", "0.7", "daily", "uptime")
+    # 技术文章 /posts/：列表页 + 每篇详情页（由 build_posts.py 从 source/_data/posts 渲染）
+    posts_root = repo / "source" / "posts"
+    if (posts_root / "index.html").is_file():
+        add("/posts/", posts_root / "index.html", "0.7", "weekly", "posts")
+        for post in sorted(posts_root.iterdir()):
+            if post.is_dir() and (post / "index.html").is_file():
+                add("/posts/" + post.name + "/", post / "index.html",
+                    "0.6", "monthly", "posts")
     # 自研小工具：列表页 + 每个工具的详情页（静态手写，不随每日流水线重建）
     add("/tools/", repo / "source/tools/index.html", "0.7", "monthly", "tools")
     add("/tools/syscontrol/", repo / "source/tools/syscontrol/index.html", "0.7", "monthly", "tools")
