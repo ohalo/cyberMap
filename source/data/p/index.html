@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单站证据护照索引 · cyberMap</title>
+<meta name="description" content="cyberMap 全站 AI 工具与开源项目的单站证据护照索引：每站一页，聚合收录、核验、健康与上游变更证据链。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/data/p/">
+<style>@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --online:#16a34a;--idle:#d97706;--bad:#dc2626;
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --online:#39ff88;--idle:#ffb020;--bad:#ff2ea6;
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:46px 0 22px}
+.crumb{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:14px}
+.crumb a{color:var(--accent)}
+.hero h1{margin:0 0 10px;font-size:28px;font-weight:600;letter-spacing:-.02em;word-break:break-word}
+.hero .desc{margin:0 0 16px;color:var(--soft);font-size:15px;max-width:760px}
+.metabar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:3px 11px;border-radius:20px;
+ border:1px solid var(--border2);background:var(--solid);font-size:12px;color:var(--soft)}
+.pill.accent{color:var(--accent);border-color:var(--accent)}
+.pill.ok{color:var(--online);border-color:var(--online)}
+.pill.idle{color:var(--idle);border-color:var(--idle)}
+.pill.bad{color:var(--bad);border-color:var(--bad)}
+.badge-box{margin:6px 0 4px}
+.badge-box img,.badge-box svg{max-width:100%;height:auto;border-radius:5px}
+.badge-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+.canonical{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all;
+ margin-top:10px}
+.canonical code{color:var(--accent)}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:20px 22px;margin:0 0 20px}
+.panel h2{font-size:18px;margin:0 0 6px;font-weight:600}
+.panel .note{margin:0 0 14px;color:var(--muted);font-size:12px}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.kv .row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--border);
+ padding:7px 0;font-size:13px}
+.kv .row .k{color:var(--muted);font-family:var(--mono);font-size:12px;white-space:nowrap}
+.kv .row .v{color:var(--text);text-align:right;word-break:break-word}
+.kv .row .v a{color:var(--accent)}
+.timeline{position:relative;margin:6px 0 0;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:6px;top:4px;bottom:4px;width:2px;
+ background:var(--border2)}
+.tl-item{position:relative;padding:0 0 16px 14px}
+.tl-item::before{content:"";position:absolute;left:-20px;top:5px;width:11px;height:11px;
+ border-radius:50%;border:2px solid var(--accent);background:var(--solid)}
+.tl-item.k-adopt::before{border-color:var(--accent2)}
+.tl-item.k-verify::before{border-color:var(--online)}
+.tl-item.k-health::before{border-color:var(--idle)}
+.tl-item .tl-date{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.tl-item .tl-label{font-weight:600;font-size:13px;margin:1px 0}
+.tl-item .tl-detail{font-size:12.5px;color:var(--soft)}
+.empty{padding:20px;text-align:center;color:var(--muted);font-size:13px;
+ border:1px dashed var(--border2);border-radius:10px}
+.foot{padding:28px 0 48px;color:var(--muted);font-size:12px;border-top:1px solid var(--border);
+ margin-top:26px}
+@media(max-width:680px){.kv{grid-template-columns:1fr}}
+/* ---- 设计稿 05 号板：证据护照赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-pa-design-only{display:none!important}
+body.night .dy-pa-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .btn:hover{color:var(--accent2);border-color:var(--accent2)}
+body.night .crumb{font-family:var(--mono)}
+body.night .hero h1{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:900;
+ font-size:clamp(26px,3.2vw,40px);letter-spacing:-.02em}
+body.night .pill{border-radius:2px;font-family:var(--mono);font-size:11px;letter-spacing:.04em}
+body.night section.panel{border-radius:3px;border-color:#12303f}
+body.night .panel h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .panel h2::before{content:"// ";color:var(--accent2);font-family:var(--mono)}
+body.night .kv .row .k,body.night .tl-item .tl-date{font-family:var(--mono)}
+body.night .tl-item::before{border-radius:0}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--border)}
+th{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}
+td.mono{font-family:var(--mono);font-size:11px;color:var(--accent)}
+td a{color:var(--accent)}
+.search{margin:0 0 16px}
+.search input{width:100%;padding:10px 14px;border:1px solid var(--border2);border-radius:10px;
+ background:var(--solid);color:var(--text);font-size:14px}
+</style>
+<link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-pa-design-only cm-u-hud cm-u-only" id="dyPaHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION DATA-PASSPORT INDEX · 417 PAGES</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+  <div class="brand">cyberMap / data / passport</div>
+  <a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+  <nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/">首页</a><a href="/daily/">每日速递</a><a href="/rank/">插件榜</a><a href="/data/" class="is-active">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a><a href="/picker/">选型罗盘</a><a href="/timeline/">采纳时间线</a><a href="/coverage/">版图缺口雷达</a><a href="/constellation/">AI 版图星图</a><a href="/uptime/">可用性账本</a><a href="/posts/">技术文章</a><a href="/tools/">自研工具</a><a href="/learn/">学习中心</a><a href="/about/">关于</a></nav>
+  <div class="spacer"></div>
+  <span class="cm-u-util">
+  <a class="btn" href="/data/">开放数据</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+  </span>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="crumb"><a href="/data/">开放数据</a> / 证据护照索引</div>
+    <h1>单站证据护照索引</h1>
+    <p class="desc">每个站内项目一页静态护照：把收录、核验、健康复检与上游变更四段证据编排成时间线，并附可嵌入的 SVG 徽章与 canonical 地址。全部读自站内既有证据，零新增网络探测。</p>
+    <div class="metabar">
+      <span class="pill accent">417 个护照页</span>
+      <span class="pill">259 个带核验证据</span>
+      <span class="pill">402 个带健康记录</span>
+      <span class="pill">106 个带上游跟踪</span>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>护照列表</h2>
+    <p class="note">按分类排序。也可在 <code>sites.json</code> 里读每条的 <code>passport_url</code> 字段直达。</p>
+    <div class="search"><input id="paSearch" type="search" placeholder="筛选名称 / 分类 / slug…"></div>
+    <table id="paTable">
+      <thead><tr><th>站点</th><th>分类</th><th>核验</th><th>slug</th></tr></thead>
+      <tbody>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3efa02efb5ee1d9c6c44/">Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集</a></td><td>大语言模型</td><td>—</td><td class="mono">3efa02efb5ee1d9c6c44</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0e6f2c61472dc9512402/">DeepSeek</a></td><td>大语言模型</td><td>—</td><td class="mono">0e6f2c61472dc9512402</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8e4ce5bf5aa1e6727ca3/">Groq</a></td><td>大语言模型</td><td>—</td><td class="mono">8e4ce5bf5aa1e6727ca3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2597a44c6fdf58d8466d/">Kimi API 开放平台</a></td><td>大语言模型</td><td>已核验</td><td class="mono">2597a44c6fdf58d8466d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e844197d371eef7cfc59/">MiniGPT-4</a></td><td>大语言模型</td><td>—</td><td class="mono">e844197d371eef7cfc59</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7cc774cebd780cc6fc21/">OpenLMLab/MOSS</a></td><td>大语言模型</td><td>—</td><td class="mono">7cc774cebd780cc6fc21</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/be0556e48acd3cb0bb63/">OpenRouter</a></td><td>大语言模型</td><td>—</td><td class="mono">be0556e48acd3cb0bb63</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/84c0a2c80e935ec689cb/">Qwen</a></td><td>大语言模型</td><td>—</td><td class="mono">84c0a2c80e935ec689cb</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c73d9dd306c46c6d0b47/">Replicate</a></td><td>大语言模型</td><td>—</td><td class="mono">c73d9dd306c46c6d0b47</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/019ef6cffa40993190d5/">THUDM/ChatGLM-6B</a></td><td>大语言模型</td><td>—</td><td class="mono">019ef6cffa40993190d5</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/91ca4a2d96e6b911a01c/">Together AI</a></td><td>大语言模型</td><td>—</td><td class="mono">91ca4a2d96e6b911a01c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c529a388d4370bb653cc/">bilibili/Index-Translate</a></td><td>大语言模型</td><td>已核验</td><td class="mono">c529a388d4370bb653cc</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/93fb88f815e0f8ea3d62/">facebookresearch/llama</a></td><td>大语言模型</td><td>—</td><td class="mono">93fb88f815e0f8ea3d62</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d19f2e8d421b178e0b9c/">higurashi-ai/Haru</a></td><td>大语言模型</td><td>已核验</td><td class="mono">d19f2e8d421b178e0b9c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/72f4514207dc6d1a98fd/">lamini-ai/lamini</a></td><td>大语言模型</td><td>—</td><td class="mono">72f4514207dc6d1a98fd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2a95e989efc8e7b065fe/">lm-sys/FastChat</a></td><td>大语言模型</td><td>—</td><td class="mono">2a95e989efc8e7b065fe</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ac9699ad1150dbf8dedf/">microsoft/VibeVoice</a></td><td>大语言模型</td><td>已核验</td><td class="mono">ac9699ad1150dbf8dedf</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d4e373ceafefb3899d43/">中文LLaMA&amp;Alpaca大语言模型</a></td><td>大语言模型</td><td>—</td><td class="mono">d4e373ceafefb3899d43</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7512f977ca8ebde475fa/">智谱 AI</a></td><td>大语言模型</td><td>—</td><td class="mono">7512f977ca8ebde475fa</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5a74e269d5966d75bf92/">魔搭 ModelScope</a></td><td>大语言模型</td><td>—</td><td class="mono">5a74e269d5966d75bf92</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e7ba6c9545892afc4e74/">0xPlaygrounds/rig</a></td><td>智能体框架</td><td>已核验</td><td class="mono">e7ba6c9545892afc4e74</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0b0067465c7a66a349fb/">54yyyu/zotero-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">0b0067465c7a66a349fb</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d568b5d896d408a4771f/">AgnesAI-Labs/agnes-harness</a></td><td>智能体框架</td><td>已核验</td><td class="mono">d568b5d896d408a4771f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/06d5b76906d4f60e454d/">Ar9av/obsidian-wiki</a></td><td>智能体框架</td><td>已核验</td><td class="mono">06d5b76906d4f60e454d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8f3bd799f1bbfe6ae0c8/">BaaRai/ARTEX</a></td><td>智能体框架</td><td>已核验</td><td class="mono">8f3bd799f1bbfe6ae0c8</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8d4f095f9a94aa2dbcf7/">ChesterRa/cccc</a></td><td>智能体框架</td><td>已核验</td><td class="mono">8d4f095f9a94aa2dbcf7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1dd761cb6975331d62f2/">ChromeDevTools/chrome-devtools-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">1dd761cb6975331d62f2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9d267f07078df32b7ceb/">CopilotKit/CopilotKit</a></td><td>智能体框架</td><td>已核验</td><td class="mono">9d267f07078df32b7ceb</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/05c3d557da6742628e2f/">Cotal-AI/Cotal</a></td><td>智能体框架</td><td>已核验</td><td class="mono">05c3d557da6742628e2f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3e20881c0a07fc5eec55/">DIYgod/Pinky</a></td><td>智能体框架</td><td>已核验</td><td class="mono">3e20881c0a07fc5eec55</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1a561276db079d9accf6/">EL4CTEO/rust-blender-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">1a561276db079d9accf6</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e0458b3ae3695949bbce/">EvoMap/evolver</a></td><td>智能体框架</td><td>已核验</td><td class="mono">e0458b3ae3695949bbce</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/26c78d6219df2782ecb3/">Get-Concord-AI/concord-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">26c78d6219df2782ecb3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5ae43d85de2f36c21255/">HKUDS/Game-Anything</a></td><td>智能体框架</td><td>已核验</td><td class="mono">5ae43d85de2f36c21255</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f49b3bb7b4fc6b4fb651/">HKUDS/nanobot</a></td><td>智能体框架</td><td>已核验</td><td class="mono">f49b3bb7b4fc6b4fb651</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/94ac1b56224a3ffe61c9/">INK-Q/agy-fast</a></td><td>智能体框架</td><td>已核验</td><td class="mono">94ac1b56224a3ffe61c9</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7678e8fee2e6fbbd19dd/">Leonxlnx/taste-skill</a></td><td>智能体框架</td><td>已核验</td><td class="mono">7678e8fee2e6fbbd19dd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e8b5953767b9ac93b77d/">LnYo-Cly/ai4j</a></td><td>智能体框架</td><td>已核验</td><td class="mono">e8b5953767b9ac93b77d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/59d1be1fc8d5efd130f3/">NVIDIA/OpenShell</a></td><td>智能体框架</td><td>已核验</td><td class="mono">59d1be1fc8d5efd130f3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/49e6434c81fc4a316c90/">NVIDIA/SkillEvaluator</a></td><td>智能体框架</td><td>已核验</td><td class="mono">49e6434c81fc4a316c90</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/84f2b6b959777aeb5cac/">Nasiko-Labs/nasiko</a></td><td>智能体框架</td><td>已核验</td><td class="mono">84f2b6b959777aeb5cac</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3978732bf45baa2a78f0/">Nimbleway/webrouter</a></td><td>智能体框架</td><td>已核验</td><td class="mono">3978732bf45baa2a78f0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9dd592cb493d03b27bc7/">Orkas-AI/Orkas</a></td><td>智能体框架</td><td>已核验</td><td class="mono">9dd592cb493d03b27bc7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/20fdf8242c4263cb73dc/">QwenLM/qwen-code</a></td><td>智能体框架</td><td>已核验</td><td class="mono">20fdf8242c4263cb73dc</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c65fc7444d65688eade2/">Tencent/LoopForge</a></td><td>智能体框架</td><td>已核验</td><td class="mono">c65fc7444d65688eade2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0f81b7aacd6cd9de9006/">aaif-goose/goose</a></td><td>智能体框架</td><td>已核验</td><td class="mono">0f81b7aacd6cd9de9006</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/62130df1ba3faa7ff587/">ag-ui-protocol/ag-ui</a></td><td>智能体框架</td><td>已核验</td><td class="mono">62130df1ba3faa7ff587</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/171e8c6b71b3356914e7/">apify/apify-mcp-server</a></td><td>智能体框架</td><td>已核验</td><td class="mono">171e8c6b71b3356914e7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/753432bce46c9e38bc82/">artokun/comfyui-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">753432bce46c9e38bc82</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cf269aa52cfcc05fb381/">browser-use/browser-use</a></td><td>智能体框架</td><td>已核验</td><td class="mono">cf269aa52cfcc05fb381</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/34569096b2fb1424dd10/">bytedance/deer-flow</a></td><td>智能体框架</td><td>已核验</td><td class="mono">34569096b2fb1424dd10</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/57e1609901b3d67c6f00/">cloudflare/security-audit-skill</a></td><td>智能体框架</td><td>已核验</td><td class="mono">57e1609901b3d67c6f00</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/51b9eb32789516ffcb9b/">conorbronsdon/avoid-ai-writing</a></td><td>智能体框架</td><td>已核验</td><td class="mono">51b9eb32789516ffcb9b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/bbcdb118d8b387d8b8c7/">deepseek-ai/deepseek-harness</a></td><td>智能体框架</td><td>已核验</td><td class="mono">bbcdb118d8b387d8b8c7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/10f39497be6b9bf0b59f/">deepseek-ai/dsh-superagent-prototype</a></td><td>智能体框架</td><td>已核验</td><td class="mono">10f39497be6b9bf0b59f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ecacb08a8b321f74ef57/">didi/helixharness</a></td><td>智能体框架</td><td>已核验</td><td class="mono">ecacb08a8b321f74ef57</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/70c39ee7a9e47bc6f11d/">eduwxyz/tucano</a></td><td>智能体框架</td><td>已核验</td><td class="mono">70c39ee7a9e47bc6f11d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d3649e267ce011342f09/">erkamyaman/safe-anything</a></td><td>智能体框架</td><td>已核验</td><td class="mono">d3649e267ce011342f09</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9bd7d227d8ef32d5d788/">ethanplusai/designtaste</a></td><td>智能体框架</td><td>已核验</td><td class="mono">9bd7d227d8ef32d5d788</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/013c7710c18f90cafa69/">get-bb/bb</a></td><td>智能体框架</td><td>已核验</td><td class="mono">013c7710c18f90cafa69</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5d2d748fdd770cd5bbb7/">google-gemini/gemini-cli</a></td><td>智能体框架</td><td>已核验</td><td class="mono">5d2d748fdd770cd5bbb7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6f58dec877a50ae87787/">hindsightai/hindsight</a></td><td>智能体框架</td><td>已核验</td><td class="mono">6f58dec877a50ae87787</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/55d06efe3c8bb364a875/">iflytek/skillhub</a></td><td>智能体框架</td><td>已核验</td><td class="mono">55d06efe3c8bb364a875</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6ad6885e21cfca6b83d2/">jzjzzzzzzz/agent-me</a></td><td>智能体框架</td><td>已核验</td><td class="mono">6ad6885e21cfca6b83d2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b38ce2d642a310c13618/">kajisho5/ffmpeg-skill</a></td><td>智能体框架</td><td>已核验</td><td class="mono">b38ce2d642a310c13618</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/873dcfcbebd7bf581e65/">kvcache-ai/AgentENV</a></td><td>智能体框架</td><td>已核验</td><td class="mono">873dcfcbebd7bf581e65</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/df44fdfd444c32efd38f/">langchain-ai/langchain</a></td><td>智能体框架</td><td>—</td><td class="mono">df44fdfd444c32efd38f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/366519b44c2a7b2f7a4d/">langflow-ai/langflow</a></td><td>智能体框架</td><td>已核验</td><td class="mono">366519b44c2a7b2f7a4d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fd64bc35d3213fa34013/">langgenius/dify</a></td><td>智能体框架</td><td>—</td><td class="mono">fd64bc35d3213fa34013</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1589247f1bbf86b21d67/">mastra-ai/mastra</a></td><td>智能体框架</td><td>已核验</td><td class="mono">1589247f1bbf86b21d67</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3b6ea50e8c48f9d739d4/">mem0ai/mem0</a></td><td>智能体框架</td><td>已核验</td><td class="mono">3b6ea50e8c48f9d739d4</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cca4021de26dd2e6f0cf/">microsoft/FreeHand</a></td><td>智能体框架</td><td>已核验</td><td class="mono">cca4021de26dd2e6f0cf</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5fdb15ba5d496b2c0fce/">mobile-next/mobile-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">5fdb15ba5d496b2c0fce</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/05e97613c14b687d846b/">mrexodia/ida-pro-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">05e97613c14b687d846b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/39f436f048558b3d921c/">mromidev/claude-animated-shorts</a></td><td>智能体框架</td><td>已核验</td><td class="mono">39f436f048558b3d921c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a2120a42ffb71c9618ab/">mvanhorn/cli-printing-press</a></td><td>智能体框架</td><td>已核验</td><td class="mono">a2120a42ffb71c9618ab</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/768cda9a02e7b1732406/">mvanhorn/last30days-skill</a></td><td>智能体框架</td><td>已核验</td><td class="mono">768cda9a02e7b1732406</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ba28d566dcf9c817f872/">n8n-io/n8n</a></td><td>智能体框架</td><td>已核验</td><td class="mono">ba28d566dcf9c817f872</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b818ffe15c133aa5e5e0/">nanocodexyz/nanocode</a></td><td>智能体框架</td><td>已核验</td><td class="mono">b818ffe15c133aa5e5e0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cd6fd5aac47247dfab1d/">omnigent-ai/omnigent</a></td><td>智能体框架</td><td>已核验</td><td class="mono">cd6fd5aac47247dfab1d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8549c3e4378950524bc3/">openai/mcpfs</a></td><td>智能体框架</td><td>已核验</td><td class="mono">8549c3e4378950524bc3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f43ceffea568ebee2360/">openclaw/openclaw</a></td><td>智能体框架</td><td>—</td><td class="mono">f43ceffea568ebee2360</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7bd5297589406b033c86/">pydantic/pydantic-ai</a></td><td>智能体框架</td><td>已核验</td><td class="mono">7bd5297589406b033c86</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0c2c5b9a4eb785324861/">qybaihe/bla</a></td><td>智能体框架</td><td>已核验</td><td class="mono">0c2c5b9a4eb785324861</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/659f7a27e01312d868d2/">rocketride-org/rocketride-server</a></td><td>智能体框架</td><td>已核验</td><td class="mono">659f7a27e01312d868d2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/732cb529f9e276550105/">ruvnet/ruflo</a></td><td>智能体框架</td><td>已核验</td><td class="mono">732cb529f9e276550105</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/eb91946ecbe16d767539/">simplexai-labs/linger</a></td><td>智能体框架</td><td>已核验</td><td class="mono">eb91946ecbe16d767539</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9f240ab4165e386d1732/">southleft/figma-console-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">9f240ab4165e386d1732</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/31d84d7613fdb22cadc0/">stickerdaniel/linkedin-mcp-server</a></td><td>智能体框架</td><td>已核验</td><td class="mono">31d84d7613fdb22cadc0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/12bf57a34d54731a3e02/">taylorwilsdon/google_workspace_mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">12bf57a34d54731a3e02</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ae427be50ce5d6035176/">thesysdev/openui</a></td><td>智能体框架</td><td>已核验</td><td class="mono">ae427be50ce5d6035176</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/bfa5fd538bf7a7b20292/">thirdlayerinc/autoagent</a></td><td>智能体框架</td><td>已核验</td><td class="mono">bfa5fd538bf7a7b20292</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5d49b378364e4818c7d1/">trpc-group/trpc-agent-go</a></td><td>智能体框架</td><td>已核验</td><td class="mono">5d49b378364e4818c7d1</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3f274de57e45c2ca8146/">vercel-labs/agent-browser</a></td><td>智能体框架</td><td>已核验</td><td class="mono">3f274de57e45c2ca8146</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/885299c2ed9802de3746/">vercel-labs/agent-desktop</a></td><td>智能体框架</td><td>已核验</td><td class="mono">885299c2ed9802de3746</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5f1b24b5e5f20bd2088b/">vercel-labs/ui</a></td><td>智能体框架</td><td>已核验</td><td class="mono">5f1b24b5e5f20bd2088b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/96cad5ce54506b8f3b40/">vstorm-co/agenticos</a></td><td>智能体框架</td><td>已核验</td><td class="mono">96cad5ce54506b8f3b40</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c0f9e0924a06cdb96d93/">w01fb0ss/PiBot</a></td><td>智能体框架</td><td>已核验</td><td class="mono">c0f9e0924a06cdb96d93</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7b20f30c8992d66ea0dd/">w1ccc/sap-data-mcp</a></td><td>智能体框架</td><td>已核验</td><td class="mono">7b20f30c8992d66ea0dd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/662fa48198038a690a48/">withcoral/coral</a></td><td>智能体框架</td><td>已核验</td><td class="mono">662fa48198038a690a48</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/61ff88c74b9b04849492/">wrong-nebula/forma</a></td><td>智能体框架</td><td>已核验</td><td class="mono">61ff88c74b9b04849492</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/bb163cd7b832ea11346c/">zj-unicom-ai/UniEmployee</a></td><td>智能体框架</td><td>已核验</td><td class="mono">bb163cd7b832ea11346c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3e828375fa81d67b4313/">Activepieces/activepieces</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">3e828375fa81d67b4313</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6d94cb4293c34ddb4d21/">AutoGPT</a></td><td>智能体与自动化</td><td>—</td><td class="mono">6d94cb4293c34ddb4d21</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9c381860a2b4f36c48bd/">Cognee</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">9c381860a2b4f36c48bd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c2af81cd11cf799e118f/">Coze</a></td><td>智能体与自动化</td><td>—</td><td class="mono">c2af81cd11cf799e118f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/569617a04d2fc2b5e193/">CrewAI</a></td><td>智能体与自动化</td><td>—</td><td class="mono">569617a04d2fc2b5e193</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8970a87ce1c38ea6ea3f/">Dify</a></td><td>智能体与自动化</td><td>—</td><td class="mono">8970a87ce1c38ea6ea3f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/da8ccb54f302d7caa716/">Fairwai</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">da8ccb54f302d7caa716</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4c9f69aa37f21483c028/">Flowise</a></td><td>智能体与自动化</td><td>—</td><td class="mono">4c9f69aa37f21483c028</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/740be60563d19d0a0577/">HKUDS/CLI-Anything</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">740be60563d19d0a0577</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0999e5632ce222ff6f36/">HarnessMD/munder-difflin</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">0999e5632ce222ff6f36</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2d172a698c6b17bbe816/">LangChain</a></td><td>智能体与自动化</td><td>—</td><td class="mono">2d172a698c6b17bbe816</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/04f20f5afa1eeb60c28b/">Langflow</a></td><td>智能体与自动化</td><td>—</td><td class="mono">04f20f5afa1eeb60c28b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ee442ec787fae8736760/">LearningCircuit/local-deep-research</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">ee442ec787fae8736760</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f6df913aa0ba1161387e/">Tracer-Cloud/opensre</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">f6df913aa0ba1161387e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/58a5cfb448fa03ea069e/">Turbofy</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">58a5cfb448fa03ea069e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b78299c25b98fe411994/">Vricko</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">b78299c25b98fe411994</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8b8a7f287c0c01904ea4/">assafelovic/gpt-researcher</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">8b8a7f287c0c01904ea4</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8d7fcf38e3083fe81645/">avibe-bot/avibe</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">8d7fcf38e3083fe81645</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/820fd54c5c76a39485c5/">browseros-ai/BrowserOS</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">820fd54c5c76a39485c5</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/52746e5c7c5585c49f80/">ifixai-ai/iFixAi</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">52746e5c7c5585c49f80</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a626484bec48e83a6221/">iflytek/astron-rpa</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">a626484bec48e83a6221</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9b969a4d2a04c042a09a/">katanemo/plano</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">9b969a4d2a04c042a09a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a2a6112a07267d62e61e/">n8n</a></td><td>智能体与自动化</td><td>—</td><td class="mono">a2a6112a07267d62e61e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6018556dc7b87133ca0c/">n8n-io/nod</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">6018556dc7b87133ca0c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7532e04a876f62c18ec7/">nightly-labs/openbot</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">7532e04a876f62c18ec7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1119c57199d4dfef6d75/">onehumanbeing/esp32-iphone-agent</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">1119c57199d4dfef6d75</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/193acb926bb9652f74b9/">rociiu/talorys</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">193acb926bb9652f74b9</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/41e9a0ed1e8a3c4dbe20/">the-open-agent/openagent</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">41e9a0ed1e8a3c4dbe20</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6685fd5bb45aa77202d6/">wangzan101/Mika</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">6685fd5bb45aa77202d6</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fcf1ea0db1fe7d0e285b/">xiaofang142/hivemtk</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">fcf1ea0db1fe7d0e285b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a79db1262c0869713942/">xuliang2024/wechat-notify-agent</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">a79db1262c0869713942</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1e7fab1f9cbe008de42d/">云策 Omni</a></td><td>智能体与自动化</td><td>已核验</td><td class="mono">1e7fab1f9cbe008de42d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/685d87cff3bc23735e68/">ChatGPT - 用GPT实现聊天机器人</a></td><td>对话与搜索</td><td>—</td><td class="mono">685d87cff3bc23735e68</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e6ee9eb782f08a7b3d59/">Claude</a></td><td>对话与搜索</td><td>—</td><td class="mono">e6ee9eb782f08a7b3d59</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/86dcf064c75f35818ab8/">DeepSeek 对话</a></td><td>对话与搜索</td><td>—</td><td class="mono">86dcf064c75f35818ab8</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f92a9057d54f0a24ab7c/">Denizen Blu One</a></td><td>对话与搜索</td><td>已核验</td><td class="mono">f92a9057d54f0a24ab7c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/bc047038b88c3cd09b17/">GlobalGPT</a></td><td>对话与搜索</td><td>已核验</td><td class="mono">bc047038b88c3cd09b17</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b6bf5dff184c3f311131/">Kimi</a></td><td>对话与搜索</td><td>—</td><td class="mono">b6bf5dff184c3f311131</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/65ffa0dd20caf4ca4159/">Phind</a></td><td>对话与搜索</td><td>—</td><td class="mono">65ffa0dd20caf4ca4159</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9596f49dc13f1093e4cd/">magpie</a></td><td>对话与搜索</td><td>已核验</td><td class="mono">9596f49dc13f1093e4cd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d377e5cdccdac8e486df/">miurla/morphic</a></td><td>对话与搜索</td><td>已核验</td><td class="mono">d377e5cdccdac8e486df</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/874289b9ed34d29f1e6a/">perplexity</a></td><td>对话与搜索</td><td>—</td><td class="mono">874289b9ed34d29f1e6a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/38fc2580c77a08f61892/">sqfcyily/deva</a></td><td>对话与搜索</td><td>已核验</td><td class="mono">38fc2580c77a08f61892</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c482971680ec61a7cfec/">webAI</a></td><td>对话与搜索</td><td>已核验</td><td class="mono">c482971680ec61a7cfec</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/96ef2b2bf6577799a90d/">天工 AI</a></td><td>对话与搜索</td><td>—</td><td class="mono">96ef2b2bf6577799a90d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/63e5a39d41db7fcaee59/">文心一言</a></td><td>对话与搜索</td><td>—</td><td class="mono">63e5a39d41db7fcaee59</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c7416bebb3b6b69327ad/">智谱清言</a></td><td>对话与搜索</td><td>—</td><td class="mono">c7416bebb3b6b69327ad</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0a541e025bd109626f46/">秘塔 AI 搜索</a></td><td>对话与搜索</td><td>—</td><td class="mono">0a541e025bd109626f46</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/97300c53a65f913b8c0d/">腾讯元宝</a></td><td>对话与搜索</td><td>—</td><td class="mono">97300c53a65f913b8c0d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/419d59b73f7d57691966/">讯飞星火</a></td><td>对话与搜索</td><td>—</td><td class="mono">419d59b73f7d57691966</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e37f94fec87cae5d9f60/">豆包</a></td><td>对话与搜索</td><td>—</td><td class="mono">e37f94fec87cae5d9f60</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0fb31da33ea9419b4cc7/">通义千问</a></td><td>对话与搜索</td><td>—</td><td class="mono">0fb31da33ea9419b4cc7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2ca847bcf764c9806faf/">AWS - codewhisperer</a></td><td>编程与开发</td><td>—</td><td class="mono">2ca847bcf764c9806faf</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2a10bfd014f575a798fb/">Bolt.new</a></td><td>编程与开发</td><td>—</td><td class="mono">2a10bfd014f575a798fb</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/28da1794e4fbe71d4545/">Codeium</a></td><td>编程与开发</td><td>—</td><td class="mono">28da1794e4fbe71d4545</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/15d9b48d922e3964df16/">Continue</a></td><td>编程与开发</td><td>—</td><td class="mono">15d9b48d922e3964df16</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/515211acafcb44efed3c/">Cursor</a></td><td>编程与开发</td><td>已核验</td><td class="mono">515211acafcb44efed3c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3cb99331b74e87d727d7/">GoogleChrome/modern-web-guidance-src</a></td><td>编程与开发</td><td>已核验</td><td class="mono">3cb99331b74e87d727d7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0740e79f66c515c4525f/">Hocoos</a></td><td>编程与开发</td><td>—</td><td class="mono">0740e79f66c515c4525f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8c63d92cc0fff3323b1c/">Lovable</a></td><td>编程与开发</td><td>—</td><td class="mono">8c63d92cc0fff3323b1c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/25ebc320bba057b8afed/">OpenHands/OpenHands</a></td><td>编程与开发</td><td>已核验</td><td class="mono">25ebc320bba057b8afed</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c7f8c2590f36831d6e56/">OrchestratorInc/agent-orchestrator</a></td><td>编程与开发</td><td>已核验</td><td class="mono">c7f8c2590f36831d6e56</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/94d99e74822644485838/">Qoder</a></td><td>编程与开发</td><td>已核验</td><td class="mono">94d99e74822644485838</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8adf3b0a0356943741c3/">Replit</a></td><td>编程与开发</td><td>—</td><td class="mono">8adf3b0a0356943741c3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a2d2884850478ce7b37c/">Sourcegraph Cody</a></td><td>编程与开发</td><td>—</td><td class="mono">a2d2884850478ce7b37c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a846ac2f194b46f8a635/">StackBlitz</a></td><td>编程与开发</td><td>—</td><td class="mono">a846ac2f194b46f8a635</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7b646b0ec081d06cb1c0/">Supermaven</a></td><td>编程与开发</td><td>—</td><td class="mono">7b646b0ec081d06cb1c0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/286f34d50081660daa7a/">TRAE</a></td><td>编程与开发</td><td>—</td><td class="mono">286f34d50081660daa7a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1c24a157284dc557b499/">Tabnine</a></td><td>编程与开发</td><td>—</td><td class="mono">1c24a157284dc557b499</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/44789e0ca6efc8a0611e/">TelePortHQ</a></td><td>编程与开发</td><td>—</td><td class="mono">44789e0ca6efc8a0611e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f1deff2e828f7eefeb17/">Testsy</a></td><td>编程与开发</td><td>已核验</td><td class="mono">f1deff2e828f7eefeb17</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/52a85a7560e43d5cbb1a/">The-PR-Agent/pr-agent</a></td><td>编程与开发</td><td>已核验</td><td class="mono">52a85a7560e43d5cbb1a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/85ad16cf158036249258/">Windsurf</a></td><td>编程与开发</td><td>—</td><td class="mono">85ad16cf158036249258</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/769164b4a13a2d887c3c/">alibaba/open-code-review</a></td><td>编程与开发</td><td>已核验</td><td class="mono">769164b4a13a2d887c3c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/952b79a1a3afa53f37f2/">github/gh-aw</a></td><td>编程与开发</td><td>已核验</td><td class="mono">952b79a1a3afa53f37f2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3e6af3d8c19db5cefddd/">mdiri-ai/SoduWork</a></td><td>编程与开发</td><td>已核验</td><td class="mono">3e6af3d8c19db5cefddd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e8534d9a38307ab32957/">microsoft/TokenEconomizer</a></td><td>编程与开发</td><td>已核验</td><td class="mono">e8534d9a38307ab32957</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/edd6f65e374ef5e3a5bf/">nexu-io/opengame</a></td><td>编程与开发</td><td>已核验</td><td class="mono">edd6f65e374ef5e3a5bf</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fa50ebc2e99687d35b67/">pbakaus/impeccable</a></td><td>编程与开发</td><td>已核验</td><td class="mono">fa50ebc2e99687d35b67</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/95b82545980523ad7500/">pierridotite/mobile-agent-testers</a></td><td>编程与开发</td><td>已核验</td><td class="mono">95b82545980523ad7500</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d652a80c20b9a796bbfb/">pingdotgg/t3code</a></td><td>编程与开发</td><td>已核验</td><td class="mono">d652a80c20b9a796bbfb</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1eae0d2f2f13f82b4879/">scanaislop/aislop</a></td><td>编程与开发</td><td>已核验</td><td class="mono">1eae0d2f2f13f82b4879</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cb551bb1b114de97e080/">thesysdev/open-intelligent-ui</a></td><td>编程与开发</td><td>已核验</td><td class="mono">cb551bb1b114de97e080</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6403e0fd52a64a92800e/">v0</a></td><td>编程与开发</td><td>—</td><td class="mono">6403e0fd52a64a92800e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/607f6f4ac41f3f009d09/">zhnt/loushang</a></td><td>编程与开发</td><td>已核验</td><td class="mono">607f6f4ac41f3f009d09</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5607872242e21a21a5f7/">0xShug0/audio.cpp</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">5607872242e21a21a5f7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e8fd19d3c304ec2460c0/">AUTOMATIC1111/stable-diffusion-webui</a></td><td>推理与训练框架</td><td>—</td><td class="mono">e8fd19d3c304ec2460c0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/18424463dfc4297a3cf9/">Edge0-AI/Edge0</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">18424463dfc4297a3cf9</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c6a713a12b8a82880f51/">FareedKhan-dev/kimi-k3-in-c</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">c6a713a12b8a82880f51</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e6664656286193d01450/">Interactive-Active-AI/NextTransformer</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">e6664656286193d01450</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/eccfbb001977b7ec2346/">InternLM/lmdeploy</a></td><td>推理与训练框架</td><td>—</td><td class="mono">eccfbb001977b7ec2346</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2a0662c2ca2c5b38373e/">JustVugg/colibri</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">2a0662c2ca2c5b38373e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6d2eedd2f90bdf6e0d96/">NVIDIA-NeMo/Switchyard</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">6d2eedd2f90bdf6e0d96</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d5ba3cbdf5a7c9c8c034/">NVIDIA/TensorRT-LLM</a></td><td>推理与训练框架</td><td>—</td><td class="mono">d5ba3cbdf5a7c9c8c034</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fcf12818f519e0f778ef/">Ollama</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">fcf12818f519e0f778ef</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e7e63e57288dd5f134b6/">RigSpark</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">e7e63e57288dd5f134b6</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3b8a864aff081d9b0fa3/">RunanywhereAI/trnrt</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">3b8a864aff081d9b0fa3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a3324cb4a5e1c8ed2176/">alesha-pro/llm.asm</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">a3324cb4a5e1c8ed2176</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/882eef071621afdcbd68/">algorithmicsuperintelligence/optillm</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">882eef071621afdcbd68</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4de75439b6594966869b/">cactus-compute/cactus</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">4de75439b6594966869b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/86ec7e5d850889bea842/">comfyanonymous/ComfyUI</a></td><td>推理与训练框架</td><td>—</td><td class="mono">86ec7e5d850889bea842</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1b6d7a539816c949b779/">deepseek-ai/DeepInfer</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">1b6d7a539816c949b779</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e64b71a86ad48216965d/">eliasbiondo/antirion</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">e64b71a86ad48216965d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d5081e47dff66134b876/">flashml-org/FreeToken</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">d5081e47dff66134b876</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/de71191f9f44a5d0685d/">ggml-org/llama.cpp</a></td><td>推理与训练框架</td><td>—</td><td class="mono">de71191f9f44a5d0685d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c69b63a898a4035b99ea/">ggml-org/whisper.cpp</a></td><td>推理与训练框架</td><td>—</td><td class="mono">c69b63a898a4035b99ea</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b190c13937bb44b3039f/">gufo-org/gufo</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">b190c13937bb44b3039f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b2ef51a147c5e82fcdce/">huawei-csl/MACaQ</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">b2ef51a147c5e82fcdce</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/443ea9329e449623aefe/">huggingface/transformers</a></td><td>推理与训练框架</td><td>—</td><td class="mono">443ea9329e449623aefe</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/84f2ab37d351f077474f/">jesdga95/basalt</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">84f2ab37d351f077474f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3b240d3ecbe7d4559886/">jingyaogong/minimind</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">3b240d3ecbe7d4559886</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/da8bc3914a8ce47f2b5e/">jundot/omlx</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">da8bc3914a8ce47f2b5e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d67b5b2652944c8f7b4c/">microsoft/DeepSpeed</a></td><td>推理与训练框架</td><td>—</td><td class="mono">d67b5b2652944c8f7b4c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/89b5a675f6aa77ea33ff/">mw00/project-maya</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">89b5a675f6aa77ea33ff</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7d1181ecc8e9aa8135b2/">nihui/h3-ncnn-vulkan</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">7d1181ecc8e9aa8135b2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e2a0ee469388dd150d5e/">ollama/ollama</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">e2a0ee469388dd150d5e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b09cac1ce23d0032fff7/">opensetlabs/openset-llm</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">b09cac1ce23d0032fff7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4fa69ac4fc2a5cc67608/">pytorch/pytorch</a></td><td>推理与训练框架</td><td>—</td><td class="mono">4fa69ac4fc2a5cc67608</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d62363084ffeab90263b/">raullenchai/Rapid-MLX</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">d62363084ffeab90263b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/80154178741f75d1091b/">sgl-project/sglang</a></td><td>推理与训练框架</td><td>—</td><td class="mono">80154178741f75d1091b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0c03c5b6414c2b101063/">shootthesound/Fizgig</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">0c03c5b6414c2b101063</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/472ecdf388776b751421/">sous-labs/songe</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">472ecdf388776b751421</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d9098f7bc351c03fd8fc/">sybil-solutions/inference-optimisation-skill</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">d9098f7bc351c03fd8fc</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/de72488bc1c490cc0208/">timmyy123/LLM-Hub</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">de72488bc1c490cc0208</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8f1be69c2327365d4c4c/">unslothai/unsloth</a></td><td>推理与训练框架</td><td>已核验</td><td class="mono">8f1be69c2327365d4c4c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/da08aec903759e77e9a3/">vllm-project/vllm</a></td><td>推理与训练框架</td><td>—</td><td class="mono">da08aec903759e77e9a3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1265e6b40f590c757007/">Adobe Firefly</a></td><td>图像与设计</td><td>—</td><td class="mono">1265e6b40f590c757007</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/be406885eaf835191502/">AppIcons.ai</a></td><td>图像与设计</td><td>—</td><td class="mono">be406885eaf835191502</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0a16919c904b58577b52/">Canva</a></td><td>图像与设计</td><td>—</td><td class="mono">0a16919c904b58577b52</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b579490d4b162e0be35b/">Hydrilla</a></td><td>图像与设计</td><td>已核验</td><td class="mono">b579490d4b162e0be35b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/579b63f2e250597bc0a5/">MerchantFloor</a></td><td>图像与设计</td><td>已核验</td><td class="mono">579b63f2e250597bc0a5</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c1b192eb757ee3b4b20a/">Midjourney</a></td><td>图像与设计</td><td>—</td><td class="mono">c1b192eb757ee3b4b20a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b163438f228df689f3e1/">Oldcircle/geo-sleuth</a></td><td>图像与设计</td><td>已核验</td><td class="mono">b163438f228df689f3e1</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ae1f70fa00f4f031397d/">OpenMOSS/MOSS-Image</a></td><td>图像与设计</td><td>已核验</td><td class="mono">ae1f70fa00f4f031397d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f18cd0f03093b327c2dd/">Planet AI</a></td><td>图像与设计</td><td>已核验</td><td class="mono">f18cd0f03093b327c2dd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/36a7b80c94f04c51d33d/">Recraft</a></td><td>图像与设计</td><td>—</td><td class="mono">36a7b80c94f04c51d33d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b10e659fdc3afc9fed04/">Remove.bg</a></td><td>图像与设计</td><td>—</td><td class="mono">b10e659fdc3afc9fed04</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d5e5bd940d6ef1f9199e/">Scenetra</a></td><td>图像与设计</td><td>已核验</td><td class="mono">d5e5bd940d6ef1f9199e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1170abef853beca37261/">Segment Anything | Meta AI</a></td><td>图像与设计</td><td>—</td><td class="mono">1170abef853beca37261</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1336160b03a2ad058f9a/">Stability AI</a></td><td>图像与设计</td><td>—</td><td class="mono">1336160b03a2ad058f9a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8a676c93b43a3e979513/">StockImg.ai</a></td><td>图像与设计</td><td>—</td><td class="mono">8a676c93b43a3e979513</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2279a7b70c326216343e/">Upscayl</a></td><td>图像与设计</td><td>—</td><td class="mono">2279a7b70c326216343e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d0672d3058a37da48100/">YouArt</a></td><td>图像与设计</td><td>已核验</td><td class="mono">d0672d3058a37da48100</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/faa6443d41d842b2dc15/">aldegad/sprite-gen</a></td><td>图像与设计</td><td>已核验</td><td class="mono">faa6443d41d842b2dc15</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c20ef04d11ba11772826/">invoke-ai/InvokeAI</a></td><td>图像与设计</td><td>已核验</td><td class="mono">c20ef04d11ba11772826</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3709d213185afe226e38/">scenario-labs/blender-plugin</a></td><td>图像与设计</td><td>已核验</td><td class="mono">3709d213185afe226e38</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8d5c117a65172c68a49c/">即梦 AI</a></td><td>图像与设计</td><td>—</td><td class="mono">8d5c117a65172c68a49c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3b3788c4ac686e42b977/">AIHub</a></td><td>AI 导航站</td><td>—</td><td class="mono">3b3788c4ac686e42b977</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/37ec4947c96da26f0b0e/">AIbase</a></td><td>AI 导航站</td><td>—</td><td class="mono">37ec4947c96da26f0b0e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b1858d74d8b01e7d2281/">AI工具集导航</a></td><td>AI 导航站</td><td>—</td><td class="mono">b1858d74d8b01e7d2281</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/840b2f7bfc79de94eba7/">Future Tools</a></td><td>AI 导航站</td><td>—</td><td class="mono">840b2f7bfc79de94eba7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/bcd5d28c21b6085cecfc/">Futurepedia</a></td><td>AI 导航站</td><td>—</td><td class="mono">bcd5d28c21b6085cecfc</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4da3cdb9f570d2956019/">There&#x27;s An AI For That</a></td><td>AI 导航站</td><td>—</td><td class="mono">4da3cdb9f570d2956019</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/12579c13e05ba10fd5ee/">Toolify</a></td><td>AI 导航站</td><td>—</td><td class="mono">12579c13e05ba10fd5ee</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/43e3a20d95f0de58e63f/">TopAI.tools</a></td><td>AI 导航站</td><td>—</td><td class="mono">43e3a20d95f0de58e63f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d0bf2419cfd1b9e7f285/">发现最酷的互联网产品工具和智能神器!</a></td><td>AI 导航站</td><td>—</td><td class="mono">d0bf2419cfd1b9e7f285</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/bb54c487bfc34f73f502/">无聊Ai工具导航 | —发现全球优质AIGC工具</a></td><td>AI 导航站</td><td>—</td><td class="mono">bb54c487bfc34f73f502</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0827c3255c75e47679ee/">Canner/WrenAI</a></td><td>办公与效率</td><td>已核验</td><td class="mono">0827c3255c75e47679ee</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/52817e0ca75970a5b4c0/">ChatMind - 智能后台系统</a></td><td>办公与效率</td><td>—</td><td class="mono">52817e0ca75970a5b4c0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1a5dc4c4bd6b0f6ea8b6/">ChatPDF - 与PDF聊天</a></td><td>办公与效率</td><td>—</td><td class="mono">1a5dc4c4bd6b0f6ea8b6</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b68b8239d0194657f7bd/">Edwardxlai/easyread</a></td><td>办公与效率</td><td>已核验</td><td class="mono">b68b8239d0194657f7bd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/92167897db381a33f17c/">Fireflies.ai</a></td><td>办公与效率</td><td>—</td><td class="mono">92167897db381a33f17c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3988e4e7572f4ed0957d/">Grammarly</a></td><td>办公与效率</td><td>—</td><td class="mono">3988e4e7572f4ed0957d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4e6633f03deaf375740d/">Jasper</a></td><td>办公与效率</td><td>—</td><td class="mono">4e6633f03deaf375740d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b9d8a1c7cf066d747c2b/">Make</a></td><td>办公与效率</td><td>—</td><td class="mono">b9d8a1c7cf066d747c2b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d6a153ae51255dc4fee9/">Napkin AI</a></td><td>办公与效率</td><td>—</td><td class="mono">d6a153ae51255dc4fee9</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9a5c1f592a7a40b8ee93/">Notion AI</a></td><td>办公与效率</td><td>—</td><td class="mono">9a5c1f592a7a40b8ee93</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/99b80e581f11107023fa/">OLVA</a></td><td>办公与效率</td><td>已核验</td><td class="mono">99b80e581f11107023fa</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a74a21170b77bdd051ac/">Open-Less/openless</a></td><td>办公与效率</td><td>已核验</td><td class="mono">a74a21170b77bdd051ac</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/aca342f4dfc54d88b023/">Otter.ai</a></td><td>办公与效率</td><td>—</td><td class="mono">aca342f4dfc54d88b023</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0761663f0c4a91aa5275/">Remail</a></td><td>办公与效率</td><td>—</td><td class="mono">0761663f0c4a91aa5275</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/58b602c4ccf900bd7976/">Sendsteps</a></td><td>办公与效率</td><td>—</td><td class="mono">58b602c4ccf900bd7976</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/78c265e9b7405db6f2b0/">SoftSync AI</a></td><td>办公与效率</td><td>已核验</td><td class="mono">78c265e9b7405db6f2b0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/aebe611a2c25e168b70b/">Textblaze</a></td><td>办公与效率</td><td>—</td><td class="mono">aebe611a2c25e168b70b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a08f52468d2cdd067ec2/">Whimsical</a></td><td>办公与效率</td><td>—</td><td class="mono">a08f52468d2cdd067ec2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c2c7e3950a203f91d34a/">Zapier</a></td><td>办公与效率</td><td>—</td><td class="mono">c2c7e3950a203f91d34a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/12221ab3bb240c365be9/">dream-num/univer</a></td><td>办公与效率</td><td>已核验</td><td class="mono">12221ab3bb240c365be9</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5af95f381468d56f1c9d/">freestylefly/WeChatBridge</a></td><td>办公与效率</td><td>已核验</td><td class="mono">5af95f381468d56f1c9d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9182d7f93c0f77dd0ad0/">hugohe3/ppt-master</a></td><td>办公与效率</td><td>已核验</td><td class="mono">9182d7f93c0f77dd0ad0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2b779ac1ff335abc0c8e/">joeseesun/subcast</a></td><td>办公与效率</td><td>已核验</td><td class="mono">2b779ac1ff335abc0c8e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8cc5f00828a4b6c11ad4/">制作PPT的工具</a></td><td>办公与效率</td><td>—</td><td class="mono">8cc5f00828a4b6c11ad4</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6e4d67bcb0d1bb4141ac/">文案生成AI</a></td><td>办公与效率</td><td>—</td><td class="mono">6e4d67bcb0d1bb4141ac</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6d98b1e9a6fc0745136d/">0xsline/OpenChatCut</a></td><td>视频与音频</td><td>已核验</td><td class="mono">6d98b1e9a6fc0745136d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5ed3c81859a094ab9699/">CapCut</a></td><td>视频与音频</td><td>—</td><td class="mono">5ed3c81859a094ab9699</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/313124464d26c1bf75ce/">Clipwright</a></td><td>视频与音频</td><td>—</td><td class="mono">313124464d26c1bf75ce</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5916d9047d8d1e71eda8/">Descript</a></td><td>视频与音频</td><td>—</td><td class="mono">5916d9047d8d1e71eda8</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b875f658ec6f36cefc29/">DomoAI</a></td><td>视频与音频</td><td>—</td><td class="mono">b875f658ec6f36cefc29</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6426f2a0ca5d15baa16b/">Elai</a></td><td>视频与音频</td><td>—</td><td class="mono">6426f2a0ca5d15baa16b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/750708c0545268337f3b/">ElevenLabs</a></td><td>视频与音频</td><td>—</td><td class="mono">750708c0545268337f3b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e54fc2e3231f9bc812f8/">Leadde</a></td><td>视频与音频</td><td>已核验</td><td class="mono">e54fc2e3231f9bc812f8</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c8b17291586ee996ad1e/">OpenMOSS/MOSS-TTS-Nano</a></td><td>视频与音频</td><td>已核验</td><td class="mono">c8b17291586ee996ad1e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c78d02225ab22a798caf/">Runway</a></td><td>视频与音频</td><td>—</td><td class="mono">c78d02225ab22a798caf</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/45dee2c44238d754f04a/">Synthesia</a></td><td>视频与音频</td><td>—</td><td class="mono">45dee2c44238d754f04a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fcb4bcb3d595fda76a4c/">Udio</a></td><td>视频与音频</td><td>—</td><td class="mono">fcb4bcb3d595fda76a4c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/17d0c21736a7cc7f82bf/">Viggle</a></td><td>视频与音频</td><td>已核验</td><td class="mono">17d0c21736a7cc7f82bf</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fc5d960bea3106dbf4e5/">Vincentwei1021/video-shotcraft</a></td><td>视频与音频</td><td>已核验</td><td class="mono">fc5d960bea3106dbf4e5</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/14a900c8eefd30c7af8a/">browser-use/video-use</a></td><td>视频与音频</td><td>已核验</td><td class="mono">14a900c8eefd30c7af8a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/aef8e4df52506b947036/">calesthio/OpenMontage</a></td><td>视频与音频</td><td>已核验</td><td class="mono">aef8e4df52506b947036</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c26bc22c2c10231a684c/">debpalash/VoiceStudio</a></td><td>视频与音频</td><td>已核验</td><td class="mono">c26bc22c2c10231a684c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/725e3e4f4d26195f7a90/">dograh-hq/dograh</a></td><td>视频与音频</td><td>已核验</td><td class="mono">725e3e4f4d26195f7a90</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6269b90eb5de525208b8/">duixcom/Duix-Avatar</a></td><td>视频与音频</td><td>已核验</td><td class="mono">6269b90eb5de525208b8</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/64a343a22627544655cb/">harry0703/MoneyPrinterTurbo</a></td><td>视频与音频</td><td>已核验</td><td class="mono">64a343a22627544655cb</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cad0d320199ab8184bfa/">haziqahmedqasmi/PeakCut</a></td><td>视频与音频</td><td>已核验</td><td class="mono">cad0d320199ab8184bfa</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b64bbf8d64f1c8a1d533/">heygen-com/hyperframes</a></td><td>视频与音频</td><td>已核验</td><td class="mono">b64bbf8d64f1c8a1d533</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/16e11b90ef8df779aad5/">hypit-ai/hypit</a></td><td>视频与音频</td><td>已核验</td><td class="mono">16e11b90ef8df779aad5</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3075d85b94460e00e304/">kaiber.ai</a></td><td>视频与音频</td><td>—</td><td class="mono">3075d85b94460e00e304</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b253a3697e41e00851a0/">kurbaitaev/ghost-editor</a></td><td>视频与音频</td><td>已核验</td><td class="mono">b253a3697e41e00851a0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3acb68974baa774bc11d/">liyupi/ai-promo-video-maker</a></td><td>视频与音频</td><td>已核验</td><td class="mono">3acb68974baa774bc11d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2af6f41fdb88856efa47/">nexu-io/openmotion</a></td><td>视频与音频</td><td>已核验</td><td class="mono">2af6f41fdb88856efa47</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/03b22166f7cf457e7d17/">可灵 AI</a></td><td>视频与音频</td><td>—</td><td class="mono">03b22166f7cf457e7d17</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1b7e8906865d6306ec2c/">海螺 AI</a></td><td>视频与音频</td><td>—</td><td class="mono">1b7e8906865d6306ec2c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0253579015ce25d772b7/">AmintaCCCP/GithubStarsManager</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">0253579015ce25d772b7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/13b41c3b6fa0956bc0e2/">CherryHQ/cherry-studio</a></td><td>GitHub 项目</td><td>—</td><td class="mono">13b41c3b6fa0956bc0e2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/79169a75e14d28daea61/">JosssphZhou/poki</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">79169a75e14d28daea61</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/833a303ef05c1fa43ba0/">Juneo-Lab/decision-forge</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">833a303ef05c1fa43ba0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9bda2e5da9e8aad00317/">K-Dense-AI/scientific-agent-skills</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">9bda2e5da9e8aad00317</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4a023c67da020960d6de/">NVIDIA/auto-ontology</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">4a023c67da020960d6de</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9591ac537cf238e0c839/">Segment Anything Model(SAM)</a></td><td>GitHub 项目</td><td>—</td><td class="mono">9591ac537cf238e0c839</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c1cef8ac9ff46be51609/">THU-MAIC/OpenMAIC</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">c1cef8ac9ff46be51609</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/bc7e0ac94a2348594f88/">TauricResearch/TradingAgents</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">bc7e0ac94a2348594f88</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fce1779d0a0d9fb0d2cf/">ZhuLinsen/daily_stock_analysis</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">fce1779d0a0d9fb0d2cf</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1cc8167e7bc5ba7c1564/">beenuar/AiSOC</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">1cc8167e7bc5ba7c1564</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ce5c8f51506c05534970/">cloudflare/kitesurf</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">ce5c8f51506c05534970</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3517f80a1ebb1658a20f/">firecrawl/firecrawl</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">3517f80a1ebb1658a20f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/854fd4c8fbb702342dc9/">github/spec-kit</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">854fd4c8fbb702342dc9</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6955b23f62487636ee5b/">google/skills</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">6955b23f62487636ee5b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5f22f5c6dfe0a6a2e271/">gradio-app/gradio</a></td><td>GitHub 项目</td><td>—</td><td class="mono">5f22f5c6dfe0a6a2e271</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ea86bb1e07bf7606c7d3/">homeassistant-ai/ha-mcp</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">ea86bb1e07bf7606c7d3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fcddd062e77e2c2bc314/">karakeep-app/karakeep</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">fcddd062e77e2c2bc314</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0c8d1e79c615e624b8b6/">karpathy/nanochat</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">0c8d1e79c615e624b8b6</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/624ee3892a31f6444944/">luka0x12/Lyra</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">624ee3892a31f6444944</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5a4dedc905e2f04129a1/">max-sixty/worktrunk</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">5a4dedc905e2f04129a1</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9a36c00aef117718526e/">modelflare-ai/AnyModelBot</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">9a36c00aef117718526e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a8b41017cf6fde219439/">nv-tlabs/lyra</a></td><td>GitHub 项目</td><td>—</td><td class="mono">a8b41017cf6fde219439</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c731eebed2496d5c82fa/">open-compass/opencompass</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">c731eebed2496d5c82fa</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6a56380a18685b7d9a0b/">open-webui/open-webui</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">6a56380a18685b7d9a0b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fbdd4b45c7587182129b/">skyzh/tiny-llm</a></td><td>GitHub 项目</td><td>已核验</td><td class="mono">fbdd4b45c7587182129b</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/411b13b5edd12e7fbbe4/">streamlit/streamlit</a></td><td>GitHub 项目</td><td>—</td><td class="mono">411b13b5edd12e7fbbe4</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c6741da861c17f3fd664/">yetone/openai-translator</a></td><td>GitHub 项目</td><td>—</td><td class="mono">c6741da861c17f3fd664</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c959a52f486e48f21914/">Pangram AI Detector</a></td><td>常用工具</td><td>已核验</td><td class="mono">c959a52f486e48f21914</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/6fdcab8d6d3878841475/">Spring-cloud-gateway 中文文档</a></td><td>常用工具</td><td>—</td><td class="mono">6fdcab8d6d3878841475</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/36ff28310d5b37e600b5/">xmind转化xls工具</a></td><td>常用工具</td><td>—</td><td class="mono">36ff28310d5b37e600b5</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fac93c3a8f0dbb33ec1d/">Southclaws/storyden</a></td><td>社区与问卷</td><td>已核验</td><td class="mono">fac93c3a8f0dbb33ec1d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/adb8709665bf62a90a35/">填写你最喜欢使用的AI地址</a></td><td>社区与问卷</td><td>—</td><td class="mono">adb8709665bf62a90a35</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cd9a2b5b54bfacddf580/">彷徨的蜗牛的博客</a></td><td>我的博客</td><td>—</td><td class="mono">cd9a2b5b54bfacddf580</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0a17b629e7a956eb2094/">Docsie</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">0a17b629e7a956eb2094</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/fadaa6a78257ecc4cfcd/">FengZhenfei/carrel</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">fadaa6a78257ecc4cfcd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d98e6b354e4f7753f7c8/">FuRongJun-1999/dsh-memory</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">d98e6b354e4f7753f7c8</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/235cedd23cb51c5c7bdb/">MODSetter/SurfSense</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">235cedd23cb51c5c7bdb</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7fc1f7311956c8d42aa3/">Marker-Inc-Korea/AutoRAG</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">7fc1f7311956c8d42aa3</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e82946fe67986b94dd25/">Mintplex-Labs/anything-llm</a></td><td>RAG 与知识库</td><td>—</td><td class="mono">e82946fe67986b94dd25</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/575f2dda78629bf61070/">Ontos-AI/knowhere</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">575f2dda78629bf61070</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/71f8a7b6e751358be547/">StarTrail-org/PixelRAG</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">71f8a7b6e751358be547</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/69e22faea8f980e7bb0e/">Tencent/WeKnora</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">69e22faea8f980e7bb0e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5fe995bc80364d555684/">VectifyAI/PageIndex</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">5fe995bc80364d555684</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2509cecb8bd55f8d5d28/">Zleap-AI/SAG-Wiki</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">2509cecb8bd55f8d5d28</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c88a91b43cff59830ecc/">alibaba/zvec</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">c88a91b43cff59830ecc</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d26b809fe7178be8a34a/">arc53/DocsGPT</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">d26b809fe7178be8a34a</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/d4219d638bb84e7001ca/">chroma-core/chroma</a></td><td>RAG 与知识库</td><td>—</td><td class="mono">d4219d638bb84e7001ca</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/7e0d28bdae81e94fb3e6/">datalab-to/indra</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">7e0d28bdae81e94fb3e6</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/afb28663abe985176b76/">docling-project/docling</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">afb28663abe985176b76</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/39cf6d018cf1a94c8f03/">facebookresearch/faiss</a></td><td>RAG 与知识库</td><td>—</td><td class="mono">39cf6d018cf1a94c8f03</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5fedf8e2b95c8ac39f78/">firecrawl/firecrawl-mcp-server</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">5fedf8e2b95c8ac39f78</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/16b1d008f9d7bb251516/">headroomlabs-ai/headroom</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">16b1d008f9d7bb251516</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9198f1811de0b8c5f67c/">infiniflow/ragflow</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">9198f1811de0b8c5f67c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/b38dd7a19c71bb4bb235/">microsoft/graphrag</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">b38dd7a19c71bb4bb235</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/324ccff68edf63cd5c53/">milvus-io/milvus</a></td><td>RAG 与知识库</td><td>—</td><td class="mono">324ccff68edf63cd5c53</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0b40eef1ec09c1aa2338/">neo4j/neo4j-graphrag-python</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">0b40eef1ec09c1aa2338</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f5da8814bb6867418064/">neuml/txtai</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">f5da8814bb6867418064</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/54f939b7a831c119cf7e/">onyx-dot-app/onyx</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">54f939b7a831c119cf7e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/011f71ab0224cc0ffa57/">opendataloader-project/opendataloader-pdf</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">011f71ab0224cc0ffa57</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8b1cc89ad2838319363d/">pipeshub-ai/pipeshub-ai</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">8b1cc89ad2838319363d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4d04c93cf5d3515cfaa1/">qdrant/qdrant</a></td><td>RAG 与知识库</td><td>—</td><td class="mono">4d04c93cf5d3515cfaa1</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e2b59f29ad83790b5a34/">run-llama/llama_index</a></td><td>RAG 与知识库</td><td>—</td><td class="mono">e2b59f29ad83790b5a34</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5daab96fe13ffa9713fd/">shinpr/mcp-local-rag</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">5daab96fe13ffa9713fd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ed3a3d06f4939fdcd67d/">unclecode/crawl4ai</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">ed3a3d06f4939fdcd67d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/55024e557680dca23bac/">veyliss/ai-localbase</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">55024e557680dca23bac</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8c420ab79ae3c54a0127/">vitali87/code-graph-rag</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">8c420ab79ae3c54a0127</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2c8c2578ee2b4ee3a629/">volcengine/OpenViking</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">2c8c2578ee2b4ee3a629</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/5f56448dcadd207fedef/">xerj-org/xerj</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">5f56448dcadd207fedef</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cd755094883ac5af721f/">xerrors/Yuxi-Know</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">cd755094883ac5af721f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0f47e32eb8dbf654ecad/">yjid/kensaku</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">0f47e32eb8dbf654ecad</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/74fd7c5d08ada0b0c91e/">zylon-ai/private-gpt</a></td><td>RAG 与知识库</td><td>已核验</td><td class="mono">74fd7c5d08ada0b0c91e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0714f17d9f07b29f0d22/">集成GPT,开始跟PDF文档聊天</a></td><td>RAG 与知识库</td><td>—</td><td class="mono">0714f17d9f07b29f0d22</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/2b7fb751a09239379725/">Anthropic 文档</a></td><td>提示词与教程</td><td>—</td><td class="mono">2b7fb751a09239379725</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a67244eb8ee34dea27a2/">AutoGPT 4.11</a></td><td>提示词与教程</td><td>—</td><td class="mono">a67244eb8ee34dea27a2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cfbaff7ebd4464dfb38f/">ChatGPT Prompt Engineering for Developers 中文版</a></td><td>提示词与教程</td><td>—</td><td class="mono">cfbaff7ebd4464dfb38f</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a5fabef17d685bc5c385/">ChatGPT 中文调教指南</a></td><td>提示词与教程</td><td>—</td><td class="mono">a5fabef17d685bc5c385</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/67f446551b2d01354e03/">DeepLearning.AI</a></td><td>提示词与教程</td><td>—</td><td class="mono">67f446551b2d01354e03</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3d6c8640087128631242/">Hello from Learning Prompt</a></td><td>提示词与教程</td><td>—</td><td class="mono">3d6c8640087128631242</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/8700452f98f684b3a1c2/">Kaggle Learn</a></td><td>提示词与教程</td><td>—</td><td class="mono">8700452f98f684b3a1c2</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/e6b60401f21f360c7947/">LangChain 文档</a></td><td>提示词与教程</td><td>—</td><td class="mono">e6b60401f21f360c7947</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/48a5186c64e93cbc696c/">Learn Prompting</a></td><td>提示词与教程</td><td>—</td><td class="mono">48a5186c64e93cbc696c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/59bd9adc20a5a251ddcd/">OpenAI 文档</a></td><td>提示词与教程</td><td>—</td><td class="mono">59bd9adc20a5a251ddcd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4d3ee0e75158d8a5333d/">PlexPt/awesome-chatgpt-prompts-zh</a></td><td>提示词与教程</td><td>—</td><td class="mono">4d3ee0e75158d8a5333d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/82715a1ed9b45559f863/">Prompt Engineering Guide</a></td><td>提示词与教程</td><td>—</td><td class="mono">82715a1ed9b45559f863</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/95a085bc72d927792f1e/">amitshekhariitbhu/ai-system-design</a></td><td>提示词与教程</td><td>已核验</td><td class="mono">95a085bc72d927792f1e</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/1db215132079d528beef/">arXiv</a></td><td>提示词与教程</td><td>—</td><td class="mono">1db215132079d528beef</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/99f0d0eebc14a41e1a0c/">calmrocks/ai-engineer-notebooks</a></td><td>提示词与教程</td><td>已核验</td><td class="mono">99f0d0eebc14a41e1a0c</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/f534cc1f257b416e3c22/">datawhalechina/hello-agents</a></td><td>提示词与教程</td><td>已核验</td><td class="mono">f534cc1f257b416e3c22</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9ba8b1b00713bbfdb2de/">l0K1ngg/how-to-train-your-gpt-zh</a></td><td>提示词与教程</td><td>已核验</td><td class="mono">9ba8b1b00713bbfdb2de</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/a866b09b005203dc94c4/">rasbt/LLMs-from-scratch</a></td><td>提示词与教程</td><td>已核验</td><td class="mono">a866b09b005203dc94c4</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/11d727de4c5747ff23d8/">youngyangyang04/llm-master</a></td><td>提示词与教程</td><td>已核验</td><td class="mono">11d727de4c5747ff23d8</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/dcd2e7169e823f916d13/">元素法典——Novel AI 元素魔法全收录</a></td><td>提示词与教程</td><td>—</td><td class="mono">dcd2e7169e823f916d13</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/325386bc59dd282ec9d1/">指南针- Midjourney 学习导航</a></td><td>提示词与教程</td><td>—</td><td class="mono">325386bc59dd282ec9d1</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/cba2192bdf492ab46f20/">词图PromptTool - AI绘画资料管理网站</a></td><td>提示词与教程</td><td>—</td><td class="mono">cba2192bdf492ab46f20</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/4d587b7a62518fffcae0/">Anthropic Research</a></td><td>技术博客</td><td>—</td><td class="mono">4d587b7a62518fffcae0</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/ece6e1fde7cc14c59258/">Lil&#x27;Log</a></td><td>技术博客</td><td>—</td><td class="mono">ece6e1fde7cc14c59258</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/97c904d1bc5d4c005f73/">OpenAI News</a></td><td>技术博客</td><td>—</td><td class="mono">97c904d1bc5d4c005f73</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/c2e04d7f8b3c19f7fde7/">ShinChven&#x27;s Blog</a></td><td>技术博客</td><td>—</td><td class="mono">c2e04d7f8b3c19f7fde7</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/3848d1f0dd1131f71b5d/">Stable Diffusion Prompt Note</a></td><td>技术博客</td><td>—</td><td class="mono">3848d1f0dd1131f71b5d</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/9b259a4cc45a56124220/">The Batch</a></td><td>技术博客</td><td>—</td><td class="mono">9b259a4cc45a56124220</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/0c1f4f92e5d2b3d340db/">The Illustrated Transformer</a></td><td>技术博客</td><td>—</td><td class="mono">0c1f4f92e5d2b3d340db</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/343301bc8da8bbd906cd/">llama-index(gpt-index):后chatgpt时代的对话式文档问答解决方案</a></td><td>技术博客</td><td>—</td><td class="mono">343301bc8da8bbd906cd</td></tr>
+<tr><td><a href="https://cybermap.halo26812.eu.org/data/p/01363b61250a772abf29/">跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）</a></td><td>技术博客</td><td>—</td><td class="mono">01363b61250a772abf29</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="foot">
+    证据护照只聚合站内既有证据，不新增网络请求、不改写任何数据源。仓库更名 / 域名迁移后旧地址仍指向同一护照（canonical 指向当前规范条目）。
+  </section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';
+    apply();
+  });
+  var inp=document.getElementById('paSearch');
+  if(inp){inp.addEventListener('input',function(){
+    var q=inp.value.toLowerCase();
+    document.querySelectorAll('#paTable tbody tr').forEach(function(tr){
+      tr.style.display=tr.textContent.toLowerCase().indexOf(q)>=0?'':'none';
+    });
+  });}
+})();
+</script>
+</body>
+</html>

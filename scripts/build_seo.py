@@ -56,7 +56,7 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     """收集 URL 清单。返回 (url 记录, 警告, 分类计数)。"""
     urls: list[dict] = []
     warnings: list[str] = []
-    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "constellation": 0, "uptime": 0, "posts": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0}
+    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "constellation": 0, "uptime": 0, "posts": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0, "passport": 0}
 
     def add(path: str, src: Path, priority: str, freq: str, kind: str):
         if not src.is_file():
@@ -77,6 +77,10 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     add("/daily/", repo / "source/daily/index.html", "0.9", "daily", "daily")
     # 开放数据层文档页 /data/，由 build_data.py 生成
     add("/data/", repo / "source/data/index.html", "0.7", "daily", "data")
+    # 单站证据护照索引页 /data/p/，由 build_passport.py 生成（含全站护照链接表）。
+    # 护照页数量与站点数同阶（数百个），逐个登记会让 sitemap 爆炸且价值低，
+    # 只登记这个枢纽索引页；单站护照经 sites.json 的 passport_url 与索引页可达。
+    add("/data/p/", repo / "source/data/p/index.html", "0.5", "daily", "passport")
     # 每日收录周报 /weekly/，由 build_weekly.py 生成（每周一聚合）
     add("/weekly/", repo / "source/weekly/index.html", "0.7", "weekly", "weekly")
     # 同类项目对比矩阵 /compare/，由 build_compare.py 生成（随每日收录重建）

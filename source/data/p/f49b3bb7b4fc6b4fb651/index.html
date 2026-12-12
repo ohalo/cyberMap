@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HKUDS/nanobot · 证据护照 · cyberMap</title>
+<meta name="description" content="cyberMap 单站证据护照：HKUDS/nanobot 的收录、核验、健康与上游变更证据链。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/data/p/f49b3bb7b4fc6b4fb651/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-style:normal;font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-style:normal;font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --online:#16a34a;--idle:#d97706;--bad:#dc2626;
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --online:#39ff88;--idle:#ffb020;--bad:#ff2ea6;
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:46px 0 22px}
+.crumb{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:14px}
+.crumb a{color:var(--accent)}
+.hero h1{margin:0 0 10px;font-size:28px;font-weight:600;letter-spacing:-.02em;word-break:break-word}
+.hero .desc{margin:0 0 16px;color:var(--soft);font-size:15px;max-width:760px}
+.metabar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:3px 11px;border-radius:20px;
+ border:1px solid var(--border2);background:var(--solid);font-size:12px;color:var(--soft)}
+.pill.accent{color:var(--accent);border-color:var(--accent)}
+.pill.ok{color:var(--online);border-color:var(--online)}
+.pill.idle{color:var(--idle);border-color:var(--idle)}
+.pill.bad{color:var(--bad);border-color:var(--bad)}
+.badge-box{margin:6px 0 4px}
+.badge-box img,.badge-box svg{max-width:100%;height:auto;border-radius:5px}
+.badge-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+.canonical{font-family:var(--mono);font-size:12px;color:var(--muted);word-break:break-all;
+ margin-top:10px}
+.canonical code{color:var(--accent)}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:20px 22px;margin:0 0 20px}
+.panel h2{font-size:18px;margin:0 0 6px;font-weight:600}
+.panel .note{margin:0 0 14px;color:var(--muted);font-size:12px}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.kv .row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--border);
+ padding:7px 0;font-size:13px}
+.kv .row .k{color:var(--muted);font-family:var(--mono);font-size:12px;white-space:nowrap}
+.kv .row .v{color:var(--text);text-align:right;word-break:break-word}
+.kv .row .v a{color:var(--accent)}
+.timeline{position:relative;margin:6px 0 0;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:6px;top:4px;bottom:4px;width:2px;
+ background:var(--border2)}
+.tl-item{position:relative;padding:0 0 16px 14px}
+.tl-item::before{content:"";position:absolute;left:-20px;top:5px;width:11px;height:11px;
+ border-radius:50%;border:2px solid var(--accent);background:var(--solid)}
+.tl-item.k-adopt::before{border-color:var(--accent2)}
+.tl-item.k-verify::before{border-color:var(--online)}
+.tl-item.k-health::before{border-color:var(--idle)}
+.tl-item .tl-date{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.tl-item .tl-label{font-weight:600;font-size:13px;margin:1px 0}
+.tl-item .tl-detail{font-size:12.5px;color:var(--soft)}
+.empty{padding:20px;text-align:center;color:var(--muted);font-size:13px;
+ border:1px dashed var(--border2);border-radius:10px}
+.foot{padding:28px 0 48px;color:var(--muted);font-size:12px;border-top:1px solid var(--border);
+ margin-top:26px}
+@media(max-width:680px){.kv{grid-template-columns:1fr}}
+/* ---- 设计稿 05 号板：证据护照赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-pa-design-only{display:none!important}
+body.night .dy-pa-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .btn:hover{color:var(--accent2);border-color:var(--accent2)}
+body.night .crumb{font-family:var(--mono)}
+body.night .hero h1{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:900;
+ font-size:clamp(26px,3.2vw,40px);letter-spacing:-.02em}
+body.night .pill{border-radius:2px;font-family:var(--mono);font-size:11px;letter-spacing:.04em}
+body.night section.panel{border-radius:3px;border-color:#12303f}
+body.night .panel h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .panel h2::before{content:"// ";color:var(--accent2);font-family:var(--mono)}
+body.night .kv .row .k,body.night .tl-item .tl-date{font-family:var(--mono)}
+body.night .tl-item::before{border-radius:0}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-pa-design-only cm-u-hud cm-u-only" id="dyPaHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION DATA-PASSPORT · f49b3bb7b4fc6b4fb651 · agentFrameworks</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+  <div class="brand">cyberMap / data / passport</div>
+  <a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+  <nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/">首页</a><a href="/daily/">每日速递</a><a href="/rank/">插件榜</a><a href="/data/" class="is-active">开放数据</a><a href="/recipes/">配方库</a><a href="/compare/">对比矩阵</a><a href="/picker/">选型罗盘</a><a href="/timeline/">采纳时间线</a><a href="/coverage/">版图缺口雷达</a><a href="/constellation/">AI 版图星图</a><a href="/uptime/">可用性账本</a><a href="/posts/">技术文章</a><a href="/tools/">自研工具</a><a href="/learn/">学习中心</a><a href="/about/">关于</a></nav>
+  <div class="spacer"></div>
+  <span class="cm-u-util">
+  <a class="btn" href="/data/">开放数据</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+  </span>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <div class="crumb"><a href="/data/">开放数据</a> / <a href="/data/p/">证据护照</a> / HKUDS/nanobot</div>
+    <h1>HKUDS/nanobot</h1>
+    <p class="desc">港大 HKUDS 出品的轻量级开源个人 AI 智能体，Python SDK 支持文件读写、工具调用与会话记忆，可对接云端或本地模型。</p>
+    <div class="metabar"><span class="pill accent">智能体框架</span><span class="pill">收录于 2026-12-12</span><span class="pill ok">已核验 · pass</span><span class="pill">健康 · 暂无证据</span><span class="pill">记忆</span><span class="pill">代码开发</span><span class="pill">本地运行</span></div>
+    <div class="badge-box"><svg xmlns="http://www.w3.org/2000/svg" width="220" height="34" viewBox="0 0 220 34" role="img" aria-label="cyberMap 证据护照 HKUDS/nanobot"><rect x="0.5" y="0.5" width="219" height="33" rx="4" fill="#0b121b" stroke="#00e5ff" stroke-opacity="0.7"/><rect x="0.5" y="0.5" width="5" height="33" rx="2" fill="#00e5ff"/><text x="14" y="14" font-family="JetBrains Mono,monospace" font-size="9" fill="#8ba0bd" letter-spacing="0.5">CYBERMAP · PASSPORT</text><text x="14" y="27" font-family="Chakra Petch,sans-serif" font-size="12" font-weight="600" fill="#e6f5ff">HKUDS/nanobot</text><circle cx="168" cy="12" r="3" fill="#39ff88"/><text x="176" y="15" font-family="JetBrains Mono,monospace" font-size="9" fill="#39ff88">已核验</text><text x="206" y="28" text-anchor="end" font-family="JetBrains Mono,monospace" font-size="10" fill="#ffb020">★ 50,705</text><text x="14" y="29" font-family="JetBrains Mono,monospace" font-size="8" fill="#8ba0bd">PASS</text></svg></div>
+    <div class="badge-actions">
+      <a class="btn" href="https://github.com/HKUDS/nanobot" target="_blank" rel="noopener">访问站点 ↗</a>
+      <a class="btn" href="https://cybermap.halo26812.eu.org/data/p/f49b3bb7b4fc6b4fb651/" id="paCanonical">本页 canonical</a>
+    </div>
+    <div class="canonical">canonical：<code>https://cybermap.halo26812.eu.org/data/p/f49b3bb7b4fc6b4fb651/</code></div>
+  </section>
+
+  <section class="panel" id="pa-verified">
+    <h2>核验证据</h2>
+    <p class="note">来源：verify.json（HTTP 实探 + GitHub API 元数据）。stars 以 api.github.com 为准，无证据字段为 —，不臆造。</p>
+    <div class="kv"><div class="row"><span class="k">verdict</span><span class="v">pass</span></div><div class="row"><span class="k">http_status</span><span class="v">200</span></div><div class="row"><span class="k">核验日期</span><span class="v">2026-12-12</span></div><div class="row"><span class="k">stars</span><span class="v">50,705</span></div><div class="row"><span class="k">pushed_at</span><span class="v">2026-12-11</span></div><div class="row"><span class="k">license</span><span class="v">MIT</span></div><div class="row"><span class="k">ai_hits</span><span class="v">3</span></div><div class="row"><span class="k">核验时间</span><span class="v">2026-12-12T10:24:41+08:00</span></div><div class="row"><span class="k">ai_keywords</span><span class="v">\bai\b、agent、llm</span></div></div>
+  </section>
+
+  <section class="panel" id="pa-health">
+    <h2>健康复检</h2>
+    <p class="note">来源：health.json（每周三态复检）。unverified 是本机网络不可判定，绝不算失效。</p>
+    <div class="empty">该站点暂无健康复检记录（health_check 按 7 天降频，新收录站点尚未覆盖）。</div>
+  </section>
+
+  <section class="panel" id="pa-upstream">
+    <h2>上游变更</h2>
+    <p class="note">来源：updates.json（GitHub 仓库 pushed_at / stars 跟踪）。冷启动只建基线，不伪造变更。</p>
+    <div class="empty">该站点暂无上游变更跟踪（仅 GitHub 仓库纳入 track_updates 扫描）。</div>
+  </section>
+
+  <section class="panel" id="pa-timeline">
+    <h2>证据链时间线</h2>
+    <p class="note">把收录、核验、健康复检与上游变更按日期编排成证据链。全部搬运自站内既有证据，零新增探测。</p>
+    <div class="timeline"><div class="tl-item k-adopt"><div class="tl-date">2026-12-12</div><div class="tl-label">收录</div><div class="tl-detail">纳入「智能体框架」分类</div></div><div class="tl-item k-verify"><div class="tl-date">2026-12-12</div><div class="tl-label">核验</div><div class="tl-detail">判定 pass · HTTP 200 · stars 50,705 · license MIT</div></div></div>
+  </section>
+
+  <section class="panel" id="pa-badge">
+    <h2>可嵌入徽章</h2>
+    <p class="note">复制下面的 img 标签即可把本站证据徽章嵌入任何页面或 README。徽章数据来自本页，随每日收录自动更新。</p>
+    <pre style="margin:0;padding:14px 16px;background:var(--solid);border:1px solid var(--border);border-radius:10px;overflow:auto;font-family:var(--mono);font-size:12px;line-height:1.6">&lt;a href="https://cybermap.halo26812.eu.org/data/p/f49b3bb7b4fc6b4fb651/"&gt;&lt;img src="https://cybermap.halo26812.eu.org/data/p/f49b3bb7b4fc6b4fb651/badge.svg" alt="cyberMap 证据护照 · HKUDS/nanobot"&gt;&lt;/a&gt;</pre>
+    <div class="badge-box" style="margin-top:14px"><img src="https://cybermap.halo26812.eu.org/data/p/f49b3bb7b4fc6b4fb651/badge.svg" alt="cyberMap 证据护照 HKUDS/nanobot"></div>
+  </section>
+
+  <section class="foot">
+    证据护照只聚合站内既有证据（verify / health / updates），不新增网络请求、不改写任何数据源。想看全量目录请前往开放数据层，想看实时健康请前往每日速递。
+  </section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';
+    apply();
+  });
+})();
+</script>
+</body>
+</html>

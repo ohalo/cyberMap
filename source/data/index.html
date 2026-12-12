@@ -193,6 +193,12 @@ body.night pre{border-radius:3px;border:1px solid #12303f}
         <p>17 分类的条目规模、近 30 天新增、最近收录距今、验证覆盖与健康态诊断，标出饥饿分类与补强方向。</p>
         <div class="path">/coverage/</div>
       </a>
+      <a class="card" href="/data/p/">
+        <div class="ext">HTML + SVG · 每站一页</div>
+        <h3>单站证据护照</h3>
+        <p>每个站内项目一个静态护照页：收录→核验→健康→上游变更的证据链时间线，附可嵌入 SVG 徽章与 canonical 地址；sites.json 每条带 passport_url。</p>
+        <div class="path">/data/p/&lt;slug&gt;/</div>
+      </a>
     </div>
   </section>
 
@@ -213,6 +219,7 @@ body.night pre{border-radius:3px;border:1px solid #12303f}
         <tr><td><code>verified</code></td><td><code>object|null</code></td><td>验证证据：http_status / stars / ai_hits / date / checked_at</td></tr>
         <tr><td><code>verified.provenance</code></td><td><code>object|null</code></td><td>来源溯源：source=verify-report / verified_date / verdict / http_status / ai_keywords / stars / pushed_at / license / checked_at，均搬运自 verify.json 真实证据；无证据则为 null</td></tr>
         <tr><td><code>health</code></td><td><code>string|null</code></td><td>站点健康态：ok / down / unverified</td></tr>
+        <tr><td><code>passport_url</code></td><td><code>string|null</code></td><td>单站证据护照页 <code>/data/p/&lt;slug&gt;/</code>：聚合该站的收录、核验、健康与上游变更证据链 + 可嵌入 SVG 徽章；slug 由 norm_url 经 sha1 归一化，仓库更名后旧地址仍指向同一护照</td></tr>
 
         </tbody>
       </table>

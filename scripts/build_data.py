@@ -59,6 +59,13 @@ except Exception as _exc:  # pragma: no cover
                      ensure_ascii=False))
     sys.exit(1)
 
+# 单站证据护照 slug 规则与 build_passport.py 保持一致（同一 sha1 归一化），
+# 保证 sites.json 的 passport_url 与 /data/p/<slug>/ 实际目录永远对得上。
+try:
+    from build_passport import make_slug as _passport_slug
+except Exception:  # pragma: no cover
+    _passport_slug = None
+
 SITE_URL = SITE_URL_DEFAULT.rstrip("/")
 DATA_REL = Path("source/_data/webstack.yml")
 VERIFY_REL = Path("source/daily/verify.json")
@@ -150,6 +157,11 @@ def collect(repo: Path) -> tuple[dict, list[str]]:
                 clean_desc = DATE_TAG_RE.sub("", desc).strip().rstrip("·").strip() if match else desc
 
                 vkey = norm_url(url)
+                # 单站证据护照 URL：/data/p/<slug>/，slug 规则与 build_passport.py 一致。
+                # 生成器缺失时降级为 null，不阻断开放数据层产出。
+                passport_url = None
+                if _passport_slug is not None:
+                    passport_url = f"{SITE_URL}/data/p/{_passport_slug(vkey)}/"
                 ev = evidence.get(vkey)
                 verified = None
                 if isinstance(ev, dict):
@@ -189,6 +201,8 @@ def collect(repo: Path) -> tuple[dict, list[str]]:
                     "tags": infer_tags(name, clean_desc),
                     "verified": verified,
                     "health": health,
+                    # 单站证据护照页（verify+health+updates 三源证据聚合），无生成器时为 null
+                    "passport_url": passport_url,
                 }
                 cat_sites.append(item)
                 sites.append(item)
@@ -455,6 +469,12 @@ def render_html(payload: dict) -> str:
         <h3>版图缺口雷达</h3>
         <p>17 分类的条目规模、近 30 天新增、最近收录距今、验证覆盖与健康态诊断，标出饥饿分类与补强方向。</p>
         <div class="path">/coverage/</div>
+      </a>
+      <a class="card" href="/data/p/">
+        <div class="ext">HTML + SVG · 每站一页</div>
+        <h3>单站证据护照</h3>
+        <p>每个站内项目一个静态护照页：收录→核验→健康→上游变更的证据链时间线，附可嵌入 SVG 徽章与 canonical 地址；sites.json 每条带 passport_url。</p>
+        <div class="path">/data/p/&lt;slug&gt;/</div>
       </a>"""
 
     field_rows = [
@@ -468,6 +488,7 @@ def render_html(payload: dict) -> str:
         ("verified", "object|null", "验证证据：http_status / stars / ai_hits / date / checked_at"),
         ("verified.provenance", "object|null", "来源溯源：source=verify-report / verified_date / verdict / http_status / ai_keywords / stars / pushed_at / license / checked_at，均搬运自 verify.json 真实证据；无证据则为 null"),
         ("health", "string|null", "站点健康态：ok / down / unverified"),
+        ("passport_url", "string|null", "单站证据护照页 <code>/data/p/&lt;slug&gt;/</code>：聚合该站的收录、核验、健康与上游变更证据链 + 可嵌入 SVG 徽章；slug 由 norm_url 经 sha1 归一化，仓库更名后旧地址仍指向同一护照"),
     ]
     rows = "".join(
         f"        <tr><td><code>{e(k)}</code></td><td><code>{e(t)}</code></td><td>{d}</td></tr>\n"
