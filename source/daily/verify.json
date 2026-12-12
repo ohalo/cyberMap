@@ -679,6 +679,65 @@
         }
       ],
       "review": 1
+    },
+    "2026-12-12": {
+      "added": 5,
+      "checked": 15,
+      "fail": 10,
+      "pass": 5,
+      "rejected": [
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /genspark-ai/genoffice (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107511e50>, 'Connection to github.com timed out. (connect timeout=14)'))",
+          "url": "https://github.com/genspark-ai/genoffice",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /Tongyi-MAI/Z-Image (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107512350>, 'Connection to github.com timed out. (connect timeout=14)'))；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/Tongyi-MAI/Z-Image",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /shengshu-ai/Vidu-S3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107512710>, 'Connection to github.com timed out. (connect timeout=14)'))",
+          "url": "https://github.com/shengshu-ai/Vidu-S3",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /agentscope-ai/AgentTeams (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107512ad0>, 'Connection to github.com timed out. (connect timeout=14)'))",
+          "url": "https://github.com/agentscope-ai/AgentTeams",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /xpzouying/xiaohongshu-mcp (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107512e90>, 'Connection to github.com timed out. (connect timeout=14)'))；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /DemonDamon/AgenticX (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107513250>, 'Connection to github.com timed out. (connect timeout=14)'))",
+          "url": "https://github.com/DemonDamon/AgenticX",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /eigent-ai/eigent (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107513610>, 'Connection to github.com timed out. (connect timeout=14)'))",
+          "url": "https://github.com/eigent-ai/eigent",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /SethGammon/Citadel (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x1075139d0>, 'Connection to github.com timed out. (connect timeout=14)'))；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/SethGammon/Citadel",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /PM-Shawn/Abu-Cowork (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107513b10>, 'Connection to github.com timed out. (connect timeout=14)'))；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/PM-Shawn/Abu-Cowork",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /codeany-ai/codeany (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x1075134d0>, 'Connection to github.com timed out. (connect timeout=14)'))",
+          "url": "https://github.com/codeany-ai/codeany",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -2612,12 +2671,12 @@
         "agent",
         "llm"
       ],
-      "checked_at": "2026-11-18T10:22:40+08:00",
-      "date": "2026-11-18",
+      "checked_at": "2026-12-12T10:24:41+08:00",
+      "date": "2026-12-12",
       "http_status": 200,
       "license": "MIT",
-      "pushed_at": "2026-11-17T11:23:07Z",
-      "stars": 50156,
+      "pushed_at": "2026-12-11T19:01:58Z",
+      "stars": 50705,
       "title": "GitHub - HKUDS/nanobot: Your lightweight open-source personal agent. · GitHub",
       "verdict": "pass"
     },
@@ -2809,6 +2868,22 @@
       "license": "MIT",
       "pushed_at": "2026-11-20T06:15:53Z",
       "stars": 489,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/invoke-ai/invokeai": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "diffusion",
+        "generative"
+      ],
+      "checked_at": "2026-12-12T10:25:26+08:00",
+      "date": "2026-12-12",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-12T02:22:20Z",
+      "stars": 29329,
       "title": "",
       "verdict": "pass"
     },
@@ -3785,6 +3860,22 @@
       "title": "GitHub - nanocodexyz/nanocode: SDK for Frontier Embedded Agents. · GitHub",
       "verdict": "pass"
     },
+    "github.com/nasiko-labs/nasiko": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-12T10:25:11+08:00",
+      "date": "2026-12-12",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-11T13:29:41Z",
+      "stars": 11883,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/neo4j/neo4j-graphrag-python": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -4089,6 +4180,23 @@
       "pushed_at": "2026-11-13T00:02:20Z",
       "stars": 186843,
       "title": "GitHub - ollama/ollama: Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/omnigent-ai/omnigent": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "checked_at": "2026-12-12T10:24:57+08:00",
+      "date": "2026-12-12",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-12T02:22:56Z",
+      "stars": 11758,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/onehumanbeing/esp32-iphone-agent": {
@@ -4643,6 +4751,22 @@
       "pushed_at": "2026-12-06T11:08:58Z",
       "stars": 1503,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/rocketride-org/rocketride-server": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "checked_at": "2026-12-12T10:24:42+08:00",
+      "date": "2026-12-12",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-12T01:17:04Z",
+      "stars": 19886,
+      "title": "GitHub - rocketride-org/rocketride-server: RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents ",
       "verdict": "pass"
     },
     "github.com/rohitg00/agentmemory": {
@@ -6336,13 +6460,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 253,
-    "checked": 446,
-    "days": 29,
-    "fail": 50,
-    "pass": 362,
+    "added": 258,
+    "checked": 461,
+    "days": 30,
+    "fail": 60,
+    "pass": 367,
     "review": 34,
-    "verified_sites": 353
+    "verified_sites": 357
   },
   "warnings": []
 }

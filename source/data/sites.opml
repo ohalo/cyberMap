@@ -29,6 +29,7 @@
         <outline type="link" text="perplexity" title="perplexity" url="https://www.perplexity.ai" htmlUrl="https://www.perplexity.ai" description="需要魔法,主打准确度,胡说八道概率低体验优于ChatGPT,免费不限量" />
       </outline>
       <outline text="图像与设计" title="图像与设计">
+        <outline type="link" text="invoke-ai/InvokeAI" title="invoke-ai/InvokeAI" url="https://github.com/invoke-ai/InvokeAI" htmlUrl="https://github.com/invoke-ai/InvokeAI" description="自托管的开源创意生成引擎，支持图像与视频生成，v7 将生成、画布、画廊与工作流整合为单一工作台。" />
         <outline type="link" text="OpenMOSS/MOSS-Image" title="OpenMOSS/MOSS-Image" url="https://github.com/OpenMOSS/MOSS-Image" htmlUrl="https://github.com/OpenMOSS/MOSS-Image" description="OpenMOSS 开源的 5B 参数 DiT 图像生成基座模型，擅长高质量文字渲染与版面生成，支持高效微调。" />
         <outline type="link" text="scenario-labs/blender-plugin" title="scenario-labs/blender-plugin" url="https://github.com/scenario-labs/blender-plugin" htmlUrl="https://github.com/scenario-labs/blender-plugin" description="Blender 5.0 扩展插件，在视口内生成 AI 图像、视频、3D 与 PBR 材质，并附带本地 MCP 服务供智能体调用。" />
         <outline type="link" text="Oldcircle/geo-sleuth" title="Oldcircle/geo-sleuth" url="https://github.com/Oldcircle/geo-sleuth" htmlUrl="https://github.com/Oldcircle/geo-sleuth" description="照片地理位置推断技能，结合 OpenStreetMap 地物、天际线、卫星图与街景定位拍摄地点并展示推理过程。" />
@@ -316,6 +317,10 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="HKUDS/nanobot" title="HKUDS/nanobot" url="https://github.com/HKUDS/nanobot" htmlUrl="https://github.com/HKUDS/nanobot" description="港大 HKUDS 出品的轻量级开源个人 AI 智能体，Python SDK 支持文件读写、工具调用与会话记忆，可对接云端或本地模型。" />
+        <outline type="link" text="rocketride-org/rocketride-server" title="rocketride-org/rocketride-server" url="https://github.com/rocketride-org/rocketride-server" htmlUrl="https://github.com/rocketride-org/rocketride-server" description="开源 AI meta-harness，基于 C++ 企业级运行时，可构建、测试并发布智能体流水线，支持可观测性。" />
+        <outline type="link" text="omnigent-ai/omnigent" title="omnigent-ai/omnigent" url="https://github.com/omnigent-ai/omnigent" htmlUrl="https://github.com/omnigent-ai/omnigent" description="开源智能体框架与 meta-harness，统一编排 Claude Code、Codex、Cursor 等编码智能体并做治理。" />
+        <outline type="link" text="Nasiko-Labs/nasiko" title="Nasiko-Labs/nasiko" url="https://github.com/Nasiko-Labs/nasiko" htmlUrl="https://github.com/Nasiko-Labs/nasiko" description="Rust 编写的开放智能体运行时，提供部署、路由与治理能力，内置 MCP 网关。" />
         <outline type="link" text="qybaihe/bla" title="qybaihe/bla" url="https://github.com/qybaihe/bla" htmlUrl="https://github.com/qybaihe/bla" description="开源的蓝队防御 MCP 服务与命令行工具，保护 JS/TS、WASM、Python 及二进制文件免受 AI 逆向工程智能体攻击。" />
         <outline type="link" text="Get-Concord-AI/concord-mcp" title="Get-Concord-AI/concord-mcp" url="https://github.com/Get-Concord-AI/concord-mcp" htmlUrl="https://github.com/Get-Concord-AI/concord-mcp" description="为编码智能体提供实时消息通信的 MCP 服务，让多智能体与开发者在代码审查等场景即时协作。" />
         <outline type="link" text="w1ccc/sap-data-mcp" title="w1ccc/sap-data-mcp" url="https://github.com/w1ccc/sap-data-mcp" htmlUrl="https://github.com/w1ccc/sap-data-mcp" description="只读 MCP 服务集合，让 AI 助手通过 RFC/BAPI 与 OData 查询 SAP S/4HANA 数据，调用全程可审计。" />
