@@ -137,7 +137,7 @@ body.night .article .body th{font-family:"CM Mono",monospace}
 </style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
 </head>
 <body>
-<div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="psHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // TECH ARTICLES · 6 POSTS · 3 CATS · LATEST 2026-12-10</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="psHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // TECH ARTICLES · 7 POSTS · 3 CATS · LATEST 2026-12-10</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="top navbar user-info-navbar cm-u-nav">
 <a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
 <nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/" class="">首页</a><a href="/daily/" class="">每日速递</a><a href="/rank/" class="">插件榜</a><a href="/data/" class="">开放数据</a><a href="/recipes/" class="">配方库</a><a href="/compare/" class="">对比矩阵</a><a href="/picker/" class="">选型罗盘</a><a href="/timeline/" class="">采纳时间线</a><a href="/coverage/" class="">版图缺口雷达</a><a href="/constellation/" class="">AI 版图星图</a><a href="/uptime/" class="">可用性账本</a><a href="/posts/" class="is-active">技术文章</a><a href="/tools/" class="">自研工具</a><a href="/learn/" class="">学习中心</a><a href="/about/" class="">关于</a></nav>
@@ -153,7 +153,7 @@ body.night .article .body th{font-family:"CM Mono",monospace}
     <p>公众号推广文在站内的深读落地页。每篇都是真实环境下的原创实测：结论先行、数据可复算、配置可复用。点开文章读全文，回到每日速递看今天又收了什么。</p>
   </section>
   <section class="stats">
-    <div class="stat"><b>6</b><span>已发布文章</span></div>
+    <div class="stat"><b>7</b><span>已发布文章</span></div>
     <div class="stat"><b>3</b><span>主题分类</span></div>
     <div class="stat"><b>2026-12-10</b><span>最新发布日</span></div>
     <div class="stat"><b>M3 Ultra</b><span>实测平台</span></div>
@@ -165,6 +165,7 @@ body.night .article .body th{font-family:"CM Mono",monospace}
   <div class="grid" id="psGrid">
 <article class="card" data-cat="引擎对比"><div class="cat">// 引擎对比</div><h2><a href="/posts/02-Ollama-vs-oMLX/">Ollama vs oMLX：同一个模型，为什么差出 45 tok/s？</a></h2><p class="sum">不是机器不行，是框架没开投机解码。</p><div class="meta"><span>2026-12-10</span><span>· 4 min</span><span class="tagx">Ollama</span><span class="tagx">oMLX</span><span class="tagx">投机解码</span></div></article>
 <article class="card" data-cat="引擎对比"><div class="cat">// 引擎对比</div><h2><a href="/posts/03-oMLX-vs-sinter/">oMLX vs sinter：115 到 215 tok/s，DFlash2 强在哪</a></h2><p class="sum">sinter 0.30.1 + DFlash2 实测 180–215 tok/s，比 oMLX 的 115.6 快近一倍。</p><div class="meta"><span>2026-12-10</span><span>· 3 min</span><span class="tagx">oMLX</span><span class="tagx">sinter</span><span class="tagx">DFlash2</span></div></article>
+<article class="card" data-cat="引擎对比"><div class="cat">// 引擎对比</div><h2><a href="/posts/03b-oMLX-vs-sinter-retest/">oMLX vs sinter 重测：快一倍的说法过期了</a></h2><p class="sum">重测：sinter 158 vs oMLX 135 tok/s，差距缩到 12–17%；长上下文 oMLX prefill 快、sinter decode 稳。</p><div class="meta"><span>2026-12-12</span><span>· 6 min</span><span class="tagx">oMLX</span><span class="tagx">sinter</span><span class="tagx">DFlash2</span><span class="tagx">MTP</span><span class="tagx">重测</span></div></article>
 <article class="card" data-cat="综合评测"><div class="cat">// 综合评测</div><h2><a href="/posts/04-llama-cpp-why-dropped/">llama.cpp 为什么被淘汰：90 tok/s 但内存涨到 49GB</a></h2><p class="sum">跑分高不代表能用。</p><div class="meta"><span>2026-12-10</span><span>· 3 min</span><span class="tagx">llama.cpp</span><span class="tagx">内存</span><span class="tagx">MTP</span></div></article>
 <article class="card" data-cat="踩坑排障"><div class="cat">// 踩坑排障</div><h2><a href="/posts/05-sinter-garbled-text-truth/">sinter 乱码真相：不是字符乱码，是退化重复循环</a></h2><p class="sum">你遇到的&quot;乱码&quot;不是字符级乱码，是退化重复循环（degenerate repetition loop）。</p><div class="meta"><span>2026-12-10</span><span>· 4 min</span><span class="tagx">sinter</span><span class="tagx">退化重复</span><span class="tagx">frequency-penalty</span></div></article>
 <article class="card" data-cat="综合评测"><div class="cat">// 综合评测</div><h2><a href="/posts/06-three-dimension-ranking/">易用性 vs 速度 vs 稳定性：Qwen4 引擎三维度综合排名</a></h2><p class="sum">没有最好的引擎，只有最适合的引擎。</p><div class="meta"><span>2026-12-10</span><span>· 4 min</span><span class="tagx">易用性</span><span class="tagx">速度</span><span class="tagx">稳定性</span></div></article>
