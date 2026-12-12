@@ -112,6 +112,8 @@ custom:
     {"@context":"https://schema.org","@type":"WebSite","name":"cyberMap","url":"https://cybermap.halo26812.eu.org/","description":"每日更新的 AI 工具与开源项目导航，附 AI 插件排行榜与每日 AI 速递。","inLanguage":"zh-CN"}
     </script>
     <!-- 站长平台验证位：把 GSC / Bing / 百度提供的 <meta name="..."> 粘贴到这一行下方 -->
+    <!-- Google AdSense 自动广告 —— publisher: ca-pub-4566630200727947，全站 <head> 注入 -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4566630200727947" crossorigin="anonymous"></script>
   body: |- # 以下内容插入到</body>标签之前，可设置多行，注意每行开头至少四个空格
     <!-- cyberMap 重设计交互增强 -->
     <script src="/js/cybermap.js"></script>
