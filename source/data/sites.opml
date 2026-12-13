@@ -203,6 +203,9 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="PurpleDoubleD/locally-uncensored" title="PurpleDoubleD/locally-uncensored" url="https://github.com/PurpleDoubleD/locally-uncensored" htmlUrl="https://github.com/PurpleDoubleD/locally-uncensored" description="一体化桌面本地 AI 工作台，集成对话、图像与视频生成及编码智能体，无需 Docker 与云端。" />
+        <outline type="link" text="sgaofen/humanizer-local-model" title="sgaofen/humanizer-local-model" url="https://github.com/sgaofen/humanizer-local-model" htmlUrl="https://github.com/sgaofen/humanizer-local-model" description="本地运行的文本改写工具，把 AI 生成的草稿改写得更像人写，同时保留原始事实信息。" />
+        <outline type="link" text="AienTech/dossier" title="AienTech/dossier" url="https://github.com/AienTech/dossier" htmlUrl="https://github.com/AienTech/dossier" description="自托管的求职与简历生成应用，根据个人资料撰写定制简历和求职信并追踪投递进度。" />
         <outline type="link" text="luka0x12/Lyra" title="luka0x12/Lyra" url="https://github.com/luka0x12/Lyra" htmlUrl="https://github.com/luka0x12/Lyra" description="用单张 RTX 3060 Ti 从零训练的 3.26 亿参数 Transformer，含完整预训练、SFT 与推理流水线，可作自建小模型参考。" />
         <outline type="link" text="AmintaCCCP/GithubStarsManager" title="AmintaCCCP/GithubStarsManager" url="https://github.com/AmintaCCCP/GithubStarsManager" htmlUrl="https://github.com/AmintaCCCP/GithubStarsManager" description="用 AI 管理 GitHub Star 的桌面应用，提供语义搜索、自动分类、仓库问答与 Release 跟踪，并可作为 MCP 服务供智能体调用。" />
         <outline type="link" text="K-Dense-AI/scientific-agent-skills" title="K-Dense-AI/scientific-agent-skills" url="https://github.com/K-Dense-AI/scientific-agent-skills" htmlUrl="https://github.com/K-Dense-AI/scientific-agent-skills" description="科研智能体技能库，覆盖实验设计、数据分析与科研流程自动化，配套 arXiv 技术报告。" />
@@ -233,6 +236,10 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="magnitudedev/magnitude" title="magnitudedev/magnitude" url="https://github.com/magnitudedev/magnitude" htmlUrl="https://github.com/magnitudedev/magnitude" description="开源本地推理引擎，将模型分层放在 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 离线跑大模型。" />
+        <outline type="link" text="tetherto/qvac" title="tetherto/qvac" url="https://github.com/tetherto/qvac" htmlUrl="https://github.com/tetherto/qvac" description="开源端侧 AI SDK，无需云端和 API 密钥即可在设备运行 GGUF 模型，支持 RAG、图像、音频生成与语音识别。" />
+        <outline type="link" text="nace-ai/kapitsa" title="nace-ai/kapitsa" url="https://github.com/nace-ai/kapitsa" htmlUrl="https://github.com/nace-ai/kapitsa" description="面向 Apple Silicon 的极速推理引擎，针对 Qwen 与 Nemotron 优化，兼容 OpenAI 与 Anthropic API。" />
+        <outline type="link" text="simplexai-labs/PolyStrata" title="simplexai-labs/PolyStrata" url="https://github.com/simplexai-labs/PolyStrata" htmlUrl="https://github.com/simplexai-labs/PolyStrata" description="在普通 PC 本地运行大模型的开源引擎，一键安装支持十余种模型与 OpenAI/Anthropic 兼容 API。" />
         <outline type="link" text="deepseek-ai/DeepInfer" title="deepseek-ai/DeepInfer" url="https://github.com/deepseek-ai/DeepInfer" htmlUrl="https://github.com/deepseek-ai/DeepInfer" description="DeepSeek 开源的高性能大规模推理框架，针对 DeepSeek 系列模型提供高效部署与推理能力。" />
         <outline type="link" text="nihui/h3-ncnn-vulkan" title="nihui/h3-ncnn-vulkan" url="https://github.com/nihui/h3-ncnn-vulkan" htmlUrl="https://github.com/nihui/h3-ncnn-vulkan" description="基于 ncnn 的 MiniMax-H3 本地推理实现，借 Vulkan 在多种显卡上从文本或关键帧生成带立体声音频的视频，无需 CUDA 与 PyTorch。" />
         <outline type="link" text="RunanywhereAI/trnrt" title="RunanywhereAI/trnrt" url="https://github.com/RunanywhereAI/trnrt" htmlUrl="https://github.com/RunanywhereAI/trnrt" description="面向 AWS Trainium 的开源大模型推理引擎，支持百万 token 上下文与 OpenAI 兼容 API。" />
@@ -276,6 +283,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="nageoffer/ragent" title="nageoffer/ragent" url="https://github.com/nageoffer/ragent" htmlUrl="https://github.com/nageoffer/ragent" description="企业级 Agentic RAG 智能体平台，覆盖文档解析、多路检索、意图识别与 MCP 工具调用，面向真实业务从零实现。" />
+        <outline type="link" text="zvec-ai/zvec-grep" title="zvec-ai/zvec-grep" url="https://github.com/zvec-ai/zvec-grep" htmlUrl="https://github.com/zvec-ai/zvec-grep" description="本地优先检索工具，把 ripgrep、BM25 与向量检索统一到同一入口，为人和 AI 智能体提供工作区语义搜索。" />
         <outline type="link" text="neuml/txtai" title="neuml/txtai" url="https://github.com/neuml/txtai" htmlUrl="https://github.com/neuml/txtai" description="一体化 AI 框架，集成语义搜索、向量嵌入与大模型编排，可快速搭建检索增强与语言模型工作流。" />
         <outline type="link" text="opendataloader-project/opendataloader-pdf" title="opendataloader-project/opendataloader-pdf" url="https://github.com/opendataloader-project/opendataloader-pdf" htmlUrl="https://github.com/opendataloader-project/opendataloader-pdf" description="把 PDF 解析为 AI 可用的结构化数据，支持 OCR、表格提取与无障碍标签，为 RAG 提供干净的文档输入。" />
         <outline type="link" text="microsoft/graphrag" title="microsoft/graphrag" url="https://github.com/microsoft/graphrag" htmlUrl="https://github.com/microsoft/graphrag" description="微软开源的图结构检索增强生成框架，用知识图谱组织文档上下文，提升大模型检索与推理质量。" />
@@ -317,6 +326,7 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="1Panel-dev/MaxKB" title="1Panel-dev/MaxKB" url="https://github.com/1Panel-dev/MaxKB" htmlUrl="https://github.com/1Panel-dev/MaxKB" description="开源企业级智能体平台，支持知识库、工作流与智能体门户，V3 新增多模态知识中枢与 MCP 集成。" />
         <outline type="link" text="HKUDS/nanobot" title="HKUDS/nanobot" url="https://github.com/HKUDS/nanobot" htmlUrl="https://github.com/HKUDS/nanobot" description="港大 HKUDS 出品的轻量级开源个人 AI 智能体，Python SDK 支持文件读写、工具调用与会话记忆，可对接云端或本地模型。" />
         <outline type="link" text="rocketride-org/rocketride-server" title="rocketride-org/rocketride-server" url="https://github.com/rocketride-org/rocketride-server" htmlUrl="https://github.com/rocketride-org/rocketride-server" description="开源 AI meta-harness，基于 C++ 企业级运行时，可构建、测试并发布智能体流水线，支持可观测性。" />
         <outline type="link" text="omnigent-ai/omnigent" title="omnigent-ai/omnigent" url="https://github.com/omnigent-ai/omnigent" htmlUrl="https://github.com/omnigent-ai/omnigent" description="开源智能体框架与 meta-harness，统一编排 Claude Code、Codex、Cursor 等编码智能体并做治理。" />

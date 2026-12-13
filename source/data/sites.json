@@ -43,25 +43,25 @@
       "name": "大语言模型"
     },
     {
-      "count": 28,
+      "count": 31,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
     },
     {
-      "count": 41,
+      "count": 45,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 39,
+      "count": 41,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 82,
+      "count": 83,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 402,
-    "sites": 417,
-    "verified": 259
+    "sites": 427,
+    "verified": 269
   },
   "group_index": [
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 210,
+      "count": 220,
       "name": "模型与开源"
     },
     {
@@ -5038,6 +5038,119 @@
     {
       "category": "githubGPT",
       "category_name": "GitHub 项目",
+      "date": "2026-12-13",
+      "description": "一体化桌面本地 AI 工作台，集成对话、图像与视频生成及编码智能体，无需 Docker 与云端。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "PurpleDoubleD/locally-uncensored",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/fd5e3c16af227a2d7ff1/",
+      "tags": [
+        "视频图像",
+        "本地运行"
+      ],
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-13T09:59:02+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "checked_at": "2026-12-13T09:59:02+08:00",
+          "http_status": 0,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-12T23:46:08Z",
+          "source": "verify-report",
+          "stars": 8208,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 8208
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
+      "date": "2026-12-13",
+      "description": "本地运行的文本改写工具，把 AI 生成的草稿改写得更像人写，同时保留原始事实信息。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "sgaofen/humanizer-local-model",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9768b1acd0b846ca1512/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/sgaofen/humanizer-local-model",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-13T10:00:15+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "llm"
+          ],
+          "checked_at": "2026-12-13T10:00:15+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-10-19T04:57:12Z",
+          "source": "verify-report",
+          "stars": 1359,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 1359
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
+      "date": "2026-12-13",
+      "description": "自托管的求职与简历生成应用，根据个人资料撰写定制简历和求职信并追踪投递进度。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "AienTech/dossier",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e92a47becd211120b922/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/AienTech/dossier",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-13T10:00:30+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "llm",
+            "ollama"
+          ],
+          "checked_at": "2026-12-13T10:00:30+08:00",
+          "http_status": 0,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-06T10:15:19Z",
+          "source": "verify-report",
+          "stars": 5910,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 5910
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
       "date": "2026-12-10",
       "description": "用单张 RTX 3060 Ti 从零训练的 3.26 亿参数 Transformer，含完整预训练、SFT 与推理流水线，可作自建小模型参考。",
       "group": "模型与开源",
@@ -5980,6 +6093,166 @@
       ],
       "url": "https://github.com/yetone/openai-translator",
       "verified": null
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-13",
+      "description": "开源本地推理引擎，将模型分层放在 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 离线跑大模型。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "magnitudedev/magnitude",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/2eefd8cd9e848694f188/",
+      "tags": [
+        "推理引擎",
+        "本地运行"
+      ],
+      "url": "https://github.com/magnitudedev/magnitude",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-13T09:57:50+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "inference"
+          ],
+          "checked_at": "2026-12-13T09:57:50+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-13T01:09:28Z",
+          "source": "verify-report",
+          "stars": 18424,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 18424
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-13",
+      "description": "开源端侧 AI SDK，无需云端和 API 密钥即可在设备运行 GGUF 模型，支持 RAG、图像、音频生成与语音识别。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "tetherto/qvac",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/86a77b5bc40307f2c5a6/",
+      "tags": [
+        "视频图像",
+        "RAG 检索",
+        "代码开发"
+      ],
+      "url": "https://github.com/tetherto/qvac",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-13T09:58:33+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "fine[- ]?tun",
+            "inference",
+            "llm",
+            "rag\\b"
+          ],
+          "checked_at": "2026-12-13T09:58:33+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-12T17:30:43Z",
+          "source": "verify-report",
+          "stars": 923,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 923
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-13",
+      "description": "面向 Apple Silicon 的极速推理引擎，针对 Qwen 与 Nemotron 优化，兼容 OpenAI 与 Anthropic API。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nace-ai/kapitsa",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/0ccbb8df2aa11bc407e4/",
+      "tags": [
+        "推理引擎"
+      ],
+      "url": "https://github.com/nace-ai/kapitsa",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-13T09:58:48+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "inference",
+            "llm",
+            "openai"
+          ],
+          "checked_at": "2026-12-13T09:58:48+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-12T11:43:12Z",
+          "source": "verify-report",
+          "stars": 1021,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 1021
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-13",
+      "description": "在普通 PC 本地运行大模型的开源引擎，一键安装支持十余种模型与 OpenAI/Anthropic 兼容 API。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "simplexai-labs/PolyStrata",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/67a30225700256ea07f2/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/simplexai-labs/PolyStrata",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-13T09:59:17+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "anthropic",
+            "inference",
+            "llm",
+            "openai"
+          ],
+          "checked_at": "2026-12-13T09:59:17+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-12T20:25:02Z",
+          "source": "verify-report",
+          "stars": 2570,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 2570
+      }
     },
     {
       "category": "aiFrameworks",
@@ -7327,6 +7600,86 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-13",
+      "description": "企业级 Agentic RAG 智能体平台，覆盖文档解析、多路检索、意图识别与 MCP 工具调用，面向真实业务从零实现。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nageoffer/ragent",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/8ad9d32870f84111c4fa/",
+      "tags": [
+        "办公文档",
+        "训练微调",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/nageoffer/ragent",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-13T09:57:06+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "rag\\b",
+            "智能体"
+          ],
+          "checked_at": "2026-12-13T09:57:06+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-09T14:47:10Z",
+          "source": "verify-report",
+          "stars": 4578,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 4578
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-13",
+      "description": "本地优先检索工具，把 ripgrep、BM25 与向量检索统一到同一入口，为人和 AI 智能体提供工作区语义搜索。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "zvec-ai/zvec-grep",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c19dca008a24594948bb/",
+      "tags": [
+        "RAG 检索",
+        "本地运行"
+      ],
+      "url": "https://github.com/zvec-ai/zvec-grep",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-13T09:57:21+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "checked_at": "2026-12-13T09:57:21+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-11T09:50:45Z",
+          "source": "verify-report",
+          "stars": 4409,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 4409
+      }
     },
     {
       "category": "ragKnowledge",
@@ -8709,6 +9062,49 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-13",
+      "description": "开源企业级智能体平台，支持知识库、工作流与智能体门户，V3 新增多模态知识中枢与 MCP 集成。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "1Panel-dev/MaxKB",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/2f0bf6889c13bc74300c/",
+      "tags": [
+        "视频图像",
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://github.com/1Panel-dev/MaxKB",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-13T09:59:31+08:00",
+        "date": "2026-12-13",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "ollama",
+            "rag\\b",
+            "智能体"
+          ],
+          "checked_at": "2026-12-13T09:59:31+08:00",
+          "http_status": 0,
+          "license": "GPL-3.0",
+          "pushed_at": "2026-12-11T10:05:24Z",
+          "source": "verify-report",
+          "stars": 23303,
+          "verdict": "pass",
+          "verified_date": "2026-12-13"
+        },
+        "stars": 23303
+      }
     },
     {
       "category": "agentFrameworks",

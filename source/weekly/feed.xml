@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-07（49 个站点）</title>
+      <title>AI 收录周报 · 2026-12-07（59 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-07</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-      <description>invoke-ai/InvokeAI［图像与设计］自托管的开源创意生成引擎，支持图像与视频生成，v7 将生成、画布、画廊与工作流整合为单一工作台。 — https://github.com/invoke-ai/InvokeAI
+      <description>PurpleDoubleD/locally-uncensored［GitHub 项目］一体化桌面本地 AI 工作台，集成对话、图像与视频生成及编码智能体，无需 Docker 与云端。 — https://github.com/PurpleDoubleD/locally-uncensored
+sgaofen/humanizer-local-model［GitHub 项目］本地运行的文本改写工具，把 AI 生成的草稿改写得更像人写，同时保留原始事实信息。 — https://github.com/sgaofen/humanizer-local-model
+AienTech/dossier［GitHub 项目］自托管的求职与简历生成应用，根据个人资料撰写定制简历和求职信并追踪投递进度。 — https://github.com/AienTech/dossier
+magnitudedev/magnitude［推理与训练框架］开源本地推理引擎，将模型分层放在 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 离线跑大模型。 — https://github.com/magnitudedev/magnitude
+tetherto/qvac［推理与训练框架］开源端侧 AI SDK，无需云端和 API 密钥即可在设备运行 GGUF 模型，支持 RAG、图像、音频生成与语音识别。 — https://github.com/tetherto/qvac
+nace-ai/kapitsa［推理与训练框架］面向 Apple Silicon 的极速推理引擎，针对 Qwen 与 Nemotron 优化，兼容 OpenAI 与 Anthropic API。 — https://github.com/nace-ai/kapitsa
+simplexai-labs/PolyStrata［推理与训练框架］在普通 PC 本地运行大模型的开源引擎，一键安装支持十余种模型与 OpenAI/Anthropic 兼容 API。 — https://github.com/simplexai-labs/PolyStrata
+nageoffer/ragent［RAG 与知识库］企业级 Agentic RAG 智能体平台，覆盖文档解析、多路检索、意图识别与 MCP 工具调用，面向真实业务从零实现。 — https://github.com/nageoffer/ragent
+zvec-ai/zvec-grep［RAG 与知识库］本地优先检索工具，把 ripgrep、BM25 与向量检索统一到同一入口，为人和 AI 智能体提供工作区语义搜索。 — https://github.com/zvec-ai/zvec-grep
+1Panel-dev/MaxKB［智能体框架］开源企业级智能体平台，支持知识库、工作流与智能体门户，V3 新增多模态知识中枢与 MCP 集成。 — https://github.com/1Panel-dev/MaxKB
+invoke-ai/InvokeAI［图像与设计］自托管的开源创意生成引擎，支持图像与视频生成，v7 将生成、画布、画廊与工作流整合为单一工作台。 — https://github.com/invoke-ai/InvokeAI
 HKUDS/nanobot［智能体框架］港大 HKUDS 出品的轻量级开源个人 AI 智能体，Python SDK 支持文件读写、工具调用与会话记忆，可对接云端或本地模型。 — https://github.com/HKUDS/nanobot
 rocketride-org/rocketride-server［智能体框架］开源 AI meta-harness，基于 C++ 企业级运行时，可构建、测试并发布智能体流水线，支持可观测性。 — https://github.com/rocketride-org/rocketride-server
 omnigent-ai/omnigent［智能体框架］开源智能体框架与 meta-harness，统一编排 Claude Code、Codex、Cursor 等编码智能体并做治理。 — https://github.com/omnigent-ai/omnigent
