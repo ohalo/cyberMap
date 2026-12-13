@@ -236,6 +236,8 @@ def collect(repo: Path, alias_path: Path) -> tuple[dict, list[str]]:
         if isinstance(ev, dict):
             verified = {
                 "verdict": ev.get("verdict"),
+                "channel": ev.get("channel"),
+                "channel_label": ev.get("channel_label"),
                 "http_status": ev.get("http_status"),
                 "date": ev.get("date"),
                 "checked_at": ev.get("checked_at"),
@@ -295,7 +297,10 @@ def build_timeline(s: dict) -> list[dict]:
                        "label": "收录", "detail": f"纳入「{s['category_name']}」分类"})
     v = s.get("verified")
     if isinstance(v, dict) and v.get("date"):
-        bits = [f"判定 {v.get('verdict') or '—'}", f"HTTP {v.get('http_status') or '—'}"]
+        bits = [f"判定 {v.get('verdict') or '—'}"]
+        if v.get("channel_label"):
+            bits.append(f"通道 {v['channel_label']}")
+        bits.append(f"HTTP {v.get('http_status') or '—'}")
         if v.get("stars") is not None:
             bits.append(f"stars {fmt_int(v['stars'])}")
         if v.get("license"):
@@ -531,7 +536,10 @@ def render_page(s: dict, payload: dict) -> str:
     if s.get("date"):
         top_pills.append(f'<span class="pill">收录于 {e(s["date"])}</span>')
     if verified and verified.get("verdict") == "pass":
-        top_pills.append('<span class="pill ok">已核验 · pass</span>')
+        _ch = verified.get("channel_label")
+        top_pills.append(
+            f'<span class="pill ok">已核验 · pass' + (f' · {e(_ch)}' if _ch else '') + '</span>'
+        )
     elif verified:
         top_pills.append(f'<span class="pill idle">核验 · {e(str(verified.get("verdict") or "—"))}</span>')
     top_pills.append(health_pill(health.get("status") if health else None))
@@ -542,6 +550,7 @@ def render_page(s: dict, payload: dict) -> str:
     if verified:
         vrows = [
             ("verdict", e(str(verified.get("verdict") or "—"))),
+            ("核验通道", e(str(verified.get("channel_label") or "—"))),
             ("http_status", e(str(verified.get("http_status") or "—"))),
             ("核验日期", e(fmt_date(verified.get("date")))),
             ("stars", e(fmt_int(verified.get("stars")))),
@@ -662,7 +671,7 @@ def render_page(s: dict, payload: dict) -> str:
 
   <section class="panel" id="pa-verified">
     <h2>核验证据</h2>
-    <p class="note">来源：verify.json（HTTP 实探 + GitHub API 元数据）。stars 以 api.github.com 为准，无证据字段为 —，不臆造。</p>
+    <p class="note">来源：verify.json（HTTP 实探 + GitHub API 元数据）。核验通道按 http_status 与 GitHub 元数据真实推断：网页探测未达但 API 元数据齐全者标「API 元数据核验」，不谎称可访问。stars 以 api.github.com 为准，无证据字段为 —，不臆造。</p>
     {verified_html}
   </section>
 

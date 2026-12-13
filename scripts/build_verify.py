@@ -61,6 +61,30 @@ def norm(url: str) -> str:
     return f"{host}{path}"
 
 
+def channel_of(http_status, gh: dict) -> tuple[str, str]:
+    """从已有证据推断核验通道（零新增探测）。
+
+    返回 (机器值, 中文标签)：
+      * 网页实探成功 + GitHub API 元数据 → web+api
+      * 仅网页实探成功                   → web
+      * 网页未探到(http 0) + API 元数据  → github-api（本机代理拦截网页时的真实通道）
+      * 两者皆无                         → unknown
+
+    判定只依赖 verify 报告里已有的 http_status 与 github 字段，不臆造「发现渠道」。
+    """
+    web_ok = isinstance(http_status, int) and not isinstance(http_status, bool) and http_status > 0
+    api_ok = isinstance(gh, dict) and (
+        gh.get("stars") is not None or str(gh.get("api_status")) == "200"
+    )
+    if web_ok and api_ok:
+        return "web+api", "网页实探 + API 元数据"
+    if web_ok:
+        return "web", "网页实探"
+    if api_ok:
+        return "github-api", "API 元数据核验"
+    return "unknown", "未判定通道"
+
+
 def collect_reports(state_dir: Path) -> tuple[dict, dict, list[str]]:
     """返回 (按日期的漏斗, 按规范化 URL 的证据, 警告列表)。"""
     days: dict[str, dict] = {}
@@ -114,9 +138,12 @@ def collect_reports(state_dir: Path) -> tuple[dict, dict, list[str]]:
             # 同一 URL 出现在多天报告时，保留日期最新的一份
             if key in evidence and evidence[key]["date"] > day:
                 continue
+            channel, channel_label = channel_of(ev.get("http_status"), gh)
             evidence[key] = {
                 "date": day,
                 "verdict": "pass",
+                "channel": channel,
+                "channel_label": channel_label,
                 "http_status": ev.get("http_status"),
                 "title": (ev.get("title") or "")[:180],
                 "stars": gh.get("stars"),

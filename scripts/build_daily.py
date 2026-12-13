@@ -1144,6 +1144,25 @@ def short_stars(n) -> str:
     return f"{v / 1000:.1f}k" if v >= 1000 else str(v)
 
 
+def channel_of(http_status, stars) -> str:
+    """按 verify 已有字段推断核验通道标签（零新增探测、顺带兼容老版 verify.json）。"""
+    web_ok = isinstance(http_status, int) and not isinstance(http_status, bool) and http_status > 0
+    api_ok = stars is not None
+    if web_ok and api_ok:
+        return "网页实探 + API 元数据"
+    if web_ok:
+        return "网页实探"
+    if api_ok:
+        return "API 元数据核验"
+    return "未判定通道"
+
+
+def verdict_text(ev: dict) -> str:
+    """判定文案按核验通道区分：API 元数据通道不谎称「可访问」。"""
+    channel = ev.get("channel_label") or channel_of(ev.get("http_status"), ev.get("stars"))
+    return f"判定：pass（{channel} / AI 相关 / 未重复）"
+
+
 def badge_html(item: dict, evidence: dict) -> str:
     """卡片上的「已核验」徽章：紧凑摘要 + title 悬停展开完整证据。"""
     ev = evidence.get(norm_url(item["url"]))
@@ -1161,6 +1180,7 @@ def badge_html(item: dict, evidence: dict) -> str:
 
     details = [
         f"核验日期：{ev.get('date') or '—'}",
+        f"核验通道：{ev.get('channel_label') or channel_of(ev.get('http_status'), ev.get('stars'))}",
         f"HTTP 状态：{ev.get('http_status') or '—'}",
         f"页面标题：{ev.get('title') or '—'}",
     ]
@@ -1174,7 +1194,7 @@ def badge_html(item: dict, evidence: dict) -> str:
         details.append("AI 关键词命中：" + ", ".join(str(x) for x in ev["ai_keywords"]))
     if ev.get("checked_at"):
         details.append(f"核验时间：{ev['checked_at']}")
-    details.append("判定：pass（可访问 / AI 相关 / 未重复）")
+    details.append(verdict_text(ev))
     return (
         f'<span class="dy-verify" title="{esc("；".join(details))}">'
         f'<b>{esc(bits[0])}</b>'
@@ -1207,6 +1227,7 @@ def provenance_badge_html(item: dict, evidence: dict) -> str:
         "来源：verify 报告（/daily/verify.json 逐条证据）",
         f"核验日期：{ev.get('date') or '—'}",
         f"判定：{ev.get('verdict') or '—'}",
+        f"核验通道：{ev.get('channel_label') or channel_of(ev.get('http_status'), ev.get('stars'))}",
         f"HTTP 状态：{ev.get('http_status') or '—'}",
     ]
     if ev.get("ai_keywords"):
