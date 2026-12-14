@@ -7,6 +7,7 @@
   <body>
     <outline text="AI 工具箱">
       <outline text="对话与搜索" title="对话与搜索">
+        <outline type="link" text="langbot-app/LangBot" title="langbot-app/LangBot" url="https://github.com/langbot-app/LangBot" htmlUrl="https://github.com/langbot-app/LangBot" description="把 AI 智能体接入 Discord、微信、飞书等聊天平台的开源机器人框架，集成工作流、知识库与多模型支持。" />
         <outline type="link" text="sqfcyily/deva" title="sqfcyily/deva" url="https://github.com/sqfcyily/deva" htmlUrl="https://github.com/sqfcyily/deva" description="对话式 AI 助手，把多种智能体能力装进聊天界面，支持飞书与 Telegram 机器人接入，无需复杂配置。" />
         <outline type="link" text="miurla/morphic" title="miurla/morphic" url="https://github.com/miurla/morphic" htmlUrl="https://github.com/miurla/morphic" description="AI 驱动的搜索引擎，检索后以生成式界面呈现带引用的答案，支持接入本地模型。" />
         <outline type="link" text="Denizen Blu One" title="Denizen Blu One" url="https://denizenblu.com" htmlUrl="https://denizenblu.com" description="提供多模型统一订阅与 OpenAI 兼容 API 的在线 AI 服务，按年计费、不按 token 收费。" />
@@ -145,6 +146,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="zeroclaw-labs/zeroclaw" title="zeroclaw-labs/zeroclaw" url="https://github.com/zeroclaw-labs/zeroclaw" htmlUrl="https://github.com/zeroclaw-labs/zeroclaw" description="Rust 编写的单文件 AI 个人助理运行时，对接多家模型与消息渠道，通过工具与 MCP 服务器执行任务。" />
         <outline type="link" text="katanemo/plano" title="katanemo/plano" url="https://github.com/katanemo/archgw" htmlUrl="https://github.com/katanemo/archgw" description="面向智能体应用的 AI 原生代理服务器与数据面，提供智能大模型路由、可观测性、编排与护栏。" />
         <outline type="link" text="the-open-agent/openagent" title="the-open-agent/openagent" url="https://github.com/the-open-agent/openagent" htmlUrl="https://github.com/the-open-agent/openagent" description="开源个人 AI 助手，单二进制集成 LLM、自建 RAG 知识库与智能体循环，支持电脑操作、浏览器与编码，可自托管。" />
         <outline type="link" text="xuliang2024/wechat-notify-agent" title="xuliang2024/wechat-notify-agent" url="https://github.com/xuliang2024/wechat-notify-agent" htmlUrl="https://github.com/xuliang2024/wechat-notify-agent" description="开源微信与企业微信推送网关（Server酱/PushPlus 替代），让 Claude Code 等智能体一条 HTTP 直达个人微信。" />
@@ -283,6 +285,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="OpenBMB/UltraRAG" title="OpenBMB/UltraRAG" url="https://github.com/OpenBMB/UltraRAG" htmlUrl="https://github.com/OpenBMB/UltraRAG" description="清华 OpenBMB 等推出的低代码 RAG 框架，把检索与生成组件标准化为 MCP 服务器，可视化编排复杂 RAG 管线。" />
+        <outline type="link" text="HKUDS/LightRAG" title="HKUDS/LightRAG" url="https://github.com/HKUDS/LightRAG" htmlUrl="https://github.com/HKUDS/LightRAG" description="港大开源的图检索增强生成框架，用知识图谱与双级检索实现快速问答，EMNLP2025 收录，无需 GPU 即可运行。" />
         <outline type="link" text="nageoffer/ragent" title="nageoffer/ragent" url="https://github.com/nageoffer/ragent" htmlUrl="https://github.com/nageoffer/ragent" description="企业级 Agentic RAG 智能体平台，覆盖文档解析、多路检索、意图识别与 MCP 工具调用，面向真实业务从零实现。" />
         <outline type="link" text="zvec-ai/zvec-grep" title="zvec-ai/zvec-grep" url="https://github.com/zvec-ai/zvec-grep" htmlUrl="https://github.com/zvec-ai/zvec-grep" description="本地优先检索工具，把 ripgrep、BM25 与向量检索统一到同一入口，为人和 AI 智能体提供工作区语义搜索。" />
         <outline type="link" text="neuml/txtai" title="neuml/txtai" url="https://github.com/neuml/txtai" htmlUrl="https://github.com/neuml/txtai" description="一体化 AI 框架，集成语义搜索、向量嵌入与大模型编排，可快速搭建检索增强与语言模型工作流。" />
@@ -326,6 +330,11 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="ArcadeAI/arcade-mcp" title="ArcadeAI/arcade-mcp" url="https://github.com/ArcadeAI/arcade-mcp" htmlUrl="https://github.com/ArcadeAI/arcade-mcp" description="构建 MCP 服务器与工具的 Python 框架，为智能体快速定制可复用能力，支持类型化工具定义与本地运行。" />
+        <outline type="link" text="aoci-spec/aoci-code" title="aoci-spec/aoci-code" url="https://github.com/aoci-spec/aoci-code" htmlUrl="https://github.com/aoci-spec/aoci-code" description="Go 编写的代码知识索引工具，把代码库与数据库结构生成可 Git 版本化的地图，供编码智能体读取长期上下文。" />
+        <outline type="link" text="yvgude/lean-ctx" title="yvgude/lean-ctx" url="https://github.com/yvgude/lean-ctx" htmlUrl="https://github.com/yvgude/lean-ctx" description="面向 AI 系统的上下文网关，按任务筛选相关上下文、施加访问控制并记录投送证据，提供 CLI 与 MCP 接口。" />
+        <outline type="link" text="CopilotKit/OpenBot" title="CopilotKit/OpenBot" url="https://github.com/CopilotKit/OpenBot" htmlUrl="https://github.com/CopilotKit/OpenBot" description="可自托管的开源 AI 助手工作区，接入任意智能体、模型与工具，生产就绪且可定制，是封闭 bot 的替代方案。" />
+        <outline type="link" text="agentscope-ai/agentscope" title="agentscope-ai/agentscope" url="https://github.com/agentscope-ai/agentscope" htmlUrl="https://github.com/agentscope-ai/agentscope" description="阿里开源的多智能体开发框架，支持透明可控的团队协作、模型路由与实时语音，便于构建和调试可信智能体。" />
         <outline type="link" text="1Panel-dev/MaxKB" title="1Panel-dev/MaxKB" url="https://github.com/1Panel-dev/MaxKB" htmlUrl="https://github.com/1Panel-dev/MaxKB" description="开源企业级智能体平台，支持知识库、工作流与智能体门户，V3 新增多模态知识中枢与 MCP 集成。" />
         <outline type="link" text="HKUDS/nanobot" title="HKUDS/nanobot" url="https://github.com/HKUDS/nanobot" htmlUrl="https://github.com/HKUDS/nanobot" description="港大 HKUDS 出品的轻量级开源个人 AI 智能体，Python SDK 支持文件读写、工具调用与会话记忆，可对接云端或本地模型。" />
         <outline type="link" text="rocketride-org/rocketride-server" title="rocketride-org/rocketride-server" url="https://github.com/rocketride-org/rocketride-server" htmlUrl="https://github.com/rocketride-org/rocketride-server" description="开源 AI meta-harness，基于 C++ 企业级运行时，可构建、测试并发布智能体流水线，支持可观测性。" />
@@ -413,6 +422,7 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="microsoft/generative-ai-for-beginners" title="microsoft/generative-ai-for-beginners" url="https://github.com/microsoft/generative-ai-for-beginners" htmlUrl="https://github.com/microsoft/generative-ai-for-beginners" description="微软开源的生成式 AI 入门课程，21 节课覆盖提示词、模型与构建实战并附可运行示例，适合系统自学。" />
         <outline type="link" text="l0K1ngg/how-to-train-your-gpt-zh" title="l0K1ngg/how-to-train-your-gpt-zh" url="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" htmlUrl="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" description="《How to Train Your GPT》中文版教程，从零手写 GPT 覆盖分词、注意力、训练推理与 LoRA/DPO 微调。" />
         <outline type="link" text="calmrocks/ai-engineer-notebooks" title="calmrocks/ai-engineer-notebooks" url="https://github.com/calmrocks/ai-engineer-notebooks" htmlUrl="https://github.com/calmrocks/ai-engineer-notebooks" description="无框架依赖的 Colab 实操笔记，覆盖模型调用、结构化输出、工具调用、RAG、评测与智能体开发。" />
         <outline type="link" text="youngyangyang04/llm-master" title="youngyangyang04/llm-master" url="https://github.com/youngyangyang04/llm-master" htmlUrl="https://github.com/youngyangyang04/llm-master" description="中文大模型全栈学习路线与教程，覆盖提示工程、RAG、智能体、微调、部署与面试，从入门到生产实践。" />

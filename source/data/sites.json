@@ -1,7 +1,7 @@
 {
   "categories": [
     {
-      "count": 20,
+      "count": 21,
       "group": "AI 工具箱",
       "key": "aiChat",
       "name": "对话与搜索"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 32,
+      "count": 33,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -55,19 +55,19 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 41,
+      "count": 43,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 83,
+      "count": 88,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 22,
+      "count": 23,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 402,
-    "sites": 427,
-    "verified": 269
+    "sites": 437,
+    "verified": 279
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 160,
+      "count": 162,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 220,
+      "count": 227,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 43,
+      "count": 44,
       "name": "学习与资源"
     },
     {
@@ -160,6 +160,50 @@
     "url": "https://cybermap.halo26812.eu.org/"
   },
   "sites": [
+    {
+      "category": "aiChat",
+      "category_name": "对话与搜索",
+      "date": "2026-12-14",
+      "description": "把 AI 智能体接入 Discord、微信、飞书等聊天平台的开源机器人框架，集成工作流、知识库与多模型支持。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "langbot-app/LangBot",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/4d3f16f0dd960609643f/",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/langbot-app/LangBot",
+      "verified": {
+        "ai_hits": 7,
+        "checked_at": "2026-12-14T09:06:15+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 7,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "claude",
+            "gpt",
+            "llm",
+            "ollama"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:15+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-13T19:19:53Z",
+          "source": "verify-report",
+          "stars": 24418,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 24418
+      }
+    },
     {
       "category": "aiChat",
       "category_name": "对话与搜索",
@@ -3685,6 +3729,46 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-14",
+      "description": "Rust 编写的单文件 AI 个人助理运行时，对接多家模型与消息渠道，通过工具与 MCP 服务器执行任务。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "zeroclaw-labs/zeroclaw",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/97055e85e53c91f789f6/",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-14T09:06:18+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:18+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-14T00:12:07Z",
+          "source": "verify-report",
+          "stars": 33764,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 33764
+      }
     },
     {
       "category": "aiAgent",
@@ -7898,6 +7982,93 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-14",
+      "description": "清华 OpenBMB 等推出的低代码 RAG 框架，把检索与生成组件标准化为 MCP 服务器，可视化编排复杂 RAG 管线。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "OpenBMB/UltraRAG",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9d77c4caa94f6aa67c80/",
+      "tags": [
+        "RAG 检索",
+        "多智能体",
+        "MCP"
+      ],
+      "url": "https://github.com/OpenBMB/UltraRAG",
+      "verified": {
+        "ai_hits": 8,
+        "checked_at": "2026-12-14T09:06:06+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 8,
+          "ai_keywords": [
+            "embedding",
+            "gpt",
+            "hugging\\s?face",
+            "llm",
+            "multimodal",
+            "openai",
+            "rag\\b",
+            "transformer"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:06+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-13T16:18:38Z",
+          "source": "verify-report",
+          "stars": 5769,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 5769
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-14",
+      "description": "港大开源的图检索增强生成框架，用知识图谱与双级检索实现快速问答，EMNLP2025 收录，无需 GPU 即可运行。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "HKUDS/LightRAG",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/646e9b71cea4ae8e6494/",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/HKUDS/LightRAG",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-14T09:06:14+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "gpt",
+            "llm",
+            "rag\\b"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:14+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-13T22:23:26Z",
+          "source": "verify-report",
+          "stars": 41161,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 41161
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-13",
       "description": "企业级 Agentic RAG 智能体平台，覆盖文档解析、多路检索、意图识别与 MCP 工具调用，面向真实业务从零实现。",
       "group": "模型与开源",
@@ -9424,6 +9595,212 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-14",
+      "description": "构建 MCP 服务器与工具的 Python 框架，为智能体快速定制可复用能力，支持类型化工具定义与本地运行。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "ArcadeAI/arcade-mcp",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/db4231405449ef7da2a4/",
+      "tags": [
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/ArcadeAI/arcade-mcp",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-14T09:06:07+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:07+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-11T23:01:31Z",
+          "source": "verify-report",
+          "stars": 1118,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 1118
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-14",
+      "description": "Go 编写的代码知识索引工具，把代码库与数据库结构生成可 Git 版本化的地图，供编码智能体读取长期上下文。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "aoci-spec/aoci-code",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/1cbf0a06d782149d69ff/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/aoci-spec/aoci-code",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-14T09:06:09+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:09+08:00",
+          "http_status": 200,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-13T18:08:22Z",
+          "source": "verify-report",
+          "stars": 3323,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 3323
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-14",
+      "description": "面向 AI 系统的上下文网关，按任务筛选相关上下文、施加访问控制并记录投送证据，提供 CLI 与 MCP 接口。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "yvgude/lean-ctx",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/10a5b9d7d98e6b1f433c/",
+      "tags": [
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/yvgude/lean-ctx",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-14T09:06:11+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "copilot"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:11+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-13T12:07:07Z",
+          "source": "verify-report",
+          "stars": 3987,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 3987
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-14",
+      "description": "可自托管的开源 AI 助手工作区，接入任意智能体、模型与工具，生产就绪且可定制，是封闭 bot 的替代方案。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "CopilotKit/OpenBot",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/ab910b95a8e2673b8076/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-14T09:06:12+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "copilot",
+            "generative"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:12+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-14T01:00:04Z",
+          "source": "verify-report",
+          "stars": 15712,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 15712
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-14",
+      "description": "阿里开源的多智能体开发框架，支持透明可控的团队协作、模型路由与实时语音，便于构建和调试可信智能体。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "agentscope-ai/agentscope",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/7610dae8979901c4084e/",
+      "tags": [
+        "多智能体",
+        "代码开发",
+        "语音"
+      ],
+      "url": "https://github.com/agentscope-ai/agentscope",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-14T09:06:19+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:19+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-10T10:36:29Z",
+          "source": "verify-report",
+          "stars": 37511,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 37511
+      }
     },
     {
       "category": "agentFrameworks",
@@ -12742,6 +13119,50 @@
       ],
       "url": "https://github.com/langgenius/dify",
       "verified": null
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2026-12-14",
+      "description": "微软开源的生成式 AI 入门课程，21 节课覆盖提示词、模型与构建实战并附可运行示例，适合系统自学。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "microsoft/generative-ai-for-beginners",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e7b64ef02dc9cca9fc19/",
+      "tags": [
+        "教育课堂"
+      ],
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "verified": {
+        "ai_hits": 7,
+        "checked_at": "2026-12-14T09:06:21+08:00",
+        "date": "2026-12-14",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 7,
+          "ai_keywords": [
+            "\\bai\\b",
+            "chatgpt",
+            "generative",
+            "gpt",
+            "llm",
+            "openai",
+            "prompt"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-14T09:06:21+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-12T07:47:11Z",
+          "source": "verify-report",
+          "stars": 125349,
+          "verdict": "pass",
+          "verified_date": "2026-12-14"
+        },
+        "stars": 125349
+      }
     },
     {
       "category": "studyGPT",

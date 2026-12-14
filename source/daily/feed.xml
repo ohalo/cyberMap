@@ -6,8 +6,25 @@
     <description>cyberMap 每日核验收录的 AI 站点（开源项目、工具官网、模型框架、教程博客等），每天一期。</description>
     <language>zh-CN</language>
     <generator>cybermap-daily/build_daily.py</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 10:08:19 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:07:14 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日 AI 速递 · 2026-12-14（10 个站点）</title>
+      <link>https://cybermap.halo26812.eu.org/daily/#day-2026-12-14</link>
+      <guid isPermaLink="true">https://cybermap.halo26812.eu.org/daily/#day-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+      <description>langbot-app/LangBot［对话与搜索］把 AI 智能体接入 Discord、微信、飞书等聊天平台的开源机器人框架，集成工作流、知识库与多模型支持。 — https://github.com/langbot-app/LangBot
+zeroclaw-labs/zeroclaw［智能体与自动化］Rust 编写的单文件 AI 个人助理运行时，对接多家模型与消息渠道，通过工具与 MCP 服务器执行任务。 — https://github.com/zeroclaw-labs/zeroclaw
+OpenBMB/UltraRAG［RAG 与知识库］清华 OpenBMB 等推出的低代码 RAG 框架，把检索与生成组件标准化为 MCP 服务器，可视化编排复杂 RAG 管线。 — https://github.com/OpenBMB/UltraRAG
+HKUDS/LightRAG［RAG 与知识库］港大开源的图检索增强生成框架，用知识图谱与双级检索实现快速问答，EMNLP2025 收录，无需 GPU 即可运行。 — https://github.com/HKUDS/LightRAG
+ArcadeAI/arcade-mcp［智能体框架］构建 MCP 服务器与工具的 Python 框架，为智能体快速定制可复用能力，支持类型化工具定义与本地运行。 — https://github.com/ArcadeAI/arcade-mcp
+aoci-spec/aoci-code［智能体框架］Go 编写的代码知识索引工具，把代码库与数据库结构生成可 Git 版本化的地图，供编码智能体读取长期上下文。 — https://github.com/aoci-spec/aoci-code
+yvgude/lean-ctx［智能体框架］面向 AI 系统的上下文网关，按任务筛选相关上下文、施加访问控制并记录投送证据，提供 CLI 与 MCP 接口。 — https://github.com/yvgude/lean-ctx
+CopilotKit/OpenBot［智能体框架］可自托管的开源 AI 助手工作区，接入任意智能体、模型与工具，生产就绪且可定制，是封闭 bot 的替代方案。 — https://github.com/CopilotKit/OpenBot
+agentscope-ai/agentscope［智能体框架］阿里开源的多智能体开发框架，支持透明可控的团队协作、模型路由与实时语音，便于构建和调试可信智能体。 — https://github.com/agentscope-ai/agentscope
+microsoft/generative-ai-for-beginners［提示词与教程］微软开源的生成式 AI 入门课程，21 节课覆盖提示词、模型与构建实战并附可运行示例，适合系统自学。 — https://github.com/microsoft/generative-ai-for-beginners</description>
+      <category>AI</category>
+    </item>
     <item>
       <title>每日 AI 速递 · 2026-12-13（10 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/daily/#day-2026-12-13</link>

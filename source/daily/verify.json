@@ -767,6 +767,14 @@
         }
       ],
       "review": 1
+    },
+    "2026-12-14": {
+      "added": 10,
+      "checked": 15,
+      "fail": 0,
+      "pass": 15,
+      "rejected": [],
+      "review": 0
     }
   },
   "evidence": {
@@ -1092,6 +1100,24 @@
       "title": "GitHub - agentes-chat/agentes-chat: Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex,",
       "verdict": "pass"
     },
+    "github.com/agentscope-ai/agentscope": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:19+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-10T10:36:29Z",
+      "stars": 37511,
+      "title": "GitHub - agentscope-ai/agentscope: Build and run agents you can see, understand and trust. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/agentscope-ai/qwenpaw": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1360,6 +1386,24 @@
       "title": "GitHub - anthropics/skills: Public repository for Agent Skills · GitHub",
       "verdict": "pass"
     },
+    "github.com/aoci-spec/aoci-code": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:09+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-13T18:08:22Z",
+      "stars": 3323,
+      "title": "GitHub - aoci-spec/aoci-code: A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server ",
+      "verdict": "pass"
+    },
     "github.com/apify/apify-mcp-server": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -1414,6 +1458,24 @@
       "pushed_at": "2026-11-28T19:45:56Z",
       "stars": 18391,
       "title": "GitHub - arc53/DocsGPT: Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API con",
+      "verdict": "pass"
+    },
+    "github.com/arcadeai/arcade-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:07+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-11T23:01:31Z",
+      "stars": 1118,
+      "title": "GitHub - ArcadeAI/arcade-mcp: MCP Server Framework and Tool Development library for building custom capabilities into agents. · GitHub",
       "verdict": "pass"
     },
     "github.com/artokun/comfyui-mcp": {
@@ -1931,6 +1993,25 @@
       "pushed_at": "2026-11-18T01:12:12Z",
       "stars": 38779,
       "title": "GitHub - CopilotKit/CopilotKit: The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/copilotkit/openbot": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "copilot",
+        "generative"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:12+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-14T01:00:04Z",
+      "stars": 15712,
+      "title": "GitHub - CopilotKit/OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool",
       "verdict": "pass"
     },
     "github.com/cotal-ai/cotal": {
@@ -2887,6 +2968,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/hejingzhouai/geminidock": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:10+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-13T10:12:03Z",
+      "stars": 685,
+      "title": "GitHub - hejingzhouai/geminidock: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a ze",
+      "verdict": "pass"
+    },
     "github.com/heygen-com/hyperframes": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2989,6 +3088,24 @@
       "pushed_at": "2026-12-07T16:57:24Z",
       "stars": 2547,
       "title": "GitHub - HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/hkuds/lightrag": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "gpt",
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:14+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-13T22:23:26Z",
+      "stars": 41161,
+      "title": "GitHub - HKUDS/LightRAG: [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation · GitHub",
       "verdict": "pass"
     },
     "github.com/hkuds/nanobot": {
@@ -3324,6 +3441,24 @@
       "title": "GitHub - joeseesun/subcast: 海外播客与 YouTube 的双语字幕、精读和 AI 问答桌面 App | Bilingual subtitles, deep reads and AI Q&amp;A for overseas podcasts and YouTube · GitHub",
       "verdict": "pass"
     },
+    "github.com/jonfairbanks/local-rag": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "llm",
+        "ollama",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:08+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-08T07:43:57Z",
+      "stars": 765,
+      "title": "GitHub - jonfairbanks/local-rag: Ingest files for retrieval augmented generation (RAG) with open-source Large Language Models (LLMs), all without 3rd parties or sensitive data leav",
+      "verdict": "pass"
+    },
     "github.com/josssphzhou/poki": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -3607,6 +3742,28 @@
       "pushed_at": "2026-12-04T08:29:01Z",
       "stars": 570,
       "title": "GitHub - l0K1ngg/how-to-train-your-gpt-zh: How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/langbot-app/langbot": {
+      "ai_hits": 7,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt",
+        "llm",
+        "ollama"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:15+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T19:19:53Z",
+      "stars": 24418,
+      "title": "GitHub - langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人",
       "verdict": "pass"
     },
     "github.com/langflow-ai/langflow": {
@@ -3923,6 +4080,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/mervinpraison/praisonai": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:16+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-13T18:15:15Z",
+      "stars": 10288,
+      "title": "GitHub - MervinPraison/PraisonAI: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs full",
+      "verdict": "pass"
+    },
     "github.com/meta/astryx": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -3957,6 +4132,28 @@
       "pushed_at": "2026-12-04T18:53:53Z",
       "stars": 1736,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/microsoft/generative-ai-for-beginners": {
+      "ai_hits": 7,
+      "ai_keywords": [
+        "\\bai\\b",
+        "chatgpt",
+        "generative",
+        "gpt",
+        "llm",
+        "openai",
+        "prompt"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:21+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-12T07:47:11Z",
+      "stars": 125349,
+      "title": "GitHub - microsoft/generative-ai-for-beginners: 21 Lessons, Get Started Building with Generative AI · GitHub",
       "verdict": "pass"
     },
     "github.com/microsoft/graphrag": {
@@ -4849,6 +5046,26 @@
       "title": "GitHub - Open-Less/openless: Hold a key, speak, release — AI-polished text appears at your cursor in any app. Open-source voice input for macOS &amp; Windows. (按住快捷键说话，松开即得润色后的文字) ",
       "verdict": "pass"
     },
+    "github.com/open-multi-agent/open-multi-agent": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:17+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-13T16:45:10Z",
+      "stars": 7110,
+      "title": "GitHub - open-multi-agent/open-multi-agent: Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/open-webui/open-webui": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -4883,6 +5100,29 @@
       "pushed_at": "2026-12-01T22:52:24Z",
       "stars": 2604,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/openbmb/ultrarag": {
+      "ai_hits": 8,
+      "ai_keywords": [
+        "embedding",
+        "gpt",
+        "hugging\\s?face",
+        "llm",
+        "multimodal",
+        "openai",
+        "rag\\b",
+        "transformer"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:06+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T16:18:38Z",
+      "stars": 5769,
+      "title": "GitHub - OpenBMB/UltraRAG: A Low-Code MCP Framework for Building Complex and Innovative RAG Pipelines · GitHub",
       "verdict": "pass"
     },
     "github.com/opendataloader-project/opendataloader-pdf": {
@@ -6673,6 +6913,23 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/wrong-nebula/sculta": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:20+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-13T12:46:48Z",
+      "stars": 23518,
+      "title": "GitHub - wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server · GitHub",
+      "verdict": "pass"
+    },
     "github.com/xerj-org/xerj": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -6842,6 +7099,25 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/yvgude/lean-ctx": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "copilot"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:11+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T12:07:07Z",
+      "stars": 3987,
+      "title": "GitHub - yvgude/lean-ctx: LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded eviden",
+      "verdict": "pass"
+    },
     "github.com/yzw202011/omnispace": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -6860,6 +7136,24 @@
       "pushed_at": "2026-12-02T21:35:10Z",
       "stars": 538,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/zeroclaw-labs/zeroclaw": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-14T09:06:18+08:00",
+      "date": "2026-12-14",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T00:12:07Z",
+      "stars": 33764,
+      "title": "GitHub - zeroclaw-labs/zeroclaw: Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀 · GitHub",
       "verdict": "pass"
     },
     "github.com/zhnt/loushang": {
@@ -7349,13 +7643,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 268,
-    "checked": 477,
-    "days": 31,
+    "added": 278,
+    "checked": 492,
+    "days": 32,
     "fail": 63,
-    "pass": 379,
+    "pass": 394,
     "review": 35,
-    "verified_sites": 365
+    "verified_sites": 380
   },
   "warnings": []
 }
