@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-14（10 个站点）</title>
+      <title>AI 收录周报 · 2026-12-14（20 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>langbot-app/LangBot［对话与搜索］把 AI 智能体接入 Discord、微信、飞书等聊天平台的开源机器人框架，集成工作流、知识库与多模型支持。 — https://github.com/langbot-app/LangBot
+      <description>DayuanJiang/next-ai-draw-io［图像与设计］通过对话绘制和编辑 draw.io 流程图的开源工具，提供网页端、桌面端与供编码智能体调用的 MCP 服务。 — https://github.com/dayuanjiang/next-ai-draw-io
+Demoly［视频与音频］贴入产品网址即可让 AI 智能体在真实浏览器操作并自动生成产品演示视频，支持旁白、剪辑与多语言字幕。 — https://demoly.ai/
+HKUDS/vibe-trading［智能体与自动化］港大开源的个人交易智能体，把大语言模型与多智能体用于金融研究、策略回测和量化交易辅助。 — https://github.com/HKUDS/vibe-trading
+hyper-mcp-rs/hyper-mcp［智能体框架］基于 Rust 的轻量 MCP 服务器，用 WebAssembly 插件扩展能力，支持任意语言编写插件并经容器仓库分发。 — https://github.com/hyper-mcp-rs/hyper-mcp
+mingzi206-gh/GemBridge［智能体框架］把 Gemini、Claude 等网页版 AI 通过 HTTPS 桥接到本地仓库的 MCP 工具，变更自动快照并支持回滚。 — https://github.com/mingzi206-gh/GemBridge
+open-multi-agent/open-multi-agent［智能体框架］自托管的 TypeScript 多智能体运行时，支持人工审批与可离线审查的运行记录，密钥和模型自主掌控。 — https://github.com/open-multi-agent/open-multi-agent
+Agent-Field/agentfield［智能体框架］开源智能体控制平面，像构建 API 和微服务一样编写与扩展 AI 智能体，内置路由、队列和可观测性。 — https://github.com/agent-field/agentfield
+openai/openai-agents-python［智能体框架］OpenAI 官方开源的多智能体工作流框架，轻量且模型无关，兼容 Responses 与 Chat Completions 接口。 — https://github.com/openai/openai-agents-python
+agno-agi/agno［智能体框架］自管理的智能体平台，用 Python 构建具备记忆、知识与工具调用能力的 AI 智能体，支持大规模运行。 — https://github.com/agno-agi/agno
+sdi2200262/agentic-project-management［智能体框架］规范驱动的多智能体软件工程框架，用规划文档记录项目意图并把工作拆分到不同会话，缓解上下文衰减。 — https://github.com/sdi2200262/agentic-project-management
+langbot-app/LangBot［对话与搜索］把 AI 智能体接入 Discord、微信、飞书等聊天平台的开源机器人框架，集成工作流、知识库与多模型支持。 — https://github.com/langbot-app/LangBot
 zeroclaw-labs/zeroclaw［智能体与自动化］Rust 编写的单文件 AI 个人助理运行时，对接多家模型与消息渠道，通过工具与 MCP 服务器执行任务。 — https://github.com/zeroclaw-labs/zeroclaw
 OpenBMB/UltraRAG［RAG 与知识库］清华 OpenBMB 等推出的低代码 RAG 框架，把检索与生成组件标准化为 MCP 服务器，可视化编排复杂 RAG 管线。 — https://github.com/OpenBMB/UltraRAG
 HKUDS/LightRAG［RAG 与知识库］港大开源的图检索增强生成框架，用知识图谱与双级检索实现快速问答，EMNLP2025 收录，无需 GPU 即可运行。 — https://github.com/HKUDS/LightRAG

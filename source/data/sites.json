@@ -7,13 +7,13 @@
       "name": "对话与搜索"
     },
     {
-      "count": 21,
+      "count": 22,
       "group": "AI 工具箱",
       "key": "aiImage",
       "name": "图像与设计"
     },
     {
-      "count": 29,
+      "count": 30,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 33,
+      "count": 34,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -61,7 +61,7 @@
       "name": "RAG 与知识库"
     },
     {
-      "count": 88,
+      "count": 95,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 402,
-    "sites": 437,
-    "verified": 279
+    "sites": 447,
+    "verified": 289
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 162,
+      "count": 165,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 227,
+      "count": 234,
       "name": "模型与开源"
     },
     {
@@ -668,6 +668,46 @@
       ],
       "url": "https://www.perplexity.ai",
       "verified": null
+    },
+    {
+      "category": "aiImage",
+      "category_name": "图像与设计",
+      "date": "2026-12-15",
+      "description": "通过对话绘制和编辑 draw.io 流程图的开源工具，提供网页端、桌面端与供编码智能体调用的 MCP 服务。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "DayuanJiang/next-ai-draw-io",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/645c341f6824dea4aa5f/",
+      "tags": [
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/dayuanjiang/next-ai-draw-io",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-15T09:07:41+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "claude"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:41+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-13T11:13:33Z",
+          "source": "verify-report",
+          "stars": 37564,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 37564
+      }
     },
     {
       "category": "aiImage",
@@ -1243,6 +1283,47 @@
       ],
       "url": "https://segment-anything.com/",
       "verified": null
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-15",
+      "description": "贴入产品网址即可让 AI 智能体在真实浏览器操作并自动生成产品演示视频，支持旁白、剪辑与多语言字幕。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://demoly.ai/favicon.ico",
+      "name": "Demoly",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/902cf21f3590c25af571/",
+      "tags": [
+        "视频图像",
+        "办公文档",
+        "浏览器自动化"
+      ],
+      "url": "https://demoly.ai/",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-15T09:08:01+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-15T09:08:01+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": null
+      }
     },
     {
       "category": "aiVideo",
@@ -3729,6 +3810,46 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-15",
+      "description": "港大开源的个人交易智能体，把大语言模型与多智能体用于金融研究、策略回测和量化交易辅助。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "HKUDS/vibe-trading",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/3ccd65d6c5f66a552c8b/",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/HKUDS/vibe-trading",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-15T09:07:43+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:43+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-14T14:46:53Z",
+          "source": "verify-report",
+          "stars": 40073,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 40073
+      }
     },
     {
       "category": "aiAgent",
@@ -9595,6 +9716,289 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-15",
+      "description": "基于 Rust 的轻量 MCP 服务器，用 WebAssembly 插件扩展能力，支持任意语言编写插件并经容器仓库分发。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "hyper-mcp-rs/hyper-mcp",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/1f0a3164e0980d92e4ff/",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/hyper-mcp-rs/hyper-mcp",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-15T09:07:30+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:30+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-07T15:14:10Z",
+          "source": "verify-report",
+          "stars": 884,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 884
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-15",
+      "description": "把 Gemini、Claude 等网页版 AI 通过 HTTPS 桥接到本地仓库的 MCP 工具，变更自动快照并支持回滚。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mingzi206-gh/GemBridge",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/66ec08995e30f2f8d798/",
+      "tags": [
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/mingzi206-gh/GemBridge",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-15T09:07:44+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:44+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-13T16:50:53Z",
+          "source": "verify-report",
+          "stars": 633,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 633
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-15",
+      "description": "自托管的 TypeScript 多智能体运行时，支持人工审批与可离线审查的运行记录，密钥和模型自主掌控。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "open-multi-agent/open-multi-agent",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/0b23e8d66207dfbbe30e/",
+      "tags": [
+        "多智能体",
+        "代码开发"
+      ],
+      "url": "https://github.com/open-multi-agent/open-multi-agent",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-15T09:07:33+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "claude",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:33+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-13T16:45:10Z",
+          "source": "verify-report",
+          "stars": 7110,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 7110
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-15",
+      "description": "开源智能体控制平面，像构建 API 和微服务一样编写与扩展 AI 智能体，内置路由、队列和可观测性。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Agent-Field/agentfield",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/4be6b3a49063f08ed478/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/agent-field/agentfield",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-15T09:07:35+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:35+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-11T03:50:01Z",
+          "source": "verify-report",
+          "stars": 2708,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 2708
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-15",
+      "description": "OpenAI 官方开源的多智能体工作流框架，轻量且模型无关，兼容 Responses 与 Chat Completions 接口。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "openai/openai-agents-python",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/015f097aa533f3576b79/",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/openai/openai-agents-python",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-15T09:07:46+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "openai"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:46+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-14T23:46:43Z",
+          "source": "verify-report",
+          "stars": 31245,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 31245
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-15",
+      "description": "自管理的智能体平台，用 Python 构建具备记忆、知识与工具调用能力的 AI 智能体，支持大规模运行。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "agno-agi/agno",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/4feb4c2764d90e6a4cbd/",
+      "tags": [
+        "记忆"
+      ],
+      "url": "https://github.com/agno-agi/agno",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-15T09:07:40+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:40+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-14T15:42:40Z",
+          "source": "verify-report",
+          "stars": 43501,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 43501
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-15",
+      "description": "规范驱动的多智能体软件工程框架，用规划文档记录项目意图并把工作拆分到不同会话，缓解上下文衰减。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "sdi2200262/agentic-project-management",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/7a04544dff314f5127bb/",
+      "tags": [
+        "办公文档",
+        "多智能体"
+      ],
+      "url": "https://github.com/sdi2200262/agentic-project-management",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-15T09:07:38+08:00",
+        "date": "2026-12-15",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-15T09:07:38+08:00",
+          "http_status": 200,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-14T13:01:32Z",
+          "source": "verify-report",
+          "stars": 2465,
+          "verdict": "pass",
+          "verified_date": "2026-12-15"
+        },
+        "stars": 2465
+      }
     },
     {
       "category": "agentFrameworks",

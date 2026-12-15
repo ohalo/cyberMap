@@ -311,6 +311,10 @@ aiChat:
     img: https://cybermap.halo26812.eu.org/favicon.ico
     description: 需要魔法,主打准确度,胡说八道概率低体验优于ChatGPT,免费不限量
 aiImage:
+  - name: DayuanJiang/next-ai-draw-io
+    url: https://github.com/dayuanjiang/next-ai-draw-io
+    img: https://github.com/favicon.ico
+    description: "通过对话绘制和编辑 draw.io 流程图的开源工具，提供网页端、桌面端与供编码智能体调用的 MCP 服务。 · 2026-12-15 收录"
   - name: invoke-ai/InvokeAI
     url: https://github.com/invoke-ai/InvokeAI
     img: https://github.com/favicon.ico
@@ -397,6 +401,10 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: Demoly
+    url: https://demoly.ai/
+    img: https://demoly.ai/favicon.ico
+    description: "贴入产品网址即可让 AI 智能体在真实浏览器操作并自动生成产品演示视频，支持旁白、剪辑与多语言字幕。 · 2026-12-15 收录"
   - name: liyupi/ai-promo-video-maker
     url: https://github.com/liyupi/ai-promo-video-maker
     img: https://github.com/favicon.ico
@@ -751,6 +759,10 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: HKUDS/vibe-trading
+    url: https://github.com/HKUDS/vibe-trading
+    img: https://github.com/favicon.ico
+    description: "港大开源的个人交易智能体，把大语言模型与多智能体用于金融研究、策略回测和量化交易辅助。 · 2026-12-15 收录"
   - name: zeroclaw-labs/zeroclaw
     url: https://github.com/zeroclaw-labs/zeroclaw
     img: https://github.com/favicon.ico
@@ -1653,6 +1665,34 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: hyper-mcp-rs/hyper-mcp
+    url: https://github.com/hyper-mcp-rs/hyper-mcp
+    img: https://github.com/favicon.ico
+    description: "基于 Rust 的轻量 MCP 服务器，用 WebAssembly 插件扩展能力，支持任意语言编写插件并经容器仓库分发。 · 2026-12-15 收录"
+  - name: mingzi206-gh/GemBridge
+    url: https://github.com/mingzi206-gh/GemBridge
+    img: https://github.com/favicon.ico
+    description: "把 Gemini、Claude 等网页版 AI 通过 HTTPS 桥接到本地仓库的 MCP 工具，变更自动快照并支持回滚。 · 2026-12-15 收录"
+  - name: open-multi-agent/open-multi-agent
+    url: https://github.com/open-multi-agent/open-multi-agent
+    img: https://github.com/favicon.ico
+    description: "自托管的 TypeScript 多智能体运行时，支持人工审批与可离线审查的运行记录，密钥和模型自主掌控。 · 2026-12-15 收录"
+  - name: Agent-Field/agentfield
+    url: https://github.com/agent-field/agentfield
+    img: https://github.com/favicon.ico
+    description: "开源智能体控制平面，像构建 API 和微服务一样编写与扩展 AI 智能体，内置路由、队列和可观测性。 · 2026-12-15 收录"
+  - name: openai/openai-agents-python
+    url: https://github.com/openai/openai-agents-python
+    img: https://github.com/favicon.ico
+    description: "OpenAI 官方开源的多智能体工作流框架，轻量且模型无关，兼容 Responses 与 Chat Completions 接口。 · 2026-12-15 收录"
+  - name: agno-agi/agno
+    url: https://github.com/agno-agi/agno
+    img: https://github.com/favicon.ico
+    description: "自管理的智能体平台，用 Python 构建具备记忆、知识与工具调用能力的 AI 智能体，支持大规模运行。 · 2026-12-15 收录"
+  - name: sdi2200262/agentic-project-management
+    url: https://github.com/sdi2200262/agentic-project-management
+    img: https://github.com/favicon.ico
+    description: "规范驱动的多智能体软件工程框架，用规划文档记录项目意图并把工作拆分到不同会话，缓解上下文衰减。 · 2026-12-15 收录"
   - name: ArcadeAI/arcade-mcp
     url: https://github.com/ArcadeAI/arcade-mcp
     img: https://github.com/favicon.ico

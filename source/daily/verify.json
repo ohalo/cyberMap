@@ -775,6 +775,30 @@
       "pass": 15,
       "rejected": [],
       "review": 0
+    },
+    "2026-12-15": {
+      "added": 10,
+      "checked": 15,
+      "fail": 3,
+      "pass": 12,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/github/github-mcp-server",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/microsoft/playwright-mcp",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://joyai.com/",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -845,6 +869,23 @@
       "pushed_at": null,
       "stars": null,
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
+      "verdict": "pass"
+    },
+    "demoly.ai/": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "checked_at": "2026-12-15T09:08:01+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "stars": null,
+      "title": "Demoly: AI Agent for Product Demo Videos &amp; Interactive Demos",
       "verdict": "pass"
     },
     "denizenblu.com/": {
@@ -1080,6 +1121,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/agent-field/agentfield": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:35+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-11T03:50:01Z",
+      "stars": 2708,
+      "title": "GitHub - Agent-Field/agentfield: Build, run and scale AI agents like API and microservices · GitHub",
+      "verdict": "pass"
+    },
     "github.com/agentes-chat/agentes-chat": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -1150,6 +1209,23 @@
       "pushed_at": "2026-11-27T09:45:01Z",
       "stars": 3289,
       "title": "GitHub - AgnesAI-Labs/agnes-harness: Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/agno-agi/agno": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:40+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T15:42:40Z",
+      "stars": 43501,
+      "title": "GitHub - agno-agi/agno: The self-managing agent platform · GitHub",
       "verdict": "pass"
     },
     "github.com/aientech/dossier": {
@@ -2117,6 +2193,23 @@
       "title": "GitHub - datawhalechina/hello-agents: 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 · GitHub",
       "verdict": "pass"
     },
+    "github.com/dayuanjiang/next-ai-draw-io": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:41+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-13T11:13:33Z",
+      "stars": 37564,
+      "title": "GitHub - DayuanJiang/next-ai-draw-io: Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. · G",
+      "verdict": "pass"
+    },
     "github.com/debpalash/voicestudio": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2184,6 +2277,25 @@
       "pushed_at": "2026-11-03T09:29:14Z",
       "stars": 24081,
       "title": "GitHub - deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/demondamon/agenticx": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:36+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T13:39:40Z",
+      "stars": 1404,
+      "title": "GitHub - DemonDamon/AgenticX: A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CLI + Studio, Meta-Agent orchestrat",
       "verdict": "pass"
     },
     "github.com/derrors/iphone-control": {
@@ -3142,6 +3254,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/hkuds/vibe-trading": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:43+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-14T14:46:53Z",
+      "stars": 40073,
+      "title": "GitHub - HKUDS/Vibe-Trading: &quot;Vibe-Trading: Your Personal Trading Agent&quot; · GitHub",
+      "verdict": "pass"
+    },
     "github.com/homeassistant-ai/ha-mcp": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -3195,6 +3325,23 @@
       "pushed_at": "2026-11-17T12:30:58Z",
       "stars": 77962,
       "title": "GitHub - hugohe3/ppt-master: AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand",
+      "verdict": "pass"
+    },
+    "github.com/hyper-mcp-rs/hyper-mcp": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:30+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-07T15:14:10Z",
+      "stars": 884,
+      "title": "GitHub - hyper-mcp-rs/hyper-mcp: 📦️ A fast, secure MCP server that extends its capabilities through WebAssembly plugins. · GitHub",
       "verdict": "pass"
     },
     "github.com/hypit-ai/hypit": {
@@ -4243,6 +4390,24 @@
       "title": "GitHub - milind-soni/OpenMausBot: Open-source Grok Bot alternative with a virtual machine that bots can use · GitHub",
       "verdict": "pass"
     },
+    "github.com/mingzi206-gh/gembridge": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:44+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-13T16:50:53Z",
+      "stars": 633,
+      "title": "GitHub - mingzi206-gh/GemBridge: Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback cons",
+      "verdict": "pass"
+    },
     "github.com/minimax-ai/minimax-mcp": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -4293,6 +4458,23 @@
       "pushed_at": "2026-11-28T02:08:32Z",
       "stars": 9372,
       "title": "GitHub - miurla/morphic: An AI-powered search engine with a generative UI · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/mnemox-ai/idea-reality-mcp": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:32+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-09-18T08:23:57Z",
+      "stars": 839,
+      "title": "GitHub - mnemox-ai/idea-reality-mcp: Pre-build reality check for AI coding agents. Scans GitHub, HN, npm, PyPI, Product Hunt. MCP server. 290+ stars. · GitHub",
       "verdict": "pass"
     },
     "github.com/mobile-next/mobile-mcp": {
@@ -5057,8 +5239,8 @@
       ],
       "channel": "web+api",
       "channel_label": "网页实探 + API 元数据",
-      "checked_at": "2026-12-14T09:06:17+08:00",
-      "date": "2026-12-14",
+      "checked_at": "2026-12-15T09:07:33+08:00",
+      "date": "2026-12-15",
       "http_status": 200,
       "license": "MIT",
       "pushed_at": "2026-12-13T16:45:10Z",
@@ -5100,6 +5282,25 @@
       "pushed_at": "2026-12-01T22:52:24Z",
       "stars": 2604,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/openai/openai-agents-python": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "openai"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:46+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-14T23:46:43Z",
+      "stars": 31245,
+      "title": "GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows · GitHub",
       "verdict": "pass"
     },
     "github.com/openbmb/ultrarag": {
@@ -5741,6 +5942,23 @@
       "pushed_at": "2026-12-04T19:05:04Z",
       "stars": 1706,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/sdi2200262/agentic-project-management": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-15T09:07:38+08:00",
+      "date": "2026-12-15",
+      "http_status": 200,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-14T13:01:32Z",
+      "stars": 2465,
+      "title": "GitHub - sdi2200262/agentic-project-management: A Spec-Driven Multi-Agent Framework for AI-Assisted Software Engineering · GitHub",
       "verdict": "pass"
     },
     "github.com/sgaofen/humanizer-local-model": {
@@ -7643,13 +7861,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 278,
-    "checked": 492,
-    "days": 32,
-    "fail": 63,
-    "pass": 394,
+    "added": 288,
+    "checked": 507,
+    "days": 33,
+    "fail": 66,
+    "pass": 406,
     "review": 35,
-    "verified_sites": 380
+    "verified_sites": 391
   },
   "warnings": []
 }
