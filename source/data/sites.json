@@ -49,19 +49,19 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 45,
+      "count": 46,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 43,
+      "count": 47,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 95,
+      "count": 100,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 402,
-    "sites": 447,
-    "verified": 289
+    "sites": 457,
+    "verified": 299
   },
   "group_index": [
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 234,
+      "count": 244,
       "name": "模型与开源"
     },
     {
@@ -6528,6 +6528,48 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-12-16",
+      "description": "开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "looplj/axonhub",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/90d99b6feb32bb12cd2e/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/looplj/axonhub",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-16T09:07:31+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "claude",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:31+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-15T11:20:25Z",
+          "source": "verify-report",
+          "stars": 5552,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 5552
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-12-13",
       "description": "开源本地推理引擎，将模型分层放在 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 离线跑大模型。",
       "group": "模型与开源",
@@ -8099,6 +8141,175 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-16",
+      "description": "本地优先的 AI 编程智能体网页工具，经 MCP 提供免 API Key 的搜索、抓取、爬取与研究能力，零云端成本。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "KnockOutEZ/wigolo",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/8521ab1e05c83e70aaac/",
+      "tags": [
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/KnockOutEZ/wigolo",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-16T09:07:13+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:13+08:00",
+          "http_status": 200,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-16T01:06:07Z",
+          "source": "verify-report",
+          "stars": 5644,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 5644
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-16",
+      "description": "Rust 单二进制代码智能工具，为 AI 智能体提供语义搜索、知识图谱与内置 MCP 服务，助其理解代码库结构。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Muvon/octocode",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9105066fc554f47316ec/",
+      "tags": [
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/muvon/octocode",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-16T09:07:18+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "embedding",
+            "rag\\b"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:18+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-15T05:08:46Z",
+          "source": "verify-report",
+          "stars": 532,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 532
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-16",
+      "description": "面向 AI 的图原生数据库，在同一记录上支持图查询、向量检索与分析，并向智能体实时暴露可查询的数据结构。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "rush-db/rushdb",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/16266c81f0ec5e8755fe/",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/rush-db/rushdb",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-16T09:07:28+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "embedding",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:28+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-14T23:40:03Z",
+          "source": "verify-report",
+          "stars": 393,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 393
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-16",
+      "description": "开源 AI 编排框架，用模块化流水线构建生产级 RAG、语义搜索与智能体工作流，精确控制检索、路由与生成。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "deepset-ai/haystack",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/7f30a8430fed1334604e/",
+      "tags": [
+        "RAG 检索",
+        "多智能体"
+      ],
+      "url": "https://github.com/deepset-ai/haystack",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-16T09:07:29+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "generative",
+            "llm",
+            "multimodal",
+            "rag\\b"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:29+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-15T16:46:55Z",
+          "source": "verify-report",
+          "stars": 27243,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 27243
+      }
     },
     {
       "category": "ragKnowledge",
@@ -9716,6 +9927,215 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-16",
+      "description": "Python 多智能体编程框架，用 Agent 与 Task 抽象通过消息协作，内置 RAG、函数调用与 MCP 适配，不依赖 LangChain。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "langroid/langroid",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/16951c31e419eecf896a/",
+      "tags": [
+        "RAG 检索",
+        "多智能体",
+        "MCP"
+      ],
+      "url": "https://github.com/langroid/langroid",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-16T09:07:14+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "gpt",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:14+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-07T14:37:12Z",
+          "source": "verify-report",
+          "stars": 4157,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 4157
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-16",
+      "description": "经典多智能体研究框架，提供角色扮演、Workforce 任务编排、合成数据管线与 RAG 记忆及 MCP 工具箱。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "camel-ai/camel",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/23447af5af4a9011f5d0/",
+      "tags": [
+        "RAG 检索",
+        "记忆",
+        "多智能体"
+      ],
+      "url": "https://github.com/camel-ai/camel",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-16T09:07:21+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:21+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-14T14:21:23Z",
+          "source": "verify-report",
+          "stars": 18124,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 18124
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-16",
+      "description": "谷歌开源的数据库 MCP 服务器，让 AI 编程助手通过预设工具安全查询 BigQuery、Postgres 等企业数据库。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "googleapis/mcp-toolbox",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/737211f7508205adc192/",
+      "tags": [
+        "安全审计",
+        "MCP"
+      ],
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-16T09:07:20+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:20+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-16T00:49:24Z",
+          "source": "verify-report",
+          "stars": 17262,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 17262
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-16",
+      "description": "GitLab 的 MCP 服务器，通过 REST/GraphQL 开放 288 个工具，覆盖项目、合并请求、议题与流水线管理。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "zereight/gitlab-mcp",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e614f68f9cac9889254f/",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/zereight/gitlab-mcp",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-16T09:07:25+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "claude",
+            "llm"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:25+08:00",
+          "http_status": 200,
+          "license": "MIT",
+          "pushed_at": "2026-12-15T18:55:46Z",
+          "source": "verify-report",
+          "stars": 2160,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 2160
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-16",
+      "description": "开源智能体管理平台，可在自有服务器运行 AI 智能体、限制权限、强制人工审批并逐步审计，兼容 MCP 与 A2A。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "labsai/EDDI",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/7437725991764d1e7110/",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/labsai/EDDI",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-16T09:07:22+08:00",
+        "date": "2026-12-16",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm",
+            "openai",
+            "rag\\b"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-16T09:07:22+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-16T01:00:32Z",
+          "source": "verify-report",
+          "stars": 423,
+          "verdict": "pass",
+          "verified_date": "2026-12-16"
+        },
+        "stars": 423
+      }
     },
     {
       "category": "agentFrameworks",

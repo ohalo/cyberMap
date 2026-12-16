@@ -1104,6 +1104,10 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: looplj/axonhub
+    url: https://github.com/looplj/axonhub
+    img: https://github.com/favicon.ico
+    description: "开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。 · 2026-12-16 收录"
   - name: magnitudedev/magnitude
     url: https://github.com/magnitudedev/magnitude
     img: https://github.com/favicon.ico
@@ -1491,6 +1495,22 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: KnockOutEZ/wigolo
+    url: https://github.com/KnockOutEZ/wigolo
+    img: https://github.com/favicon.ico
+    description: "本地优先的 AI 编程智能体网页工具，经 MCP 提供免 API Key 的搜索、抓取、爬取与研究能力，零云端成本。 · 2026-12-16 收录"
+  - name: Muvon/octocode
+    url: https://github.com/muvon/octocode
+    img: https://github.com/favicon.ico
+    description: "Rust 单二进制代码智能工具，为 AI 智能体提供语义搜索、知识图谱与内置 MCP 服务，助其理解代码库结构。 · 2026-12-16 收录"
+  - name: rush-db/rushdb
+    url: https://github.com/rush-db/rushdb
+    img: https://github.com/favicon.ico
+    description: "面向 AI 的图原生数据库，在同一记录上支持图查询、向量检索与分析，并向智能体实时暴露可查询的数据结构。 · 2026-12-16 收录"
+  - name: deepset-ai/haystack
+    url: https://github.com/deepset-ai/haystack
+    img: https://github.com/favicon.ico
+    description: "开源 AI 编排框架，用模块化流水线构建生产级 RAG、语义搜索与智能体工作流，精确控制检索、路由与生成。 · 2026-12-16 收录"
   - name: OpenBMB/UltraRAG
     url: https://github.com/OpenBMB/UltraRAG
     img: https://github.com/favicon.ico
@@ -1665,6 +1685,26 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: langroid/langroid
+    url: https://github.com/langroid/langroid
+    img: https://github.com/favicon.ico
+    description: "Python 多智能体编程框架，用 Agent 与 Task 抽象通过消息协作，内置 RAG、函数调用与 MCP 适配，不依赖 LangChain。 · 2026-12-16 收录"
+  - name: camel-ai/camel
+    url: https://github.com/camel-ai/camel
+    img: https://github.com/favicon.ico
+    description: "经典多智能体研究框架，提供角色扮演、Workforce 任务编排、合成数据管线与 RAG 记忆及 MCP 工具箱。 · 2026-12-16 收录"
+  - name: googleapis/mcp-toolbox
+    url: https://github.com/googleapis/mcp-toolbox
+    img: https://github.com/favicon.ico
+    description: "谷歌开源的数据库 MCP 服务器，让 AI 编程助手通过预设工具安全查询 BigQuery、Postgres 等企业数据库。 · 2026-12-16 收录"
+  - name: zereight/gitlab-mcp
+    url: https://github.com/zereight/gitlab-mcp
+    img: https://github.com/favicon.ico
+    description: "GitLab 的 MCP 服务器，通过 REST/GraphQL 开放 288 个工具，覆盖项目、合并请求、议题与流水线管理。 · 2026-12-16 收录"
+  - name: labsai/EDDI
+    url: https://github.com/labsai/EDDI
+    img: https://github.com/favicon.ico
+    description: "开源智能体管理平台，可在自有服务器运行 AI 智能体、限制权限、强制人工审批并逐步审计，兼容 MCP 与 A2A。 · 2026-12-16 收录"
   - name: hyper-mcp-rs/hyper-mcp
     url: https://github.com/hyper-mcp-rs/hyper-mcp
     img: https://github.com/favicon.ico

@@ -799,6 +799,14 @@
         }
       ],
       "review": 0
+    },
+    "2026-12-16": {
+      "added": 10,
+      "checked": 16,
+      "fail": 0,
+      "pass": 16,
+      "rejected": [],
+      "review": 0
     }
   },
   "evidence": {
@@ -1776,6 +1784,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/bytebase/dbhub": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:17+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-15T14:14:21Z",
+      "stars": 4146,
+      "title": "GitHub - bytebase/dbhub: Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/bytedance/deer-flow": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1852,6 +1878,23 @@
       "pushed_at": "2026-11-28T21:46:24Z",
       "stars": 776,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/camel-ai/camel": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:21+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T14:21:23Z",
+      "stars": 18124,
+      "title": "GitHub - camel-ai/camel: 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org · GitHub",
       "verdict": "pass"
     },
     "github.com/canner/wrenai": {
@@ -2090,6 +2133,24 @@
       "title": "GitHub - CopilotKit/OpenBot: The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool",
       "verdict": "pass"
     },
+    "github.com/cortexkit/aft": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:24+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-15T16:34:04Z",
+      "stars": 356,
+      "title": "GitHub - cortexkit/aft: Give your agent a proper IDE and OS. The sensorimotor cortex for coding agents (OpenCode + Pi), part of CortexKit: symbol-aware edits, semantic search, code",
+      "verdict": "pass"
+    },
     "github.com/cotal-ai/cotal": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2277,6 +2338,27 @@
       "pushed_at": "2026-11-03T09:29:14Z",
       "stars": 24081,
       "title": "GitHub - deepseek-ai/dsh-superagent-prototype: Towards a More Autonomous Agent System · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/deepset-ai/haystack": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "llm",
+        "multimodal",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:29+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T16:46:55Z",
+      "stars": 27243,
+      "title": "GitHub - deepset-ai/haystack: Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflow",
       "verdict": "pass"
     },
     "github.com/demondamon/agenticx": {
@@ -2471,6 +2553,27 @@
       "pushed_at": "2026-04-21T07:06:36Z",
       "stars": 16388,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/dynamiq-ai/dynamiq": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "gpt",
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:16+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T10:59:25Z",
+      "stars": 1073,
+      "title": "GitHub - dynamiq-ai/dynamiq: Dynamiq is an orchestration framework for agentic AI and LLM applications · GitHub",
       "verdict": "pass"
     },
     "github.com/edge0-ai/edge0": {
@@ -2951,6 +3054,24 @@
       "title": "GitHub - google/skills: Agent Skills for Google products and technologies · GitHub",
       "verdict": "pass"
     },
+    "github.com/googleapis/mcp-toolbox": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:20+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-16T00:49:24Z",
+      "stars": 17262,
+      "title": "GitHub - googleapis/mcp-toolbox: MCP Toolbox for Databases is an open source MCP server for databases. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/googlechrome/modern-web-guidance-src": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -3361,6 +3482,25 @@
       "pushed_at": "2026-11-25T09:43:23Z",
       "stars": 31797,
       "title": "GitHub - hypit-ai/hypit: Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and ge",
+      "verdict": "pass"
+    },
+    "github.com/iblai/os": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:27+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-15T22:01:39Z",
+      "stars": 584,
+      "title": "GitHub - iblai/os: Enables organizations to create and deploy customizable AI agents with support for multiple LLM providers, real-time chat, voice, document training, analytics, u",
       "verdict": "pass"
     },
     "github.com/ifixai-ai/ifixai": {
@@ -3838,6 +3978,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/knockoutez/wigolo": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:13+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-16T01:06:07Z",
+      "stars": 5644,
+      "title": "GitHub - KnockOutEZ/wigolo: The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0/query. Public beta. · GitHu",
+      "verdict": "pass"
+    },
     "github.com/kurbaitaev/ghost-editor": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -3891,6 +4049,27 @@
       "title": "GitHub - l0K1ngg/how-to-train-your-gpt-zh: How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 · GitHub",
       "verdict": "pass"
     },
+    "github.com/labsai/eddi": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm",
+        "openai",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:22+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-16T01:00:32Z",
+      "stars": 423,
+      "title": "GitHub - labsai/EDDI: Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, C",
+      "verdict": "pass"
+    },
     "github.com/langbot-app/langbot": {
       "ai_hits": 7,
       "ai_keywords": [
@@ -3931,6 +4110,26 @@
       "pushed_at": "2026-11-15T00:27:16Z",
       "stars": 156644,
       "title": "GitHub - langflow-ai/langflow: Langflow is a powerful tool for building and deploying AI-powered agents and workflows. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/langroid/langroid": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "gpt",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:14+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-07T14:37:12Z",
+      "stars": 4157,
+      "title": "GitHub - langroid/langroid: Harness LLMs with Multi-Agent Programming · GitHub",
       "verdict": "pass"
     },
     "github.com/learningcircuit/local-deep-research": {
@@ -4028,6 +4227,26 @@
       "pushed_at": "2026-12-04T12:48:00Z",
       "stars": 444,
       "title": "GitHub - LnYo-Cly/ai4j: Java 8+ agentic SDK: unified LLM access (OpenAI/Anthropic/DashScope/Doubao/DeepSeek...),unified AI service(image/video/audio...), Tool Calling, MCP, RAG, SK",
+      "verdict": "pass"
+    },
+    "github.com/looplj/axonhub": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:31+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T11:20:25Z",
+      "stars": 5552,
+      "title": "GitHub - looplj/axonhub: ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control &amp; end-to-end tracing. · GitHub",
       "verdict": "pass"
     },
     "github.com/luka0x12/lyra": {
@@ -4259,6 +4478,25 @@
       "pushed_at": "2026-11-18T02:31:08Z",
       "stars": 30196,
       "title": "GitHub - meta/astryx: An open source design system that&#39;s fully customizable and agent ready · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/mezmo/aura": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "ollama"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:23+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T22:10:44Z",
+      "stars": 417,
+      "title": "GitHub - mezmo/aura: AURA is a production-tested SRE agent platform you can deploy in minutes. AURA handles the guardrails, APIs, state management, streaming, and failure handling ",
       "verdict": "pass"
     },
     "github.com/microsoft/freehand": {
@@ -4581,6 +4819,26 @@
       "pushed_at": "2026-12-03T00:52:56Z",
       "stars": 266,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/muvon/octocode": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "embedding",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:18+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T05:08:46Z",
+      "stars": 532,
+      "title": "GitHub - Muvon/octocode: Structural code intelligence for AI agents — semantic search, knowledge graphs, and a built-in MCP server in one Rust binary. Give Claude, Cursor, and any ",
       "verdict": "pass"
     },
     "github.com/mvanhorn/cli-printing-press": {
@@ -5872,6 +6130,25 @@
       "title": "GitHub - RunanywhereAI/trnrt: The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere. · GitHub",
       "verdict": "pass"
     },
+    "github.com/rush-db/rushdb": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "embedding",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:28+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-14T23:40:03Z",
+      "stars": 393,
+      "title": "GitHub - rush-db/rushdb: The database for AI: graph, vector and analytics on the same records, with a live schema of labels, fields and values that agents read before they query. O",
+      "verdict": "pass"
+    },
     "github.com/ruvnet/ruflo": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -6639,6 +6916,24 @@
       "title": "GitHub - truffle-ai/dexto: Agent harness and tookit for building AI agents and agentic applications. CLI and SDKs included · GitHub",
       "verdict": "pass"
     },
+    "github.com/trustgraph-ai/trustgraph": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:30+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T23:49:10Z",
+      "stars": 3559,
+      "title": "GitHub - trustgraph-ai/trustgraph: Ontology-driven AI infrastructure. From raw data to production apps. Context, governance, agents, and UI in one open-source stack. · GitHub",
+      "verdict": "pass"
+    },
     "github.com/uditakhourii/adhd": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -7356,6 +7651,24 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/zereight/gitlab-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-16T09:07:25+08:00",
+      "date": "2026-12-16",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-15T18:55:46Z",
+      "stars": 2160,
+      "title": "GitHub - zereight/gitlab-mcp: MCP server for GitLab: 288 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API · GitHub",
+      "verdict": "pass"
+    },
     "github.com/zeroclaw-labs/zeroclaw": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -7861,13 +8174,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 288,
-    "checked": 507,
-    "days": 33,
+    "added": 298,
+    "checked": 523,
+    "days": 34,
     "fail": 66,
-    "pass": 406,
+    "pass": 422,
     "review": 35,
-    "verified_sites": 391
+    "verified_sites": 407
   },
   "warnings": []
 }

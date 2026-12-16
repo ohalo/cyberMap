@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-14（20 个站点）</title>
+      <title>AI 收录周报 · 2026-12-14（30 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>DayuanJiang/next-ai-draw-io［图像与设计］通过对话绘制和编辑 draw.io 流程图的开源工具，提供网页端、桌面端与供编码智能体调用的 MCP 服务。 — https://github.com/dayuanjiang/next-ai-draw-io
+      <description>looplj/axonhub［推理与训练框架］开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。 — https://github.com/looplj/axonhub
+KnockOutEZ/wigolo［RAG 与知识库］本地优先的 AI 编程智能体网页工具，经 MCP 提供免 API Key 的搜索、抓取、爬取与研究能力，零云端成本。 — https://github.com/KnockOutEZ/wigolo
+Muvon/octocode［RAG 与知识库］Rust 单二进制代码智能工具，为 AI 智能体提供语义搜索、知识图谱与内置 MCP 服务，助其理解代码库结构。 — https://github.com/muvon/octocode
+rush-db/rushdb［RAG 与知识库］面向 AI 的图原生数据库，在同一记录上支持图查询、向量检索与分析，并向智能体实时暴露可查询的数据结构。 — https://github.com/rush-db/rushdb
+deepset-ai/haystack［RAG 与知识库］开源 AI 编排框架，用模块化流水线构建生产级 RAG、语义搜索与智能体工作流，精确控制检索、路由与生成。 — https://github.com/deepset-ai/haystack
+langroid/langroid［智能体框架］Python 多智能体编程框架，用 Agent 与 Task 抽象通过消息协作，内置 RAG、函数调用与 MCP 适配，不依赖 LangChain。 — https://github.com/langroid/langroid
+camel-ai/camel［智能体框架］经典多智能体研究框架，提供角色扮演、Workforce 任务编排、合成数据管线与 RAG 记忆及 MCP 工具箱。 — https://github.com/camel-ai/camel
+googleapis/mcp-toolbox［智能体框架］谷歌开源的数据库 MCP 服务器，让 AI 编程助手通过预设工具安全查询 BigQuery、Postgres 等企业数据库。 — https://github.com/googleapis/mcp-toolbox
+zereight/gitlab-mcp［智能体框架］GitLab 的 MCP 服务器，通过 REST/GraphQL 开放 288 个工具，覆盖项目、合并请求、议题与流水线管理。 — https://github.com/zereight/gitlab-mcp
+labsai/EDDI［智能体框架］开源智能体管理平台，可在自有服务器运行 AI 智能体、限制权限、强制人工审批并逐步审计，兼容 MCP 与 A2A。 — https://github.com/labsai/EDDI
+DayuanJiang/next-ai-draw-io［图像与设计］通过对话绘制和编辑 draw.io 流程图的开源工具，提供网页端、桌面端与供编码智能体调用的 MCP 服务。 — https://github.com/dayuanjiang/next-ai-draw-io
 Demoly［视频与音频］贴入产品网址即可让 AI 智能体在真实浏览器操作并自动生成产品演示视频，支持旁白、剪辑与多语言字幕。 — https://demoly.ai/
 HKUDS/vibe-trading［智能体与自动化］港大开源的个人交易智能体，把大语言模型与多智能体用于金融研究、策略回测和量化交易辅助。 — https://github.com/HKUDS/vibe-trading
 hyper-mcp-rs/hyper-mcp［智能体框架］基于 Rust 的轻量 MCP 服务器，用 WebAssembly 插件扩展能力，支持任意语言编写插件并经容器仓库分发。 — https://github.com/hyper-mcp-rs/hyper-mcp

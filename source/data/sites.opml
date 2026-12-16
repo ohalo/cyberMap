@@ -241,6 +241,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="looplj/axonhub" title="looplj/axonhub" url="https://github.com/looplj/axonhub" htmlUrl="https://github.com/looplj/axonhub" description="开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。" />
         <outline type="link" text="magnitudedev/magnitude" title="magnitudedev/magnitude" url="https://github.com/magnitudedev/magnitude" htmlUrl="https://github.com/magnitudedev/magnitude" description="开源本地推理引擎，将模型分层放在 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 离线跑大模型。" />
         <outline type="link" text="tetherto/qvac" title="tetherto/qvac" url="https://github.com/tetherto/qvac" htmlUrl="https://github.com/tetherto/qvac" description="开源端侧 AI SDK，无需云端和 API 密钥即可在设备运行 GGUF 模型，支持 RAG、图像、音频生成与语音识别。" />
         <outline type="link" text="nace-ai/kapitsa" title="nace-ai/kapitsa" url="https://github.com/nace-ai/kapitsa" htmlUrl="https://github.com/nace-ai/kapitsa" description="面向 Apple Silicon 的极速推理引擎，针对 Qwen 与 Nemotron 优化，兼容 OpenAI 与 Anthropic API。" />
@@ -288,6 +289,10 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="KnockOutEZ/wigolo" title="KnockOutEZ/wigolo" url="https://github.com/KnockOutEZ/wigolo" htmlUrl="https://github.com/KnockOutEZ/wigolo" description="本地优先的 AI 编程智能体网页工具，经 MCP 提供免 API Key 的搜索、抓取、爬取与研究能力，零云端成本。" />
+        <outline type="link" text="Muvon/octocode" title="Muvon/octocode" url="https://github.com/muvon/octocode" htmlUrl="https://github.com/muvon/octocode" description="Rust 单二进制代码智能工具，为 AI 智能体提供语义搜索、知识图谱与内置 MCP 服务，助其理解代码库结构。" />
+        <outline type="link" text="rush-db/rushdb" title="rush-db/rushdb" url="https://github.com/rush-db/rushdb" htmlUrl="https://github.com/rush-db/rushdb" description="面向 AI 的图原生数据库，在同一记录上支持图查询、向量检索与分析，并向智能体实时暴露可查询的数据结构。" />
+        <outline type="link" text="deepset-ai/haystack" title="deepset-ai/haystack" url="https://github.com/deepset-ai/haystack" htmlUrl="https://github.com/deepset-ai/haystack" description="开源 AI 编排框架，用模块化流水线构建生产级 RAG、语义搜索与智能体工作流，精确控制检索、路由与生成。" />
         <outline type="link" text="OpenBMB/UltraRAG" title="OpenBMB/UltraRAG" url="https://github.com/OpenBMB/UltraRAG" htmlUrl="https://github.com/OpenBMB/UltraRAG" description="清华 OpenBMB 等推出的低代码 RAG 框架，把检索与生成组件标准化为 MCP 服务器，可视化编排复杂 RAG 管线。" />
         <outline type="link" text="HKUDS/LightRAG" title="HKUDS/LightRAG" url="https://github.com/HKUDS/LightRAG" htmlUrl="https://github.com/HKUDS/LightRAG" description="港大开源的图检索增强生成框架，用知识图谱与双级检索实现快速问答，EMNLP2025 收录，无需 GPU 即可运行。" />
         <outline type="link" text="nageoffer/ragent" title="nageoffer/ragent" url="https://github.com/nageoffer/ragent" htmlUrl="https://github.com/nageoffer/ragent" description="企业级 Agentic RAG 智能体平台，覆盖文档解析、多路检索、意图识别与 MCP 工具调用，面向真实业务从零实现。" />
@@ -333,6 +338,11 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="langroid/langroid" title="langroid/langroid" url="https://github.com/langroid/langroid" htmlUrl="https://github.com/langroid/langroid" description="Python 多智能体编程框架，用 Agent 与 Task 抽象通过消息协作，内置 RAG、函数调用与 MCP 适配，不依赖 LangChain。" />
+        <outline type="link" text="camel-ai/camel" title="camel-ai/camel" url="https://github.com/camel-ai/camel" htmlUrl="https://github.com/camel-ai/camel" description="经典多智能体研究框架，提供角色扮演、Workforce 任务编排、合成数据管线与 RAG 记忆及 MCP 工具箱。" />
+        <outline type="link" text="googleapis/mcp-toolbox" title="googleapis/mcp-toolbox" url="https://github.com/googleapis/mcp-toolbox" htmlUrl="https://github.com/googleapis/mcp-toolbox" description="谷歌开源的数据库 MCP 服务器，让 AI 编程助手通过预设工具安全查询 BigQuery、Postgres 等企业数据库。" />
+        <outline type="link" text="zereight/gitlab-mcp" title="zereight/gitlab-mcp" url="https://github.com/zereight/gitlab-mcp" htmlUrl="https://github.com/zereight/gitlab-mcp" description="GitLab 的 MCP 服务器，通过 REST/GraphQL 开放 288 个工具，覆盖项目、合并请求、议题与流水线管理。" />
+        <outline type="link" text="labsai/EDDI" title="labsai/EDDI" url="https://github.com/labsai/EDDI" htmlUrl="https://github.com/labsai/EDDI" description="开源智能体管理平台，可在自有服务器运行 AI 智能体、限制权限、强制人工审批并逐步审计，兼容 MCP 与 A2A。" />
         <outline type="link" text="hyper-mcp-rs/hyper-mcp" title="hyper-mcp-rs/hyper-mcp" url="https://github.com/hyper-mcp-rs/hyper-mcp" htmlUrl="https://github.com/hyper-mcp-rs/hyper-mcp" description="基于 Rust 的轻量 MCP 服务器，用 WebAssembly 插件扩展能力，支持任意语言编写插件并经容器仓库分发。" />
         <outline type="link" text="mingzi206-gh/GemBridge" title="mingzi206-gh/GemBridge" url="https://github.com/mingzi206-gh/GemBridge" htmlUrl="https://github.com/mingzi206-gh/GemBridge" description="把 Gemini、Claude 等网页版 AI 通过 HTTPS 桥接到本地仓库的 MCP 工具，变更自动快照并支持回滚。" />
         <outline type="link" text="open-multi-agent/open-multi-agent" title="open-multi-agent/open-multi-agent" url="https://github.com/open-multi-agent/open-multi-agent" htmlUrl="https://github.com/open-multi-agent/open-multi-agent" description="自托管的 TypeScript 多智能体运行时，支持人工审批与可离线审查的运行记录，密钥和模型自主掌控。" />
