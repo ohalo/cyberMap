@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-14（30 个站点）</title>
+      <title>AI 收录周报 · 2026-12-14（40 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>looplj/axonhub［推理与训练框架］开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。 — https://github.com/looplj/axonhub
+      <description>ACE-Music/ACE-Music-V1-Flash［大语言模型］本地流式生成整首歌曲的开源音乐模型，结合循环 Transformer 与音频解码器，支持 MLX 等后端。 — https://github.com/ACE-Music/ACE-Music-V1-Flash
+Covex-Code/covex-neuron［推理与训练框架］基于 vLLM 面向 AWS Trainium 的生产级大模型推理引擎，优化 NKI 内核与并发 token 交付速度。 — https://github.com/Covex-Code/covex-neuron
+superlinked/sie［推理与训练框架］开源推理服务器与生产集群，统一托管智能体所需的嵌入、检索与生成模型并按需加载。 — https://github.com/superlinked/sie
+jgravelle/jdocmunch-mcp［RAG 与知识库］面向编程智能体的文档检索 MCP 服务器，按标题层级只取所需章节，避免整篇文档塞满上下文。 — https://github.com/jgravelle/jdocmunch-mcp
+Agentset［RAG 与知识库］开源 RAG 平台，把文档转成带引用溯源的 AI 问答与搜索后端，提供 API、SDK 与 MCP 接口。 — https://agentset.ai
+gogoymh/ontology-anything［RAG 与知识库］把文本、PDF、图片和音视频转成带出处验证的本体的 Rust 引擎，提供 CLI、HTTP 与 MCP 接口。 — https://github.com/gogoymh/ontology-anything
+wrong-nebula/sculta［智能体框架］为 AI 智能体打造的纯 Rust 无头 3D 建模引擎，提供 CLI 与 MCP 接口完成建模、布尔运算和渲染出图。 — https://github.com/wrong-nebula/sculta
+zzet/gortex［智能体框架］本地代码智能引擎，把 257 种语言的代码索引成知识图谱，经 CLI、MCP 与 API 为编程智能体节省 token。 — https://github.com/zzet/gortex
+mirabase/mirabase［智能体框架］面向人和智能体共享文件与记忆的开源存储层，让每个智能体按需获得精准上下文。 — https://github.com/mirabase/mirabase
+KKKKhazix/agent-autoloop［智能体框架］让命令行智能体在后台自动接任务并跟进到底，遇到不确定事项再推送卡片等待人工拍板。 — https://github.com/KKKKhazix/agent-autoloop
+looplj/axonhub［推理与训练框架］开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。 — https://github.com/looplj/axonhub
 KnockOutEZ/wigolo［RAG 与知识库］本地优先的 AI 编程智能体网页工具，经 MCP 提供免 API Key 的搜索、抓取、爬取与研究能力，零云端成本。 — https://github.com/KnockOutEZ/wigolo
 Muvon/octocode［RAG 与知识库］Rust 单二进制代码智能工具，为 AI 智能体提供语义搜索、知识图谱与内置 MCP 服务，助其理解代码库结构。 — https://github.com/muvon/octocode
 rush-db/rushdb［RAG 与知识库］面向 AI 的图原生数据库，在同一记录上支持图查询、向量检索与分析，并向智能体实时暴露可查询的数据结构。 — https://github.com/rush-db/rushdb

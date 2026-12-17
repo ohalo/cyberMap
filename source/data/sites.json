@@ -37,7 +37,7 @@
       "name": "智能体与自动化"
     },
     {
-      "count": 20,
+      "count": 21,
       "group": "模型与开源",
       "key": "GPTModels",
       "name": "大语言模型"
@@ -49,19 +49,19 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 46,
+      "count": 48,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 47,
+      "count": 50,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 100,
+      "count": 104,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 402,
-    "sites": 457,
-    "verified": 299
+    "sites": 467,
+    "verified": 309
   },
   "group_index": [
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 244,
+      "count": 254,
       "name": "模型与开源"
     },
     {
@@ -5000,6 +5000,47 @@
     {
       "category": "GPTModels",
       "category_name": "大语言模型",
+      "date": "2026-12-17",
+      "description": "本地流式生成整首歌曲的开源音乐模型，结合循环 Transformer 与音频解码器，支持 MLX 等后端。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/8896a7b49f98d5005843/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-17T09:08:27+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "llm",
+            "text[- ]to[- ]",
+            "transformer"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:08:27+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-16T09:16:13Z",
+          "source": "verify-report",
+          "stars": 2945,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 2945
+      }
+    },
+    {
+      "category": "GPTModels",
+      "category_name": "大语言模型",
       "date": "2026-12-06",
       "description": "哔哩哔哩开源的多语言多模态翻译模型家族，面向文本与图像提供神经机器翻译能力。",
       "group": "模型与开源",
@@ -6524,6 +6565,88 @@
       ],
       "url": "https://github.com/yetone/openai-translator",
       "verified": null
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-17",
+      "description": "基于 vLLM 面向 AWS Trainium 的生产级大模型推理引擎，优化 NKI 内核与并发 token 交付速度。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Covex-Code/covex-neuron",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/111d7e5dd0521df8fd82/",
+      "tags": [
+        "推理引擎",
+        "训练微调"
+      ],
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-17T09:07:29+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "inference",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:07:29+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-16T11:12:45Z",
+          "source": "verify-report",
+          "stars": 3471,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 3471
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-17",
+      "description": "开源推理服务器与生产集群，统一托管智能体所需的嵌入、检索与生成模型并按需加载。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "superlinked/sie",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/feacd3d4ffa96c08be4a/",
+      "tags": [
+        "推理引擎",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/superlinked/sie",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-17T09:08:56+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "agent",
+            "embedding",
+            "inference",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:08:56+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-16T21:41:29Z",
+          "source": "verify-report",
+          "stars": 3603,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 3603
+      }
     },
     {
       "category": "aiFrameworks",
@@ -8141,6 +8264,136 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-17",
+      "description": "面向编程智能体的文档检索 MCP 服务器，按标题层级只取所需章节，避免整篇文档塞满上下文。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "jgravelle/jdocmunch-mcp",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/1718cf6a6312fd2d4a8e/",
+      "tags": [
+        "办公文档",
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://github.com/jgravelle/jdocmunch-mcp",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-17T09:09:25+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "copilot",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:09:25+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-10T18:42:30Z",
+          "source": "verify-report",
+          "stars": 209,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 209
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-17",
+      "description": "开源 RAG 平台，把文档转成带引用溯源的 AI 问答与搜索后端，提供 API、SDK 与 MCP 接口。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://agentset.ai/favicon.ico",
+      "name": "Agentset",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/24d34099a00c06274344/",
+      "tags": [
+        "办公文档",
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://agentset.ai",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-17T09:09:27+08:00",
+        "date": "2026-12-17",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "rag\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-17T09:09:27+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-17",
+      "description": "把文本、PDF、图片和音视频转成带出处验证的本体的 Rust 引擎，提供 CLI、HTTP 与 MCP 接口。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "gogoymh/ontology-anything",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/fe037fa05deddd143645/",
+      "tags": [
+        "视频图像",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-17T09:09:42+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "multimodal",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:09:42+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-17T00:52:59Z",
+          "source": "verify-report",
+          "stars": 1088,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 1088
+      }
     },
     {
       "category": "ragKnowledge",
@@ -9927,6 +10180,172 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-17",
+      "description": "为 AI 智能体打造的纯 Rust 无头 3D 建模引擎，提供 CLI 与 MCP 接口完成建模、布尔运算和渲染出图。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "wrong-nebula/sculta",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/07711d03779409fd51dd/",
+      "tags": [
+        "视频图像",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/wrong-nebula/sculta",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-17T09:07:15+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:07:15+08:00",
+          "http_status": 0,
+          "license": "GPL-3.0",
+          "pushed_at": "2026-12-14T15:15:39Z",
+          "source": "verify-report",
+          "stars": 29969,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 29969
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-17",
+      "description": "本地代码智能引擎，把 257 种语言的代码索引成知识图谱，经 CLI、MCP 与 API 为编程智能体节省 token。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "zzet/gortex",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/b0c6483e7900338a5c49/",
+      "tags": [
+        "MCP",
+        "代码开发",
+        "本地运行"
+      ],
+      "url": "https://github.com/zzet/gortex",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-17T09:09:11+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "copilot",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:09:11+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-17T00:01:06Z",
+          "source": "verify-report",
+          "stars": 2948,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 2948
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-17",
+      "description": "面向人和智能体共享文件与记忆的开源存储层，让每个智能体按需获得精准上下文。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mirabase/mirabase",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e29d05c3f01231068fc1/",
+      "tags": [
+        "记忆"
+      ],
+      "url": "https://github.com/mirabase/mirabase",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-17T09:10:25+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:10:25+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-16T19:26:47Z",
+          "source": "verify-report",
+          "stars": 388,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 388
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-17",
+      "description": "让命令行智能体在后台自动接任务并跟进到底，遇到不确定事项再推送卡片等待人工拍板。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "KKKKhazix/agent-autoloop",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/877d4e6295487595c936/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-17T09:10:54+08:00",
+        "date": "2026-12-17",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-17T09:10:54+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-17T01:09:15Z",
+          "source": "verify-report",
+          "stars": 7465,
+          "verdict": "pass",
+          "verified_date": "2026-12-17"
+        },
+        "stars": 7465
+      }
     },
     {
       "category": "agentFrameworks",

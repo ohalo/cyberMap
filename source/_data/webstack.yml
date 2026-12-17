@@ -896,6 +896,10 @@ aiAgent:
     img: https://cybermap.halo26812.eu.org/favicon.ico
     description: "开源 LLM 应用开发平台，可视化编排智能体与知识库。"
 GPTModels:
+  - name: ACE-Music/ACE-Music-V1-Flash
+    url: https://github.com/ACE-Music/ACE-Music-V1-Flash
+    img: https://github.com/favicon.ico
+    description: "本地流式生成整首歌曲的开源音乐模型，结合循环 Transformer 与音频解码器，支持 MLX 等后端。 · 2026-12-17 收录"
   - name: bilibili/Index-Translate
     url: https://github.com/bilibili/Index-Translate
     img: https://github.com/favicon.ico
@@ -1104,6 +1108,14 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: Covex-Code/covex-neuron
+    url: https://github.com/Covex-Code/covex-neuron
+    img: https://github.com/favicon.ico
+    description: "基于 vLLM 面向 AWS Trainium 的生产级大模型推理引擎，优化 NKI 内核与并发 token 交付速度。 · 2026-12-17 收录"
+  - name: superlinked/sie
+    url: https://github.com/superlinked/sie
+    img: https://github.com/favicon.ico
+    description: "开源推理服务器与生产集群，统一托管智能体所需的嵌入、检索与生成模型并按需加载。 · 2026-12-17 收录"
   - name: looplj/axonhub
     url: https://github.com/looplj/axonhub
     img: https://github.com/favicon.ico
@@ -1495,6 +1507,18 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: jgravelle/jdocmunch-mcp
+    url: https://github.com/jgravelle/jdocmunch-mcp
+    img: https://github.com/favicon.ico
+    description: "面向编程智能体的文档检索 MCP 服务器，按标题层级只取所需章节，避免整篇文档塞满上下文。 · 2026-12-17 收录"
+  - name: Agentset
+    url: https://agentset.ai
+    img: https://agentset.ai/favicon.ico
+    description: "开源 RAG 平台，把文档转成带引用溯源的 AI 问答与搜索后端，提供 API、SDK 与 MCP 接口。 · 2026-12-17 收录"
+  - name: gogoymh/ontology-anything
+    url: https://github.com/gogoymh/ontology-anything
+    img: https://github.com/favicon.ico
+    description: "把文本、PDF、图片和音视频转成带出处验证的本体的 Rust 引擎，提供 CLI、HTTP 与 MCP 接口。 · 2026-12-17 收录"
   - name: KnockOutEZ/wigolo
     url: https://github.com/KnockOutEZ/wigolo
     img: https://github.com/favicon.ico
@@ -1685,6 +1709,22 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: wrong-nebula/sculta
+    url: https://github.com/wrong-nebula/sculta
+    img: https://github.com/favicon.ico
+    description: "为 AI 智能体打造的纯 Rust 无头 3D 建模引擎，提供 CLI 与 MCP 接口完成建模、布尔运算和渲染出图。 · 2026-12-17 收录"
+  - name: zzet/gortex
+    url: https://github.com/zzet/gortex
+    img: https://github.com/favicon.ico
+    description: "本地代码智能引擎，把 257 种语言的代码索引成知识图谱，经 CLI、MCP 与 API 为编程智能体节省 token。 · 2026-12-17 收录"
+  - name: mirabase/mirabase
+    url: https://github.com/mirabase/mirabase
+    img: https://github.com/favicon.ico
+    description: "面向人和智能体共享文件与记忆的开源存储层，让每个智能体按需获得精准上下文。 · 2026-12-17 收录"
+  - name: KKKKhazix/agent-autoloop
+    url: https://github.com/KKKKhazix/agent-autoloop
+    img: https://github.com/favicon.ico
+    description: "让命令行智能体在后台自动接任务并跟进到底，遇到不确定事项再推送卡片等待人工拍板。 · 2026-12-17 收录"
   - name: langroid/langroid
     url: https://github.com/langroid/langroid
     img: https://github.com/favicon.ico

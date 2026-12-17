@@ -186,6 +186,7 @@
     </outline>
     <outline text="模型与开源">
       <outline text="大语言模型" title="大语言模型">
+        <outline type="link" text="ACE-Music/ACE-Music-V1-Flash" title="ACE-Music/ACE-Music-V1-Flash" url="https://github.com/ACE-Music/ACE-Music-V1-Flash" htmlUrl="https://github.com/ACE-Music/ACE-Music-V1-Flash" description="本地流式生成整首歌曲的开源音乐模型，结合循环 Transformer 与音频解码器，支持 MLX 等后端。" />
         <outline type="link" text="bilibili/Index-Translate" title="bilibili/Index-Translate" url="https://github.com/bilibili/Index-Translate" htmlUrl="https://github.com/bilibili/Index-Translate" description="哔哩哔哩开源的多语言多模态翻译模型家族，面向文本与图像提供神经机器翻译能力。" />
         <outline type="link" text="Kimi API 开放平台" title="Kimi API 开放平台" url="https://platform.kimi.com" htmlUrl="https://platform.kimi.com" description="月之暗面 Kimi 大模型开放平台，提供长上下文、多模态与工具调用的 API，供开发者构建智能对话、代码生成与视觉推理应用。" />
         <outline type="link" text="microsoft/VibeVoice" title="microsoft/VibeVoice" url="https://github.com/microsoft/VibeVoice" htmlUrl="https://github.com/microsoft/VibeVoice" description="微软开源的前沿语音 AI 模型，面向高质量语音生成与实时语音交互场景。" />
@@ -241,6 +242,8 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="Covex-Code/covex-neuron" title="Covex-Code/covex-neuron" url="https://github.com/Covex-Code/covex-neuron" htmlUrl="https://github.com/Covex-Code/covex-neuron" description="基于 vLLM 面向 AWS Trainium 的生产级大模型推理引擎，优化 NKI 内核与并发 token 交付速度。" />
+        <outline type="link" text="superlinked/sie" title="superlinked/sie" url="https://github.com/superlinked/sie" htmlUrl="https://github.com/superlinked/sie" description="开源推理服务器与生产集群，统一托管智能体所需的嵌入、检索与生成模型并按需加载。" />
         <outline type="link" text="looplj/axonhub" title="looplj/axonhub" url="https://github.com/looplj/axonhub" htmlUrl="https://github.com/looplj/axonhub" description="开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。" />
         <outline type="link" text="magnitudedev/magnitude" title="magnitudedev/magnitude" url="https://github.com/magnitudedev/magnitude" htmlUrl="https://github.com/magnitudedev/magnitude" description="开源本地推理引擎，将模型分层放在 GPU、内存与 SSD 上运行，让普通 Mac 和 PC 离线跑大模型。" />
         <outline type="link" text="tetherto/qvac" title="tetherto/qvac" url="https://github.com/tetherto/qvac" htmlUrl="https://github.com/tetherto/qvac" description="开源端侧 AI SDK，无需云端和 API 密钥即可在设备运行 GGUF 模型，支持 RAG、图像、音频生成与语音识别。" />
@@ -289,6 +292,9 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="jgravelle/jdocmunch-mcp" title="jgravelle/jdocmunch-mcp" url="https://github.com/jgravelle/jdocmunch-mcp" htmlUrl="https://github.com/jgravelle/jdocmunch-mcp" description="面向编程智能体的文档检索 MCP 服务器，按标题层级只取所需章节，避免整篇文档塞满上下文。" />
+        <outline type="link" text="Agentset" title="Agentset" url="https://agentset.ai" htmlUrl="https://agentset.ai" description="开源 RAG 平台，把文档转成带引用溯源的 AI 问答与搜索后端，提供 API、SDK 与 MCP 接口。" />
+        <outline type="link" text="gogoymh/ontology-anything" title="gogoymh/ontology-anything" url="https://github.com/gogoymh/ontology-anything" htmlUrl="https://github.com/gogoymh/ontology-anything" description="把文本、PDF、图片和音视频转成带出处验证的本体的 Rust 引擎，提供 CLI、HTTP 与 MCP 接口。" />
         <outline type="link" text="KnockOutEZ/wigolo" title="KnockOutEZ/wigolo" url="https://github.com/KnockOutEZ/wigolo" htmlUrl="https://github.com/KnockOutEZ/wigolo" description="本地优先的 AI 编程智能体网页工具，经 MCP 提供免 API Key 的搜索、抓取、爬取与研究能力，零云端成本。" />
         <outline type="link" text="Muvon/octocode" title="Muvon/octocode" url="https://github.com/muvon/octocode" htmlUrl="https://github.com/muvon/octocode" description="Rust 单二进制代码智能工具，为 AI 智能体提供语义搜索、知识图谱与内置 MCP 服务，助其理解代码库结构。" />
         <outline type="link" text="rush-db/rushdb" title="rush-db/rushdb" url="https://github.com/rush-db/rushdb" htmlUrl="https://github.com/rush-db/rushdb" description="面向 AI 的图原生数据库，在同一记录上支持图查询、向量检索与分析，并向智能体实时暴露可查询的数据结构。" />
@@ -338,6 +344,10 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="wrong-nebula/sculta" title="wrong-nebula/sculta" url="https://github.com/wrong-nebula/sculta" htmlUrl="https://github.com/wrong-nebula/sculta" description="为 AI 智能体打造的纯 Rust 无头 3D 建模引擎，提供 CLI 与 MCP 接口完成建模、布尔运算和渲染出图。" />
+        <outline type="link" text="zzet/gortex" title="zzet/gortex" url="https://github.com/zzet/gortex" htmlUrl="https://github.com/zzet/gortex" description="本地代码智能引擎，把 257 种语言的代码索引成知识图谱，经 CLI、MCP 与 API 为编程智能体节省 token。" />
+        <outline type="link" text="mirabase/mirabase" title="mirabase/mirabase" url="https://github.com/mirabase/mirabase" htmlUrl="https://github.com/mirabase/mirabase" description="面向人和智能体共享文件与记忆的开源存储层，让每个智能体按需获得精准上下文。" />
+        <outline type="link" text="KKKKhazix/agent-autoloop" title="KKKKhazix/agent-autoloop" url="https://github.com/KKKKhazix/agent-autoloop" htmlUrl="https://github.com/KKKKhazix/agent-autoloop" description="让命令行智能体在后台自动接任务并跟进到底，遇到不确定事项再推送卡片等待人工拍板。" />
         <outline type="link" text="langroid/langroid" title="langroid/langroid" url="https://github.com/langroid/langroid" htmlUrl="https://github.com/langroid/langroid" description="Python 多智能体编程框架，用 Agent 与 Task 抽象通过消息协作，内置 RAG、函数调用与 MCP 适配，不依赖 LangChain。" />
         <outline type="link" text="camel-ai/camel" title="camel-ai/camel" url="https://github.com/camel-ai/camel" htmlUrl="https://github.com/camel-ai/camel" description="经典多智能体研究框架，提供角色扮演、Workforce 任务编排、合成数据管线与 RAG 记忆及 MCP 工具箱。" />
         <outline type="link" text="googleapis/mcp-toolbox" title="googleapis/mcp-toolbox" url="https://github.com/googleapis/mcp-toolbox" htmlUrl="https://github.com/googleapis/mcp-toolbox" description="谷歌开源的数据库 MCP 服务器，让 AI 编程助手通过预设工具安全查询 BigQuery、Postgres 等企业数据库。" />
