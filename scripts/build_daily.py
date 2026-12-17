@@ -435,6 +435,18 @@ body.night .dy-tagbtn.active{color:#0b1020}
 .dy-fresh.recent i{background:var(--dy-warn)}
 .dy-fresh.idle{color:var(--dy-idle);background:var(--dy-idle-bg)}
 .dy-fresh.idle i{background:var(--dy-idle)}
+/* 星速异常哨兵：仅 spike/rapid 显示的可信度提示，不影响「已核验」判定 */
+.dy-starvel{
+  display:inline-flex;align-items:center;gap:5px;
+  margin-top:7px;padding:1px 8px;border-radius:999px;
+  font-size:10px;font-weight:700;line-height:1.6;cursor:help;
+  font-family:var(--dy-mono,monospace);
+}
+.dy-starvel i{width:6px;height:6px;border-radius:50%;display:inline-block;flex:0 0 auto}
+.dy-starvel.rapid{color:var(--dy-warn);background:var(--dy-warn-bg)}
+.dy-starvel.rapid i{background:var(--dy-warn)}
+.dy-starvel.spike{color:var(--dy-bad);background:var(--dy-bad-bg)}
+.dy-starvel.spike i{background:var(--dy-bad);box-shadow:0 0 0 3px var(--dy-bad-bg)}
 .dy-card.dy-down{opacity:.62}
 .dy-card.dy-down:hover{opacity:1}
 .dy-healthbar{
@@ -1163,6 +1175,39 @@ def verdict_text(ev: dict) -> str:
     return f"判定：pass（{channel} / AI 相关 / 未重复）"
 
 
+def star_velocity_badge_html(item: dict, evidence: dict) -> str:
+    """星速异常哨兵微徽章：仅 spike(≥500★/天) / rapid(≥100) 显示，可信度提示不影响判定。
+
+    数据完全来自 verify.json 的 star_velocity（由 stars + created_at 现算，零新增
+    探测）；steady/unknown/无证据一律不渲染，保持徽章稀缺性、不制造噪声。悬停
+    展开算法口径与原始字段，明确「只是提示、不自动否决」。
+    """
+    ev = evidence.get(norm_url(item["url"]))
+    if not ev or ev.get("verdict") != "pass":
+        return ""
+    sv = ev.get("star_velocity") or {}
+    level = sv.get("level")
+    if level not in ("spike", "rapid"):
+        return ""
+    velocity = sv.get("velocity")
+    if not isinstance(velocity, int):
+        return ""
+    label = "星速异常" if level == "spike" else "涨星偏快"
+    detail = [
+        f"星速：约 {velocity} ★/天（{sv.get('label') or label}）",
+        f"算法：stars ÷ max(1, 核验日 − 仓库创建日)",
+        f"GitHub stars：{sv.get('stars') if sv.get('stars') is not None else '—'}",
+        f"仓库创建：{sv.get('created_at') or '—'}",
+        f"存活天数：{sv.get('age_days') if sv.get('age_days') is not None else '—'}",
+        "阈值：≥500★/天 标异常、≥100★/天 标偏快（依据全站历史分布）",
+        "说明：仅为可信度提示，不自动否决收录；高星速可能是真实爆红，也可能含刷星/营销，请结合证据自行判断",
+    ]
+    return (
+        f'<span class="dy-starvel {level}" title="{esc("；".join(detail))}">'
+        f'<i></i>{esc(label)} · {velocity}★/天</span>'
+    )
+
+
 def badge_html(item: dict, evidence: dict) -> str:
     """卡片上的「已核验」徽章：紧凑摘要 + title 悬停展开完整证据。"""
     ev = evidence.get(norm_url(item["url"]))
@@ -1689,6 +1734,7 @@ def card_html(item: dict, evidence: dict, health: dict | None = None,
         f'<span class="dy-tag">{esc(item["label"])}</span>'
         f'{desc}<span class="dy-topics">{topics}</span>'
         f'{badge_html(item, evidence)}{provenance_badge_html(item, evidence)}'
+        f'{star_velocity_badge_html(item, evidence)}'
         f'{health_badge_html(item, health)}'
         f'{freshness_badge_html(item, updates, evidence, now)}</span></a>'
     )
@@ -2028,6 +2074,11 @@ def main() -> None:
                 generated,
             )
         ),
+        "starvel_badges": sum(
+            1 for e in entries
+            if (((verify.get("evidence") or {}).get(norm_url(e["url"])) or {}).get("star_velocity") or {}).get("level")
+            in ("spike", "rapid")
+        ),
         "warnings": warnings,
     }
     if args.check:
@@ -2083,6 +2134,9 @@ def main() -> None:
     # 有已跟踪仓库时，卡片新鲜度徽章必须渲染出来（防止读到数据但没用上）
     if (updates.get("repos") or {}) and 'class="dy-fresh ' not in html_text:
         fail("index.html 卡片缺少站点新鲜度徽章，未写入")
+    # 有 spike/rapid 星速证据时，哨兵徽章必须渲染出来（防止读到数据但没用上）
+    if summary.get("starvel_badges") and 'class="dy-starvel ' not in html_text:
+        fail("index.html 卡片缺少星速异常哨兵徽章，未写入")
     # 有涨星榜数据时，项目脉搏模块与迷你曲线必须渲染（防止读到数据但没用上）
     if pulse.get("ranking"):
         if 'class="dy-pulse"' not in html_text or 'class="dy-pulse-spark' not in html_text:

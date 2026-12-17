@@ -38,6 +38,7 @@ import os
 import re
 import sys
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 DATA_REL = Path("source/_data/webstack.yml")
@@ -83,6 +84,46 @@ def channel_of(http_status, gh: dict) -> tuple[str, str]:
     if api_ok:
         return "github-api", "API 元数据核验"
     return "unknown", "未判定通道"
+
+
+# 星速异常哨兵：只做可信度提示，绝不自动否决 verdict（零新增探测、幂等）。
+# 阈值来自全站历史分布：390 条有完整字段的条目中中位数仅 35★/天，≥500★/天 属极少数
+# 极端头部（含已知刷星名单，也含真实爆红项目），故 ≥500 标 spike、≥100 标 rapid。
+STAR_VEL_SPIKE = 500
+STAR_VEL_RAPID = 100
+
+
+def star_velocity(stars, created_at, verified_day: str) -> dict:
+    """从 verify 已有的 stars + created_at 算日均涨星并分档（零新增探测）。
+
+    只用报告现成字段：velocity = stars / max(1, 核验日 - 仓库创建日)。
+    核验日取报告日期而非运行当天，保证同一份证据重复聚合字节一致（幂等）。
+    返回 dict：level ∈ spike/rapid/steady/unknown，label 中文，velocity 为 ★/天整数
+    （unknown 时为 None）。缺 stars 或 created_at 一律 unknown，不猜测。
+    """
+    out = {"level": "unknown", "label": "数据不足", "velocity": None,
+           "stars": stars if isinstance(stars, int) else None,
+           "created_at": (created_at or "")[:10] or None}
+    if not isinstance(stars, int) or isinstance(stars, bool) or stars < 0:
+        return out
+    if not created_at:
+        return out
+    try:
+        created = date.fromisoformat(str(created_at)[:10])
+        checked = date.fromisoformat(verified_day)
+    except (ValueError, TypeError):
+        return out
+    age = max(1, (checked - created).days)
+    velocity = round(stars / age)
+    out["velocity"] = velocity
+    out["age_days"] = age
+    if velocity >= STAR_VEL_SPIKE:
+        out.update(level="spike", label="星速异常")
+    elif velocity >= STAR_VEL_RAPID:
+        out.update(level="rapid", label="涨星偏快")
+    else:
+        out.update(level="steady", label="正常")
+    return out
 
 
 def collect_reports(state_dir: Path) -> tuple[dict, dict, list[str]]:
@@ -152,6 +193,8 @@ def collect_reports(state_dir: Path) -> tuple[dict, dict, list[str]]:
                 "ai_hits": len(ev.get("ai_keywords") or []),
                 "ai_keywords": (ev.get("ai_keywords") or [])[:8],
                 "checked_at": ev.get("checked_at"),
+                # 星速异常哨兵：仅从 stars + created_at 推断的可信度提示，不影响 verdict。
+                "star_velocity": star_velocity(gh.get("stars"), gh.get("created_at"), day),
             }
     return days, evidence, warnings
 

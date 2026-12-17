@@ -186,6 +186,8 @@ def collect(repo: Path) -> tuple[dict, list[str]]:
                             "pushed_at": ev.get("pushed_at"),
                             "license": ev.get("license"),
                             "checked_at": ev.get("checked_at"),
+                            # 星速异常哨兵：搬运 verify.json 已有 star_velocity，仅可信度提示、不影响 verdict。
+                            "star_velocity": ev.get("star_velocity"),
                         },
                     }
                 hrec = health_sites.get(vkey)
@@ -488,8 +490,9 @@ def render_html(payload: dict) -> str:
         ("date", "string|null", "收录日期 YYYY-MM-DD，无尾注则为 null"),
         ("tags", "string[]", "方向标签，最多 3 个（与 /daily/ 卡片一致）"),
         ("verified", "object|null", "验证证据：http_status / stars / ai_hits / date / checked_at"),
-        ("verified.provenance", "object|null", "来源溯源：source=verify-report / verified_date / verdict / channel / channel_label / http_status / ai_keywords / stars / pushed_at / license / checked_at，均搬运自 verify.json 真实证据；无证据则为 null"),
+        ("verified.provenance", "object|null", "来源溯源：source=verify-report / verified_date / verdict / channel / channel_label / http_status / ai_keywords / stars / pushed_at / license / checked_at / star_velocity，均搬运自 verify.json 真实证据；无证据则为 null"),
         ("verified.provenance.channel", "string|null", "核验通道：web+api / web / github-api / unknown，由 http_status 与 GitHub API 元数据真实推断（如 github-api=网页探测未达、靠 api.github.com 元数据核验），不臆造发现渠道"),
+        ("verified.provenance.star_velocity", "object|null", "星速异常哨兵（可信度提示，不影响 verdict）：velocity=stars÷max(1,核验日-创建日) 日均涨星、level=spike(≥500★/天)/rapid(≥100)/steady(正常)/unknown(数据不足)、label 中文、stars、created_at、age_days；仅用 verify 已有 stars+created_at 现算、零新增探测、幂等"),
         ("health", "string|null", "站点健康态：ok / down / unverified"),
         ("passport_url", "string|null", "单站证据护照页 <code>/data/p/&lt;slug&gt;/</code>：聚合该站的收录、核验、健康与上游变更证据链 + 可嵌入 SVG 徽章；slug 由 norm_url 经 sha1 归一化，仓库更名后旧地址仍指向同一护照"),
     ]

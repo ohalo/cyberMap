@@ -247,6 +247,8 @@ def collect(repo: Path, alias_path: Path) -> tuple[dict, list[str]]:
                 "ai_keywords": ev.get("ai_keywords"),
                 "ai_hits": ev.get("ai_hits"),
                 "title": ev.get("title"),
+                # 星速异常哨兵：搬运 verify.json 已有 star_velocity（stars+created_at 现算，零新增探测）
+                "star_velocity": ev.get("star_velocity"),
             }
         health_state = None
         if isinstance(hr, dict):
@@ -542,6 +544,12 @@ def render_page(s: dict, payload: dict) -> str:
         )
     elif verified:
         top_pills.append(f'<span class="pill idle">核验 · {e(str(verified.get("verdict") or "—"))}</span>')
+    _sv_for_pill = (verified or {}).get("star_velocity") or {}
+    if _sv_for_pill.get("level") in ("spike", "rapid"):
+        top_pills.append(
+            f'<span class="pill idle" title="星速可信度提示：仅由 stars+created_at 现算，非判定结论">'
+            f'⚠ {e(_sv_for_pill.get("label") or "")} · {_sv_for_pill.get("velocity")}★/天</span>'
+        )
     top_pills.append(health_pill(health.get("status") if health else None))
     for tag in s.get("tags", []):
         top_pills.append(f'<span class="pill">{e(tag)}</span>')
@@ -562,6 +570,13 @@ def render_page(s: dict, payload: dict) -> str:
         kw = verified.get("ai_keywords") or []
         if kw:
             vrows.append(("ai_keywords", e("、".join(str(x) for x in kw[:8]))))
+        # 星速异常哨兵：仅展示已有 star_velocity 证据；spike/rapid 附可疑提示，不影响 verdict
+        sv = verified.get("star_velocity") or {}
+        if sv.get("velocity") is not None:
+            _sv_text = f"约 {sv['velocity']} ★/天（{sv.get('label') or '—'}）"
+            if sv.get("level") in ("spike", "rapid"):
+                _sv_text += " · 可信度提示（非判定，可能是真实爆红或刷星/营销）"
+            vrows.append(("星速", e(_sv_text)))
         verified_html = (
             '<div class="kv">'
             + "".join(f'<div class="row"><span class="k">{k}</span><span class="v">{v}</span></div>'
@@ -671,7 +686,7 @@ def render_page(s: dict, payload: dict) -> str:
 
   <section class="panel" id="pa-verified">
     <h2>核验证据</h2>
-    <p class="note">来源：verify.json（HTTP 实探 + GitHub API 元数据）。核验通道按 http_status 与 GitHub 元数据真实推断：网页探测未达但 API 元数据齐全者标「API 元数据核验」，不谎称可访问。stars 以 api.github.com 为准，无证据字段为 —，不臆造。</p>
+    <p class="note">来源：verify.json（HTTP 实探 + GitHub API 元数据）。核验通道按 http_status 与 GitHub 元数据真实推断：网页探测未达但 API 元数据齐全者标「API 元数据核验」，不谎称可访问。stars 以 api.github.com 为准，无证据字段为 —，不臆造。「星速」= stars ÷ max(1, 核验日−创建日) 日均涨星，≥500★/天标异常、≥100 标偏快，仅用已有 stars+created_at 现算、零新增探测，是可信度提示而非判定结论（高星速可能是真实爆红，也可能含刷星/营销）。</p>
     {verified_html}
   </section>
 
