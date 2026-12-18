@@ -1,0 +1,6 @@
+- [课件首页](README.md)
+- <strong>正文</strong>
+  - [完整长文报告](docs/REPORT.md)
+  - [README 速览与 30 秒结论](docs/README.md)
+- <strong>延伸</strong>
+  - [原始仓库（含交互训练舱）](https://github.com/ohalo/GPTraining)
