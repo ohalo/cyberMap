@@ -16,7 +16,7 @@
 
 现在，你应该可以通过以下链接访问自己派生的课程副本：
 
-![派生的仓库](docs/assets/forked-repo.33f27ca1901baa6a.webp)
+![派生的仓库](/learn/ai-agents-beginners/docs/assets/forked-repo.33f27ca1901baa6a.webp)
 
 ### 浅克隆 (推荐用于研讨会 / Codespaces)
 
@@ -158,7 +158,7 @@ pip install -r requirements.txt
 
 - <strong>项目终结点</strong> — 前往 <strong>概述</strong> 页面并复制终结点 URL。
 
-![项目连接字符串](docs/assets/project-endpoint.8cf04c9975bbfbf1.webp)
+![项目连接字符串](/learn/ai-agents-beginners/docs/assets/project-endpoint.8cf04c9975bbfbf1.webp)
 
 - <strong>模型部署名称</strong> — 前往 <strong>生成</strong> → <strong>模型</strong>, 选择已部署的模型并记下其部署名称。
 

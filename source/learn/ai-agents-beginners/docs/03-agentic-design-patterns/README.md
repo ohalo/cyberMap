@@ -1,4 +1,4 @@
-[![如何设计优秀的 AI 智能体](docs/assets/lesson-3-thumbnail.1092dd7a8f1074a5.webp)](https://youtu.be/m9lM8qqoOEA?si=4KimounNKvArQQ0K)
+[![如何设计优秀的 AI 智能体](/learn/ai-agents-beginners/docs/assets/lesson-3-thumbnail.1092dd7a8f1074a5.webp)](https://youtu.be/m9lM8qqoOEA?si=4KimounNKvArQQ0K)
 
 > _(点击上方图片观看本课视频)_
 # AI 智能体设计原则
@@ -30,7 +30,7 @@
 
 ## 智能体设计原则
 
-![智能体设计原则](docs/assets/agentic-design-principles.1cfdf8b6d3cc73c2.webp)
+![智能体设计原则](/learn/ai-agents-beginners/docs/assets/agentic-design-principles.1cfdf8b6d3cc73c2.webp)
 
 ### 智能体（空间）
 

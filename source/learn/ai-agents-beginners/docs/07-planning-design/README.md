@@ -1,4 +1,4 @@
-[![规划设计模式](docs/assets/lesson-7-thumbnail.f7163ac557bea123.webp)](https://youtu.be/kPfJ2BrBCMY?si=9pYpPXp0sSbK91Dr)
+[![规划设计模式](/learn/ai-agents-beginners/docs/assets/lesson-7-thumbnail.f7163ac557bea123.webp)](https://youtu.be/kPfJ2BrBCMY?si=9pYpPXp0sSbK91Dr)
 
 > _(点击上方图片观看本课视频)_
 
@@ -23,7 +23,7 @@
 
 ## 定义总体目标并拆解任务
 
-![定义目标和任务](docs/assets/defining-goals-tasks.d70439e19e37c47a.webp)
+![定义目标和任务](/learn/ai-agents-beginners/docs/assets/defining-goals-tasks.d70439e19e37c47a.webp)
 
 大多数现实世界中的任务都过于复杂，无法一步完成。AI 智能体需要一个简洁的目标来指导其规划和操作。例如，来看这个目标：
 
