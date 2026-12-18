@@ -1,4 +1,4 @@
-[![多智能体设计](../assets/lesson-9-thumbnail.38059e8af1a5b71d.webp)](https://youtu.be/His9R6gw6Ec?si=3_RMb8VprNvdLRhX)
+[![多智能体设计](lesson-9-thumbnail.38059e8af1a5b71d.webp)](https://youtu.be/His9R6gw6Ec?si=3_RMb8VprNvdLRhX)
 
 > _(点击上方图片观看本课视频)_
 # AI 智能体中的元认知
@@ -40,7 +40,7 @@
 
 元认知在 AI 智能体设计中发挥着至关重要的作用，原因如下：
 
-![元认知的重要性](../assets/importance-of-metacognition.b381afe9aae352f7.webp)
+![元认知的重要性](importance-of-metacognition.b381afe9aae352f7.webp)
 
 - 自我反思：智能体可以评估自身表现并找出需要改进的方面。
 - 适应能力：智能体可以根据过往经验和不断变化的环境修改策略。
@@ -244,7 +244,7 @@ travel_agent.adjust_based_on_feedback(feedback)
 
 首先，让我们从了解 RAG 工具与预先加载上下文之间的区别开始。
 
-![RAG 与上下文加载](../assets/rag-vs-context.9eae588520c00921.webp)
+![RAG 与上下文加载](rag-vs-context.9eae588520c00921.webp)
 
 ### 检索增强生成（RAG）
 

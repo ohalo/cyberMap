@@ -101,7 +101,7 @@ Loss = −log P(正确答案 y | 前文 x)
 | MPS 训练主循环耗时 | — | **30.8 s** |
 | 平均吞吐 | — | 约 18.6 万 token/s |
 
-![图 1：MiniGPT-Char-1.8M 的训练与验证损失；验证集从未参与梯度更新](assets/01_training_curve.png)
+![图 1：MiniGPT-Char-1.8M 的训练与验证损失；验证集从未参与梯度更新](01_training_curve.png)
 
 *图 1：由 `runs/main/progress.json` 的 142 个训练点和 15 个验证点重绘；横轴为优化步。不是示意图。*
 
@@ -135,7 +135,7 @@ As so friend, be the all since sind chyold belong
 
 这正是字符级小模型 1,400 步后应有的样子：训练目标只要求它提高每个位置正确字符的概率，不要求它“理解”莎士比亚。
 
-![图：训练舱第 3 课在 Safari 中真实训练完成时的界面](assets/training-done.png)
+![图：训练舱第 3 课在 Safari 中真实训练完成时的界面](training-done.png)
 
 *界面截图：1,400 步完成后，大号读数 1.590 是训练损失 EMA，右侧 1.701 是验证损失。截图来自实际运行时的 Safari 窗口。*
 
@@ -192,7 +192,7 @@ As so friend, be the all since sind chyold belong
 | B：没教的 1+1、5+5 | 1,500 | 最终都错：`1+1=10`、`5+5=9`（期间 5+5 在第 100 步蒙对过一次，随后又错） |
 | C：莎士比亚模型 | — | 词表里没有 `+`、`=`、`1`；问题根本无法输入 |
 
-![图 2：四组教材在归档检查点的末位数字对错；圆点=对，叉=错](assets/02_math_timelines.png)
+![图 2：四组教材在归档检查点的末位数字对错；圆点=对，叉=错](02_math_timelines.png)
 
 *图 2：由 `results/math_02`–`math_05` 的日志自动解析重绘。它只反映日志打印出的检查点，不代表中间每个步骤；**圆点仅表示末位数字答对，不代表推理过程正确**。*
 

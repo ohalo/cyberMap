@@ -1,6 +1,6 @@
 # 使用 Microsoft Foundry 部署可扩展智能体
 
-![部署可扩展智能体](../assets/lesson-16-thumbnail.d78cace536bc5d50.webp)
+![部署可扩展智能体](lesson-16-thumbnail.d78cace536bc5d50.webp)
 
 到目前为止，在本课程中，你已经构建了在笔记本电脑上、笔记本中运行，并由 `az login` 和少量环境变量驱动的智能体。这正是学习的正确方式。但这并不是运行一个凌晨 3 点有数千名客户依赖的智能体的正确方式。
 

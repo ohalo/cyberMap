@@ -1,4 +1,4 @@
-[![智能体式 RAG](../assets/lesson-5-thumbnail.20ba9d0c0ae64fae.webp)](https://youtu.be/WcjAARvdL7I?si=BCgwjwFb2yCkEhR9)
+[![智能体式 RAG](lesson-5-thumbnail.20ba9d0c0ae64fae.webp)](https://youtu.be/WcjAARvdL7I?si=BCgwjwFb2yCkEhR9)
 
 > _(点击上方图片观看本课视频)_
 
@@ -42,7 +42,7 @@
 
 这种迭代式“执行者-检查者”运作模式旨在提高正确性、处理针对结构化数据库的格式错误查询（例如 NL2SQL），并确保结果均衡且质量上乘。系统并非单纯依赖精心设计的提示链，而是主动掌控自身的推理过程。它可以重写失败的查询、选择不同的检索方法，并集成多种工具（例如 Azure AI Search 中的向量搜索、SQL 数据库或自定义 API），然后再确定最终答案。这样就不必使用过于复杂的编排框架。相反，一个相对简单的“调用 LLM → 使用工具 → 调用 LLM → …”循环，就能生成复杂且有充分依据的输出。
 
-![智能体式 RAG 核心循环](../assets/agentic-rag-core-loop.c8f4b85c26920f71.webp)
+![智能体式 RAG 核心循环](agentic-rag-core-loop.c8f4b85c26920f71.webp)
 
 ## 掌控推理过程
 
@@ -59,7 +59,7 @@
 
 ## 迭代循环、工具集成和记忆
 
-![工具集成架构](../assets/tool-integration.0f569710b5c17c10.webp)
+![工具集成架构](tool-integration.0f569710b5c17c10.webp)
 
 智能体系统依赖循环式交互模式：
 
@@ -81,7 +81,7 @@
 
 这种迭代式动态方法让模型能够持续改进，确保它不只是一个一次性系统，而是能从特定会话中的失误中学习。
 
-![自我纠正机制](../assets/self-correction.da87f3783b7f174b.webp)
+![自我纠正机制](self-correction.da87f3783b7f174b.webp)
 
 ## 智能体能力的边界
 
@@ -110,7 +110,7 @@
 
 拥有能够清晰记录操作的工具至关重要。缺少这些工具时，调试多步骤流程可能会非常困难。以下是来自 Literal AI（Chainlit 背后的公司）的智能体运行示例：
 
-![智能体运行示例](../assets/AgentRunExample.471a94bc40cbdc0c.webp)
+![智能体运行示例](AgentRunExample.471a94bc40cbdc0c.webp)
 
 ## 结论
 

@@ -1,4 +1,4 @@
-[![AI 智能体简介](../assets/lesson-1-thumbnail.d21b2c34b32d35bb.webp)](https://youtu.be/3zgm60bXmQk?si=QA4CW2-cmul5kk3D)
+[![AI 智能体简介](lesson-1-thumbnail.d21b2c34b32d35bb.webp)](https://youtu.be/3zgm60bXmQk?si=QA4CW2-cmul5kk3D)
 
 > _(点击上方图片观看本课视频)_
 
@@ -45,7 +45,7 @@
   - <strong>传感器</strong> ——智能体读取环境当前状态的方式。我们的旅行智能体可能会查询酒店空房情况或机票价格。
   - <strong>执行器</strong> ——智能体采取行动的方式。旅行智能体可能会预订房间、发送确认信息或取消预订。
 
-![什么是 AI 智能体？](../assets/what-are-ai-agents.1ec8c4d548af601a.webp)
+![什么是 AI 智能体？](what-are-ai-agents.1ec8c4d548af601a.webp)
 
 - <strong>大型语言模型</strong> ——早在 LLM 出现之前就有智能体了，但正是 LLM 让现代智能体变得如此强大。它们能够理解自然语言、推理上下文，并将模糊的用户请求转化为具体的行动计划。
 
@@ -79,7 +79,7 @@ Microsoft 平台也会根据谁负责运行编排（即决定下一步执行哪�
 
 你 <em>可以</em> 使用 AI 智能体，并不意味着你总是 <em>应该</em>. 使用。以下情况最能发挥智能体的优势：
 
-![何时使用 AI 智能体？](../assets/when-to-use-ai-agents.54becb3bed74a479.webp)
+![何时使用 AI 智能体？](when-to-use-ai-agents.54becb3bed74a479.webp)
 
 - <strong>开放式问题</strong> ——问题的解决步骤无法预先编程时。你需要 LLM 动态规划解决路径。
 - <strong>多步骤流程</strong> ——需要在多个轮次中使用工具的任务，而不只是进行一次查询或生成。

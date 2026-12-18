@@ -195,11 +195,11 @@ def rewrite_ai_links(text: str, lesson: str) -> str:
             return m.group(0)
         path, hash_mark, anchor = href.partition("#")
         low = path.lower()
-        # 1) 翻译图片 -> 本地镜像。docsify 按当前 md 所在目录解析图片相对路径，
-        #    课文在 docs/<lesson>/，图片在 docs/assets/，故相对路径为 ../assets/<fname>。
+        # 1) 翻译图片 -> 本地镜像，与课文同目录、纯文件名引用（docsify 对裸文件名
+        #    一定按当前 md 目录解析，最稳妥；图片按引用课分别落地）
         if "translated_images" in low:
             fname = posixpath.basename(path)
-            new = f"../assets/{fname}"
+            new = fname
         else:
             # 以课文所在目录为基准规范化（.. 正确回退）
             resolved = posixpath.normpath(posixpath.join(base, path))
@@ -236,8 +236,8 @@ def rewrite_gp_links(text: str) -> str:
         fname = posixpath.basename(path)
         low = path.lower()
         if low.endswith((".png", ".jpg", ".jpeg", ".webp", ".svg")):
-            # GPTraining 的 md 在 docs/ 下，图片在 docs/assets/，相对路径 assets/<fname>
-            new = "assets/" + fname
+            # 图片与 md 同目录（docs/），裸文件名引用
+            new = fname
         elif fname.lower() in ("readme.md", "report.md"):
             new = "docs/" + fname
         elif any(k in low for k in ("results/", "runs/", "screenshots/", "docs/figures/")):
@@ -339,24 +339,26 @@ def sync_ai(repo_root: Path, check: bool) -> dict:
     stats = {"lessons": 0, "written": 0, "images": 0}
     # 预拉取全部课文，校验证据完整；同时收集正文引用的 zh-CN 图片文件名
     lessons: list[tuple[str, str, str]] = []
-    used_images: set[str] = set()
+    lesson_images: dict[str, set[str]] = {}  # 每课引用的图片文件名
     for lesson, title in zip(AI_LESSONS, AI_TITLES):
         rel = f"{AI_TRANS_ROOT}/{lesson}/README.md"
         text = fetch_text(rel, repo=AI_REPO, raw=False)  # API contents 比 raw 稳定
         if not text.strip():
             raise RuntimeError(f"空课文：{rel}")
-        for m in re.finditer(r'translated_images/zh-CN/([^\s)]+)', text):
-            used_images.add(posixpath.basename(m.group(1)))
+        imgs = {posixpath.basename(m.group(1))
+                for m in re.finditer(r'translated_images/zh-CN/([^\s)]+)', text)}
+        lesson_images[lesson] = imgs
         lessons.append((lesson, title, rewrite_ai_links(text, lesson)))
     stats["lessons"] = len(lessons)
-    stats["images"] = len(used_images)
-    # 从 tarball 提取被引用的图片（按文件名匹配 translated_images/zh-CN/）
+    stats["images"] = sum(len(v) for v in lesson_images.values())
+    # 从 tarball 提取图片字节（按文件名匹配 translated_images/zh-CN/）
     tb = load_tarball(AI_REPO)
     img_blobs: dict[str, bytes] = {}
+    all_used = set().union(*lesson_images.values()) if lesson_images else set()
     for rel_path, blob in tb.items():
         if "/translated_images/zh-CN/" in rel_path or rel_path.startswith("translated_images/zh-CN/"):
             fname = posixpath.basename(rel_path)
-            if fname in used_images:
+            if fname in all_used:
                 img_blobs[fname] = blob
 
     # 课程首页
@@ -385,9 +387,17 @@ def sync_ai(repo_root: Path, check: bool) -> dict:
     for lesson, _, text in lessons:
         if atomic_write(dest / "docs" / lesson / "README.md", text):
             stats["written"] += 1
-    for fname, blob in img_blobs.items():
-        if atomic_write(dest / "docs" / "assets" / fname, blob):
-            stats["written"] += 1
+        for fname in lesson_images[lesson]:
+            blob = img_blobs.get(fname)
+            if blob is not None and atomic_write(dest / "docs" / lesson / fname, blob):
+                stats["written"] += 1
+    # 清理旧的 docs/assets/（改用同目录裸文件名后不再需要）
+    old_assets = dest / "docs" / "assets"
+    if old_assets.is_dir():
+        for old in old_assets.iterdir():
+            if old.is_file():
+                old.unlink()
+        old_assets.rmdir()
     for rel, content in [
         ("README.md", "\n".join(home)),
         ("_sidebar.md", "\n".join(sidebar) + "\n"),
@@ -423,8 +433,15 @@ def sync_gp(repo_root: Path, check: bool) -> dict:
         if atomic_write(dest / "docs" / rel, text):
             stats["written"] += 1
     for fname, raw in assets.items():
-        if atomic_write(dest / "docs" / "assets" / fname, raw):
+        if atomic_write(dest / "docs" / fname, raw):
             stats["written"] += 1
+    # 清理旧的 docs/assets/（改用同目录裸文件名后不再需要）
+    old_assets = dest / "docs" / "assets"
+    if old_assets.is_dir():
+        for old in old_assets.iterdir():
+            if old.is_file():
+                old.unlink()
+        old_assets.rmdir()
     home = (
         "# GPTraining\n\n"
         "> 从 1+1 到下一个 Token：在 Mac (M3 Ultra) 上从零训练 GPT 的一次完整实验。\n\n"
