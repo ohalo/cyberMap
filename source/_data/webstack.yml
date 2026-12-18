@@ -401,6 +401,14 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: givemotion/givemotion
+    url: https://github.com/givemotion/givemotion
+    img: https://github.com/favicon.ico
+    description: "开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。 · 2026-12-18 收录"
+  - name: mrbizarro/phosphene
+    url: https://github.com/mrbizarro/phosphene
+    img: https://github.com/favicon.ico
+    description: "面向 Apple Silicon 的本地多模态创作应用，离线生成 AI 视频、图片、语音与歌曲。 · 2026-12-18 收录"
   - name: Demoly
     url: https://demoly.ai/
     img: https://demoly.ai/favicon.ico
@@ -1108,6 +1116,10 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: zolotukhin/zinc
+    url: https://github.com/zolotukhin/zinc
+    img: https://github.com/favicon.ico
+    description: "Zig 编写的本地大模型推理引擎，面向 AMD 显卡与 Apple Silicon，提供 OpenAI 兼容 API。 · 2026-12-18 收录"
   - name: Covex-Code/covex-neuron
     url: https://github.com/Covex-Code/covex-neuron
     img: https://github.com/favicon.ico
@@ -1303,6 +1315,10 @@ aiFrameworks:
     description: "主流深度学习框架，提供张量计算与自动微分能力。"
 
 studyGPT:
+  - name: microsoft/ai-agents-for-beginners
+    url: https://github.com/microsoft/ai-agents-for-beginners
+    img: https://github.com/favicon.ico
+    description: "微软出品的 18 课 AI 智能体入门教程，覆盖基础概念、设计模式、多智能体与生产部署。 · 2026-12-18 收录"
   - name: microsoft/generative-ai-for-beginners
     url: https://github.com/microsoft/generative-ai-for-beginners
     img: https://github.com/favicon.ico
@@ -1507,6 +1523,14 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: ggozad/haiku.rag
+    url: https://github.com/ggozad/haiku.rag
+    img: https://github.com/favicon.ico
+    description: "基于 LanceDB 的本地 Agentic RAG 工具，混合检索、重排与多模态文档解析，自带 MCP 服务。 · 2026-12-18 收录"
+  - name: zilliztech/claude-context
+    url: https://github.com/zilliztech/claude-context
+    img: https://github.com/favicon.ico
+    description: "面向 Claude Code 的代码搜索 MCP，用向量索引让整个代码库成为编码智能体的上下文。 · 2026-12-18 收录"
   - name: jgravelle/jdocmunch-mcp
     url: https://github.com/jgravelle/jdocmunch-mcp
     img: https://github.com/favicon.ico
@@ -1709,6 +1733,22 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: Q00/ouroboros
+    url: https://github.com/Q00/ouroboros
+    img: https://github.com/favicon.ico
+    description: "规约优先的 Agent OS，先访谈澄清需求再分阶段评估，内置适配 14 种编码运行时的 MCP 服务。 · 2026-12-18 收录"
+  - name: pardnchiu/Agenvoy
+    url: https://github.com/pardnchiu/Agenvoy
+    img: https://github.com/favicon.ico
+    description: "Go 编写的本地 AI 智能体框架，常驻运行、自动构建工具，集成 MCP 与 Ollama。 · 2026-12-18 收录"
+  - name: emanuele-em/kanzo
+    url: https://github.com/emanuele-em/kanzo
+    img: https://github.com/favicon.ico
+    description: "自托管的共享看板，让编码智能体通过 MCP 与人协作，单个二进制、零配置启动。 · 2026-12-18 收录"
+  - name: TeleAI-UAGI/telemem
+    url: https://github.com/TeleAI-UAGI/telemem
+    img: https://github.com/favicon.ico
+    description: "Mem0 的高性能替代，提供语义去重、长期对话记忆与多模态视频推理能力。 · 2026-12-18 收录"
   - name: wrong-nebula/sculta
     url: https://github.com/wrong-nebula/sculta
     img: https://github.com/favicon.ico

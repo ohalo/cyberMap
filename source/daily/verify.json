@@ -826,6 +826,14 @@
         }
       ],
       "review": 0
+    },
+    "2026-12-18": {
+      "added": 10,
+      "checked": 16,
+      "fail": 0,
+      "pass": 16,
+      "rejected": [],
+      "review": 0
     }
   },
   "evidence": {
@@ -1515,6 +1523,31 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/alchaincyf/huashu-motion": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:17:14+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-10T12:34:19Z",
+      "star_velocity": {
+        "age_days": 61,
+        "created_at": "2026-10-18",
+        "label": "正常",
+        "level": "steady",
+        "stars": 3764,
+        "velocity": 62
+      },
+      "stars": 3764,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/aldegad/sprite-gen": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -2119,6 +2152,31 @@
         "velocity": 501
       },
       "stars": 27060,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/backblaze-labs/genblaze": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "generative"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:16:59+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-10T05:44:50Z",
+      "star_velocity": {
+        "age_days": 246,
+        "created_at": "2026-04-16",
+        "label": "正常",
+        "level": "steady",
+        "stars": 538,
+        "velocity": 2
+      },
+      "stars": 538,
       "title": "",
       "verdict": "pass"
     },
@@ -3630,6 +3688,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/emanuele-em/kanzo": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:15:33+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-17T10:07:39Z",
+      "star_velocity": {
+        "age_days": 54,
+        "created_at": "2026-10-25",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1499,
+        "velocity": 28
+      },
+      "stars": 1499,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/erkamyaman/safe-anything": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -4017,6 +4101,33 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/ggozad/haiku.rag": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "multimodal",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:14:06+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-17T09:18:27Z",
+      "star_velocity": {
+        "age_days": 796,
+        "created_at": "2024-10-13",
+        "label": "正常",
+        "level": "steady",
+        "stars": 685,
+        "velocity": 1
+      },
+      "stars": 685,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/github/gh-aw": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -4066,6 +4177,32 @@
       },
       "stars": 149730,
       "title": "GitHub - github/spec-kit: 💫 Toolkit to help you get started with SDD or any other process! · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/givemotion/givemotion": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:16:45+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-17T13:08:51Z",
+      "star_velocity": {
+        "age_days": 52,
+        "created_at": "2026-10-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 574,
+        "velocity": 11
+      },
+      "stars": 574,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/gogoymh/ontology-anything": {
@@ -5462,6 +5599,32 @@
       "title": "GitHub - kajisho5/ffmpeg-skill: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, ca",
       "verdict": "pass"
     },
+    "github.com/kantord/seagoat": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "embedding",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:14:35+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-15T00:51:48Z",
+      "star_velocity": {
+        "age_days": 1277,
+        "created_at": "2023-06-20",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1319,
+        "velocity": 1
+      },
+      "stars": 1319,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/karakeep-app/karakeep": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -5562,6 +5725,33 @@
       },
       "stars": 1626,
       "title": "GitHub - kaushikb11/awesome-llm-agents: A curated list of awesome LLM agents frameworks. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/kitfunso/hippo-memory": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:15:47+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-17T10:21:25Z",
+      "star_velocity": {
+        "age_days": 278,
+        "created_at": "2026-03-15",
+        "label": "正常",
+        "level": "steady",
+        "stars": 809,
+        "velocity": 3
+      },
+      "stars": 809,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/kiwifs/kiwifs": {
@@ -6334,6 +6524,35 @@
       "title": "GitHub - meta/astryx: An open source design system that&#39;s fully customizable and agent ready · GitHub",
       "verdict": "pass"
     },
+    "github.com/metadist/synaplan": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "chatgpt",
+        "gpt",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:14:49+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T17:20:57Z",
+      "star_velocity": {
+        "age_days": 628,
+        "created_at": "2025-03-30",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1463,
+        "velocity": 2
+      },
+      "stars": 1463,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/mezmo/aura": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -6359,6 +6578,33 @@
       },
       "stars": 417,
       "title": "GitHub - mezmo/aura: AURA is a production-tested SRE agent platform you can deploy in minutes. AURA handles the guardrails, APIs, state management, streaming, and failure handling ",
+      "verdict": "pass"
+    },
+    "github.com/microsoft/ai-agents-for-beginners": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "generative",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:17:43+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-13T01:00:35Z",
+      "star_velocity": {
+        "age_days": 750,
+        "created_at": "2024-11-28",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 83437,
+        "velocity": 111
+      },
+      "stars": 83437,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/microsoft/freehand": {
@@ -6801,6 +7047,33 @@
       },
       "stars": 17208,
       "title": "GitHub - MODSetter/SurfSense: Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg",
+      "verdict": "pass"
+    },
+    "github.com/mrbizarro/phosphene": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "text[- ]to[- ]"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:17:28+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-16T11:42:54Z",
+      "star_velocity": {
+        "age_days": 233,
+        "created_at": "2026-04-29",
+        "label": "正常",
+        "level": "steady",
+        "stars": 690,
+        "velocity": 3
+      },
+      "stars": 690,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/mrexodia/ida-pro-mcp": {
@@ -7429,6 +7702,32 @@
         "velocity": 2
       },
       "stars": 460,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/nobodywho-ooo/nobodywho": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "inference",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:16:30+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "EUPL-1.2",
+      "pushed_at": "2026-12-17T12:25:12Z",
+      "star_velocity": {
+        "age_days": 836,
+        "created_at": "2024-09-03",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1732,
+        "velocity": 2
+      },
+      "stars": 1732,
       "title": "",
       "verdict": "pass"
     },
@@ -8203,6 +8502,34 @@
       "title": "GitHub - paperclipai/paperclip: The open-source app everyone uses to manage agents at work · GitHub",
       "verdict": "pass"
     },
+    "github.com/pardnchiu/agenvoy": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm",
+        "ollama"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:15:18+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-17T21:51:33Z",
+      "star_velocity": {
+        "age_days": 316,
+        "created_at": "2026-02-05",
+        "label": "正常",
+        "level": "steady",
+        "stars": 754,
+        "velocity": 2
+      },
+      "stars": 754,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/pathwaycom/serviette": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -8460,6 +8787,33 @@
         "velocity": 24
       },
       "stars": 21357,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/q00/ouroboros": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "copilot"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:15:04+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-16T04:01:12Z",
+      "star_velocity": {
+        "age_days": 338,
+        "created_at": "2026-01-14",
+        "label": "正常",
+        "level": "steady",
+        "stars": 6450,
+        "velocity": 19
+      },
+      "stars": 6450,
       "title": "",
       "verdict": "pass"
     },
@@ -9535,6 +9889,33 @@
         "velocity": 6
       },
       "stars": 3615,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/teleai-uagi/telemem": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "multimodal"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:16:02+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-16T00:27:19Z",
+      "star_velocity": {
+        "age_days": 378,
+        "created_at": "2025-12-05",
+        "label": "正常",
+        "level": "steady",
+        "stars": 498,
+        "velocity": 1
+      },
+      "stars": 498,
       "title": "",
       "verdict": "pass"
     },
@@ -11153,6 +11534,34 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/zilliztech/claude-context": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "embedding",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:14:20+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-24T09:49:54Z",
+      "star_velocity": {
+        "age_days": 560,
+        "created_at": "2025-06-06",
+        "label": "正常",
+        "level": "steady",
+        "stars": 12787,
+        "velocity": 23
+      },
+      "stars": 12787,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/zj-unicom-ai/uniemployee": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -11201,6 +11610,34 @@
         "velocity": 37
       },
       "stars": 1783,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/zolotukhin/zinc": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "gpt",
+        "inference",
+        "llm",
+        "openai",
+        "transformer"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-18T09:16:16+08:00",
+      "date": "2026-12-18",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-18T00:23:29Z",
+      "star_velocity": {
+        "age_days": 268,
+        "created_at": "2026-03-25",
+        "label": "正常",
+        "level": "steady",
+        "stars": 556,
+        "velocity": 2
+      },
+      "stars": 556,
       "title": "",
       "verdict": "pass"
     },
@@ -11814,13 +12251,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 308,
-    "checked": 541,
-    "days": 35,
+    "added": 318,
+    "checked": 557,
+    "days": 36,
     "fail": 68,
-    "pass": 438,
+    "pass": 454,
     "review": 35,
-    "verified_sites": 422
+    "verified_sites": 438
   },
   "warnings": []
 }

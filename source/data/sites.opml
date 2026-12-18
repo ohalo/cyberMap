@@ -54,6 +54,8 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="givemotion/givemotion" title="givemotion/givemotion" url="https://github.com/givemotion/givemotion" htmlUrl="https://github.com/givemotion/givemotion" description="开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。" />
+        <outline type="link" text="mrbizarro/phosphene" title="mrbizarro/phosphene" url="https://github.com/mrbizarro/phosphene" htmlUrl="https://github.com/mrbizarro/phosphene" description="面向 Apple Silicon 的本地多模态创作应用，离线生成 AI 视频、图片、语音与歌曲。" />
         <outline type="link" text="Demoly" title="Demoly" url="https://demoly.ai/" htmlUrl="https://demoly.ai/" description="贴入产品网址即可让 AI 智能体在真实浏览器操作并自动生成产品演示视频，支持旁白、剪辑与多语言字幕。" />
         <outline type="link" text="liyupi/ai-promo-video-maker" title="liyupi/ai-promo-video-maker" url="https://github.com/liyupi/ai-promo-video-maker" htmlUrl="https://github.com/liyupi/ai-promo-video-maker" description="面向编程智能体的产品宣传片技能，自动调研产品、生成样图与旁白、按节拍剪辑并交付 4K 商业视频与在线网页版。" />
         <outline type="link" text="0xsline/OpenChatCut" title="0xsline/OpenChatCut" url="https://github.com/0xsline/OpenChatCut" htmlUrl="https://github.com/0xsline/OpenChatCut" description="开源本地优先的对话式 AI 视频编辑器，提供多轨时间线与 Agent Skills/MCP 集成，用 Remotion 渲染成片。" />
@@ -242,6 +244,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="zolotukhin/zinc" title="zolotukhin/zinc" url="https://github.com/zolotukhin/zinc" htmlUrl="https://github.com/zolotukhin/zinc" description="Zig 编写的本地大模型推理引擎，面向 AMD 显卡与 Apple Silicon，提供 OpenAI 兼容 API。" />
         <outline type="link" text="Covex-Code/covex-neuron" title="Covex-Code/covex-neuron" url="https://github.com/Covex-Code/covex-neuron" htmlUrl="https://github.com/Covex-Code/covex-neuron" description="基于 vLLM 面向 AWS Trainium 的生产级大模型推理引擎，优化 NKI 内核与并发 token 交付速度。" />
         <outline type="link" text="superlinked/sie" title="superlinked/sie" url="https://github.com/superlinked/sie" htmlUrl="https://github.com/superlinked/sie" description="开源推理服务器与生产集群，统一托管智能体所需的嵌入、检索与生成模型并按需加载。" />
         <outline type="link" text="looplj/axonhub" title="looplj/axonhub" url="https://github.com/looplj/axonhub" htmlUrl="https://github.com/looplj/axonhub" description="开源 AI 网关，用任意 SDK 调用 100 多种大模型，内置故障转移、负载均衡、成本控制与端到端链路追踪。" />
@@ -292,6 +295,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="ggozad/haiku.rag" title="ggozad/haiku.rag" url="https://github.com/ggozad/haiku.rag" htmlUrl="https://github.com/ggozad/haiku.rag" description="基于 LanceDB 的本地 Agentic RAG 工具，混合检索、重排与多模态文档解析，自带 MCP 服务。" />
+        <outline type="link" text="zilliztech/claude-context" title="zilliztech/claude-context" url="https://github.com/zilliztech/claude-context" htmlUrl="https://github.com/zilliztech/claude-context" description="面向 Claude Code 的代码搜索 MCP，用向量索引让整个代码库成为编码智能体的上下文。" />
         <outline type="link" text="jgravelle/jdocmunch-mcp" title="jgravelle/jdocmunch-mcp" url="https://github.com/jgravelle/jdocmunch-mcp" htmlUrl="https://github.com/jgravelle/jdocmunch-mcp" description="面向编程智能体的文档检索 MCP 服务器，按标题层级只取所需章节，避免整篇文档塞满上下文。" />
         <outline type="link" text="Agentset" title="Agentset" url="https://agentset.ai" htmlUrl="https://agentset.ai" description="开源 RAG 平台，把文档转成带引用溯源的 AI 问答与搜索后端，提供 API、SDK 与 MCP 接口。" />
         <outline type="link" text="gogoymh/ontology-anything" title="gogoymh/ontology-anything" url="https://github.com/gogoymh/ontology-anything" htmlUrl="https://github.com/gogoymh/ontology-anything" description="把文本、PDF、图片和音视频转成带出处验证的本体的 Rust 引擎，提供 CLI、HTTP 与 MCP 接口。" />
@@ -344,6 +349,10 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="Q00/ouroboros" title="Q00/ouroboros" url="https://github.com/Q00/ouroboros" htmlUrl="https://github.com/Q00/ouroboros" description="规约优先的 Agent OS，先访谈澄清需求再分阶段评估，内置适配 14 种编码运行时的 MCP 服务。" />
+        <outline type="link" text="pardnchiu/Agenvoy" title="pardnchiu/Agenvoy" url="https://github.com/pardnchiu/Agenvoy" htmlUrl="https://github.com/pardnchiu/Agenvoy" description="Go 编写的本地 AI 智能体框架，常驻运行、自动构建工具，集成 MCP 与 Ollama。" />
+        <outline type="link" text="emanuele-em/kanzo" title="emanuele-em/kanzo" url="https://github.com/emanuele-em/kanzo" htmlUrl="https://github.com/emanuele-em/kanzo" description="自托管的共享看板，让编码智能体通过 MCP 与人协作，单个二进制、零配置启动。" />
+        <outline type="link" text="TeleAI-UAGI/telemem" title="TeleAI-UAGI/telemem" url="https://github.com/TeleAI-UAGI/telemem" htmlUrl="https://github.com/TeleAI-UAGI/telemem" description="Mem0 的高性能替代，提供语义去重、长期对话记忆与多模态视频推理能力。" />
         <outline type="link" text="wrong-nebula/sculta" title="wrong-nebula/sculta" url="https://github.com/wrong-nebula/sculta" htmlUrl="https://github.com/wrong-nebula/sculta" description="为 AI 智能体打造的纯 Rust 无头 3D 建模引擎，提供 CLI 与 MCP 接口完成建模、布尔运算和渲染出图。" />
         <outline type="link" text="zzet/gortex" title="zzet/gortex" url="https://github.com/zzet/gortex" htmlUrl="https://github.com/zzet/gortex" description="本地代码智能引擎，把 257 种语言的代码索引成知识图谱，经 CLI、MCP 与 API 为编程智能体节省 token。" />
         <outline type="link" text="mirabase/mirabase" title="mirabase/mirabase" url="https://github.com/mirabase/mirabase" htmlUrl="https://github.com/mirabase/mirabase" description="面向人和智能体共享文件与记忆的开源存储层，让每个智能体按需获得精准上下文。" />
@@ -452,6 +461,7 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="microsoft/ai-agents-for-beginners" title="microsoft/ai-agents-for-beginners" url="https://github.com/microsoft/ai-agents-for-beginners" htmlUrl="https://github.com/microsoft/ai-agents-for-beginners" description="微软出品的 18 课 AI 智能体入门教程，覆盖基础概念、设计模式、多智能体与生产部署。" />
         <outline type="link" text="microsoft/generative-ai-for-beginners" title="microsoft/generative-ai-for-beginners" url="https://github.com/microsoft/generative-ai-for-beginners" htmlUrl="https://github.com/microsoft/generative-ai-for-beginners" description="微软开源的生成式 AI 入门课程，21 节课覆盖提示词、模型与构建实战并附可运行示例，适合系统自学。" />
         <outline type="link" text="l0K1ngg/how-to-train-your-gpt-zh" title="l0K1ngg/how-to-train-your-gpt-zh" url="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" htmlUrl="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" description="《How to Train Your GPT》中文版教程，从零手写 GPT 覆盖分词、注意力、训练推理与 LoRA/DPO 微调。" />
         <outline type="link" text="calmrocks/ai-engineer-notebooks" title="calmrocks/ai-engineer-notebooks" url="https://github.com/calmrocks/ai-engineer-notebooks" htmlUrl="https://github.com/calmrocks/ai-engineer-notebooks" description="无框架依赖的 Colab 实操笔记，覆盖模型调用、结构化输出、工具调用、RAG、评测与智能体开发。" />
