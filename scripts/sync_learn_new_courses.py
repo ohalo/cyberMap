@@ -195,10 +195,10 @@ def rewrite_ai_links(text: str, lesson: str) -> str:
             return m.group(0)
         path, hash_mark, anchor = href.partition("#")
         low = path.lower()
-        # 1) 翻译图片 -> CDN 绝对地址
+        # 1) 翻译图片 -> 本地镜像 docs/assets/<fname>（图片从 tarball 提取）
         if "translated_images" in low:
             fname = posixpath.basename(path)
-            new = f"{AI_CDN}/translated_images/zh-CN/{fname}"
+            new = f"docs/assets/{fname}"
         else:
             # 以课文所在目录为基准规范化（.. 正确回退）
             resolved = posixpath.normpath(posixpath.join(base, path))
@@ -334,16 +334,28 @@ def redirect_404(label: str) -> str:
 
 def sync_ai(repo_root: Path, check: bool) -> dict:
     dest = repo_root / "source" / "learn" / AI_COURSE
-    stats = {"lessons": 0, "written": 0, "images": "CDN 外链"}
-    # 预拉取全部课文，校验证据完整
+    stats = {"lessons": 0, "written": 0, "images": 0}
+    # 预拉取全部课文，校验证据完整；同时收集正文引用的 zh-CN 图片文件名
     lessons: list[tuple[str, str, str]] = []
+    used_images: set[str] = set()
     for lesson, title in zip(AI_LESSONS, AI_TITLES):
         rel = f"{AI_TRANS_ROOT}/{lesson}/README.md"
         text = fetch_text(rel, repo=AI_REPO, raw=False)  # API contents 比 raw 稳定
         if not text.strip():
             raise RuntimeError(f"空课文：{rel}")
+        for m in re.finditer(r'translated_images/zh-CN/([^\s)]+)', text):
+            used_images.add(posixpath.basename(m.group(1)))
         lessons.append((lesson, title, rewrite_ai_links(text, lesson)))
     stats["lessons"] = len(lessons)
+    stats["images"] = len(used_images)
+    # 从 tarball 提取被引用的图片（按文件名匹配 translated_images/zh-CN/）
+    tb = load_tarball(AI_REPO)
+    img_blobs: dict[str, bytes] = {}
+    for rel_path, blob in tb.items():
+        if "/translated_images/zh-CN/" in rel_path or rel_path.startswith("translated_images/zh-CN/"):
+            fname = posixpath.basename(rel_path)
+            if fname in used_images:
+                img_blobs[fname] = blob
 
     # 课程首页
     home = [
@@ -356,7 +368,7 @@ def sync_ai(repo_root: Path, check: bool) -> dict:
         home.append(f"- [{title}](docs/{lesson}/README.md)")
     home += [
         "\n## 关于\n",
-        "本课件镜像自官方仓库中文翻译目录，正文配图通过 jsdelivr CDN 加载原图。",
+        "本课件镜像自官方仓库中文翻译目录，正文配图一并本地镜像，可离线阅读。",
         "代码样本与练习请回到原仓库查看；本站仅做静态阅读镜像，版权归微软及原作者所有。\n",
     ]
     sidebar = ["- [课程首页](README.md)\n", "- <strong>18 课目录</strong>"]
@@ -364,11 +376,15 @@ def sync_ai(repo_root: Path, check: bool) -> dict:
         sidebar.append(f"  - [{title}](docs/{lesson}/README.md)")
 
     if check:
-        print(f"[ai-agents] check: lessons={len(lessons)} home_chars={sum(len(x) for x in home)}")
+        print(f"[ai-agents] check: lessons={len(lessons)} images={len(img_blobs)} "
+              f"home_chars={sum(len(x) for x in home)}")
         return stats
 
     for lesson, _, text in lessons:
         if atomic_write(dest / "docs" / lesson / "README.md", text):
+            stats["written"] += 1
+    for fname, blob in img_blobs.items():
+        if atomic_write(dest / "docs" / "assets" / fname, blob):
             stats["written"] += 1
     for rel, content in [
         ("README.md", "\n".join(home)),

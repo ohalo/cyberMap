@@ -1,6 +1,6 @@
 # 探索 Microsoft Agent Framework
 
-![Agent Framework](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/lesson-14-thumbnail.90df0065b9d234ee.webp)
+![Agent Framework](docs/assets/lesson-14-thumbnail.90df0065b9d234ee.webp)
 
 ### 简介
 
@@ -24,7 +24,7 @@
 
 ## 了解 Microsoft Agent Framework
 
-![框架简介](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/framework-intro.077af16617cf130c.webp)
+![框架简介](docs/assets/framework-intro.077af16617cf130c.webp)
 
 [Microsoft Agent Framework (MAF)](https://learn.microsoft.com/en-us/agent-framework/overview/?wt.mc_id=youtube_26688_organicsocial_reactor&pivots=programming-language-python) 是 Microsoft 用于构建 AI 代理的统一框架。它具有灵活性，可应对生产和研究环境中各种各样的代理使用场景，包括：
 
@@ -56,7 +56,7 @@ Microsoft Agent Framework 还注重互操作性，具体体现在：
 
 ### 代理
 
-![Agent Framework](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/agent-components.410a06daf87b4fef.webp)
+![Agent Framework](docs/assets/agent-components.410a06daf87b4fef.webp)
 
 <strong>创建代理</strong>
 

@@ -1,6 +1,6 @@
 # 使用智能体协议（MCP、A2A 和 NLWeb）
 
-[![智能体协议](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/lesson-11-thumbnail.b6c742949cf1ce2a.webp)](https://youtu.be/X-Dh9R3Opn8)
+[![智能体协议](docs/assets/lesson-11-thumbnail.b6c742949cf1ce2a.webp)](https://youtu.be/X-Dh9R3Opn8)
 
 > _(点击上方图片观看本课视频)_
 
@@ -60,7 +60,7 @@ MCP 为 AI 智能体带来了显著优势：
 
 ### MCP 示例
 
-![MCP 示意图](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/mcp-diagram.e4ca1cbd551444a1.webp)
+![MCP 示意图](docs/assets/mcp-diagram.e4ca1cbd551444a1.webp)
 
 假设用户想使用由 MCP 提供支持的 AI 助手预订机票。
 
@@ -119,7 +119,7 @@ A2A 专注于支持智能体之间的通信，并让它们协同完成用户的�
 
 ### A2A 示例
 
-![A2A 示意图](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/A2A-Diagram.8666928d648acc26.webp)
+![A2A 示意图](docs/assets/A2A-Diagram.8666928d648acc26.webp)
 
 让我们扩展机票预订场景，这次使用 A2A。
 
@@ -153,7 +153,7 @@ A2A 专注于支持智能体之间的通信，并让它们协同完成用户的�
 
 ### NLWeb 示例
 
-![NLWeb](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/nlweb-diagram.c1e2390b310e5fe4.webp)
+![NLWeb](docs/assets/nlweb-diagram.c1e2390b310e5fe4.webp)
 
 再次考虑我们的旅行预订网站，不过这次它由 NLWeb 提供支持。
 

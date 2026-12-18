@@ -1,4 +1,4 @@
-[![如何设计优秀的 AI 代理](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/lesson-4-thumbnail.546162853cb3daff.webp)](https://youtu.be/vieRiPRx-gI?si=cEZ8ApnT6Sus9rhn)
+[![如何设计优秀的 AI 代理](docs/assets/lesson-4-thumbnail.546162853cb3daff.webp)](https://youtu.be/vieRiPRx-gI?si=cEZ8ApnT6Sus9rhn)
 
 > _(点击上方图片观看本课视频)_
 
@@ -211,7 +211,7 @@ AI 代理可以借助工具完成复杂任务、检索信息或做出决策。�
 
 访问 File Search 和 Code Interpreter 等预构建工具。下图展示了使用 Microsoft Agent Framework 进行函数调用的流程：
 
-![函数调用](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/functioncalling-diagram.a84006fc287f6014.webp)
+![函数调用](docs/assets/functioncalling-diagram.a84006fc287f6014.webp)
 
 在 Microsoft Agent Framework 中，工具定义为带装饰器的函数。我们可以使用 `get_current_time` 装饰器，将前面介绍的函数 `@tool` 转换为工具。该框架会自动序列化函数及其参数，并创建要发送给大语言模型的架构。
 
@@ -271,7 +271,7 @@ async with web_search:
 
 设想 Contoso 的一位销售分析师。本地函数可以检索经过授权的销售数据。随后，托管工具可以分析这些数据，而无需在分析师的工作站上运行模型生成的代码。
 
-![代理服务实战](https://cdn.jsdelivr.net/gh/microsoft/ai-agents-for-beginners@main/translated_images/zh-CN/agent-service-in-action.34fb465c9a84659e.webp)
+![代理服务实战](docs/assets/agent-service-in-action.34fb465c9a84659e.webp)
 
 以下示例使用合成数据单独演示分析步骤。它直接调用项目的 Responses API，不会创建持久化代理。 [Code Interpreter](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/code-interpreter) 需要使用受支持的模型和区域，并且可能产生单独的容器费用。它 <strong>并非</strong> 本课笔记本的必需项。
 
