@@ -1,6 +1,6 @@
 # 使用 Microsoft Foundry Local 和 Qwen 创建本地 AI 智能体
 
-![创建本地 AI 智能体](/learn/ai-agents-beginners/docs/assets/lesson-17-thumbnail.f86434c595a408fc.webp)
+![创建本地 AI 智能体](../assets/lesson-17-thumbnail.f86434c595a408fc.webp)
 
 上一课将智能体扩展 <em>到云端</em> 这一课则将它们带 <em>回本地</em> 并运行在单台机器上。学完后，你将拥有一个可用的工程助手，它能够推理、调用工具、读取文件并搜索文档—— **完全不进行云端推理.**
 

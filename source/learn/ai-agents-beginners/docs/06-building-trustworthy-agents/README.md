@@ -1,4 +1,4 @@
-[![可信赖的 AI 智能体](/learn/ai-agents-beginners/docs/assets/lesson-6-thumbnail.a58ab36c099038d4.webp)](https://youtu.be/iZKkMEGBCUQ?si=Q-kEbcyHUMPoHp8L)
+[![可信赖的 AI 智能体](../assets/lesson-6-thumbnail.a58ab36c099038d4.webp)](https://youtu.be/iZKkMEGBCUQ?si=Q-kEbcyHUMPoHp8L)
 
 > _(点击上方图片观看本课视频)_
 
@@ -32,7 +32,7 @@
 
 为了创建可扩展的系统提示，我们可以使用系统消息框架，在应用中构建一个或多个智能体：
 
-![构建系统消息框架](/learn/ai-agents-beginners/docs/assets/system-message-framework.3a97368c92d11d68.webp)
+![构建系统消息框架](../assets/system-message-framework.3a97368c92d11d68.webp)
 
 #### 步骤 1：创建元系统消息 
 
@@ -121,7 +121,7 @@ This AI assistant is designed to streamline the flight booking process for custo
 
 要构建可信赖的 AI 智能体，了解并缓解 AI 智能体面临的风险和威胁至关重要。我们来看看 AI 智能体面临的几种不同威胁，以及如何更好地规划和准备应对这些威胁。
 
-![了解威胁](/learn/ai-agents-beginners/docs/assets/understanding-threats.89edeada8a97fc0f.webp)
+![了解威胁](../assets/understanding-threats.89edeada8a97fc0f.webp)
 
 ### 任务和指令
 
@@ -157,7 +157,7 @@ This AI assistant is designed to streamline the flight booking process for custo
 
 构建可信赖的 AI 智能体系统的另一种有效方法是采用人机协作。这种方式会创建一个流程，让用户能够在智能体运行期间提供反馈。用户实际上会作为多智能体系统中的智能体，通过批准或终止正在运行的流程来参与其中。
 
-![人在回路中](/learn/ai-agents-beginners/docs/assets/human-in-the-loop.5f0068a678f62f4f.webp)
+![人在回路中](../assets/human-in-the-loop.5f0068a678f62f4f.webp)
 
 以下代码片段使用 Microsoft Agent Framework 展示了如何实现这一概念：
 

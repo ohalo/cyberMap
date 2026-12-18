@@ -1,4 +1,4 @@
-[![多智能体设计](/learn/ai-agents-beginners/docs/assets/lesson-8-thumbnail.278a3e4a59137d62.webp)](https://youtu.be/V6HpE9hZEx0?si=A7K44uMCqgvLQVCa)
+[![多智能体设计](../assets/lesson-8-thumbnail.278a3e4a59137d62.webp)](https://youtu.be/V6HpE9hZEx0?si=A7K44uMCqgvLQVCa)
 
 > _(点击上方图片观看本课视频)_
 
@@ -90,7 +90,7 @@
 
 这种模式可以通过集中式架构实现，即所有消息都经由中央服务器路由；也可以通过分布式架构实现，即消息直接交换。
 
-![群聊](/learn/ai-agents-beginners/docs/assets/multi-agent-group-chat.ec10f4cde556babd.webp)
+![群聊](../assets/multi-agent-group-chat.ec10f4cde556babd.webp)
 
 ### 任务交接
 
@@ -100,7 +100,7 @@
 
 在这种模式中，每个智能体代表工作流中的一项任务或一个步骤，智能体可以根据预定义规则将任务交接给其他智能体。
 
-![任务交接](/learn/ai-agents-beginners/docs/assets/multi-agent-hand-off.4c5fb00ba6f8750a.webp)
+![任务交接](../assets/multi-agent-hand-off.4c5fb00ba6f8750a.webp)
 
 ### 协同过滤
 
@@ -114,7 +114,7 @@
 - <strong>技术分析</strong>：另一个智能体可以是技术分析专家。
 - <strong>基本面分析</strong>：还有一个智能体可以是基本面分析专家。通过协作，这些智能体可以为用户提供更全面的建议。
 
-![推荐](/learn/ai-agents-beginners/docs/assets/multi-agent-filtering.d959cb129dc9f608.webp)
+![推荐](../assets/multi-agent-filtering.d959cb129dc9f608.webp)
 
 ## 场景：退款流程
 

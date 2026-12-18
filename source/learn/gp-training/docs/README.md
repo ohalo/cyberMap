@@ -6,7 +6,7 @@
 
 **📖 完整长文报告：[REPORT.md](docs/REPORT.md)**　｜　🔬 原始日志：[results/](https://github.com/ohalo/GPTraining/tree/main/results/)　｜　🧪 可复跑脚本：[run_math_suite.sh](https://github.com/ohalo/GPTraining/blob/main/run_math_suite.sh)
 
-![训练舱第 3 课：真实训练完成时的损失曲线](/learn/gp-training/docs/assets/training-done.png)
+![训练舱第 3 课：真实训练完成时的损失曲线](assets/training-done.png)
 
 *图：实际 Safari 界面中的“训练舱”第 3 课。左边大数字是训练损失，右侧折线是真实学习曲线：1,400 步、5.73M token、30.8 秒。*
 
@@ -42,7 +42,7 @@
 
 ## 主训练：损失是怎么降下去的
 
-![MiniGPT 训练与验证损失曲线](/learn/gp-training/docs/assets/01_training_curve.png)
+![MiniGPT 训练与验证损失曲线](assets/01_training_curve.png)
 
 *图 1：MiniGPT-Char-1.8M，训练损失（平滑）与验证损失。横轴为优化步。1,400 步 × 4,096 token = 5.73M token，约 5.7 遍训练集；30.8 秒。*
 
@@ -65,7 +65,7 @@
 
 ## 五次算术实验：为什么“会背”不等于“会算”
 
-![四组数学课程学习实验的检查点对错](/learn/gp-training/docs/assets/02_math_timelines.png)
+![四组数学课程学习实验的检查点对错](assets/02_math_timelines.png)
 
 *图 2：四个课程学习教材在日志记录的检查点上的末位数字对错（圆点√ / 叉×）。注意：**圆点只说明最后出现的数字答对，不等于中间推导正确**；这是本文反复强调的评测陷阱。*
 
@@ -78,7 +78,7 @@
 - **计数先行：** 阶段一（700 步）数数题确实学会；切到拆数教材后，第 750 步所有题退回 `1`，到 1,000 步才恢复后继题。会背顺序不等于会生成正确长度的一串 1；最终 6+2 写 7 个 1 却标 8。
 - **后继链：** 把中间状态外化 4,000 步后，最终 `5+5=11`（把开头改成 `6+4+1`）、`6+4=9`、`2+3=6`。唯一“对”的 `3+6=9` 第一步也是不合法的 `3+6=6+2+1`。长链会让错误越滚越大。
 
-![训练前后生成对照](/learn/gp-training/docs/assets/lesson4-romeo.png)
+![训练前后生成对照](assets/lesson4-romeo.png)
 
 *图：界面中训练前后的真实生成对比；验证损失 4.190 → 1.701，困惑度 66.0 → 5.5。*
 

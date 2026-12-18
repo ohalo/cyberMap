@@ -195,11 +195,11 @@ def rewrite_ai_links(text: str, lesson: str) -> str:
             return m.group(0)
         path, hash_mark, anchor = href.partition("#")
         low = path.lower()
-        # 1) 翻译图片 -> 本地镜像，用站点绝对路径（docsify 按当前页目录解析相对图片路径，
-        #    子课目录下 docs/assets 会 404；绝对路径彻底绕开歧义）
+        # 1) 翻译图片 -> 本地镜像。docsify 按当前 md 所在目录解析图片相对路径，
+        #    课文在 docs/<lesson>/，图片在 docs/assets/，故相对路径为 ../assets/<fname>。
         if "translated_images" in low:
             fname = posixpath.basename(path)
-            new = f"/learn/{AI_COURSE}/docs/assets/{fname}"
+            new = f"../assets/{fname}"
         else:
             # 以课文所在目录为基准规范化（.. 正确回退）
             resolved = posixpath.normpath(posixpath.join(base, path))
@@ -236,8 +236,8 @@ def rewrite_gp_links(text: str) -> str:
         fname = posixpath.basename(path)
         low = path.lower()
         if low.endswith((".png", ".jpg", ".jpeg", ".webp", ".svg")):
-            # 绝对路径，避免 docsify 在 docs/ 子页按当前目录解析导致 404
-            new = f"/learn/{GP_COURSE}/docs/assets/" + fname
+            # GPTraining 的 md 在 docs/ 下，图片在 docs/assets/，相对路径 assets/<fname>
+            new = "assets/" + fname
         elif fname.lower() in ("readme.md", "report.md"):
             new = "docs/" + fname
         elif any(k in low for k in ("results/", "runs/", "screenshots/", "docs/figures/")):

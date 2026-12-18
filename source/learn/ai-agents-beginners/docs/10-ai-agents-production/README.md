@@ -1,6 +1,6 @@
 # 生产环境中的 AI 智能体：可观测性与评估
 
-[![生产环境中的 AI 智能体](/learn/ai-agents-beginners/docs/assets/lesson-10-thumbnail.2b79a30773db093e.webp)](https://youtu.be/l4TP6IyJxmQ?si=reGOyeqjxFevyDq9)
+[![生产环境中的 AI 智能体](../assets/lesson-10-thumbnail.2b79a30773db093e.webp)](https://youtu.be/l4TP6IyJxmQ?si=reGOyeqjxFevyDq9)
 
 随着 AI 智能体从实验性原型走向实际应用，理解其行为、监控其性能并系统地评估其输出的能力变得越来越重要。
 
