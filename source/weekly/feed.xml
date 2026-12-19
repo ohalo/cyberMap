@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-14（50 个站点）</title>
+      <title>AI 收录周报 · 2026-12-14（60 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-      <description>givemotion/givemotion［视频与音频］开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。 — https://github.com/givemotion/givemotion
+      <description>inferstep/ATLAS［编程与开发］本地编程智能体，通过任务规划、候选评分、沙箱测试与修复流程，让小模型完成真实软件任务。 — https://github.com/inferstep/ATLAS
+NVlabs/nanolize［编程与开发］英伟达实验室出品，用编码智能体把任意代码库重写为精简 nano 版本，大幅降低 token 消耗。 — https://github.com/NVlabs/nanolize
+mudler/LocalAI［推理与训练框架］开源本地 AI 引擎，无需 GPU 即可在多种硬件运行 LLM、视觉、语音与视频模型，兼容 OpenAI API。 — https://github.com/mudler/LocalAI
+jonfairbanks/local-rag［RAG 与知识库］离线本地 RAG 工具，摄取文件、仓库与网页，用 Ollama 模型检索问答，数据不出本机。 — https://github.com/jonfairbanks/local-rag
+lyonzin/knowledge-rag［RAG 与知识库］面向 Claude Code 等 MCP 客户端的本地 RAG 服务，BM25 混合向量检索与重排序，无需 Docker。 — https://github.com/lyonzin/knowledge-rag
+future-agi/omega［智能体框架］面向长时运行、自我改进场景的开源多智能体框架，支持智能体团队编排与 MCP 协议。 — https://github.com/future-agi/omega
+evalstate/fast-agent［智能体框架］以协议为核心的 Python 智能体框架与 CLI，原生支持 MCP、ACP、A2A 与 Agent Skills。 — https://github.com/evalstate/fast-agent
+mcp-use/mcp-use［智能体框架］全栈 MCP 开发框架，为 ChatGPT、Claude 等构建 MCP 应用与智能体服务器，TypeScript 编写。 — https://github.com/mcp-use/mcp-use
+HyunSeob/droidpod［智能体框架］用一个 APK 把闲置安卓手机变成远程 MCP 服务器，让 AI 智能体无需电脑即可操控真机。 — https://github.com/HyunSeob/droidpod
+huggingface/smolagents［智能体框架］Hugging Face 出品的极简智能体库，让智能体以写代码的方式思考并调用工具。 — https://github.com/huggingface/smolagents
+givemotion/givemotion［视频与音频］开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。 — https://github.com/givemotion/givemotion
 mrbizarro/phosphene［视频与音频］面向 Apple Silicon 的本地多模态创作应用，离线生成 AI 视频、图片、语音与歌曲。 — https://github.com/mrbizarro/phosphene
 zolotukhin/zinc［推理与训练框架］Zig 编写的本地大模型推理引擎，面向 AMD 显卡与 Apple Silicon，提供 OpenAI 兼容 API。 — https://github.com/zolotukhin/zinc
 ggozad/haiku.rag［RAG 与知识库］基于 LanceDB 的本地 Agentic RAG 工具，混合检索、重排与多模态文档解析，自带 MCP 服务。 — https://github.com/ggozad/haiku.rag

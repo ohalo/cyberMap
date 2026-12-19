@@ -88,6 +88,8 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="inferstep/ATLAS" title="inferstep/ATLAS" url="https://github.com/inferstep/ATLAS" htmlUrl="https://github.com/inferstep/ATLAS" description="本地编程智能体，通过任务规划、候选评分、沙箱测试与修复流程，让小模型完成真实软件任务。" />
+        <outline type="link" text="NVlabs/nanolize" title="NVlabs/nanolize" url="https://github.com/NVlabs/nanolize" htmlUrl="https://github.com/NVlabs/nanolize" description="英伟达实验室出品，用编码智能体把任意代码库重写为精简 nano 版本，大幅降低 token 消耗。" />
         <outline type="link" text="Qoder" title="Qoder" url="https://qoder.com/" htmlUrl="https://qoder.com/" description="AI 编程平台，提供智能代码补全、对话式编程与自动代码生成，支持 VS Code 和 JetBrains 等主流 IDE 免费使用。" />
         <outline type="link" text="thesysdev/open-intelligent-ui" title="thesysdev/open-intelligent-ui" url="https://github.com/thesysdev/open-intelligent-ui" htmlUrl="https://github.com/thesysdev/open-intelligent-ui" description="开源生成式 UI 项目，把模型回答流式渲染成地图、图表与可交互组件，基于 OpenUI 构建。" />
         <outline type="link" text="OrchestratorInc/agent-orchestrator" title="OrchestratorInc/agent-orchestrator" url="https://github.com/Untrivial-ai/agent-orchestrator" htmlUrl="https://github.com/Untrivial-ai/agent-orchestrator" description="桌面与移动端智能体编排工具，负责规划、运行和监督编码智能体直至合并 PR。" />
@@ -244,6 +246,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="mudler/LocalAI" title="mudler/LocalAI" url="https://github.com/mudler/LocalAI" htmlUrl="https://github.com/mudler/LocalAI" description="开源本地 AI 引擎，无需 GPU 即可在多种硬件运行 LLM、视觉、语音与视频模型，兼容 OpenAI API。" />
         <outline type="link" text="zolotukhin/zinc" title="zolotukhin/zinc" url="https://github.com/zolotukhin/zinc" htmlUrl="https://github.com/zolotukhin/zinc" description="Zig 编写的本地大模型推理引擎，面向 AMD 显卡与 Apple Silicon，提供 OpenAI 兼容 API。" />
         <outline type="link" text="Covex-Code/covex-neuron" title="Covex-Code/covex-neuron" url="https://github.com/Covex-Code/covex-neuron" htmlUrl="https://github.com/Covex-Code/covex-neuron" description="基于 vLLM 面向 AWS Trainium 的生产级大模型推理引擎，优化 NKI 内核与并发 token 交付速度。" />
         <outline type="link" text="superlinked/sie" title="superlinked/sie" url="https://github.com/superlinked/sie" htmlUrl="https://github.com/superlinked/sie" description="开源推理服务器与生产集群，统一托管智能体所需的嵌入、检索与生成模型并按需加载。" />
@@ -295,6 +298,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="jonfairbanks/local-rag" title="jonfairbanks/local-rag" url="https://github.com/jonfairbanks/local-rag" htmlUrl="https://github.com/jonfairbanks/local-rag" description="离线本地 RAG 工具，摄取文件、仓库与网页，用 Ollama 模型检索问答，数据不出本机。" />
+        <outline type="link" text="lyonzin/knowledge-rag" title="lyonzin/knowledge-rag" url="https://github.com/lyonzin/knowledge-rag" htmlUrl="https://github.com/lyonzin/knowledge-rag" description="面向 Claude Code 等 MCP 客户端的本地 RAG 服务，BM25 混合向量检索与重排序，无需 Docker。" />
         <outline type="link" text="ggozad/haiku.rag" title="ggozad/haiku.rag" url="https://github.com/ggozad/haiku.rag" htmlUrl="https://github.com/ggozad/haiku.rag" description="基于 LanceDB 的本地 Agentic RAG 工具，混合检索、重排与多模态文档解析，自带 MCP 服务。" />
         <outline type="link" text="zilliztech/claude-context" title="zilliztech/claude-context" url="https://github.com/zilliztech/claude-context" htmlUrl="https://github.com/zilliztech/claude-context" description="面向 Claude Code 的代码搜索 MCP，用向量索引让整个代码库成为编码智能体的上下文。" />
         <outline type="link" text="jgravelle/jdocmunch-mcp" title="jgravelle/jdocmunch-mcp" url="https://github.com/jgravelle/jdocmunch-mcp" htmlUrl="https://github.com/jgravelle/jdocmunch-mcp" description="面向编程智能体的文档检索 MCP 服务器，按标题层级只取所需章节，避免整篇文档塞满上下文。" />
@@ -349,6 +354,11 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="future-agi/omega" title="future-agi/omega" url="https://github.com/future-agi/omega" htmlUrl="https://github.com/future-agi/omega" description="面向长时运行、自我改进场景的开源多智能体框架，支持智能体团队编排与 MCP 协议。" />
+        <outline type="link" text="evalstate/fast-agent" title="evalstate/fast-agent" url="https://github.com/evalstate/fast-agent" htmlUrl="https://github.com/evalstate/fast-agent" description="以协议为核心的 Python 智能体框架与 CLI，原生支持 MCP、ACP、A2A 与 Agent Skills。" />
+        <outline type="link" text="mcp-use/mcp-use" title="mcp-use/mcp-use" url="https://github.com/mcp-use/mcp-use" htmlUrl="https://github.com/mcp-use/mcp-use" description="全栈 MCP 开发框架，为 ChatGPT、Claude 等构建 MCP 应用与智能体服务器，TypeScript 编写。" />
+        <outline type="link" text="HyunSeob/droidpod" title="HyunSeob/droidpod" url="https://github.com/HyunSeob/droidpod" htmlUrl="https://github.com/HyunSeob/droidpod" description="用一个 APK 把闲置安卓手机变成远程 MCP 服务器，让 AI 智能体无需电脑即可操控真机。" />
+        <outline type="link" text="huggingface/smolagents" title="huggingface/smolagents" url="https://github.com/huggingface/smolagents" htmlUrl="https://github.com/huggingface/smolagents" description="Hugging Face 出品的极简智能体库，让智能体以写代码的方式思考并调用工具。" />
         <outline type="link" text="Q00/ouroboros" title="Q00/ouroboros" url="https://github.com/Q00/ouroboros" htmlUrl="https://github.com/Q00/ouroboros" description="规约优先的 Agent OS，先访谈澄清需求再分阶段评估，内置适配 14 种编码运行时的 MCP 服务。" />
         <outline type="link" text="pardnchiu/Agenvoy" title="pardnchiu/Agenvoy" url="https://github.com/pardnchiu/Agenvoy" htmlUrl="https://github.com/pardnchiu/Agenvoy" description="Go 编写的本地 AI 智能体框架，常驻运行、自动构建工具，集成 MCP 与 Ollama。" />
         <outline type="link" text="emanuele-em/kanzo" title="emanuele-em/kanzo" url="https://github.com/emanuele-em/kanzo" htmlUrl="https://github.com/emanuele-em/kanzo" description="自托管的共享看板，让编码智能体通过 MCP 与人协作，单个二进制、零配置启动。" />

@@ -19,7 +19,7 @@
       "name": "视频与音频"
     },
     {
-      "count": 33,
+      "count": 35,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -49,19 +49,19 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 49,
+      "count": 50,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 52,
+      "count": 54,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 108,
+      "count": 113,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 477,
-    "sites": 477,
-    "verified": 319
+    "sites": 487,
+    "verified": 329
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 167,
+      "count": 169,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 261,
+      "count": 269,
       "name": "模型与开源"
     },
     {
@@ -2586,6 +2586,103 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-19",
+      "description": "本地编程智能体，通过任务规划、候选评分、沙箱测试与修复流程，让小模型完成真实软件任务。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "inferstep/ATLAS",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/ad91967110b25be8397c/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/inferstep/ATLAS",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-19T10:12:35+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:12:35+08:00",
+          "http_status": 0,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-19T01:47:30Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 321,
+            "created_at": "2026-02-01",
+            "label": "正常",
+            "level": "steady",
+            "stars": 2120,
+            "velocity": 7
+          },
+          "stars": 2120,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 2120
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-19",
+      "description": "英伟达实验室出品，用编码智能体把任意代码库重写为精简 nano 版本，大幅降低 token 消耗。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "NVlabs/nanolize",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/56f0e11e01b4c11f00a4/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/NVlabs/nanolize",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-19T10:12:50+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:12:50+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-18T20:06:48Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 15,
+            "created_at": "2026-12-04",
+            "label": "正常",
+            "level": "steady",
+            "stars": 1481,
+            "velocity": 99
+          },
+          "stars": 1481,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 1481
+      }
     },
     {
       "category": "aiCode",
@@ -7597,6 +7694,56 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-12-19",
+      "description": "开源本地 AI 引擎，无需 GPU 即可在多种硬件运行 LLM、视觉、语音与视频模型，兼容 OpenAI API。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mudler/LocalAI",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/91a9830a9e3dd69f6e46/",
+      "tags": [
+        "视频图像",
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/mudler/LocalAI",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-19T10:15:01+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:15:01+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-19T02:09:56Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1372,
+            "created_at": "2023-03-18",
+            "label": "正常",
+            "level": "steady",
+            "stars": 50955,
+            "velocity": 37
+          },
+          "stars": 50955,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 50955
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-12-18",
       "description": "Zig 编写的本地大模型推理引擎，面向 AMD 显卡与 Apple Silicon，提供 OpenAI 兼容 API。",
       "group": "模型与开源",
@@ -9637,6 +9784,105 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-19",
+      "description": "离线本地 RAG 工具，摄取文件、仓库与网页，用 Ollama 模型检索问答，数据不出本机。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "jonfairbanks/local-rag",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/4487f27f53851808a88c/",
+      "tags": [
+        "RAG 检索",
+        "本地运行"
+      ],
+      "url": "https://github.com/jonfairbanks/local-rag",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-19T10:13:34+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "llm",
+            "ollama",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:13:34+08:00",
+          "http_status": 0,
+          "license": "GPL-3.0",
+          "pushed_at": "2026-12-15T16:01:57Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1038,
+            "created_at": "2024-02-15",
+            "label": "正常",
+            "level": "steady",
+            "stars": 767,
+            "velocity": 1
+          },
+          "stars": 767,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 767
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-19",
+      "description": "面向 Claude Code 等 MCP 客户端的本地 RAG 服务，BM25 混合向量检索与重排序，无需 Docker。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "lyonzin/knowledge-rag",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9066ab0aabd8036b031b/",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/lyonzin/knowledge-rag",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-19T10:13:49+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "claude",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:13:49+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-18T15:54:33Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 317,
+            "created_at": "2026-02-05",
+            "label": "正常",
+            "level": "steady",
+            "stars": 318,
+            "velocity": 1
+          },
+          "stars": 318,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 318
+      }
     },
     {
       "category": "ragKnowledge",
@@ -11998,6 +12244,248 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-19",
+      "description": "面向长时运行、自我改进场景的开源多智能体框架，支持智能体团队编排与 MCP 协议。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "future-agi/omega",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/dcb61a8d7afbd9f53330/",
+      "tags": [
+        "多智能体",
+        "MCP"
+      ],
+      "url": "https://github.com/future-agi/omega",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-19T10:11:51+08:00",
+        "date": "2026-12-19",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web+api",
+          "channel_label": "网页实探 + API 元数据",
+          "checked_at": "2026-12-19T10:11:51+08:00",
+          "http_status": 200,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-19T01:43:46Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 9,
+            "created_at": "2026-12-10",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 2059,
+            "velocity": 229
+          },
+          "stars": 2059,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 2059
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-19",
+      "description": "以协议为核心的 Python 智能体框架与 CLI，原生支持 MCP、ACP、A2A 与 Agent Skills。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "evalstate/fast-agent",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e00689969fe1ecd698a9/",
+      "tags": [
+        "MCP",
+        "技能生态",
+        "代码开发"
+      ],
+      "url": "https://github.com/evalstate/fast-agent",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-19T10:12:06+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:12:06+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-19T00:31:17Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 700,
+            "created_at": "2025-01-18",
+            "label": "正常",
+            "level": "steady",
+            "stars": 4004,
+            "velocity": 6
+          },
+          "stars": 4004,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 4004
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-19",
+      "description": "全栈 MCP 开发框架，为 ChatGPT、Claude 等构建 MCP 应用与智能体服务器，TypeScript 编写。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mcp-use/mcp-use",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e16b44e321a8333470ca/",
+      "tags": [
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/mcp-use/mcp-use",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-19T10:13:05+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "claude",
+            "gpt",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:13:05+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-18T21:50:52Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 631,
+            "created_at": "2025-03-28",
+            "label": "正常",
+            "level": "steady",
+            "stars": 11080,
+            "velocity": 18
+          },
+          "stars": 11080,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 11080
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-19",
+      "description": "用一个 APK 把闲置安卓手机变成远程 MCP 服务器，让 AI 智能体无需电脑即可操控真机。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "HyunSeob/droidpod",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/415ff5c3de67b6ee745e/",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/HyunSeob/droidpod",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-19T10:14:18+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:14:18+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-19T00:22:05Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 9,
+            "created_at": "2026-12-10",
+            "label": "正常",
+            "level": "steady",
+            "stars": 568,
+            "velocity": 63
+          },
+          "stars": 568,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 568
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-19",
+      "description": "Hugging Face 出品的极简智能体库，让智能体以写代码的方式思考并调用工具。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "huggingface/smolagents",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c6633a0a3322b353c42d/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/huggingface/smolagents",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-19T10:14:47+08:00",
+        "date": "2026-12-19",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "agent",
+            "hugging\\s?face"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-19T10:14:47+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-17T13:50:52Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 744,
+            "created_at": "2024-12-05",
+            "label": "正常",
+            "level": "steady",
+            "stars": 30892,
+            "velocity": 42
+          },
+          "stars": 30892,
+          "verdict": "pass",
+          "verified_date": "2026-12-19"
+        },
+        "stars": 30892
+      }
     },
     {
       "category": "agentFrameworks",

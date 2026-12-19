@@ -834,6 +834,25 @@
       "pass": 16,
       "rejected": [],
       "review": 0
+    },
+    "2026-12-19": {
+      "added": 10,
+      "checked": 14,
+      "fail": 2,
+      "pass": 12,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/cloudflare/mcp-server-cloudflare",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/modelcontextprotocol/inspector",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -1237,6 +1256,33 @@
         "velocity": 10
       },
       "stars": 6375,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/777genius/agent-teams-ai": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "copilot"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:12:20+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-19T01:23:27Z",
+      "star_velocity": {
+        "age_days": 301,
+        "created_at": "2026-02-21",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2671,
+        "velocity": 9
+      },
+      "stars": 2671,
       "title": "",
       "verdict": "pass"
     },
@@ -2992,6 +3038,32 @@
       "title": "GitHub - CraftOS-dev/CraftBot: One agent. Every kind of work. · GitHub",
       "verdict": "pass"
     },
+    "github.com/cronusl-1141/ai-company": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:14:32+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-07T07:47:28Z",
+      "star_velocity": {
+        "age_days": 282,
+        "created_at": "2026-03-12",
+        "label": "正常",
+        "level": "steady",
+        "stars": 385,
+        "velocity": 1
+      },
+      "stars": 385,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/d4vinci/scrapling": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -3768,6 +3840,30 @@
       "title": "GitHub - ethanplusai/designtaste: Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists. · GitHub",
       "verdict": "pass"
     },
+    "github.com/evalstate/fast-agent": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:12:06+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-19T00:31:17Z",
+      "star_velocity": {
+        "age_days": 700,
+        "created_at": "2025-01-18",
+        "label": "正常",
+        "level": "steady",
+        "stars": 4004,
+        "velocity": 6
+      },
+      "stars": 4004,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/evomap/evolver": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -3997,6 +4093,31 @@
       },
       "stars": 781,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/future-agi/omega": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-19T10:11:51+08:00",
+      "date": "2026-12-19",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-19T01:43:46Z",
+      "star_velocity": {
+        "age_days": 9,
+        "created_at": "2026-12-10",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 2059,
+        "velocity": 229
+      },
+      "stars": 2059,
+      "title": "GitHub - future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · GitHub",
       "verdict": "pass"
     },
     "github.com/gentleman-programming/engram": {
@@ -4904,6 +5025,31 @@
       "title": "GitHub - huawei-csl/MACaQ: SOTA model-agnostic quantization for GGUF, local inference and beyond. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffuse",
       "verdict": "pass"
     },
+    "github.com/huggingface/smolagents": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "hugging\\s?face"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:14:47+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-17T13:50:52Z",
+      "star_velocity": {
+        "age_days": 744,
+        "created_at": "2024-12-05",
+        "label": "正常",
+        "level": "steady",
+        "stars": 30892,
+        "velocity": 42
+      },
+      "stars": 30892,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/hugohe3/ppt-master": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -4979,6 +5125,31 @@
       },
       "stars": 31797,
       "title": "GitHub - hypit-ai/hypit: Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and ge",
+      "verdict": "pass"
+    },
+    "github.com/hyunseob/droidpod": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:14:18+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T00:22:05Z",
+      "star_velocity": {
+        "age_days": 9,
+        "created_at": "2026-12-10",
+        "label": "正常",
+        "level": "steady",
+        "stars": 568,
+        "velocity": 63
+      },
+      "stars": 568,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/iblai/os": {
@@ -5108,6 +5279,32 @@
         "velocity": 39
       },
       "stars": 2409,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/inferstep/atlas": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:12:35+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-19T01:47:30Z",
+      "star_velocity": {
+        "age_days": 321,
+        "created_at": "2026-02-01",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2120,
+        "velocity": 7
+      },
+      "stars": 2120,
       "title": "",
       "verdict": "pass"
     },
@@ -5372,23 +5569,23 @@
         "ollama",
         "rag\\b"
       ],
-      "channel": "web+api",
-      "channel_label": "网页实探 + API 元数据",
-      "checked_at": "2026-12-14T09:06:08+08:00",
-      "date": "2026-12-14",
-      "http_status": 200,
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:13:34+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
       "license": "GPL-3.0",
-      "pushed_at": "2026-12-08T07:43:57Z",
+      "pushed_at": "2026-12-15T16:01:57Z",
       "star_velocity": {
-        "age_days": 1033,
+        "age_days": 1038,
         "created_at": "2024-02-15",
         "label": "正常",
         "level": "steady",
-        "stars": 765,
+        "stars": 767,
         "velocity": 1
       },
-      "stars": 765,
-      "title": "GitHub - jonfairbanks/local-rag: Ingest files for retrieval augmented generation (RAG) with open-source Large Language Models (LLMs), all without 3rd parties or sensitive data leav",
+      "stars": 767,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/josssphzhou/poki": {
@@ -6223,20 +6420,20 @@
       ],
       "channel": "github-api",
       "channel_label": "API 元数据核验",
-      "checked_at": "2026-12-09T10:53:38+08:00",
-      "date": "2026-12-09",
+      "checked_at": "2026-12-19T10:13:49+08:00",
+      "date": "2026-12-19",
       "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-04T15:54:55Z",
+      "pushed_at": "2026-12-18T15:54:33Z",
       "star_velocity": {
-        "age_days": 307,
+        "age_days": 317,
         "created_at": "2026-02-05",
         "label": "正常",
         "level": "steady",
-        "stars": 315,
+        "stars": 318,
         "velocity": 1
       },
-      "stars": 315,
+      "stars": 318,
       "title": "",
       "verdict": "pass"
     },
@@ -6391,6 +6588,35 @@
       },
       "stars": 12674,
       "title": "GitHub - max-sixty/worktrunk: Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/mcp-use/mcp-use": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:13:05+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-18T21:50:52Z",
+      "star_velocity": {
+        "age_days": 631,
+        "created_at": "2025-03-28",
+        "label": "正常",
+        "level": "steady",
+        "stars": 11080,
+        "velocity": 18
+      },
+      "stars": 11080,
+      "title": "",
       "verdict": "pass"
     },
     "github.com/mdiri-ai/soduwork": {
@@ -7151,6 +7377,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/mudler/localai": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:15:01+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T02:09:56Z",
+      "star_velocity": {
+        "age_days": 1372,
+        "created_at": "2023-03-18",
+        "label": "正常",
+        "level": "steady",
+        "stars": 50955,
+        "velocity": 37
+      },
+      "stars": 50955,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/muvon/octocode": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -7887,6 +8139,33 @@
         "velocity": 29
       },
       "stars": 4333,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/nvlabs/nanolize": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "checked_at": "2026-12-19T10:12:50+08:00",
+      "date": "2026-12-19",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T20:06:48Z",
+      "star_velocity": {
+        "age_days": 15,
+        "created_at": "2026-12-04",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1481,
+        "velocity": 99
+      },
+      "stars": 1481,
       "title": "",
       "verdict": "pass"
     },
@@ -12251,13 +12530,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 318,
-    "checked": 557,
-    "days": 36,
-    "fail": 68,
-    "pass": 454,
+    "added": 328,
+    "checked": 571,
+    "days": 37,
+    "fail": 70,
+    "pass": 466,
     "review": 35,
-    "verified_sites": 438
+    "verified_sites": 448
   },
   "warnings": []
 }
