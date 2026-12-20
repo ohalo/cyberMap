@@ -853,6 +853,30 @@
         }
       ],
       "review": 0
+    },
+    "2026-12-20": {
+      "added": 10,
+      "checked": 18,
+      "fail": 0,
+      "pass": 15,
+      "rejected": [
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/VeraTools/vera",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub API 未返回有效信息（status=403），按页面结果判定",
+          "url": "https://github.com/CeriumHQ/cerium",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub API 未返回有效信息（status=403），按页面结果判定",
+          "url": "https://github.com/openhusky-ai/openhusky",
+          "verdict": "review"
+        }
+      ],
+      "review": 3
     }
   },
   "evidence": {
@@ -1544,6 +1568,32 @@
       "title": "GitHub - agno-agi/agno: The self-managing agent platform · GitHub",
       "verdict": "pass"
     },
+    "github.com/ahtx/kindi": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "inference",
+        "llm",
+        "openai"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:27+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-19T09:36:05Z",
+      "star_velocity": {
+        "age_days": 61,
+        "created_at": "2026-10-20",
+        "label": "正常",
+        "level": "steady",
+        "stars": 254,
+        "velocity": 4
+      },
+      "stars": 254,
+      "title": "GitHub - ahtx/kindi: Kindi 1.1.6 speeds up local LLM inference on NVIDIA, AMD and Intel Arc GPUs, Arm boards and CPUs. Run Qwen4-35B-A3B, Qwen3.6-35B-A3B, Ornith-1.5, DeepSeek V4.1",
+      "verdict": "pass"
+    },
     "github.com/aientech/dossier": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -2122,6 +2172,35 @@
       "title": "GitHub - assafelovic/gpt-researcher: An autonomous agent that conducts deep research on any data using any LLM providers · GitHub",
       "verdict": "pass"
     },
+    "github.com/atomicbot-ai/atomic-chat": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "gpt",
+        "inference",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:13+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-18T17:50:14Z",
+      "star_velocity": {
+        "age_days": 264,
+        "created_at": "2026-03-31",
+        "label": "正常",
+        "level": "steady",
+        "stars": 3958,
+        "velocity": 15
+      },
+      "stars": 3958,
+      "title": "GitHub - AtomicBot-ai/Atomic-Chat: Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://di",
+      "verdict": "pass"
+    },
     "github.com/autonomous-ai/openharness": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -2623,6 +2702,32 @@
       },
       "stars": 1337,
       "title": "GitHub - ChesterRa/cccc: Coordinate your coding agents like a group chat — read receipts, delivery tracking, and remote ops from your phone. One pip install, zero infrastructure. A",
+      "verdict": "pass"
+    },
+    "github.com/chrisryugj/korean-law-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "rag\\b"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:19+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-18T17:32:10Z",
+      "star_velocity": {
+        "age_days": 366,
+        "created_at": "2025-12-19",
+        "label": "正常",
+        "level": "steady",
+        "stars": 3016,
+        "velocity": 8
+      },
+      "stars": 3016,
+      "title": "GitHub - chrisryugj/korean-law-mcp: ⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 | MCP server for Korean law: statute",
       "verdict": "pass"
     },
     "github.com/chromedevtools/chrome-devtools-mcp": {
@@ -3354,23 +3459,23 @@
         "agent",
         "claude"
       ],
-      "channel": "github-api",
-      "channel_label": "API 元数据核验",
-      "checked_at": "2026-12-11T09:18:28+08:00",
-      "date": "2026-12-11",
-      "http_status": 0,
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:18+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
       "license": "MIT",
-      "pushed_at": "2026-12-11T00:33:52Z",
+      "pushed_at": "2026-12-19T16:05:02Z",
       "star_velocity": {
-        "age_days": 290,
+        "age_days": 299,
         "created_at": "2026-02-24",
         "label": "涨星偏快",
         "level": "rapid",
-        "stars": 49894,
-        "velocity": 172
+        "stars": 50180,
+        "velocity": 168
       },
-      "stars": 49894,
-      "title": "",
+      "stars": 50180,
+      "title": "GitHub - DeusData/codebase-memory-mcp: Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, ",
       "verdict": "pass"
     },
     "github.com/didi/helixharness": {
@@ -3525,6 +3630,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/doobidoo/mcp-memory-service": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:21+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-19T18:19:17Z",
+      "star_velocity": {
+        "age_days": 724,
+        "created_at": "2024-12-26",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2216,
+        "velocity": 3
+      },
+      "stars": 2216,
+      "title": "GitHub - doobidoo/mcp-memory-service: Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolid",
+      "verdict": "pass"
+    },
     "github.com/dream-num/univer": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -3599,6 +3730,32 @@
       },
       "stars": 16388,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/duty1g/x64dbg-mcp-server": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:20+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-11-25T07:41:00Z",
+      "star_velocity": {
+        "age_days": 120,
+        "created_at": "2026-08-22",
+        "label": "正常",
+        "level": "steady",
+        "stars": 3005,
+        "velocity": 25
+      },
+      "stars": 3005,
+      "title": "GitHub - duty1g/x64dbg-mcp-server: x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger&#39;s full functionality over HTTP. Connec",
       "verdict": "pass"
     },
     "github.com/dynamiq-ai/dynamiq": {
@@ -4120,6 +4277,32 @@
       "title": "GitHub - future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) · GitHub",
       "verdict": "pass"
     },
+    "github.com/geeeekexplorer/nano-vllm": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "inference",
+        "llm",
+        "transformer"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:14+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-04-26T05:10:12Z",
+      "star_velocity": {
+        "age_days": 559,
+        "created_at": "2025-06-09",
+        "label": "正常",
+        "level": "steady",
+        "stars": 16898,
+        "velocity": 30
+      },
+      "stars": 16898,
+      "title": "GitHub - GeeeekExplorer/nano-vllm: Nano vLLM · GitHub",
+      "verdict": "pass"
+    },
     "github.com/gentleman-programming/engram": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -4413,20 +4596,20 @@
       ],
       "channel": "web+api",
       "channel_label": "网页实探 + API 元数据",
-      "checked_at": "2026-11-18T10:22:44+08:00",
-      "date": "2026-11-18",
+      "checked_at": "2026-12-20T09:20:16+08:00",
+      "date": "2026-12-20",
       "http_status": 200,
       "license": "Apache-2.0",
-      "pushed_at": "2026-11-18T00:56:12Z",
+      "pushed_at": "2026-12-19T01:37:59Z",
       "star_velocity": {
-        "age_days": 596,
+        "age_days": 628,
         "created_at": "2025-04-01",
         "label": "正常",
         "level": "steady",
-        "stars": 22256,
-        "velocity": 37
+        "stars": 22735,
+        "velocity": 36
       },
-      "stars": 22256,
+      "stars": 22735,
       "title": "GitHub - google/adk-python: An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. · GitHub",
       "verdict": "pass"
     },
@@ -5922,6 +6105,34 @@
       },
       "stars": 1626,
       "title": "GitHub - kaushikb11/awesome-llm-agents: A curated list of awesome LLM agents frameworks. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/kilo-org/kilocode": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:17+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T21:59:25Z",
+      "star_velocity": {
+        "age_days": 650,
+        "created_at": "2025-03-10",
+        "label": "正常",
+        "level": "steady",
+        "stars": 28349,
+        "velocity": 44
+      },
+      "stars": 28349,
+      "title": "GitHub - Kilo-Org/kilocode: Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent. · GitHub",
       "verdict": "pass"
     },
     "github.com/kitfunso/hippo-memory": {
@@ -7906,6 +8117,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/nikolai-vysotskyi/trace-mcp": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:25+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T06:24:57Z",
+      "star_velocity": {
+        "age_days": 261,
+        "created_at": "2026-04-03",
+        "label": "正常",
+        "level": "steady",
+        "stars": 210,
+        "velocity": 1
+      },
+      "stars": 210,
+      "title": "GitHub - nikolai-vysotskyi/trace-mcp: Framework-aware code intelligence MCP server — 91 framework integrations, 81 languages, 72.7% fewer input tokens to review a pull request, com",
+      "verdict": "pass"
+    },
     "github.com/nimbleway/webrouter": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -8192,6 +8429,32 @@
       },
       "stars": 317332,
       "title": "GitHub - obra/superpowers: An agentic skills framework &amp; software development methodology that works. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/okf-memory/okf-agent-memory": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:23+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "MIT",
+      "pushed_at": "2026-12-10T20:45:29Z",
+      "star_velocity": {
+        "age_days": 106,
+        "created_at": "2026-09-05",
+        "label": "正常",
+        "level": "steady",
+        "stars": 902,
+        "velocity": 9
+      },
+      "stars": 902,
+      "title": "GitHub - okf-memory/okf-agent-memory: Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and p",
       "verdict": "pass"
     },
     "github.com/oldcircle/geo-sleuth": {
@@ -9096,6 +9359,31 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/qdrant/mcp-server-qdrant": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "claude",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:12+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-04T00:13:00Z",
+      "star_velocity": {
+        "age_days": 748,
+        "created_at": "2024-12-02",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1592,
+        "velocity": 2
+      },
+      "stars": 1592,
+      "title": "GitHub - qdrant/mcp-server-qdrant: An official Qdrant Model Context Protocol (MCP) server implementation · GitHub",
+      "verdict": "pass"
+    },
     "github.com/qianyiai/kurocat": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -9258,6 +9546,33 @@
       },
       "stars": 4165,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/riley-coyote/mnemos-mcp": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:22+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T17:34:07Z",
+      "star_velocity": {
+        "age_days": 54,
+        "created_at": "2026-10-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 298,
+        "velocity": 6
+      },
+      "stars": 298,
+      "title": "GitHub - Riley-Coyote/mnemos-mcp: Continuity for the agent itself. An MCP server that gives an AI agent a memory of its own, written in its own words and kept on your machine, so i",
       "verdict": "pass"
     },
     "github.com/rindig/icm-architect": {
@@ -9594,6 +9909,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/sgl-project/sglang-omni": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "inference",
+        "multimodal",
+        "openai"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:15+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-20T00:44:04Z",
+      "star_velocity": {
+        "age_days": 347,
+        "created_at": "2026-01-07",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2283,
+        "velocity": 7
+      },
+      "stars": 2283,
+      "title": "GitHub - sgl-project/sglang-omni: High Performance Serving Runtime For Interactive Super Intelligence System · GitHub",
+      "verdict": "pass"
+    },
     "github.com/shinpr/mcp-local-rag": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -9878,6 +10219,30 @@
       },
       "stars": 3473,
       "title": "GitHub - southleft/figma-console-mcp: Your design system as an API. Connect AI to Figma for extraction, creation, and debugging. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/sparkofspike/brain4agent": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "agent"
+      ],
+      "channel": "web+api",
+      "channel_label": "网页实探 + API 元数据",
+      "checked_at": "2026-12-20T09:20:26+08:00",
+      "date": "2026-12-20",
+      "http_status": 200,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-19T20:54:12Z",
+      "star_velocity": {
+        "age_days": 42,
+        "created_at": "2026-11-08",
+        "label": "正常",
+        "level": "steady",
+        "stars": 497,
+        "velocity": 12
+      },
+      "stars": 497,
+      "title": "GitHub - SparkofSpike/Brain4Agent: Committed to building the world’s most cutting-edge, CJK-first memory module for all mainstream agents. Any issues and PRs are welcome. · GitHub",
       "verdict": "pass"
     },
     "github.com/sqfcyily/deva": {
@@ -12530,13 +12895,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 328,
-    "checked": 571,
-    "days": 37,
+    "added": 338,
+    "checked": 589,
+    "days": 38,
     "fail": 70,
-    "pass": 466,
-    "review": 35,
-    "verified_sites": 448
+    "pass": 481,
+    "review": 38,
+    "verified_sites": 461
   },
   "warnings": []
 }

@@ -88,6 +88,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="Kilo-Org/kilocode" title="Kilo-Org/kilocode" url="https://github.com/Kilo-Org/kilocode" htmlUrl="https://github.com/Kilo-Org/kilocode" description="一体化智能体工程平台，集成编码智能体于 VS Code 等编辑器，构建、交付与迭代代码。" />
         <outline type="link" text="inferstep/ATLAS" title="inferstep/ATLAS" url="https://github.com/inferstep/ATLAS" htmlUrl="https://github.com/inferstep/ATLAS" description="本地编程智能体，通过任务规划、候选评分、沙箱测试与修复流程，让小模型完成真实软件任务。" />
         <outline type="link" text="NVlabs/nanolize" title="NVlabs/nanolize" url="https://github.com/NVlabs/nanolize" htmlUrl="https://github.com/NVlabs/nanolize" description="英伟达实验室出品，用编码智能体把任意代码库重写为精简 nano 版本，大幅降低 token 消耗。" />
         <outline type="link" text="Qoder" title="Qoder" url="https://qoder.com/" htmlUrl="https://qoder.com/" description="AI 编程平台，提供智能代码补全、对话式编程与自动代码生成，支持 VS Code 和 JetBrains 等主流 IDE 免费使用。" />
@@ -246,6 +247,8 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="AtomicBot-ai/Atomic-Chat" title="AtomicBot-ai/Atomic-Chat" url="https://github.com/AtomicBot-ai/Atomic-Chat" htmlUrl="https://github.com/AtomicBot-ai/Atomic-Chat" description="本地 AI 聊天应用与推理引擎，完全离线运行开源大模型，对话与 API 密钥都留在本机。" />
+        <outline type="link" text="sgl-project/sglang-omni" title="sgl-project/sglang-omni" url="https://github.com/sgl-project/sglang-omni" htmlUrl="https://github.com/sgl-project/sglang-omni" description="SGLang 团队的多模态高性能推理运行时，统一服务文本、语音识别与语音生成模型。" />
         <outline type="link" text="mudler/LocalAI" title="mudler/LocalAI" url="https://github.com/mudler/LocalAI" htmlUrl="https://github.com/mudler/LocalAI" description="开源本地 AI 引擎，无需 GPU 即可在多种硬件运行 LLM、视觉、语音与视频模型，兼容 OpenAI API。" />
         <outline type="link" text="zolotukhin/zinc" title="zolotukhin/zinc" url="https://github.com/zolotukhin/zinc" htmlUrl="https://github.com/zolotukhin/zinc" description="Zig 编写的本地大模型推理引擎，面向 AMD 显卡与 Apple Silicon，提供 OpenAI 兼容 API。" />
         <outline type="link" text="Covex-Code/covex-neuron" title="Covex-Code/covex-neuron" url="https://github.com/Covex-Code/covex-neuron" htmlUrl="https://github.com/Covex-Code/covex-neuron" description="基于 vLLM 面向 AWS Trainium 的生产级大模型推理引擎，优化 NKI 内核与并发 token 交付速度。" />
@@ -298,6 +301,7 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="chrisryugj/korean-law-mcp" title="chrisryugj/korean-law-mcp" url="https://github.com/chrisryugj/korean-law-mcp" htmlUrl="https://github.com/chrisryugj/korean-law-mcp" description="韩国法规 MCP 服务器，从法制处官方源检索法令与判例，并验证 AI 引用准确性。" />
         <outline type="link" text="jonfairbanks/local-rag" title="jonfairbanks/local-rag" url="https://github.com/jonfairbanks/local-rag" htmlUrl="https://github.com/jonfairbanks/local-rag" description="离线本地 RAG 工具，摄取文件、仓库与网页，用 Ollama 模型检索问答，数据不出本机。" />
         <outline type="link" text="lyonzin/knowledge-rag" title="lyonzin/knowledge-rag" url="https://github.com/lyonzin/knowledge-rag" htmlUrl="https://github.com/lyonzin/knowledge-rag" description="面向 Claude Code 等 MCP 客户端的本地 RAG 服务，BM25 混合向量检索与重排序，无需 Docker。" />
         <outline type="link" text="ggozad/haiku.rag" title="ggozad/haiku.rag" url="https://github.com/ggozad/haiku.rag" htmlUrl="https://github.com/ggozad/haiku.rag" description="基于 LanceDB 的本地 Agentic RAG 工具，混合检索、重排与多模态文档解析，自带 MCP 服务。" />
@@ -354,6 +358,12 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="qdrant/mcp-server-qdrant" title="qdrant/mcp-server-qdrant" url="https://github.com/qdrant/mcp-server-qdrant" htmlUrl="https://github.com/qdrant/mcp-server-qdrant" description="Qdrant 官方 MCP 服务器，让 Claude、Cursor 等 MCP 客户端直接对向量库做语义检索与集合管理。" />
+        <outline type="link" text="google/adk-python" title="google/adk-python" url="https://github.com/google/adk-python" htmlUrl="https://github.com/google/adk-python" description="Google 开源智能体开发套件，代码优先构建、评估与部署多智能体应用，支持导出为 MCP 服务。" />
+        <outline type="link" text="DeusData/codebase-memory-mcp" title="DeusData/codebase-memory-mcp" url="https://github.com/DeusData/codebase-memory-mcp" htmlUrl="https://github.com/DeusData/codebase-memory-mcp" description="本地代码智能 MCP 服务器，把代码、文档与基础设施连接成持久化知识图谱供 AI 智能体检索。" />
+        <outline type="link" text="duty1g/x64dbg-mcp-server" title="duty1g/x64dbg-mcp-server" url="https://github.com/duty1g/x64dbg-mcp-server" htmlUrl="https://github.com/duty1g/x64dbg-mcp-server" description="x64dbg 原生 MCP 插件，让 AI 智能体驱动调试器做断点、反汇编与二进制分析。" />
+        <outline type="link" text="doobidoo/mcp-memory-service" title="doobidoo/mcp-memory-service" url="https://github.com/doobidoo/mcp-memory-service" htmlUrl="https://github.com/doobidoo/mcp-memory-service" description="面向 LangGraph、CrewAI、AutoGen 与 Claude 的开源持久化记忆服务，REST API 加知识图谱。" />
+        <outline type="link" text="SparkofSpike/Brain4Agent" title="SparkofSpike/Brain4Agent" url="https://github.com/SparkofSpike/Brain4Agent" htmlUrl="https://github.com/SparkofSpike/Brain4Agent" description="CJK 优先的智能体记忆模块，为中日韩文档场景优化的 BM25 与向量混合记忆。" />
         <outline type="link" text="future-agi/omega" title="future-agi/omega" url="https://github.com/future-agi/omega" htmlUrl="https://github.com/future-agi/omega" description="面向长时运行、自我改进场景的开源多智能体框架，支持智能体团队编排与 MCP 协议。" />
         <outline type="link" text="evalstate/fast-agent" title="evalstate/fast-agent" url="https://github.com/evalstate/fast-agent" htmlUrl="https://github.com/evalstate/fast-agent" description="以协议为核心的 Python 智能体框架与 CLI，原生支持 MCP、ACP、A2A 与 Agent Skills。" />
         <outline type="link" text="mcp-use/mcp-use" title="mcp-use/mcp-use" url="https://github.com/mcp-use/mcp-use" htmlUrl="https://github.com/mcp-use/mcp-use" description="全栈 MCP 开发框架，为 ChatGPT、Claude 等构建 MCP 应用与智能体服务器，TypeScript 编写。" />
