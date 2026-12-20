@@ -72,6 +72,9 @@ def channel_of(http_status, gh: dict) -> tuple[str, str]:
       * 两者皆无                         → unknown
 
     判定只依赖 verify 报告里已有的 http_status 与 github 字段，不臆造「发现渠道」。
+    验证快车道（2026-12-20）下 GitHub 仓库 http_status 恒为 0（有意跳过网页探测），
+    通道仍为 github-api——「网页探测未达、靠 API 元数据核验」语义依然成立，
+    展示层文案无需区分快车道与否；快车道与否由 channel_mode 字段单独标注。
     """
     web_ok = isinstance(http_status, int) and not isinstance(http_status, bool) and http_status > 0
     api_ok = isinstance(gh, dict) and (
@@ -185,6 +188,10 @@ def collect_reports(state_dir: Path) -> tuple[dict, dict, list[str]]:
                 "verdict": "pass",
                 "channel": channel,
                 "channel_label": channel_label,
+                # 验证快车道口径（2026-12-20）：fastlane=GitHub 仓库直连 API 元数据核验，
+                # fallback=网页探测路径（非 GitHub 或 API 失败时）。纯内部字段，
+                # 展示层徽章仍按 channel/channel_label 渲染，口径不变。
+                "channel_mode": ev.get("channel") if ev.get("channel") in ("fastlane", "fallback") else None,
                 "http_status": ev.get("http_status"),
                 "title": (ev.get("title") or "")[:180],
                 "stars": gh.get("stars"),
