@@ -88,6 +88,9 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="awslabs/cli-agent-orchestrator" title="awslabs/cli-agent-orchestrator" url="https://github.com/awslabs/cli-agent-orchestrator" htmlUrl="https://github.com/awslabs/cli-agent-orchestrator" description="AWS Labs 开源的多智能体编排工具，用隔离的 tmux 会话协调 Claude Code、Codex 等编码 CLI 并行协作。" />
+        <outline type="link" text="automagik-si/genie" title="automagik-si/genie" url="https://github.com/automagik-si/genie" htmlUrl="https://github.com/automagik-si/genie" description="CLI 编码智能体，先访谈需求再规划任务，在独立 worktree 中派发并行子智能体并审查代码后交付。" />
+        <outline type="link" text="MiniMax-AI/minimax-code" title="MiniMax-AI/minimax-code" url="https://github.com/MiniMax-AI/minimax-code" htmlUrl="https://github.com/MiniMax-AI/minimax-code" description="MiniMax 开源的编码智能体框架，面向成本与注意力受限场景提供可扩展的编码智能体运行底座。" />
         <outline type="link" text="Kilo-Org/kilocode" title="Kilo-Org/kilocode" url="https://github.com/Kilo-Org/kilocode" htmlUrl="https://github.com/Kilo-Org/kilocode" description="一体化智能体工程平台，集成编码智能体于 VS Code 等编辑器，构建、交付与迭代代码。" />
         <outline type="link" text="inferstep/ATLAS" title="inferstep/ATLAS" url="https://github.com/inferstep/ATLAS" htmlUrl="https://github.com/inferstep/ATLAS" description="本地编程智能体，通过任务规划、候选评分、沙箱测试与修复流程，让小模型完成真实软件任务。" />
         <outline type="link" text="NVlabs/nanolize" title="NVlabs/nanolize" url="https://github.com/NVlabs/nanolize" htmlUrl="https://github.com/NVlabs/nanolize" description="英伟达实验室出品，用编码智能体把任意代码库重写为精简 nano 版本，大幅降低 token 消耗。" />
@@ -153,6 +156,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="RinDig/icm-architect" title="RinDig/icm-architect" url="https://github.com/RinDig/icm-architect" htmlUrl="https://github.com/RinDig/icm-architect" description="Agent Skill 工具，把任意流程或想法设计成 ICM 工作区，用目录结构承载多智能体架构与上下文。" />
         <outline type="link" text="HKUDS/vibe-trading" title="HKUDS/vibe-trading" url="https://github.com/HKUDS/vibe-trading" htmlUrl="https://github.com/HKUDS/vibe-trading" description="港大开源的个人交易智能体，把大语言模型与多智能体用于金融研究、策略回测和量化交易辅助。" />
         <outline type="link" text="zeroclaw-labs/zeroclaw" title="zeroclaw-labs/zeroclaw" url="https://github.com/zeroclaw-labs/zeroclaw" htmlUrl="https://github.com/zeroclaw-labs/zeroclaw" description="Rust 编写的单文件 AI 个人助理运行时，对接多家模型与消息渠道，通过工具与 MCP 服务器执行任务。" />
         <outline type="link" text="katanemo/plano" title="katanemo/plano" url="https://github.com/katanemo/archgw" htmlUrl="https://github.com/katanemo/archgw" description="面向智能体应用的 AI 原生代理服务器与数据面，提供智能大模型路由、可观测性、编排与护栏。" />
@@ -247,6 +251,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="nobodywho-ooo/nobodywho" title="nobodywho-ooo/nobodywho" url="https://github.com/nobodywho-ooo/nobodywho" htmlUrl="https://github.com/nobodywho-ooo/nobodywho" description="跨平台本地大模型推理引擎，可在手机、桌面与游戏引擎中高效运行 GGUF 格式模型。" />
         <outline type="link" text="AtomicBot-ai/Atomic-Chat" title="AtomicBot-ai/Atomic-Chat" url="https://github.com/AtomicBot-ai/Atomic-Chat" htmlUrl="https://github.com/AtomicBot-ai/Atomic-Chat" description="本地 AI 聊天应用与推理引擎，完全离线运行开源大模型，对话与 API 密钥都留在本机。" />
         <outline type="link" text="sgl-project/sglang-omni" title="sgl-project/sglang-omni" url="https://github.com/sgl-project/sglang-omni" htmlUrl="https://github.com/sgl-project/sglang-omni" description="SGLang 团队的多模态高性能推理运行时，统一服务文本、语音识别与语音生成模型。" />
         <outline type="link" text="mudler/LocalAI" title="mudler/LocalAI" url="https://github.com/mudler/LocalAI" htmlUrl="https://github.com/mudler/LocalAI" description="开源本地 AI 引擎，无需 GPU 即可在多种硬件运行 LLM、视觉、语音与视频模型，兼容 OpenAI API。" />
@@ -301,6 +306,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="LeDat98/NexusRAG" title="LeDat98/NexusRAG" url="https://github.com/LeDat98/NexusRAG" htmlUrl="https://github.com/LeDat98/NexusRAG" description="融合向量检索、知识图谱与交叉编码重排的混合 RAG 系统，支持文档解析、表格理解与带引用问答。" />
+        <outline type="link" text="NirDiamant/Controllable-RAG-Agent" title="NirDiamant/Controllable-RAG-Agent" url="https://github.com/NirDiamant/Controllable-RAG-Agent" htmlUrl="https://github.com/NirDiamant/Controllable-RAG-Agent" description="基于图算法的可控 RAG 智能体示例，用确定性流程处理简单语义检索难以回答的复杂问题。" />
         <outline type="link" text="chrisryugj/korean-law-mcp" title="chrisryugj/korean-law-mcp" url="https://github.com/chrisryugj/korean-law-mcp" htmlUrl="https://github.com/chrisryugj/korean-law-mcp" description="韩国法规 MCP 服务器，从法制处官方源检索法令与判例，并验证 AI 引用准确性。" />
         <outline type="link" text="jonfairbanks/local-rag" title="jonfairbanks/local-rag" url="https://github.com/jonfairbanks/local-rag" htmlUrl="https://github.com/jonfairbanks/local-rag" description="离线本地 RAG 工具，摄取文件、仓库与网页，用 Ollama 模型检索问答，数据不出本机。" />
         <outline type="link" text="lyonzin/knowledge-rag" title="lyonzin/knowledge-rag" url="https://github.com/lyonzin/knowledge-rag" htmlUrl="https://github.com/lyonzin/knowledge-rag" description="面向 Claude Code 等 MCP 客户端的本地 RAG 服务，BM25 混合向量检索与重排序，无需 Docker。" />
@@ -358,6 +365,9 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="czlonkowski/n8n-mcp" title="czlonkowski/n8n-mcp" url="https://github.com/czlonkowski/n8n-mcp" htmlUrl="https://github.com/czlonkowski/n8n-mcp" description="让 Claude、Cursor 等 AI 助手通过 MCP 操作 n8n，可调试、校验、测试并构建自动化工作流的开源服务。" />
+        <outline type="link" text="googleanalytics/google-analytics-mcp" title="googleanalytics/google-analytics-mcp" url="https://github.com/googleanalytics/google-analytics-mcp" htmlUrl="https://github.com/googleanalytics/google-analytics-mcp" description="Google Analytics 官方 MCP 服务，允许 Gemini、Claude 等助手查询 GA4 报表、实时数据与账号信息。" />
+        <outline type="link" text="agents-flex/agents-flex" title="agents-flex/agents-flex" url="https://github.com/agents-flex/agents-flex" htmlUrl="https://github.com/agents-flex/agents-flex" description="轻量 Java AI 智能体开发框架，内置 RAG、MCP、技能、Text2SQL 与子智能体等能力。" />
         <outline type="link" text="qdrant/mcp-server-qdrant" title="qdrant/mcp-server-qdrant" url="https://github.com/qdrant/mcp-server-qdrant" htmlUrl="https://github.com/qdrant/mcp-server-qdrant" description="Qdrant 官方 MCP 服务器，让 Claude、Cursor 等 MCP 客户端直接对向量库做语义检索与集合管理。" />
         <outline type="link" text="google/adk-python" title="google/adk-python" url="https://github.com/google/adk-python" htmlUrl="https://github.com/google/adk-python" description="Google 开源智能体开发套件，代码优先构建、评估与部署多智能体应用，支持导出为 MCP 服务。" />
         <outline type="link" text="DeusData/codebase-memory-mcp" title="DeusData/codebase-memory-mcp" url="https://github.com/DeusData/codebase-memory-mcp" htmlUrl="https://github.com/DeusData/codebase-memory-mcp" description="本地代码智能 MCP 服务器，把代码、文档与基础设施连接成持久化知识图谱供 AI 智能体检索。" />

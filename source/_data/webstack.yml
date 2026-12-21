@@ -531,6 +531,18 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: awslabs/cli-agent-orchestrator
+    url: https://github.com/awslabs/cli-agent-orchestrator
+    img: https://github.com/favicon.ico
+    description: "AWS Labs 开源的多智能体编排工具，用隔离的 tmux 会话协调 Claude Code、Codex 等编码 CLI 并行协作。 · 2026-12-21 收录"
+  - name: automagik-si/genie
+    url: https://github.com/automagik-si/genie
+    img: https://github.com/favicon.ico
+    description: "CLI 编码智能体，先访谈需求再规划任务，在独立 worktree 中派发并行子智能体并审查代码后交付。 · 2026-12-21 收录"
+  - name: MiniMax-AI/minimax-code
+    url: https://github.com/MiniMax-AI/minimax-code
+    img: https://github.com/favicon.ico
+    description: "MiniMax 开源的编码智能体框架，面向成本与注意力受限场景提供可扩展的编码智能体运行底座。 · 2026-12-21 收录"
   - name: Kilo-Org/kilocode
     url: https://github.com/Kilo-Org/kilocode
     img: https://github.com/favicon.ico
@@ -779,6 +791,10 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: RinDig/icm-architect
+    url: https://github.com/RinDig/icm-architect
+    img: https://github.com/favicon.ico
+    description: "Agent Skill 工具，把任意流程或想法设计成 ICM 工作区，用目录结构承载多智能体架构与上下文。 · 2026-12-21 收录"
   - name: HKUDS/vibe-trading
     url: https://github.com/HKUDS/vibe-trading
     img: https://github.com/favicon.ico
@@ -1128,6 +1144,10 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: nobodywho-ooo/nobodywho
+    url: https://github.com/nobodywho-ooo/nobodywho
+    img: https://github.com/favicon.ico
+    description: "跨平台本地大模型推理引擎，可在手机、桌面与游戏引擎中高效运行 GGUF 格式模型。 · 2026-12-21 收录"
   - name: AtomicBot-ai/Atomic-Chat
     url: https://github.com/AtomicBot-ai/Atomic-Chat
     img: https://github.com/favicon.ico
@@ -1547,6 +1567,14 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: LeDat98/NexusRAG
+    url: https://github.com/LeDat98/NexusRAG
+    img: https://github.com/favicon.ico
+    description: "融合向量检索、知识图谱与交叉编码重排的混合 RAG 系统，支持文档解析、表格理解与带引用问答。 · 2026-12-21 收录"
+  - name: NirDiamant/Controllable-RAG-Agent
+    url: https://github.com/NirDiamant/Controllable-RAG-Agent
+    img: https://github.com/favicon.ico
+    description: "基于图算法的可控 RAG 智能体示例，用确定性流程处理简单语义检索难以回答的复杂问题。 · 2026-12-21 收录"
   - name: chrisryugj/korean-law-mcp
     url: https://github.com/chrisryugj/korean-law-mcp
     img: https://github.com/favicon.ico
@@ -1769,6 +1797,18 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: czlonkowski/n8n-mcp
+    url: https://github.com/czlonkowski/n8n-mcp
+    img: https://github.com/favicon.ico
+    description: "让 Claude、Cursor 等 AI 助手通过 MCP 操作 n8n，可调试、校验、测试并构建自动化工作流的开源服务。 · 2026-12-21 收录"
+  - name: googleanalytics/google-analytics-mcp
+    url: https://github.com/googleanalytics/google-analytics-mcp
+    img: https://github.com/favicon.ico
+    description: "Google Analytics 官方 MCP 服务，允许 Gemini、Claude 等助手查询 GA4 报表、实时数据与账号信息。 · 2026-12-21 收录"
+  - name: agents-flex/agents-flex
+    url: https://github.com/agents-flex/agents-flex
+    img: https://github.com/favicon.ico
+    description: "轻量 Java AI 智能体开发框架，内置 RAG、MCP、技能、Text2SQL 与子智能体等能力。 · 2026-12-21 收录"
   - name: qdrant/mcp-server-qdrant
     url: https://github.com/qdrant/mcp-server-qdrant
     img: https://github.com/favicon.ico
