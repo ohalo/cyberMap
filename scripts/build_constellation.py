@@ -5,6 +5,8 @@
 回答一个其它页面都不回答的问题：**站内项目之间的关联长什么样**。
 把 17 个常设分类当作星系簇（按 4 个父分组分臂），把站点当作簇内亮星，
 用「同标签共现」画跨簇连线，构建期一次性算好 SVG 坐标与连线，前端零请求。
+动效（星闪 / 流光 / 星尘自转 / 赛博态流星）全部为纯 CSS 动画、构建期确定性
+参数、不用 JS 生成节点，可暂停、遵循 prefers-reduced-motion，幂等不变。
 
 与其它产物正交：采纳时间线是时间曲线，对比矩阵是同类并排表，版图雷达是
 缺口矩阵，开放数据层是全量目录；这里只做「关系网络」视角。
@@ -353,7 +355,42 @@ body.night .mapwrap{border-radius:3px;border-color:#12303f;
  background:radial-gradient(ellipse at 50% 45%,rgba(0,229,255,.07),transparent 66%)}
 body.night .legend span,body.night .tile{border-radius:2px;font-family:var(--mono)}
 @media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+/* ---- 动态星图：构建期确定性参数 + 纯 CSS 动画，前端零请求、可暂停 ---- */
+@keyframes ct-twinkle{0%,100%{opacity:.38;transform:scale(.82)}50%{opacity:1;transform:scale(1.12)}}
+@keyframes ct-halo-pulse{0%,100%{transform:scale(.78);opacity:.05}50%{transform:scale(1.22);opacity:.2}}
+@keyframes ct-flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-318}}
+@keyframes ct-dust-drift{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes ct-meteor{0%{opacity:0;transform:translate(0,0)}6%{opacity:.95}55%{opacity:.8}100%{opacity:0;transform:translate(300px,170px)}}
+.ct-star-core{transform-box:fill-box;transform-origin:center;animation:ct-twinkle var(--tw,4s) ease-in-out infinite alternate}
+.ct-halo{transform-box:fill-box;transform-origin:center;animation:ct-halo-pulse var(--hp,6s) ease-in-out infinite}
+.ct-flowline{stroke-dasharray:9 150;stroke-linecap:round;animation:ct-flow var(--fd,10s) linear infinite;pointer-events:none;opacity:.85}
+.ct-dust{transform-box:view-box;transform-origin:__CT_CX__px __CT_CY__px;animation:ct-dust-drift 260s linear infinite}
+.ct-meteor{display:none;animation:ct-meteor var(--mt,14s) linear infinite;animation-delay:var(--md,0s)}
+body.night .ct-meteor{display:block}
+.ct-motion-btn{margin-left:8px}
+.mapwrap.ct-paused *,.mapwrap.ct-paused{animation-play-state:paused!important}
+/* 经典态：流星隐藏（保持静止版式），星闪/流光/星尘为低强度动效，不改配色与布局 */
+@media (prefers-reduced-motion:reduce){
+ .ct-star-core,.ct-halo,.ct-flowline,.ct-dust,.ct-meteor{animation:none!important}
+ .ct-halo{opacity:.1}
+}
 """
+PAGE_CSS = PAGE_CSS.replace("__CT_CX__", str(int(CX))).replace("__CT_CY__", str(int(CY)))
+
+
+def _stardust(count: int = 72, seed: int = 20261221) -> str:
+    """确定性深空星尘：固定 seed 的线性同余，跨 PYTHONHASHSEED 字节一致。"""
+    dots = []
+    x = seed
+    for _ in range(count):
+        x = (1103515245 * x + 12345) & 0x7fffffff
+        cx = 14 + (x % (VB_W - 28))
+        x = (1103515245 * x + 12345) & 0x7fffffff
+        cy = 14 + (x % (VB_H - 28))
+        x = (1103515245 * x + 12345) & 0x7fffffff
+        r = 0.4 + (x % 9) / 10
+        dots.append(f'<circle cx="{cx}" cy="{cy}" r="{r:.1f}" fill="#00e5ff" opacity=".28"/>')
+    return f'<g class="ct-dust">{"".join(dots)}</g>'
 
 
 def render_html(graph: dict, warnings: list[str]) -> str:
@@ -361,42 +398,66 @@ def render_html(graph: dict, warnings: list[str]) -> str:
     s = graph["stats"]
     stars = graph["stars"]
 
+    # 背景层：确定性深空星尘（整体缓慢旋转）
+    stardust = _stardust()
+
     # 簇内连线
     spokes = "".join(
         f'<line class="spark" x1="{p["x1"]}" y1="{p["y1"]}" x2="{p["x2"]}" y2="{p["y2"]}" stroke="{p["color"]}"/>'
         for p in graph["spokes"])
 
-    # 跨簇共现连线（粗细按共现数）
-    links = "".join(
-        f'<line class="link" x1="{l["x1"]}" y1="{l["y1"]}" x2="{l["x2"]}" y2="{l["y2"]}" '
-        f'stroke="{l["color"]}" stroke-width="{min(3.2, 0.9 + l["score"] * 0.18):.1f}">'
-        f'<title>{e(l["tag"])} · 共现 {l["score"]} 条</title></line>'
-        for l in graph["links"])
+    # 跨簇共现连线（粗细按共现数）+ 叠加流光（沿边跑的光点，确定性时长）
+    link_lines, flow_lines = [], []
+    for i, l in enumerate(graph["links"]):
+        w = min(3.2, 0.9 + l["score"] * 0.18)
+        link_lines.append(
+            f'<line class="link" x1="{l["x1"]}" y1="{l["y1"]}" x2="{l["x2"]}" y2="{l["y2"]}" '
+            f'stroke="{l["color"]}" stroke-width="{w:.1f}">'
+            f'<title>{e(l["tag"])} · 共现 {l["score"]} 条</title></line>')
+        fd = 7.0 + (i % 6) * 0.9
+        flow_lines.append(
+            f'<line class="ct-flowline" x1="{l["x1"]}" y1="{l["y1"]}" x2="{l["x2"]}" y2="{l["y2"]}" '
+            f'stroke="{l["color"]}" stroke-width="{min(2.6, w + 0.6):.1f}" '
+            f'style="--fd:{fd:.1f}s;animation-delay:-{(i % 7) * 0.63:.1f}s"/>')
+    links = "".join(link_lines) + "".join(flow_lines)
 
-    # 分类簇中心
+    # 分类簇中心（halo 呼吸脉冲，参数按分类序确定性推导）
     centers = []
-    for c in graph["categories"]:
+    for i, c in enumerate(graph["categories"]):
         x, y = graph["cat_centers"][c["key"]]
         color = GROUP_COLORS.get(c["group"], "#00e5ff")
+        hp = 5.0 + (i % 4) * 0.9
         centers.append(
-            f'    <g class="cluster"><circle class="halo" cx="{x:.1f}" cy="{y:.1f}" r="26" fill="{color}"/>'
+            f'    <g class="cluster"><circle class="halo ct-halo" cx="{x:.1f}" cy="{y:.1f}" r="26" fill="{color}" '
+            f'style="--hp:{hp:.1f}s;animation-delay:-{(i % 5) * 0.72:.1f}s"/>'
             f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="{color}" opacity=".85"/>'
             f'<text x="{x:.1f}" y="{y - 12:.1f}" text-anchor="middle">{e(c["name"])}</text></g>')
     centers_html = "\n".join(centers)
 
-    # 亮星（可点击到站内项目；title 显示 stars/共现说明）
+    # 亮星（可点击到站内项目；闪烁参数按星序确定性推导，错峰呼吸）
     star_nodes = []
-    for st in stars:
+    for i, st in enumerate(stars):
         label = st["name"].split("/")[-1]
         if len(label) > 15:
             label = label[:14] + "…"
         stars_txt = f' · ★{st["stars"]}' if st.get("stars") else ""
+        tw = 3.0 + (i % 5) * 0.62
         star_nodes.append(
             f'    <a class="star" href="{e(st["url"])}" target="_blank" rel="noopener">'
-            f'<circle cx="{st["x"]}" cy="{st["y"]}" r="{st["r"]}" fill="{st["color"]}" stroke="{st["color"]}" stroke-width="1">'
+            f'<circle class="ct-star-core" cx="{st["x"]}" cy="{st["y"]}" r="{st["r"]}" fill="{st["color"]}" '
+            f'stroke="{st["color"]}" stroke-width="1" style="--tw:{tw:.2f}s;animation-delay:-{(i % 7) * 0.55:.2f}s">'
             f'<title>{e(st["name"])} · {e(st["cat_name"])}{stars_txt}</title></circle>'
             f'<text x="{st["x"] + st["r"] + 3:.1f}" y="{st["y"] + 3:.1f}">{e(label)}</text></a>')
     stars_html = "\n".join(star_nodes)
+
+    # 流星（仅赛博态显示，固定轨迹与时长，确定性）
+    meteors = (
+        f'<g class="ct-meteor" style="--mt:13s;--md:-2.4s"><line x1="120" y1="70" x2="158" y2="98" '
+        f'stroke="{GROUP_COLORS["AI 工具箱"]}" stroke-width="1.6" stroke-linecap="round"/></g>'
+        f'<g class="ct-meteor" style="--mt:19s;--md:-9.1s"><line x1="820" y1="120" x2="852" y2="143" '
+        f'stroke="{GROUP_COLORS["AI 开发与智能体"]}" stroke-width="1.4" stroke-linecap="round"/></g>'
+        f'<g class="ct-meteor" style="--mt:23s;--md:-15.6s"><line x1="430" y1="250" x2="460" y2="271" '
+        f'stroke="{GROUP_COLORS["AI 创作与发现"]}" stroke-width="1.3" stroke-linecap="round"/></g>')
 
     # 图例：分组色点 + Top 共现标签
     group_legend = "".join(
@@ -425,7 +486,7 @@ def render_html(graph: dict, warnings: list[str]) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI 版图星图 · cyberMap</title>
-<meta name="description" content="cyberMap AI 版图星图：17 个常设分类作星系簇、站内项目作亮星、标签共现作跨簇连线，构建期算好的静态关系网络图，前端零请求。">
+<meta name="description" content="cyberMap AI 版图星图：17 个常设分类作星系簇、站内项目作亮星、标签共现作跨簇连线，构建期算好的动态关系网络图（星闪/流光/星尘自转），前端零请求、可暂停。">
 <meta name="theme-color" content="#4f46e5">
 <link rel="icon" href="/favicon.ico">
 <link rel="canonical" href="{SITE_URL}/constellation/">
@@ -460,16 +521,18 @@ def render_html(graph: dict, warnings: list[str]) -> str:
   </section>
   <section class="panel" id="ct-map">
     <h2>站内关系网络</h2>
-    <p class="note">点按亮星直达项目；悬停可看名称、分类与 Star。虚线为同簇归属，实线为跨簇标签共现（越粗共现越多）。基准日 {e(s['ref_day'] or '—')}，站内 {s['sites']} 条中选出 {s['stars']} 颗代表亮星。</p>
-    <div class="mapwrap">
+    <p class="note">点按亮星直达项目；悬停可看名称、分类与 Star。虚线为同簇归属，实线为跨簇标签共现（越粗共现越多）；星闪、流光与星尘自转均为纯 CSS 动画，可暂停、遵循系统「减少动态效果」设置。基准日 {e(s['ref_day'] or '—')}，站内 {s['sites']} 条中选出 {s['stars']} 颗代表亮星。</p>
+    <div class="mapwrap" id="ctMapWrap">
       <svg viewBox="0 0 {VB_W} {VB_H}" role="img" aria-label="cyberMap 站内分类与标签共现关系星图">
+{stardust}
 {spokes}
 {links}
 {centers_html}
 {stars_html}
+{meteors}
       </svg>
     </div>
-    <div class="legend">{group_legend}</div>
+    <div class="legend">{group_legend}<button class="btn ct-motion-btn" id="ctMotionBtn" type="button" aria-pressed="false">⏸ 暂停动画</button></div>
   </section>
   <section class="panel" id="ct-tags">
     <h2>驱动连线的方向标签</h2>
@@ -500,6 +563,15 @@ def render_html(graph: dict, warnings: list[str]) -> str:
     document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';
     apply();
   }});
+  var motionBtn=document.getElementById('ctMotionBtn');
+  var mapWrap=document.getElementById('ctMapWrap');
+  if(motionBtn&&mapWrap){{
+    motionBtn.addEventListener('click',function(){{
+      var paused=mapWrap.classList.toggle('ct-paused');
+      motionBtn.textContent=paused?'▶ 继续动画':'⏸ 暂停动画';
+      motionBtn.setAttribute('aria-pressed',paused?'true':'false');
+    }});
+  }}
 }})();
 </script>
 </body>
@@ -510,7 +582,8 @@ def render_html(graph: dict, warnings: list[str]) -> str:
 # ---------------------------------------------------------------- 校验 / 写入
 def validate(graph: dict, html_text: str) -> list[str]:
     markers = ("CONSTELLATION", "AI 版图星图", "站内关系网络",
-               "驱动连线的方向标签", "旋臂概览", "口径与边界")
+               "驱动连线的方向标签", "旋臂概览", "口径与边界",
+               "ct-star-core", "ct-flowline", "ct-dust", "ctMotionBtn")
     for marker in markers:
         if marker not in html_text:
             raise ValueError(f"index.html 缺少关键内容：{marker}")
