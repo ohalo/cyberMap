@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一个模型，投机解码差 2.4 倍：Qwen4 开 / 关 DFlash2 实测（勘误版） · cyberMap 技术文章</title>
+<meta name="description" content="开 DFlash2 从 115 提到 195 tok/s，但此前口径有误，本文勘误重测。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/posts/09-dflash2-onoff/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:860px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 30px}
+.stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:14px 16px}
+.stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.fchip{padding:6px 14px;border-radius:20px;border:1px solid var(--border2);background:var(--solid);
+ font-size:12px;color:var(--soft);cursor:pointer;transition:.15s}
+.fchip:hover,.fchip.on{color:var(--accent);border-color:var(--accent);background:var(--chip)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--border);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);
+ padding:20px 22px;min-width:0;display:flex;flex-direction:column;transition:.18s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card .cat{font-family:var(--mono);font-size:10.5px;color:var(--accent2);letter-spacing:.08em}
+.card h2{font-size:17px;line-height:1.45;margin:8px 0 10px;font-weight:600}
+.card h2 a:hover{color:var(--accent)}
+.card .sum{font-size:13px;color:var(--soft);line-height:1.7;flex:1;
+ display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;
+ font-size:11px;color:var(--muted);font-family:var(--mono)}
+.card .tagx{padding:2px 8px;border:1px solid var(--border2);border-radius:10px}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:22px 24px;margin:0 0 22px}
+.article{max-width:820px}
+.article h1{font-size:29px;line-height:1.35;margin:0 0 14px;font-weight:600;letter-spacing:-.02em}
+.article .lead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);
+ font-size:12px;font-family:var(--mono);padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:8px}
+.article .lead .tagx{padding:3px 10px;border:1px solid var(--border2);border-radius:12px}
+.article .body{font-size:15px;line-height:1.85;color:var(--soft)}
+.article .body h2{font-size:21px;color:var(--text);margin:34px 0 12px;font-weight:600;
+ padding-left:12px;border-left:3px solid var(--accent)}
+.article .body h3{font-size:17px;color:var(--text);margin:24px 0 10px;font-weight:600}
+.article .body p{margin:0 0 16px}
+.article .body strong{color:var(--text)}
+.article .body blockquote{margin:16px 0;padding:12px 18px;border-left:3px solid var(--accent2);
+ background:var(--chip);border-radius:0 8px 8px 0;font-size:13px;color:var(--soft)}
+.article .body code{font-family:var(--mono);font-size:12.5px;background:var(--chip);
+ padding:2px 6px;border-radius:4px;color:var(--accent)}
+.article .body pre{background:#070d16;border:1px solid var(--border2);border-radius:8px;
+ padding:16px;overflow:auto;margin:18px 0}
+.article .body pre code{background:none;padding:0;color:#b7c9df;line-height:1.6;font-size:12px}
+.article .body ul,.article .body ol{margin:0 0 16px;padding-left:24px}
+.article .body li{margin:6px 0}
+.article .body hr{border:0;border-top:1px solid var(--border);margin:28px 0}
+.article .body .tbl{overflow:auto;margin:18px 0}
+.article .body table{width:100%;border-collapse:collapse;font-size:13px;min-width:440px}
+.article .body th,.article .body td{padding:9px 12px;border:1px solid var(--border2);text-align:left}
+.article .body th{background:var(--chip);color:var(--accent);font-family:var(--mono);font-size:12px}
+.article .body a{color:var(--accent);text-decoration:underline;word-break:break-all}
+.crumb{font-size:12px;color:var(--muted);margin-bottom:18px;font-family:var(--mono)}
+.crumb a:hover{color:var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;padding:14px 18px;border:1px solid var(--border2);border-radius:10px;
+ background:var(--solid);font-size:13px;color:var(--soft)}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager .nx{text-align:right}
+.cta{margin-top:26px;padding:18px 20px;border:1px solid var(--border);border-radius:10px;
+ background:var(--chip);font-size:13px;color:var(--soft);line-height:1.8}
+.cta a{color:var(--accent);text-decoration:underline}
+.foot{color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:34px;padding:26px 0 50px}
+.empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}
+ .article .body{font-size:14px}.pager a{min-width:100%}}
+/* ---- 设计稿 05 号板：技术文章赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-ps-design-only{display:none!important}
+body.night .dy-ps-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .hero h1,.body.night .article h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(28px,3.4vw,44px);letter-spacing:-.02em}
+body.night .stat,body.night section.panel,body.night .card{border-radius:3px;border-color:#12303f}
+body.night .stat b{font-family:"CM Orbitron",sans-serif;font-weight:900}
+body.night .card h2,body.night .article .body h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .card .cat,body.night .card .meta,body.night .crumb,body.night .article .lead{font-family:"CM Mono",monospace}
+body.night .fchip{border-radius:2px;font-family:var(--mono)}
+body.night .article .body{border-left-color:#12303f}
+body.night .article .body th{font-family:"CM Mono",monospace}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="dyPsHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // ARTICLE · 加速实测 · 10 MIN · 2026-12-13</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+<a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/" class="">首页</a><a href="/daily/" class="">每日速递</a><a href="/rank/" class="">插件榜</a><a href="/data/" class="">开放数据</a><a href="/recipes/" class="">配方库</a><a href="/compare/" class="">对比矩阵</a><a href="/picker/" class="">选型罗盘</a><a href="/timeline/" class="">采纳时间线</a><a href="/coverage/" class="">版图缺口雷达</a><a href="/constellation/" class="">AI 版图星图</a><a href="/uptime/" class="">可用性账本</a><a href="/posts/" class="is-active">技术文章</a><a href="/tools/" class="">自研工具</a><a href="/learn/" class="">学习中心</a><a href="/about/" class="">关于</a></nav>
+<div class="spacer"></div>
+<span class="cm-u-util">
+  <a class="btn" href="/posts/">全部文章</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+</span>
+</header>
+<div class="wrap">
+<section class="article">
+<div class="crumb"><a href="/">首页</a> / <a href="/posts/">技术文章</a> / 加速实测 / 同一个模型，投机解码差 2.4 倍：Qwen4 开 / 关 DFlash2 实测（勘误版）</div>
+<h1>同一个模型，投机解码差 2.4 倍：Qwen4 开 / 关 DFlash2 实测（勘误版）</h1>
+<div class="lead"><span>2026-12-13</span><span>· 加速实测</span><span>· 10 min read</span><span class="tagx">Qwen4</span><span class="tagx">DFlash2</span><span class="tagx">投机解码</span><span class="tagx">勘误</span></div>
+<div class="body">
+<blockquote><strong>勘误说明</strong>：本文早期版本标题为《Qwen4 vs Flash-Next：同一个引擎，速度差一倍》。核查发现，那版把「Qwen4 关掉投机解码的 base 模式」误标成了「Qwen3.8-Flash-Next」。sinter 日志显示，被标为 Flash-Next 的那次运行，加载的仍是 <code>~/Models/Qwen4-35B-A3B-4bit-text</code>，模型配置为 <code>qwen4_moe</code>；真正的 Flash-Next 4bit 权重约 104 GiB（Ollama 标 105 GB / Rapid-MLX 标 ~104 GB / 本地索引 111.5 GB 十进制 ≈ 103.9 GiB，22 分片），本机当时只下载了 12GB，从未加载。本文用原始日志、实测记录和公开模型卡重做了数据与结论。给读者添麻烦了。</blockquote>
+<blockquote>实测环境：Mac Studio M3 Ultra（60 核 GPU / 256GB 统一内存）· sinter 0.30.1 · Metal 4 · KV-int8<br>测试日期：2026-12-10（当前服务端已升级至 v0.31.1，文末附现值）</blockquote>
+<h2>结论先行</h2>
+<p><strong>同一个模型、同一个引擎，只改一个开关：开 DFlash2 投机解码 215 tok/s，关掉后 90.2 tok/s，差约 2.4 倍。</strong></p>
+<ul><li>这是<strong>投机解码的收益</strong>，不是某个模型&quot;天生快一倍&quot;。</li><li>早期版本把慢的那一侧写成 Flash-Next，是标签错误；两次跑的都是 Qwen4-35B-A3B。</li><li>选模型的正确顺序应该是：先看引擎有没有把投机解码头接上，再看参数量和量化。</li></ul>
+<h2>一、实验到底做了什么</h2>
+<p>两次运行都由 <code>daemon_start.py</code> 启动，权重目录和模型配置完全相同：</p>
+<div class="tbl"><table><thead><tr><th>项目</th><th>快的一侧</th><th>慢的一侧</th></tr></thead><tbody><tr><td>权重目录</td><td><code>~/Models/Qwen4-35B-A3B-4bit-text</code></td><td>同左</td></tr><tr><td>sinter 识别的架构</td><td><code>qwen4_moe</code>（40 层 / H=2048 / E=256 top-8+1 / PLE=[1]）</td><td>同左</td></tr><tr><td>对外 model id</td><td><code>qwen4</code></td><td>当时误填为 <code>qwen3.8-flash-next:125b-mlx</code></td></tr><tr><td>启动模式</td><td><code>start dflash</code>（<code>--dflash ~/Models/Qwen4-Dflash2 --kv-int8</code>）</td><td><code>start base</code>（<code>--no-speculative</code>）</td></tr><tr><td>实际加载权重</td><td>20.290 GB</td><td>19.750 GB</td></tr></tbody></table></div>
+<p>关键点：<strong><code>--model-id</code> 只是对外的名字，不会更换权重文件。</strong> 这就是上一版文章出错的根源——看到返回体里写着 flash-next，就当成换了模型。核查日志（第 1018–1021 行）后确认，那次启动用的仍是 Qwen4 权重。</p>
+<h2>二、实测数据（统一口径）</h2>
+<div class="tbl"><table><thead><tr><th>维度</th><th>Qwen4 + DFlash2（开投机解码）</th><th>Qwen4 base（关投机解码）</th></tr></thead><tbody><tr><td>JSON decode（bench 口径）</td><td><strong>215 tok/s</strong></td><td>90.2 tok/s</td></tr><tr><td>客户端实测平均</td><td><strong>180 tok/s</strong></td><td>74.1 tok/s</td></tr><tr><td>缓存命中率</td><td>99%</td><td>99%</td></tr><tr><td>TTFT（缓存命中时）</td><td>~178 ms</td><td>~193 ms</td></tr><tr><td>Drafter</td><td>有，DFlash2（block=8）</td><td>无</td></tr><tr><td>Drafter 目录大小</td><td>754 MB（本机实测；官方 BF16 版 790 MB / 3.95 亿参数）</td><td>—</td></tr></tbody></table></div>
+<p>同一口径下：215 ÷ 90.2 ≈ <strong>2.38 倍</strong>，180 ÷ 74.1 ≈ <strong>2.43 倍</strong>。上一版用「单请求 176」对比「JSON 90.2」，口径不一致，而且把差距说成&quot;一倍&quot;，都在这里更正。</p>
+<p>两个数字要提醒：</p>
+<ul><li><strong>99% 缓存命中是 warm 条件</strong>，TTFT 百毫秒级不代表冷启动。长上下文冷预填是秒级到分钟级，另一篇重测里有详细数据。</li><li><strong>215 tok/s 是特定测试口径下的峰值</strong>。12-12 用固定 400 词散文、256 token 上限重测，纯生成是 158.1 tok/s。任务类型、输出长度、接受率一变，数字就会变。</li><li><strong>178/193ms 的 TTFT 是缓存命中下的值</strong>，不能当成通用首字延迟。冷请求在 12-12 重测里是 318ms（sinter）/160ms（oMLX）。</li></ul>
+<h2>三、为什么关掉 drafter 就慢</h2>
+<p>投机解码的逻辑很简单：让一个小的草稿头先一次猜出一串 token，大模型再并行验证；验证通过的部分直接一次性输出。关掉它，就只能一个 token 一个 token 地串行解码。DFlash2 官方规格是<strong>一次并行给 8 个草稿 token，验证宽度 8</strong>，草稿头 5 层、3.95 亿参数（BF16 版约 790 MB），官方在 GSM8K 贪心解码下报平均接受长度 5.8——和本机目录 754MB、block=8 的实测配置对得上。</p>
+<p>所以这 2.4 倍不是&quot;某个模型的魔法&quot;，而是<strong>同一套权重在两种解码策略下的差</strong>。oMLX 用的 MTP 是 Qwen4 自带的 2B 预测层（每步猜 3 个，与 DFlash2 是两条不同的加速路径）；原理相近，收益取决于草稿接受率和任务类型。作为外部参照，第三方在 PPU 单卡上测到 DFlash2 比不开投机解码快 2.6 倍（328 vs 124 tok/s），和本机 2.4 倍同一量级。</p>
+<p>顺带纠正上一版的一句话：「换任何引擎都一样慢」没有依据。同系列实测中，同模型在 oMLX+MTP 上是 115.6→135 tok/s，Ollama nvfp4 是 70 tok/s。本次结论只在 sinter 上成立，不能跨引擎外推。</p>
+<h2>四、&quot;base 模式不出乱码&quot;也要打折扣</h2>
+<p>上一版说慢的一侧&quot;temp=0 下无乱码&quot;，还给了个机制解释。原始记录其实只写到：短问答里「再见」重复了 12 次，但<strong>没有出现 <code>ta .</code> 这类碎片</strong>，并且明确注明「长文本 / agent 回合未测」。</p>
+<p>而且碎片乱码的成因后来查清了：是 <strong>DFlash2 的 draft token 污染了循环检测器</strong>，让正常短回答被误判为退化循环（12-08 的隔离实验，2×2 四种组合）。解法是 v0.30.1 的服务端 <code>--frequency-penalty 0.1</code>，它独立于 temperature 生效。这是投机解码路径的问题，不是 base 模式独有的&quot;能力&quot;。</p>
+<p>结论：base 模式在这组短问答里表现干净，但没有长文本和 agent 数据支撑，不能当成通用优势。</p>
+<h2>五、怎么选</h2>
+<div class="tbl"><table><thead><tr><th>场景</th><th>建议</th></tr></thead><tbody><tr><td>追速度、长文本 / Agent</td><td>开 DFlash2：实测 180–215 tok/s（v0.30.1 口径）</td></tr><tr><td>只想少踩投机解码相关的坑、短问答为主</td><td>base 模式可用，但慢约 2.4 倍</td></tr><tr><td>想跨引擎比较</td><td>别用本文数字，先看模型 + 量化 + 任务 + 冷热状态四要素</td></tr></tbody></table></div>
+<h2>六、当前生效配置（2026-12-13 核对）</h2>
+<pre><code>服务端   sinter v0.31.1，--max-seq 1048576（允许接收，不等于正确工作）
+模型 ID  qwen4
+端点     http://127.0.0.1:8089/v1/chat/completions
+主模型   ~/Models/Qwen4-35B-A3B-4bit-text   （目录 29GB，加载权重 20.29GB）
+drafter  ~/Models/Qwen4-Dflash2              （目录 754MB，block=8）
+防重复   --frequency-penalty 0.1
+客户端   maxInputTokens=204800 / maxOutputTokens=16384
+         （WorkBuddy ~/.workbuddy/models.json、DSH cordis.patch.yml 均已同步）</code></pre>
+<p>启动命令：</p>
+<pre><code>cd ~/workspace/sinter &amp;&amp; SINTER_NO_PROXY=1 python3 daemon_start.py start dflash</code></pre>
+<p><strong>当前服务状态</strong>：核查时（2026-12-13 10:1x）8089 端口无监听，<code>/health</code> 与 <code>/v1/models</code> 均连接被拒，服务<strong>未运行</strong>；上面是已固化的配置值，不是运行中实测。要启动需手动执行文末命令（开机自启 plist 仍在备份目录里未恢复）。</p>
+<p>v0.31.1 修了长上下文的 QSA off-by-one：原始记录里 113K（prompt 97,892）和 227K（196,588）needle 均 HIT，200K 客户端 needle 与工具调用均 PASS；但同样约 303K 的两次测试一次 MISS、一次 HIT，仍是概率边界。本文的速度数字来自 v0.30.1，短生成口径基本不变，长上下文结论请以 v0.31.1 重测为准。</p>
+<p>补充一个和 Flash-Next 有关的公开事实，避免再被名字误导：Flash-Next 官方是 <strong>125B 总参 / 6B 激活、额外 51B N-gram 嵌入表、原生 256K 上下文（YaRN 可扩 1M）</strong>，确实支持 <code>reasoning_effort</code> 和图片/视频输入。它是 Qwen4 架构的先导预览，不是Qwen4 的&quot;低配版&quot;或&quot;旧版&quot;；这些特性与本次对比无关，但足以说明——把 19.8GB 的加载量安在它头上是错的。</p>
+<h2>结语</h2>
+<p>上一版文章把&quot;改了 model id&quot;当成&quot;换了模型&quot;，这是本次最值得记下来的教训：<strong>跑分之前先确认加载的权重，而不是只看 API 返回的模型名。</strong></p>
+<p>跑分数字脱离「模型 + 量化 + 任务类型 + 冷热状态」四要素，几乎没有可比性；再补一条：<strong>还要确认到底跑的是谁。</strong></p>
+<hr>
+<p><em>完整实测记录、日志行号与勘误清单见 cyberMap（<a href="https://cybermap.halo26812.eu.org/）。" target="_blank" rel="noopener">https://cybermap.halo26812.eu.org/）。</a></em></p>
+</div>
+<div class="pager"><a href="/posts/08-qwen4-four-engines/">← 上一篇：Qwen4 四大引擎实测：70 到 215 tok/s 差在哪</a><a class="nx" href="/posts/10-llama-cpp-49gb-correction/">下一篇：llama.cpp 内存会涨到 49GB？先把数据的出处讲清楚 →</a></div>
+<div class="cta">这篇实测的完整数据与配置模板、以及每天新收录的 AI 项目与验证回执，都在 cyberMap：<a href="/daily/">每日速递</a> · <a href="/data/">开放数据</a> · <a href="/learn/">学习中心</a></div>
+</section>
+<section class="foot">技术文章为原创实测，结论与数据可复算；与每日速递的收录流水、开放数据的结构化目录彼此独立。</section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';apply();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac Studio 跑 95B 大模型：实测 77 tok/s · cyberMap 技术文章</title>
+<meta name="description" content="95B MoE 模型在 M3 Ultra 上跑出稳定 70~77 tok/s，官方原生零补丁。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/posts/15-nemochonk-95b/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:860px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 30px}
+.stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:14px 16px}
+.stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.fchip{padding:6px 14px;border-radius:20px;border:1px solid var(--border2);background:var(--solid);
+ font-size:12px;color:var(--soft);cursor:pointer;transition:.15s}
+.fchip:hover,.fchip.on{color:var(--accent);border-color:var(--accent);background:var(--chip)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--border);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);
+ padding:20px 22px;min-width:0;display:flex;flex-direction:column;transition:.18s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card .cat{font-family:var(--mono);font-size:10.5px;color:var(--accent2);letter-spacing:.08em}
+.card h2{font-size:17px;line-height:1.45;margin:8px 0 10px;font-weight:600}
+.card h2 a:hover{color:var(--accent)}
+.card .sum{font-size:13px;color:var(--soft);line-height:1.7;flex:1;
+ display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;
+ font-size:11px;color:var(--muted);font-family:var(--mono)}
+.card .tagx{padding:2px 8px;border:1px solid var(--border2);border-radius:10px}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:22px 24px;margin:0 0 22px}
+.article{max-width:820px}
+.article h1{font-size:29px;line-height:1.35;margin:0 0 14px;font-weight:600;letter-spacing:-.02em}
+.article .lead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);
+ font-size:12px;font-family:var(--mono);padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:8px}
+.article .lead .tagx{padding:3px 10px;border:1px solid var(--border2);border-radius:12px}
+.article .body{font-size:15px;line-height:1.85;color:var(--soft)}
+.article .body h2{font-size:21px;color:var(--text);margin:34px 0 12px;font-weight:600;
+ padding-left:12px;border-left:3px solid var(--accent)}
+.article .body h3{font-size:17px;color:var(--text);margin:24px 0 10px;font-weight:600}
+.article .body p{margin:0 0 16px}
+.article .body strong{color:var(--text)}
+.article .body blockquote{margin:16px 0;padding:12px 18px;border-left:3px solid var(--accent2);
+ background:var(--chip);border-radius:0 8px 8px 0;font-size:13px;color:var(--soft)}
+.article .body code{font-family:var(--mono);font-size:12.5px;background:var(--chip);
+ padding:2px 6px;border-radius:4px;color:var(--accent)}
+.article .body pre{background:#070d16;border:1px solid var(--border2);border-radius:8px;
+ padding:16px;overflow:auto;margin:18px 0}
+.article .body pre code{background:none;padding:0;color:#b7c9df;line-height:1.6;font-size:12px}
+.article .body ul,.article .body ol{margin:0 0 16px;padding-left:24px}
+.article .body li{margin:6px 0}
+.article .body hr{border:0;border-top:1px solid var(--border);margin:28px 0}
+.article .body .tbl{overflow:auto;margin:18px 0}
+.article .body table{width:100%;border-collapse:collapse;font-size:13px;min-width:440px}
+.article .body th,.article .body td{padding:9px 12px;border:1px solid var(--border2);text-align:left}
+.article .body th{background:var(--chip);color:var(--accent);font-family:var(--mono);font-size:12px}
+.article .body a{color:var(--accent);text-decoration:underline;word-break:break-all}
+.crumb{font-size:12px;color:var(--muted);margin-bottom:18px;font-family:var(--mono)}
+.crumb a:hover{color:var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;padding:14px 18px;border:1px solid var(--border2);border-radius:10px;
+ background:var(--solid);font-size:13px;color:var(--soft)}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager .nx{text-align:right}
+.cta{margin-top:26px;padding:18px 20px;border:1px solid var(--border);border-radius:10px;
+ background:var(--chip);font-size:13px;color:var(--soft);line-height:1.8}
+.cta a{color:var(--accent);text-decoration:underline}
+.foot{color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:34px;padding:26px 0 50px}
+.empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}
+ .article .body{font-size:14px}.pager a{min-width:100%}}
+/* ---- 设计稿 05 号板：技术文章赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-ps-design-only{display:none!important}
+body.night .dy-ps-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .hero h1,.body.night .article h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(28px,3.4vw,44px);letter-spacing:-.02em}
+body.night .stat,body.night section.panel,body.night .card{border-radius:3px;border-color:#12303f}
+body.night .stat b{font-family:"CM Orbitron",sans-serif;font-weight:900}
+body.night .card h2,body.night .article .body h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .card .cat,body.night .card .meta,body.night .crumb,body.night .article .lead{font-family:"CM Mono",monospace}
+body.night .fchip{border-radius:2px;font-family:var(--mono)}
+body.night .article .body{border-left-color:#12303f}
+body.night .article .body th{font-family:"CM Mono",monospace}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="dyPsHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // ARTICLE · 本地部署 · 9 MIN · 2026-12-20</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+<a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/" class="">首页</a><a href="/daily/" class="">每日速递</a><a href="/rank/" class="">插件榜</a><a href="/data/" class="">开放数据</a><a href="/recipes/" class="">配方库</a><a href="/compare/" class="">对比矩阵</a><a href="/picker/" class="">选型罗盘</a><a href="/timeline/" class="">采纳时间线</a><a href="/coverage/" class="">版图缺口雷达</a><a href="/constellation/" class="">AI 版图星图</a><a href="/uptime/" class="">可用性账本</a><a href="/posts/" class="is-active">技术文章</a><a href="/tools/" class="">自研工具</a><a href="/learn/" class="">学习中心</a><a href="/about/" class="">关于</a></nav>
+<div class="spacer"></div>
+<span class="cm-u-util">
+  <a class="btn" href="/posts/">全部文章</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+</span>
+</header>
+<div class="wrap">
+<section class="article">
+<div class="crumb"><a href="/">首页</a> / <a href="/posts/">技术文章</a> / 本地部署 / Mac Studio 跑 95B 大模型：实测 77 tok/s</div>
+<h1>Mac Studio 跑 95B 大模型：实测 77 tok/s</h1>
+<div class="lead"><span>2026-12-20</span><span>· 本地部署</span><span>· 9 min read</span><span class="tagx">NemoChonk</span><span class="tagx">95B</span><span class="tagx">oMLX</span><span class="tagx">Mac Studio</span><span class="tagx">MoE</span></div>
+<div class="body">
+<p>Mistral 放出了 NemoChonk-Nano-95B-A7B-Preview：95B 总参数、7B 激活的 MoE，主打长上下文和推理。手上的机器是 Mac Studio M3 Ultra + 256GB 统一内存——理论上装得下，但「装得下」和「跑得顺」之间，隔了整整一天的实验。</p>
+<p>这篇记录全过程：走过的弯路、踩过的坑，以及最后那条真正干净的路。先说结论。</p>
+<h2>结论先行</h2>
+<ul><li><strong>能跑，而且不慢</strong>。Mac Studio M3 Ultra（256GB）跑 NemoChonk 95B 的 4bit 量化版，官方原生 + Lightning MTP 实测稳定 <strong>70~77 tok/s</strong>，短输出可到 87+，日常问答和推理完全够用。</li><li><strong>别走 Splash 引擎</strong>。它不支持这个模型家族，这是引擎层的硬限制，不是配置问题。</li><li><strong>最优解是 oMLX 0.8.7 + 官方 oQ4e-mtp 权重</strong>：原生识别、原生 MTP、零补丁。</li><li>我在 0.8.6rc2 上用第三方补丁跑通过，但 0.8.7 出来后全部推翻重来——这个教训值得单独写一笔。</li></ul>
+<h2>一、为什么是这对组合</h2>
+<p>Mac Studio M3 Ultra 跑大模型的核心优势不是算力，而是 <strong>256GB 统一内存 + 约 546GB/s 内存带宽</strong>。95B 模型 4bit 量化后约 58GB，权重能全部驻留内存，不需要像小内存机器那样来回 swap。这是 Mac 相对同价位 PC 真正吃得下的地方。</p>
+<p>NemoChonk Nano 是 95B 总参数、7B 激活的 MoE，官方给的就是 MXFP4 精度的 safetensors。但要在 MLX 生态里跑，需要专门的量化格式——<code>mlx-community</code> 的 <strong>oQ4e-mtp</strong> 版本是官方适配的那个。</p>
+<h2>二、第一道墙：Splash 引擎跑不了</h2>
+<p>oMLX 有个 Splash 投机解码引擎，官方数据能给 Qwen 系列大幅提速。我最初的计划很自然：<strong>Splash + NemoChonk 4bit</strong>。</p>
+<p>查完文档发现这条路根本不通。Splash 是「围绕模型打造」的引擎——每个支持的模型家族都配一个专门训练的草稿模型 + 针对该架构预编译的 Metal kernel。官方只支持 7 个家族：</p>
+<ul><li>Qwen4-35B-A3B / Qwen3.8-27B / Qwen3.6-35B-A3B / Qwen3.5-122B-A10B</li><li>Qwen3.8-Flash-Next / Flint / Inkling-2-Mini</li></ul>
+<p>没有 Mistral，没有 NemoChonk。三重证据：文档支持清单没有、二进制里搜不到 <code>mistral</code>/<code>nemochonk</code> 符号、oMLX 内置 <code>mlx_lm</code> 也没有对应模块。</p>
+<p>这里有个特别容易误判的点：<strong>Splash 说「支持 MXFP4 权重」不等于「支持任意 MXFP4 模型」</strong>。前者是指已支持的架构可以用 MXFP4 格式，架构本身不在列表就是不行。</p>
+<h2>三、绕路：第三方补丁跑通了</h2>
+<p>既然 Splash 不行，就退回 oMLX 原生 MLX 引擎。当时的 0.8.6rc2 不认识 NemoChonk，需要打补丁。</p>
+<p>找到社区两个分支：<code>dsif2012/mlx-lm@add-nemochonk</code> 和 <code>dsif2012/omlx@feat/nemochonk-support</code>，配 sh0wie 的 Q4-MLX 权重（49GB）。这一路踩了三个坑：</p>
+<ul><li><strong>模型实现用错</strong>：mlx-lm 的简版实现没有 <code>mtp</code> 字段，MTP 不生效；必须用 oMLX 的完整模型实现注册。</li><li><strong>API 版本差异</strong>：本机 mlx_lm 偏旧，缺 <code>mlx_lm.layers.*</code>，得新建一层兼容 shim。</li><li><strong>缺 chat template</strong>：仓库只有 <code>tekken.json</code>，API 直接报 400，补了 V15 <code>tokenizer_config.json</code> 才通。</li></ul>
+<p>跑是跑通了，17×23=391 正确，MTP 也显示 active。但代价很实在：改动了 <code>.app</code> 内部文件，oMLX 一升级就被冲掉，每次都得重打补丁。属于「能用，但不干净」。</p>
+<h2>四、峰回路转：0.8.7 官方原生支持</h2>
+<p>就在我以为要长期维护补丁时，oMLX 升到 <strong>0.8.7</strong>，官方原生支持了 NemoChonk（<code>model_type = mistral_large5</code>），还带 Lightning MTP。更巧的是，新版本正好修了补丁版踩过的两个坑（hot-cache-only 长 prompt 内存、<code>reasoning_effort</code> 映射）。</p>
+<p>于是全部推翻重来，改走官方路线：</p>
+<ul><li>升级 oMLX 0.8.7（build 4352，官方签名 + 公证）</li><li>换官方权重 <code>mlx-community/NemoChonk-Nano-95B-A7B-Preview-oQ4e-mtp</code>（58.44GB，12 分片）</li><li>删掉第三方权重和注入的补丁</li></ul>
+<p>日志确认：<code>mistral_large5 detected as mlx-vlm native text model</code>、<code>Lightning MTP (model_type=mistral_large5, active)</code>、<code>VLMBatchedEngine loaded</code>——全部原生，零补丁。</p>
+<p>升级本身有个坑值得单独说：<strong>从 DMG 安装 app 必须用 <code>ditto</code>，不能用 <code>cp -R</code></strong>。后者会丢掉签名元数据，Gatekeeper 直接拒绝启动，报 <code>code object is not signed at all</code>。这个坑隐蔽在「复制文件」这种看起来完全正常的操作里。</p>
+<h2>五、实测：速度到底怎么样</h2>
+<div class="tbl"><table><thead><tr><th>方案</th><th>权重</th><th>实测速度</th></tr></thead><tbody><tr><td>第三方补丁（0.8.6rc2）</td><td>sh0wie Q4-MLX，49GB</td><td>14~19 tok/s</td></tr><tr><td>官方原生（0.8.7）</td><td>mlx-community oQ4e-mtp，58.44GB</td><td><strong>70~77 tok/s</strong></td></tr></tbody></table></div>
+<p>正确性验证：17×23=391、125×8=1000、中文问答、精确指令 <code>HELLO_OQ_MTP_OK</code> 全部通过。</p>
+<p>官方原生方案的速度是个惊喜。5 次连续测量稳定在 <strong>71~77 tok/s</strong>（客户端口径），oMLX 服务端日志记的纯生成速度是 <strong>76~77 tok/s</strong>，短输出（16 token）那次甚至到 <strong>87.5 tok/s</strong>。背后是 Lightning MTP 在起作用——日志显示每轮 cycle 平均吐 1.8~1.9 个 token，draft 接受率约 58%。</p>
+<p>这里必须坦白一个我自己的测量教训：最早我用流式响应的 <strong>chunk 数</strong>当 token 数统计，得出「12 tok/s」的错误结论。实际上 MTP 一次 emit 会打包多个 token，chunk ≠ token。换成 <code>usage.completion_tokens</code> 的正确口径、并等机器上其它模型跑完后再测，才得到上面这个真实数字。<strong>测速时口径错了，结论会错得离谱。</strong></p>
+<p>对比社区参考的 81~95 tok/s（M4/M5 Max + Splash 专用 kernel），M3 Ultra 这个成绩已经很接近——考虑到这是通用 MLX 引擎而非专用 kernel，相当不错。日常对话几乎无感延迟，长文本生成也不再需要耐心等待。</p>
+<h2>六、踩坑清单</h2>
+<div class="tbl"><table><thead><tr><th>坑</th><th>现象</th><th>解法</th></tr></thead><tbody><tr><td>Splash 不支持 NemoChonk</td><td>引擎拒绝加载</td><td>走 oMLX 原生 MLX 引擎</td></tr><tr><td><code>cp -R</code> 装 app</td><td>Gatekeeper 拒绝启动</td><td>用 <code>ditto</code> 从 DMG 拷贝</td></tr><tr><td>官方只认自己的权重</td><td><code>Model type nemochonk not supported</code></td><td>用 <code>mistral_large5</code> + oQ4e-mtp 权重</td></tr><tr><td>并发加载大模型</td><td>撞内存限制、服务端重启</td><td>测试串行，一次加载一个</td></tr><tr><td>删权重后幽灵条目</td><td><code>/v1/models</code> 仍列旧模型</td><td>清 <code>stats.json</code> 的 <code>per_model</code> 并重启</td></tr><tr><td>thinking 吃满 token</td><td>正文被 <code>[THINK]</code> 挤空</td><td><code>max_tokens</code> 留足余量</td></tr></tbody></table></div>
+<h2>结语</h2>
+<p>一句话总结：<strong>在 Mac Studio 上跑 95B 大模型，硬件早就不是瓶颈，生态适配才是。</strong> 这次从第三方补丁绕回官方原生，最大的教训是——折腾第三方方案之前，先看一眼官方版本更新了没有。</p>
+<p>如果你也想在家用 Mac 本地跑大模型，我的建议很直接：优先等官方原生支持，别急着打补丁。省下来的时间，比那点提早跑通的成就感值钱得多。</p>
+<hr>
+<p><em>实践环境：Mac Studio M3 Ultra（256GB 统一内存）/ macOS 27.2.1 / oMLX 0.8.7 / 2026-12-19</em></p>
+</div>
+<div class="pager"><a href="/posts/14-chips-compare/">← 上一篇：AI 芯片三兄弟④：GPU、TPU、LPU 一张表看懂</a><a class="nx" href="/posts/16-muse-glimmer-local/">下一篇：Mac Studio 本地跑 Muse Glimmer 1.5：30B 多模态模型实测 →</a></div>
+<div class="cta">这篇实测的完整数据与配置模板、以及每天新收录的 AI 项目与验证回执，都在 cyberMap：<a href="/daily/">每日速递</a> · <a href="/data/">开放数据</a> · <a href="/learn/">学习中心</a></div>
+</section>
+<section class="foot">技术文章为原创实测，结论与数据可复算；与每日速递的收录流水、开放数据的结构化目录彼此独立。</section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';apply();
+  });
+})();
+</script>
+</body>
+</html>

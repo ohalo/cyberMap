@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac Studio 本地跑 Muse Glimmer 1.5：30B 多模态模型实测 · cyberMap 技术文章</title>
+<meta name="description" content="30B 多模态模型实测 48 tok/s，67K 长上下文全命中，图片理解过关。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/posts/16-muse-glimmer-local/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:860px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 30px}
+.stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:14px 16px}
+.stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.fchip{padding:6px 14px;border-radius:20px;border:1px solid var(--border2);background:var(--solid);
+ font-size:12px;color:var(--soft);cursor:pointer;transition:.15s}
+.fchip:hover,.fchip.on{color:var(--accent);border-color:var(--accent);background:var(--chip)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--border);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);
+ padding:20px 22px;min-width:0;display:flex;flex-direction:column;transition:.18s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card .cat{font-family:var(--mono);font-size:10.5px;color:var(--accent2);letter-spacing:.08em}
+.card h2{font-size:17px;line-height:1.45;margin:8px 0 10px;font-weight:600}
+.card h2 a:hover{color:var(--accent)}
+.card .sum{font-size:13px;color:var(--soft);line-height:1.7;flex:1;
+ display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;
+ font-size:11px;color:var(--muted);font-family:var(--mono)}
+.card .tagx{padding:2px 8px;border:1px solid var(--border2);border-radius:10px}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:22px 24px;margin:0 0 22px}
+.article{max-width:820px}
+.article h1{font-size:29px;line-height:1.35;margin:0 0 14px;font-weight:600;letter-spacing:-.02em}
+.article .lead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);
+ font-size:12px;font-family:var(--mono);padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:8px}
+.article .lead .tagx{padding:3px 10px;border:1px solid var(--border2);border-radius:12px}
+.article .body{font-size:15px;line-height:1.85;color:var(--soft)}
+.article .body h2{font-size:21px;color:var(--text);margin:34px 0 12px;font-weight:600;
+ padding-left:12px;border-left:3px solid var(--accent)}
+.article .body h3{font-size:17px;color:var(--text);margin:24px 0 10px;font-weight:600}
+.article .body p{margin:0 0 16px}
+.article .body strong{color:var(--text)}
+.article .body blockquote{margin:16px 0;padding:12px 18px;border-left:3px solid var(--accent2);
+ background:var(--chip);border-radius:0 8px 8px 0;font-size:13px;color:var(--soft)}
+.article .body code{font-family:var(--mono);font-size:12.5px;background:var(--chip);
+ padding:2px 6px;border-radius:4px;color:var(--accent)}
+.article .body pre{background:#070d16;border:1px solid var(--border2);border-radius:8px;
+ padding:16px;overflow:auto;margin:18px 0}
+.article .body pre code{background:none;padding:0;color:#b7c9df;line-height:1.6;font-size:12px}
+.article .body ul,.article .body ol{margin:0 0 16px;padding-left:24px}
+.article .body li{margin:6px 0}
+.article .body hr{border:0;border-top:1px solid var(--border);margin:28px 0}
+.article .body .tbl{overflow:auto;margin:18px 0}
+.article .body table{width:100%;border-collapse:collapse;font-size:13px;min-width:440px}
+.article .body th,.article .body td{padding:9px 12px;border:1px solid var(--border2);text-align:left}
+.article .body th{background:var(--chip);color:var(--accent);font-family:var(--mono);font-size:12px}
+.article .body a{color:var(--accent);text-decoration:underline;word-break:break-all}
+.crumb{font-size:12px;color:var(--muted);margin-bottom:18px;font-family:var(--mono)}
+.crumb a:hover{color:var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;padding:14px 18px;border:1px solid var(--border2);border-radius:10px;
+ background:var(--solid);font-size:13px;color:var(--soft)}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager .nx{text-align:right}
+.cta{margin-top:26px;padding:18px 20px;border:1px solid var(--border);border-radius:10px;
+ background:var(--chip);font-size:13px;color:var(--soft);line-height:1.8}
+.cta a{color:var(--accent);text-decoration:underline}
+.foot{color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:34px;padding:26px 0 50px}
+.empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}
+ .article .body{font-size:14px}.pager a{min-width:100%}}
+/* ---- 设计稿 05 号板：技术文章赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-ps-design-only{display:none!important}
+body.night .dy-ps-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .hero h1,.body.night .article h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(28px,3.4vw,44px);letter-spacing:-.02em}
+body.night .stat,body.night section.panel,body.night .card{border-radius:3px;border-color:#12303f}
+body.night .stat b{font-family:"CM Orbitron",sans-serif;font-weight:900}
+body.night .card h2,body.night .article .body h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .card .cat,body.night .card .meta,body.night .crumb,body.night .article .lead{font-family:"CM Mono",monospace}
+body.night .fchip{border-radius:2px;font-family:var(--mono)}
+body.night .article .body{border-left-color:#12303f}
+body.night .article .body th{font-family:"CM Mono",monospace}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="dyPsHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // ARTICLE · 本地部署 · 7 MIN · 2026-12-21</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+<a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/" class="">首页</a><a href="/daily/" class="">每日速递</a><a href="/rank/" class="">插件榜</a><a href="/data/" class="">开放数据</a><a href="/recipes/" class="">配方库</a><a href="/compare/" class="">对比矩阵</a><a href="/picker/" class="">选型罗盘</a><a href="/timeline/" class="">采纳时间线</a><a href="/coverage/" class="">版图缺口雷达</a><a href="/constellation/" class="">AI 版图星图</a><a href="/uptime/" class="">可用性账本</a><a href="/posts/" class="is-active">技术文章</a><a href="/tools/" class="">自研工具</a><a href="/learn/" class="">学习中心</a><a href="/about/" class="">关于</a></nav>
+<div class="spacer"></div>
+<span class="cm-u-util">
+  <a class="btn" href="/posts/">全部文章</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+</span>
+</header>
+<div class="wrap">
+<section class="article">
+<div class="crumb"><a href="/">首页</a> / <a href="/posts/">技术文章</a> / 本地部署 / Mac Studio 本地跑 Muse Glimmer 1.5：30B 多模态模型实测</div>
+<h1>Mac Studio 本地跑 Muse Glimmer 1.5：30B 多模态模型实测</h1>
+<div class="lead"><span>2026-12-21</span><span>· 本地部署</span><span>· 7 min read</span><span class="tagx">Muse Glimmer</span><span class="tagx">多模态</span><span class="tagx">DFlash2</span><span class="tagx">Mac Studio</span><span class="tagx">INT4</span></div>
+<div class="body">
+<p>Meta 在 2026 年 12 月放出了 Muse Glimmer 1.5。29.6B 参数、原生支持图片和视频、上下文标称 1M+、Apache 2.0 协议——这几个关键词放在一起，对本地部署的人吸引力很大。</p>
+<p>我在一台 Mac Studio M3 Ultra（256GB 统一内存）上把它装起来跑了一遍。结论先说：<strong>INT4 量化版在 oMLX 下能稳定跑到 48 tok/s，长上下文到 67K token 的 needle 测试全部命中，图片理解也过关</strong>。但安装过程中有几个&quot;多出来的东西&quot;和一篇没写清楚的坑，值得单独讲。</p>
+<h2>一、这台机器装了什么</h2>
+<p>先看最终落地文件，加起来约 23GB：</p>
+<div class="tbl"><table><thead><tr><th>组件</th><th>大小</th><th>角色</th></tr></thead><tbody><tr><td>Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf</td><td>15 GB</td><td>主模型，实际推理的就是它</td></tr><tr><td>mmproj-Muse-Glimmer-1.5-30B-INT4.gguf</td><td>1.5 GB</td><td>视觉编码器，让模型能&quot;看图&quot;</td></tr><tr><td>Muse-Glimmer-1.5-30B-assistant</td><td>5.1 GB</td><td>DFlash2 草稿模型，投机解码加速用</td></tr><tr><td>Muse-Glimmer-1.5-30B-tokenizer</td><td>27 MB</td><td>分词器与聊天模板，没有权重</td></tr></tbody></table></div>
+<p>第一眼看到 assistant、tokenizer 也各自占一个&quot;模型条目&quot;，很容易以为装重复了。其实不是——<strong>真正对话时只有一个主模型在服务</strong>，其余三个是配套件：</p>
+<ul><li>tokenizer 只有词表和 <code>chat_template.jinja</code>，负责把文字切成 token、决定对话格式；</li><li>assistant 是个 5 层的草稿网络，先快速&quot;猜&quot;出后面几个 token，再交给主模型一次性验证，猜对就省掉逐字计算；</li><li>mmproj 是视觉投影层，纯文本对话时根本不会加载。</li></ul>
+<p>统计文件也印证了这一点：161 次请求全部记在主模型名下，其余三个没有独立调用记录。</p>
+<h2>二、DFlash2：一个必须存在的&quot;配角&quot;</h2>
+<p>这里有个容易踩的坑。Muse Glimmer 1.5 走 Splash 引擎时，<strong>草稿模型不是可选项，是启动硬依赖</strong>。少一个符合要求的草稿，请求直接返回 409：</p>
+<pre><code>Splash needs the Muse-Glimmer-1.5-30B DFlash2 draft
+(meta-models/Muse-Glimmer-1.5-30B-assistant) in a model directory</code></pre>
+<p>我一开始还下了另一个 GGUF 格式的草稿模型 <code>Muse-Glimmer-1.5-GGUF-dflash-int4</code>（1.7GB），结果它永远激活不了。查了引擎源码才明白：挑选草稿时只读候选目录下的 <code>config.json</code>，要求四个字段全对——<code>architectures</code> 含 DFlash2DraftModel、<code>hidden_size</code> 6656、<code>vocab_size</code> 202048、<code>num_target_layers</code> 52。oMLX 为那个 GGUF 生成的配置里偏偏缺了前两个关键字段，四项挂两项，直接被跳过。</p>
+<p>所以最终保留的是官方的 BF16 草稿模型目录。那个 1.7GB 的 GGUF 版已经清掉——它和 assistant 是同一个草稿的不同格式拷贝，但在这套引擎下就是死重。</p>
+<p>一句话：<strong>装 Muse Glimmer 1.5，别只下主模型 GGUF，官方的 assistant 草稿目录必须一起下，否则启动就报错。</strong></p>
+<h2>三、实测：速度与长上下文</h2>
+<p>测试口径说明：速度用服务端 <code>usage.completion_tokens</code> 字段，而不是数流式 chunk——投机解码一次 emit 多个 token，chunk 数不等于 token 数，这是很多人测速测错的原因。所有请求关闭 thinking（<code>enable_thinking: false</code>），避免推理 token 干扰输出统计。</p>
+<h3>3.1 生成速度</h3>
+<p>连续三次 512 token 中文长文本生成：</p>
+<div class="tbl"><table><thead><tr><th>次数</th><th>生成 token</th><th>耗时</th><th>速度</th></tr></thead><tbody><tr><td>1</td><td>512</td><td>10.69s</td><td>47.9 tok/s</td></tr><tr><td>2</td><td>512</td><td>10.52s</td><td>48.66 tok/s</td></tr><tr><td>3</td><td>512</td><td>10.59s</td><td>48.35 tok/s</td></tr></tbody></table></div>
+<p>均值 <strong>48.3 tok/s</strong>。首 token 延迟 0.12–0.24s，体感上几乎是秒回。冷启动第一次加载模型约 20.9s，之后都在缓存里。</p>
+<p>这个速度对 30B 稠密模型来说相当能打。原因在于 INT4 量化 + 投机解码的组合：草稿模型先猜，主模型批量验证，把逐 token 的串行瓶颈打散了。</p>
+<h3>3.2 长上下文 needle</h3>
+<p>用随机验证码插在文档 55% 位置，测三档长度：</p>
+<div class="tbl"><table><thead><tr><th>上下文长度</th><th>验证码</th><th>结果</th><th>首 token 延迟</th></tr></thead><tbody><tr><td>~16K token</td><td>8 位随机串</td><td>命中</td><td>33.2s</td></tr><tr><td>~33K token</td><td>同上</td><td>命中</td><td>69.4s</td></tr><tr><td>~67K token</td><td>同上</td><td>命中</td><td>135.5s</td></tr></tbody></table></div>
+<p>三档全部命中，模型确实能在长文档里准确捞针。但要诚实说明两点：</p>
+<ol><li>官方标称 1M+ 上下文，我这次只验证到 67K token，更长的没有实测，不替它背书；</li><li>长上下文的代价在 prefill——67K token 的首 token 要等 135 秒。这是纯计算量决定的，跟量化无关。真要用长文档，得把客户端超时调到 3 分钟以上。</li></ol>
+<h3>3.3 图片理解</h3>
+<p>丢了一张带文字的封面图进去，模型准确读出了标题、副标题和作者行，连&quot;勘误版&quot;这种小字都没漏。视觉链路（mmproj + 主模型）工作正常。</p>
+<h2>四、值得注意的几个细节</h2>
+<p><strong>默认开 thinking。</strong> 不关的话，简单问题也会先吐一大段推理过程，128 token 的输出上限全被推理吃掉，真正答案一个字没有。调用时记得显式传 <code>enable_thinking: false</code>。</p>
+<p><strong>INT4 而非 NVFP4。</strong> 官方提供两套量化：NVFP4 面向 Blackwell 等带原生 FP4 张量核的硬件；INT4（INT4 权重 / INT8 激活）面向有原生 INT8 运算的硬件，Apple M5+ 神经网络引擎正是目标之一。我这台 M3 Ultra 走 INT4 这套，属于官方推荐路径。</p>
+<p><strong>模型体量。</strong> 30B 稠密模型 + 视觉编码器，INT4 量化后主权重 15GB，加上草稿和视觉塔共约 23GB。256GB 统一内存的机器毫无压力；如果是 32GB 或 64GB 内存的 Mac，加载会有困难，建议先算清楚内存余量。</p>
+<h2>五、结论</h2>
+<p>Muse Glimmer 1.5 在 Mac Studio 上的本地部署是<strong>可用且好用</strong>的：</p>
+<ul><li>安装不复杂，但必须把 assistant 草稿一起装，否则 Splash 引擎拒绝启动；</li><li>48 tok/s 的生成速度，对 30B 多模态模型而言是实用级；</li><li>67K token 内的长上下文检索稳定，超过这段没实测，谨慎对待 1M 标称；</li><li>图片理解过关，视觉链路即插即用。</li></ul>
+<p>Apache 2.0 协议也友好，想本地跑一个能看图、能写代码、上下文够长的模型，这套组合值得放进候选清单。</p>
+<hr>
+<p><em>测试环境：Mac Studio M3 Ultra / 256GB 统一内存 / oMLX 0.8.7 / Muse-Glimmer-1.5-30B-INT4-Q4_K，数据为 2026-12-21 本地实测。</em></p>
+</div>
+<div class="pager"><a href="/posts/15-nemochonk-95b/">← 上一篇：Mac Studio 跑 95B 大模型：实测 77 tok/s</a><a class="nx" href="/posts/17-dsh-memory/">下一篇：AI 长期记忆：DSH 双插件组合技 →</a></div>
+<div class="cta">这篇实测的完整数据与配置模板、以及每天新收录的 AI 项目与验证回执，都在 cyberMap：<a href="/daily/">每日速递</a> · <a href="/data/">开放数据</a> · <a href="/learn/">学习中心</a></div>
+</section>
+<section class="foot">技术文章为原创实测，结论与数据可复算；与每日速递的收录流水、开放数据的结构化目录彼此独立。</section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';apply();
+  });
+})();
+</script>
+</body>
+</html>
