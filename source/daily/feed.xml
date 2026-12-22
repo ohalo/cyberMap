@@ -6,8 +6,23 @@
     <description>cyberMap 每日核验收录的 AI 站点（开源项目、工具官网、模型框架、教程博客等），每天一期。</description>
     <language>zh-CN</language>
     <generator>cybermap-daily/build_daily.py</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 11:30:15 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:17:37 +0800</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>每日 AI 速递 · 2026-12-22（8 个站点）</title>
+      <link>https://cybermap.halo26812.eu.org/daily/#day-2026-12-22</link>
+      <guid isPermaLink="true">https://cybermap.halo26812.eu.org/daily/#day-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+      <description>sai2fast/zword［编程与开发］为 AI 智能体打造的逆向工程引擎，数秒反编译整个二进制，答案可回溯原始字节，内置原生 MCP 服务器。 — https://github.com/sai2fast/zword
+papapitufo/atlas［编程与开发］Claude Code 插件，把代码库画成层层嵌套的架构框图并按 git 历史标出改动，帮助人与智能体先理解再编辑。 — https://github.com/papapitufo/atlas
+truefoundry/trueforge［智能体与自动化］TrueFoundry 开源的智能体运行层（agent harness），把大模型接入 MCP 工具、技能、沙箱与人工审批，变成可上线的生产级智能体。 — https://github.com/truefoundry/trueforge
+CodeBendKit/codeseek［RAG 与知识库］Rust 编写的代码智能命令行工具，为 AI 编程智能体构建调用图与稠密+稀疏混合语义检索索引，可作原生 MCP 工具。 — https://github.com/CodeBendKit/codeseek
+hejingzhouai/geminidock［智能体框架］把 macOS 本机 Gemini.app 任务模式变成纯后台零弹窗的 CLI 与 MCP 子代理，供 Codex、Claude Code、Cursor 直接调用。 — https://github.com/hejingzhouai/geminidock
+lymvista/DeskDive［智能体框架］Rust 编写的开源桌面控制智能体，OpenAI Skydive 的开源替代，支持三平台、可接任意模型并自带 MCP 服务器。 — https://github.com/lymvista/DeskDive
+okf-memory/okf-agent-memory［智能体框架］面向 AI 编程智能体的 Git 原生持久化记忆，实现 Google OKF 规范，300µs 级 BM25 检索与嵌入式 MCP 服务器。 — https://github.com/okf-memory/okf-agent-memory
+boracomet/go-anything［智能体框架］把应用逐步迁移到 Go 的智能体技能与 CLI，每一步都与原始实现 FFI 对照校验，支持 12 种源语言。 — https://github.com/boracomet/go-anything</description>
+      <category>AI</category>
+    </item>
     <item>
       <title>每日 AI 速递 · 2026-12-21（10 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/daily/#day-2026-12-21</link>

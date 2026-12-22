@@ -19,7 +19,7 @@
       "name": "视频与音频"
     },
     {
-      "count": 39,
+      "count": 41,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 35,
+      "count": 36,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -55,13 +55,13 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 57,
+      "count": 58,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 122,
+      "count": 126,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 477,
-    "sites": 507,
-    "verified": 341
+    "sites": 515,
+    "verified": 349
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 174,
+      "count": 177,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 284,
+      "count": 289,
       "name": "模型与开源"
     },
     {
@@ -2590,6 +2590,99 @@
     {
       "category": "aiCode",
       "category_name": "编程与开发",
+      "date": "2026-12-22",
+      "description": "为 AI 智能体打造的逆向工程引擎，数秒反编译整个二进制，答案可回溯原始字节，内置原生 MCP 服务器。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "sai2fast/zword",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/5c548928143db8903ab9/",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/sai2fast/zword",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-22T09:16:35+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:35+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-21T23:51:46Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 15,
+            "created_at": "2026-12-07",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 4829,
+            "velocity": 322
+          },
+          "stars": 4829,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 4829
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-22",
+      "description": "Claude Code 插件，把代码库画成层层嵌套的架构框图并按 git 历史标出改动，帮助人与智能体先理解再编辑。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "papapitufo/atlas",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/8e7ca33363c4582a864f/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/papapitufo/atlas",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-22T09:16:41+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:41+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-19T20:29:53Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 15,
+            "created_at": "2026-12-07",
+            "label": "正常",
+            "level": "steady",
+            "stars": 955,
+            "velocity": 64
+          },
+          "stars": 955,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 955
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
       "date": "2026-12-21",
       "description": "AWS Labs 开源的多智能体编排工具，用隔离的 tmux 会话协调 Claude Code、Codex 等编码 CLI 并行协作。",
       "group": "AI 工具箱",
@@ -4658,6 +4751,55 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-22",
+      "description": "TrueFoundry 开源的智能体运行层（agent harness），把大模型接入 MCP 工具、技能、沙箱与人工审批，变成可上线的生产级智能体。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "truefoundry/trueforge",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/eba74d5dd071e74ef92a/",
+      "tags": [
+        "MCP",
+        "技能生态"
+      ],
+      "url": "https://github.com/truefoundry/trueforge",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-22T09:16:42+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:42+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-21T18:40:11Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 152,
+            "created_at": "2026-07-23",
+            "label": "正常",
+            "level": "steady",
+            "stars": 7368,
+            "velocity": 48
+          },
+          "stars": 7368,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 7368
+      }
     },
     {
       "category": "aiAgent",
@@ -10084,6 +10226,57 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-22",
+      "description": "Rust 编写的代码智能命令行工具，为 AI 编程智能体构建调用图与稠密+稀疏混合语义检索索引，可作原生 MCP 工具。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "CodeBendKit/codeseek",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/cddc3a261f387c6e87be/",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/CodeBendKit/codeseek",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-22T09:16:38+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "embedding"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:38+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-11-16T08:29:31Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 202,
+            "created_at": "2026-06-03",
+            "label": "正常",
+            "level": "steady",
+            "stars": 727,
+            "velocity": 4
+          },
+          "stars": 727,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 727
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-21",
       "description": "融合向量检索、知识图谱与交叉编码重排的混合 RAG 系统，支持文档解析、表格理解与带引用问答。",
       "group": "模型与开源",
@@ -12655,6 +12848,202 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-22",
+      "description": "把 macOS 本机 Gemini.app 任务模式变成纯后台零弹窗的 CLI 与 MCP 子代理，供 Codex、Claude Code、Cursor 直接调用。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "hejingzhouai/geminidock",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e7d18234154393b948b2/",
+      "tags": [
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-22T09:16:31+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:31+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-21T10:46:02Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 10,
+            "created_at": "2026-12-12",
+            "label": "正常",
+            "level": "steady",
+            "stars": 956,
+            "velocity": 96
+          },
+          "stars": 956,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 956
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-22",
+      "description": "Rust 编写的开源桌面控制智能体，OpenAI Skydive 的开源替代，支持三平台、可接任意模型并自带 MCP 服务器。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "lymvista/DeskDive",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/4834e1d182a3930a903a/",
+      "tags": [
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/lymvista/DeskDive",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-22T09:16:32+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "agent",
+            "ollama",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:32+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-21T18:32:11Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 7,
+            "created_at": "2026-12-15",
+            "label": "星速异常",
+            "level": "spike",
+            "stars": 4987,
+            "velocity": 712
+          },
+          "stars": 4987,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 4987
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-22",
+      "description": "面向 AI 编程智能体的 Git 原生持久化记忆，实现 Google OKF 规范，300µs 级 BM25 检索与嵌入式 MCP 服务器。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "okf-memory/okf-agent-memory",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/35b5314526c4f8d1a268/",
+      "tags": [
+        "RAG 检索",
+        "记忆",
+        "MCP"
+      ],
+      "url": "https://github.com/okf-memory/okf-agent-memory",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-22T09:16:37+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:37+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-10T20:45:29Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 108,
+            "created_at": "2026-09-05",
+            "label": "正常",
+            "level": "steady",
+            "stars": 903,
+            "velocity": 8
+          },
+          "stars": 903,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 903
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-22",
+      "description": "把应用逐步迁移到 Go 的智能体技能与 CLI，每一步都与原始实现 FFI 对照校验，支持 12 种源语言。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "boracomet/go-anything",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/a9d3a9d38f3e704cb317/",
+      "tags": [
+        "技能生态",
+        "代码开发"
+      ],
+      "url": "https://github.com/boracomet/go-anything",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-22T09:16:40+08:00",
+        "date": "2026-12-22",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-22T09:16:40+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-22T01:12:31Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 20,
+            "created_at": "2026-12-02",
+            "label": "正常",
+            "level": "steady",
+            "stars": 533,
+            "velocity": 27
+          },
+          "stars": 533,
+          "verdict": "pass",
+          "verified_date": "2026-12-22"
+        },
+        "stars": 533
+      }
     },
     {
       "category": "agentFrameworks",

@@ -896,6 +896,50 @@
         }
       ],
       "review": 2
+    },
+    "2026-12-22": {
+      "added": 8,
+      "checked": 17,
+      "fail": 6,
+      "pass": 10,
+      "rejected": [
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/NVlabs/nanolize",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/HyunSeob/droidpod",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/mirabase/mirabase",
+          "verdict": "fail"
+        },
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+          "verdict": "review"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/gogoymh/ontology-anything",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "verdict": "fail"
+        }
+      ],
+      "review": 1
     }
   },
   "evidence": {
@@ -2519,6 +2563,32 @@
       "title": "Autonomous Hacking Agent for Red Team",
       "verdict": "pass"
     },
+    "github.com/boracomet/go-anything": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:40+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-22T01:12:31Z",
+      "star_velocity": {
+        "age_days": 20,
+        "created_at": "2026-12-02",
+        "label": "正常",
+        "level": "steady",
+        "stars": 533,
+        "velocity": 27
+      },
+      "stars": 533,
+      "title": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and ",
+      "verdict": "pass"
+    },
     "github.com/browser-use/browser-use": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -3008,6 +3078,34 @@
       },
       "stars": 74846,
       "title": "GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/codebendkit/codeseek": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "embedding"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:38+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-16T08:29:31Z",
+      "star_velocity": {
+        "age_days": 202,
+        "created_at": "2026-06-03",
+        "label": "正常",
+        "level": "steady",
+        "stars": 727,
+        "velocity": 4
+      },
+      "stars": 727,
+      "title": "Rust-powered code intelligence CLI for AI coding agents. Builds call graphs and hybrid semantic search indexes (Dense + Sparse + RRF + Reranker) across 7 languages. Ships as native",
       "verdict": "pass"
     },
     "github.com/codewhale-hq/codewhale": {
@@ -4196,6 +4294,31 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/facebookresearch/universal-brain": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:36+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-15T18:54:33Z",
+      "star_velocity": {
+        "age_days": 13,
+        "created_at": "2026-12-09",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 1789,
+        "velocity": 138
+      },
+      "stars": 1789,
+      "title": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "verdict": "pass"
+    },
     "github.com/fareedkhan-dev/kimi-k3-in-c": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -5063,24 +5186,24 @@
         "agent",
         "claude"
       ],
-      "channel": "web+api",
-      "channel_label": "网页实探 + API 元数据",
-      "channel_mode": null,
-      "checked_at": "2026-12-14T09:06:10+08:00",
-      "date": "2026-12-14",
-      "http_status": 200,
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:31+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-13T10:12:03Z",
+      "pushed_at": "2026-12-21T10:46:02Z",
       "star_velocity": {
-        "age_days": 2,
+        "age_days": 10,
         "created_at": "2026-12-12",
-        "label": "涨星偏快",
-        "level": "rapid",
-        "stars": 685,
-        "velocity": 342
+        "label": "正常",
+        "level": "steady",
+        "stars": 956,
+        "velocity": 96
       },
-      "stars": 685,
-      "title": "GitHub - hejingzhouai/geminidock: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a ze",
+      "stars": 956,
+      "title": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via M",
       "verdict": "pass"
     },
     "github.com/heygen-com/hyperframes": {
@@ -6869,6 +6992,33 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/lymvista/deskdive": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "ollama",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:32+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-21T18:32:11Z",
+      "star_velocity": {
+        "age_days": 7,
+        "created_at": "2026-12-15",
+        "label": "星速异常",
+        "level": "spike",
+        "stars": 4987,
+        "velocity": 712
+      },
+      "stars": 4987,
+      "title": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "verdict": "pass"
+    },
     "github.com/lyonzin/knowledge-rag": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -7533,21 +7683,21 @@
       ],
       "channel": "github-api",
       "channel_label": "API 元数据核验",
-      "channel_mode": null,
-      "checked_at": "2026-12-17T09:07:58+08:00",
-      "date": "2026-12-17",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:33+08:00",
+      "date": "2026-12-22",
       "http_status": 0,
       "license": "MIT",
       "pushed_at": "2026-12-15T18:33:23Z",
       "star_velocity": {
-        "age_days": 12,
+        "age_days": 17,
         "created_at": "2026-12-05",
         "label": "涨星偏快",
         "level": "rapid",
-        "stars": 3287,
-        "velocity": 274
+        "stars": 3401,
+        "velocity": 200
       },
-      "stars": 3287,
+      "stars": 3401,
       "title": "",
       "verdict": "pass"
     },
@@ -8803,6 +8953,33 @@
       "title": "GitHub - obra/superpowers: An agentic skills framework &amp; software development methodology that works. · GitHub",
       "verdict": "pass"
     },
+    "github.com/okf-memory/okf-agent-memory": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:37+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-10T20:45:29Z",
+      "star_velocity": {
+        "age_days": 108,
+        "created_at": "2026-09-05",
+        "label": "正常",
+        "level": "steady",
+        "stars": 903,
+        "velocity": 8
+      },
+      "stars": 903,
+      "title": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token b",
+      "verdict": "pass"
+    },
     "github.com/oldcircle/geo-sleuth": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -9383,6 +9560,31 @@
       },
       "stars": 111801,
       "title": "GitHub - Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API ",
+      "verdict": "pass"
+    },
+    "github.com/papapitufo/atlas": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:41+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T20:29:53Z",
+      "star_velocity": {
+        "age_days": 15,
+        "created_at": "2026-12-07",
+        "label": "正常",
+        "level": "steady",
+        "stars": 955,
+        "velocity": 64
+      },
+      "stars": 955,
+      "title": "Claude Code plugin: see a codebase as nested boxes, and what changed",
       "verdict": "pass"
     },
     "github.com/paperclipai/paperclip": {
@@ -10132,22 +10334,22 @@
       ],
       "channel": "github-api",
       "channel_label": "API 元数据核验",
-      "channel_mode": null,
-      "checked_at": "2026-12-17T09:08:13+08:00",
-      "date": "2026-12-17",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:35+08:00",
+      "date": "2026-12-22",
       "http_status": 0,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-16T00:51:10Z",
+      "pushed_at": "2026-12-21T23:51:46Z",
       "star_velocity": {
-        "age_days": 10,
+        "age_days": 15,
         "created_at": "2026-12-07",
         "label": "涨星偏快",
         "level": "rapid",
-        "stars": 3157,
-        "velocity": 316
+        "stars": 4829,
+        "velocity": 322
       },
-      "stars": 3157,
-      "title": "",
+      "stars": 4829,
+      "title": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "verdict": "pass"
     },
     "github.com/sansan0/trendradar": {
@@ -11374,6 +11576,33 @@
       },
       "stars": 1940,
       "title": "GitHub - trpc-group/trpc-agent-go: A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability. · GitHu",
+      "verdict": "pass"
+    },
+    "github.com/truefoundry/trueforge": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-22T09:16:42+08:00",
+      "date": "2026-12-22",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-21T18:40:11Z",
+      "star_velocity": {
+        "age_days": 152,
+        "created_at": "2026-07-23",
+        "label": "正常",
+        "level": "steady",
+        "stars": 7368,
+        "velocity": 48
+      },
+      "stars": 7368,
+      "title": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
       "verdict": "pass"
     },
     "github.com/truffle-ai/dexto": {
@@ -13383,13 +13612,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 348,
-    "checked": 593,
-    "days": 39,
-    "fail": 72,
-    "pass": 483,
-    "review": 38,
-    "verified_sites": 461
+    "added": 356,
+    "checked": 610,
+    "days": 40,
+    "fail": 78,
+    "pass": 493,
+    "review": 39,
+    "verified_sites": 468
   },
   "warnings": []
 }
