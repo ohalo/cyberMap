@@ -170,6 +170,14 @@ def build_matrix(payload: dict) -> dict:
                              r["count"], r["key"]))
     hungry = [r for r in rows if r["level"] == "hungry"]
     watch = [r for r in rows if r["level"] == "watch"]
+    # 今日命中饥饿分类数（2026-12-23 上线）：以基准日 ref_day（站内最新收录日）
+    # 为「今日」，统计当日新增条目中落入当前饥饿分类的数量与分类名。
+    # 用 ref_day 而非 date.today() 保证幂等；只搬运站内既有日期与分类，零新增探测。
+    hungry_keys = {r["key"] for r in hungry}
+    today_sites = [s for s in sites if parse_day(s.get("date")) == ref_day]
+    today_hits = [s for s in today_sites if s["category"] in hungry_keys]
+    today_hit_cats = sorted({s["category"] for s in today_hits})
+
     stats = {
         "categories": len(categories), "sites": len(sites),
         "ref_day": ref_day.isoformat(), "window_start": window_start.isoformat(),
@@ -179,6 +187,9 @@ def build_matrix(payload: dict) -> dict:
         "coverage_all": (sum(r["verified"] for r in rows) / len(sites)) if sites else 0.0,
         "down_all": sum(r["health_down"] for r in rows),
         "tags": len(top_tags),
+        "today_date": ref_day.isoformat(), "today_added": len(today_sites),
+        "today_hungry_hits": len(today_hits),
+        "today_hungry_categories": today_hit_cats,
     }
     return {"stats": stats, "rows": rows, "top_tags": top_tags,
             "hungry": hungry, "watch": watch}
@@ -392,6 +403,11 @@ def render_html(series: dict, warnings: list[str]) -> str:
         tiles.append('<div class="tile"><h3>暂无饥饿分类</h3><p>17 个常设分类近 30 天都有新增且证据覆盖达标。</p></div>')
 
     watch_names = "、".join(e(r["name"]) for r in series["watch"]) or "无"
+    hit_names = "、".join(e(n) for n in s["today_hungry_categories"]) or "无"
+    today_hit_html = (
+        f'    <p class="note" id="cv-today-hits">今日回喂回执（{e(s["today_date"])}）：'
+        f'当日新增 {s["today_added"]} 条，命中饥饿分类 <b>{s["today_hungry_hits"]}</b> 条'
+        f'（{hit_names}）。发现阶段按饥饿分类形态与方向标签双加权检索，命中候选仍须逐条 verify pass。</p>')
     warn_html = (f'<p class="note">数据降级提示：{e("；".join(warnings))}</p>'
                  if warnings else "")
 
@@ -410,7 +426,7 @@ def render_html(series: dict, warnings: list[str]) -> str:
 <style>{PAGE_CSS}</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
 </head>
 <body>
-<div class="cm-hudbar cm-design-only dy-cv-design-only cm-u-hud cm-u-only" id="dyCvHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.12</span><span class="cm-hudbar-metrics">LAT 27.4ms · SECTION 09 // COVERAGE RADAR · {s['categories']} SECTORS · {s['hungry']} STARVING · {s['coverage_all']*100:.0f}% VERIFIED · {s['down_all']} DOWN</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<div class="cm-hudbar cm-design-only dy-cv-design-only cm-u-hud cm-u-only" id="dyCvHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.12</span><span class="cm-hudbar-metrics">LAT 27.4ms · SECTION 09 // COVERAGE RADAR · {s['categories']} SECTORS · {s['hungry']} STARVING · {s['coverage_all']*100:.0f}% VERIFIED · {s['down_all']} DOWN · TODAY HITS {s['today_hungry_hits']}</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="top navbar user-info-navbar cm-u-nav">
   <div class="brand">cyberMap / coverage</div>
   {UNIFIED_BRAND}
@@ -444,6 +460,7 @@ def render_html(series: dict, warnings: list[str]) -> str:
   </section>
   <section class="panel" id="cv-hungry">
     <h2>饥饿分类与下一轮方向建议</h2>
+{today_hit_html}
     <p class="note">沉寂 = 近 {s['window_days']} 天零新增且最近收录距今 ≥ {STALE_DAYS} 天（含从未按新流程标注日期的老分类）；稀薄 = 条目 ≤ {THIN_COUNT}；健康退化 = 失效 ≥ {DOWN_MIN} 条且占比 ≥ {DOWN_RATIO*100:.0f}%。「证据待补」（验证覆盖率 &lt; {LOW_VERIFY*100:.0f}%，本轮 {s['evidence_gap']} 个）是独立质量维度，<b>不单独判定该补站点</b>——老条目没有验证证据不等于方向该放弃。方向建议只对比站内已有标签分布，<b>不是新发现或已验证的项目</b>，实际收录仍须逐条走 verify。观察名单：{watch_names}。</p>
     <div class="tiles">
 {chr(10).join(tiles)}
@@ -484,11 +501,11 @@ def render_html(series: dict, warnings: list[str]) -> str:
 # ---------------------------------------------------------------- 校验 / 写入
 def validate(series: dict, html_text: str) -> list[str]:
     markers = ("COVERAGE RADAR", "版图缺口雷达", "分类覆盖矩阵",
-               "饥饿分类与下一轮方向建议", "方向空白热力图", "口径与边界")
+               "饥饿分类与下一轮方向建议", "今日回喂回执", "方向空白热力图", "口径与边界")
     for marker in markers:
         if marker not in html_text:
             raise ValueError(f"index.html 缺少关键内容：{marker}")
-    for anchor in ("cv-matrix", "cv-hungry", "cv-tags", "cv-method"):
+    for anchor in ("cv-matrix", "cv-hungry", "cv-today-hits", "cv-tags", "cv-method"):
         if f'id="{anchor}"' not in html_text:
             raise ValueError(f"index.html 缺少锚点 {anchor}")
     if html_text.count('<tr class="hungry">') != len(series["hungry"]):
@@ -498,7 +515,8 @@ def validate(series: dict, html_text: str) -> list[str]:
     return [f"schema={SCHEMA}", f"categories={series['stats']['categories']}",
             f"hungry={series['stats']['hungry']}",
             f"stale={series['stats']['stale']}",
-            f"tags={series['stats']['tags']}"]
+            f"tags={series['stats']['tags']}",
+            f"today_hits={series['stats']['today_hungry_hits']}"]
 
 
 def atomic_write(path: Path, text: str) -> None:

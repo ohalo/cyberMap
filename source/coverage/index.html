@@ -130,7 +130,7 @@ body.night .hcell{border-radius:1px}
 </style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
 </head>
 <body>
-<div class="cm-hudbar cm-design-only dy-cv-design-only cm-u-hud cm-u-only" id="dyCvHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.12</span><span class="cm-hudbar-metrics">LAT 27.4ms · SECTION 09 // COVERAGE RADAR · 17 SECTORS · 5 STARVING · 68% VERIFIED · 0 DOWN</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<div class="cm-hudbar cm-design-only dy-cv-design-only cm-u-hud cm-u-only" id="dyCvHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.12</span><span class="cm-hudbar-metrics">LAT 27.4ms · SECTION 09 // COVERAGE RADAR · 17 SECTORS · 5 STARVING · 68% VERIFIED · 0 DOWN · TODAY HITS 0</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="top navbar user-info-navbar cm-u-nav">
   <div class="brand">cyberMap / coverage</div>
   <a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
@@ -180,6 +180,7 @@ body.night .hcell{border-radius:1px}
   </section>
   <section class="panel" id="cv-hungry">
     <h2>饥饿分类与下一轮方向建议</h2>
+    <p class="note" id="cv-today-hits">今日回喂回执（2026-12-23）：当日新增 10 条，命中饥饿分类 <b>0</b> 条（无）。发现阶段按饥饿分类形态与方向标签双加权检索，命中候选仍须逐条 verify pass。</p>
     <p class="note">沉寂 = 近 30 天零新增且最近收录距今 ≥ 21 天（含从未按新流程标注日期的老分类）；稀薄 = 条目 ≤ 5；健康退化 = 失效 ≥ 2 条且占比 ≥ 30%。「证据待补」（验证覆盖率 &lt; 30%，本轮 4 个）是独立质量维度，<b>不单独判定该补站点</b>——老条目没有验证证据不等于方向该放弃。方向建议只对比站内已有标签分布，<b>不是新发现或已验证的项目</b>，实际收录仍须逐条走 verify。观察名单：无。</p>
     <div class="tiles">
       <div class="tile hungry"><h3>我的博客 <span class="group-name">myBlog</span></h3><p>站点与常用 · 最近收录 —，健康 ok/down/未验/未检 = 1/0/0/0。</p><div class="chips"><span class="bad">沉寂</span><span class="warn">稀薄</span><span class="cat">1 条</span><span>近 30 天 +0</span><span>验证 0%</span></div><ul class="gaps"><li>站点自留分类，不产出补站建议。</li></ul></div>
