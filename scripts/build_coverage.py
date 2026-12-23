@@ -68,6 +68,7 @@ TOP_TAGS = 8             # 方向空白热力图取全站 Top 8 标签
 SUGGEST_TAGS = 3         # 每个饥饿分类最多给 3 条方向建议
 FALLBACK_TAG = "AI 应用"  # infer_tags 兜底标签，不代表真实方向
 SELF_CATEGORIES = {"myBlog"}  # 站点自留页，不产出「补站点」方向建议
+STATUS_REL = Path.home() / ".workbuddy/skills/cybermap-daily/state/reports/daily-status.json"
 
 CM_HEX = ('<svg viewBox="0 0 32 32" aria-hidden="true">'
           '<path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/>'
@@ -80,6 +81,30 @@ def parse_day(value) -> date | None:
         return date.fromisoformat(str(value)[:10])
     except (TypeError, ValueError):
         return None
+
+
+def priority_receipt(ref_day: date) -> dict:
+    """读取当日执行状态里的「候选优先级回执」（只读、可选、零新增探测）。
+
+    方案②的诚实度量：verify 阶段标注 pass 候选中 suggested.category 命中当前
+    饥饿分类的条目，add 阶段记录其中实际收录数。按 ref_day 匹配日期而不是
+    date.today()，保证不同日期重跑同一份数据字节一致；状态文件缺失时优雅降级。
+    """
+    default = {"available": False, "candidates": 0, "added": 0,
+               "candidate_names": [], "added_names": []}
+    try:
+        data = json.loads(STATUS_REL.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+    if data.get("date") != ref_day.isoformat():
+        return default
+    return {
+        "available": True,
+        "candidates": int(data.get("hungry_priority_candidates", 0) or 0),
+        "added": int(data.get("hungry_priority_added", 0) or 0),
+        "candidate_names": list(data.get("hungry_priority_candidate_names") or []),
+        "added_names": list(data.get("hungry_priority_added_names") or []),
+    }
 
 
 def build_matrix(payload: dict) -> dict:
@@ -177,6 +202,7 @@ def build_matrix(payload: dict) -> dict:
     today_sites = [s for s in sites if parse_day(s.get("date")) == ref_day]
     today_hits = [s for s in today_sites if s["category"] in hungry_keys]
     today_hit_cats = sorted({s["category"] for s in today_hits})
+    priority = priority_receipt(ref_day)
 
     stats = {
         "categories": len(categories), "sites": len(sites),
@@ -190,9 +216,11 @@ def build_matrix(payload: dict) -> dict:
         "today_date": ref_day.isoformat(), "today_added": len(today_sites),
         "today_hungry_hits": len(today_hits),
         "today_hungry_categories": today_hit_cats,
+        "priority_candidates": priority["candidates"],
+        "priority_added": priority["added"],
     }
     return {"stats": stats, "rows": rows, "top_tags": top_tags,
-            "hungry": hungry, "watch": watch}
+            "hungry": hungry, "watch": watch, "priority": priority}
 
 
 # ---------------------------------------------------------------- 页面渲染
@@ -404,10 +432,20 @@ def render_html(series: dict, warnings: list[str]) -> str:
 
     watch_names = "、".join(e(r["name"]) for r in series["watch"]) or "无"
     hit_names = "、".join(e(n) for n in s["today_hungry_categories"]) or "无"
+    pr = series["priority"]
+    if pr["available"]:
+        pr_cands = "、".join(e(n) for n in pr["candidate_names"]) or "无"
+        pr_added = "、".join(e(n) for n in pr["added_names"]) or "无"
+        pr_text = (f'候选优先级回执：当日 pass 候选中 suggested.category 命中当前饥饿分类 '
+                   f'<b>{pr["candidates"]}</b> 条（{pr_cands}），实际收录 <b>{pr["added"]}</b> 条'
+                   f'（{pr_added}）；仅在同等合格条件下优先，不降低 verify pass 标准。')
+    else:
+        pr_text = "候选优先级回执：暂无当日 verify 报告，不对未见证据作断言。"
     today_hit_html = (
         f'    <p class="note" id="cv-today-hits">今日回喂回执（{e(s["today_date"])}）：'
         f'当日新增 {s["today_added"]} 条，命中饥饿分类 <b>{s["today_hungry_hits"]}</b> 条'
-        f'（{hit_names}）。发现阶段按饥饿分类形态与方向标签双加权检索，命中候选仍须逐条 verify pass。</p>')
+        f'（{hit_names}）。发现阶段按饥饿分类形态与方向标签双加权检索，命中候选仍须逐条 verify pass。</p>\n'
+        f'    <p class="note" id="cv-priority-hits">{pr_text}</p>')
     warn_html = (f'<p class="note">数据降级提示：{e("；".join(warnings))}</p>'
                  if warnings else "")
 
@@ -501,11 +539,13 @@ def render_html(series: dict, warnings: list[str]) -> str:
 # ---------------------------------------------------------------- 校验 / 写入
 def validate(series: dict, html_text: str) -> list[str]:
     markers = ("COVERAGE RADAR", "版图缺口雷达", "分类覆盖矩阵",
-               "饥饿分类与下一轮方向建议", "今日回喂回执", "方向空白热力图", "口径与边界")
+               "饥饿分类与下一轮方向建议", "今日回喂回执", "候选优先级回执",
+               "方向空白热力图", "口径与边界")
     for marker in markers:
         if marker not in html_text:
             raise ValueError(f"index.html 缺少关键内容：{marker}")
-    for anchor in ("cv-matrix", "cv-hungry", "cv-today-hits", "cv-tags", "cv-method"):
+    for anchor in ("cv-matrix", "cv-hungry", "cv-today-hits", "cv-priority-hits",
+                   "cv-tags", "cv-method"):
         if f'id="{anchor}"' not in html_text:
             raise ValueError(f"index.html 缺少锚点 {anchor}")
     if html_text.count('<tr class="hungry">') != len(series["hungry"]):
@@ -516,7 +556,8 @@ def validate(series: dict, html_text: str) -> list[str]:
             f"hungry={series['stats']['hungry']}",
             f"stale={series['stats']['stale']}",
             f"tags={series['stats']['tags']}",
-            f"today_hits={series['stats']['today_hungry_hits']}"]
+            f"today_hits={series['stats']['today_hungry_hits']}",
+            f"priority={series['stats']['priority_candidates']}/{series['stats']['priority_added']}"]
 
 
 def atomic_write(path: Path, text: str) -> None:
