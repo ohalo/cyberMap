@@ -421,7 +421,7 @@ def sync_claude_code(repo_root: Path, check: bool) -> dict:
         "# Claude Code 最佳实践\n",
         "> 从 vibe coding 到 agentic engineering：持续更新的 Claude Code 实践知识库镜像。\n",
         "> 来源：[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)。",
-        "本课件收录原仓库总览与 52 篇核心文档（概念、落地实现、编排工作流、入门教程、开发工作流、技巧、报告与访谈文字稿），",
+        "本课件收录 53 篇核心文档（含原仓库总览 README，覆盖概念、落地实现、编排工作流、入门教程、开发工作流、技巧、报告与访谈文字稿），",
         "按 docsify 在线阅读；变更日志、技能配置源码与视频素材请回到原仓库查看。\n",
         "- [原仓库总览 README](docs/README.md)\n",
         "\n## 内容导航\n",
