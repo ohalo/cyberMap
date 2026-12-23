@@ -13,13 +13,13 @@
       "name": "图像与设计"
     },
     {
-      "count": 32,
+      "count": 33,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
     },
     {
-      "count": 41,
+      "count": 42,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -49,25 +49,25 @@
       "name": "GitHub 项目"
     },
     {
-      "count": 53,
+      "count": 55,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 58,
+      "count": 59,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 126,
+      "count": 129,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 24,
+      "count": 26,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 477,
-    "sites": 515,
-    "verified": 349
+    "sites": 525,
+    "verified": 359
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 177,
+      "count": 179,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 289,
+      "count": 295,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 45,
+      "count": 47,
       "name": "学习与资源"
     },
     {
@@ -1422,6 +1422,55 @@
     {
       "category": "aiVideo",
       "category_name": "视频与音频",
+      "date": "2026-12-23",
+      "description": "面向编码智能体的动态设计技能，用代码脚本与动画制作产品发布短片并保留可编辑源码。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Leonxlnx/cinetic",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/ac4f503169e5baa2074e/",
+      "tags": [
+        "视频图像",
+        "技能生态",
+        "代码开发"
+      ],
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-23T09:21:58+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:58+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-19T21:40:49Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 86,
+            "created_at": "2026-09-28",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 10467,
+            "velocity": 122
+          },
+          "stars": 10467,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 10467
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
       "date": "2026-12-18",
       "description": "开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。",
       "group": "AI 工具箱",
@@ -2586,6 +2635,55 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-23",
+      "description": "VS Code 扩展，实时按提示词分组回放 Claude Code 与 Codex 的代码编辑过程，便于审查调试。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "JJordan0C/owlr-ai",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/af2f7d9f7e8853c47bdf/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/JJordan0C/owlr-ai",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-23T09:21:54+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "prompt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:54+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-22T21:00:32Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 16,
+            "created_at": "2026-12-07",
+            "label": "正常",
+            "level": "steady",
+            "stars": 1201,
+            "velocity": 75
+          },
+          "stars": 1201,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 1201
+      }
     },
     {
       "category": "aiCode",
@@ -8048,6 +8146,101 @@
     {
       "category": "aiFrameworks",
       "category_name": "推理与训练框架",
+      "date": "2026-12-23",
+      "description": "面向智能体负载的开源 LLM 推理引擎，分离 C++ 控制平面与 Python 执行平面并支持可插拔内核。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "lightseekorg/tokenspeed",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/574fa30a68ec99c2b260/",
+      "tags": [
+        "推理引擎"
+      ],
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-23T09:21:48+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "inference",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:48+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-23T00:49:04Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 231,
+            "created_at": "2026-05-06",
+            "label": "正常",
+            "level": "steady",
+            "stars": 3116,
+            "velocity": 13
+          },
+          "stars": 3116,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 3116
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-23",
+      "description": "面向多样化、动态智能体负载的自适应大模型推理框架，聚焦推理调度与系统优化。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mit-han-lab/EvolvingInfra",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/a128707141f545f57a94/",
+      "tags": [
+        "推理引擎"
+      ],
+      "url": "https://github.com/mit-han-lab/EvolvingInfra",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-23T09:21:51+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "agent",
+            "inference",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:51+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-15T07:44:11Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 43,
+            "created_at": "2026-11-10",
+            "label": "正常",
+            "level": "steady",
+            "stars": 466,
+            "velocity": 11
+          },
+          "stars": 466,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 466
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
       "date": "2026-12-21",
       "description": "跨平台本地大模型推理引擎，可在手机、桌面与游戏引擎中高效运行 GGUF 格式模型。",
       "group": "模型与开源",
@@ -10222,6 +10415,58 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-23",
+      "description": "模块化 RAG 框架，可插拔 LLM、嵌入模型与向量库，并支持 Agentic RAG 与 MCP 工具接入。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Bessouat40/RAGLight",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c9a7c9c2389a575af58f/",
+      "tags": [
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://github.com/Bessouat40/RAGLight",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-23T09:21:46+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "embedding",
+            "hugging\\s?face",
+            "llm",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:46+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-17T15:49:45Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 741,
+            "created_at": "2024-12-12",
+            "label": "正常",
+            "level": "steady",
+            "stars": 671,
+            "velocity": 1
+          },
+          "stars": 671,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 671
+      }
     },
     {
       "category": "ragKnowledge",
@@ -12848,6 +13093,153 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-23",
+      "description": "原生 Rust 编码智能体运行框架，提供 CLI、TUI 与桌面端，支持 MCP、ACP 及 /swarm 模式。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "ftooling/fcode",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/cf33e2688a7def906583/",
+      "tags": [
+        "MCP",
+        "代码开发",
+        "本地运行"
+      ],
+      "url": "https://github.com/ftooling/fcode",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-23T09:21:52+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:52+08:00",
+          "http_status": 0,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-22T22:02:09Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 6,
+            "created_at": "2026-12-17",
+            "label": "正常",
+            "level": "steady",
+            "stars": 349,
+            "velocity": 58
+          },
+          "stars": 349,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 349
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-23",
+      "description": "把网站转为命令行工具的浏览器自动化项目，复用已登录 Chrome 供 AI 智能体调用，内置 170+ 站点适配器。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "jackwener/OpenCLI",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/8ad71e0647e843f1e801/",
+      "tags": [
+        "浏览器自动化"
+      ],
+      "url": "https://github.com/jackwener/OpenCLI",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-23T09:22:00+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:22:00+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-22T18:06:25Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 284,
+            "created_at": "2026-03-14",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 33729,
+            "velocity": 119
+          },
+          "stars": 33729,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 33729
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-23",
+      "description": "Google 官方维护的 Gemini API、SDK 与模型交互技能库，供 AI 智能体按需加载使用。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "google-gemini/gemini-skills",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c1f15ca4634c17b7339e/",
+      "tags": [
+        "技能生态",
+        "代码开发"
+      ],
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-23T09:21:56+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:56+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-18T16:38:38Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 320,
+            "created_at": "2026-02-06",
+            "label": "正常",
+            "level": "steady",
+            "stars": 7765,
+            "velocity": 24
+          },
+          "stars": 7765,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 7765
+      }
     },
     {
       "category": "agentFrameworks",
@@ -18795,6 +19187,108 @@
       ],
       "url": "https://github.com/langgenius/dify",
       "verified": null
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2026-12-23",
+      "description": "开源 AI 工程实战学习库，覆盖模型、检索管线与智能体运行时，提供多语言从零实现课程。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/647b067e74f72ecf07b2/",
+      "tags": [
+        "教育课堂",
+        "训练微调",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-23T09:21:59+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:59+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-19T14:07:05Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 280,
+            "created_at": "2026-03-18",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 83916,
+            "velocity": 300
+          },
+          "stars": 83916,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 83916
+      }
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2026-12-23",
+      "description": "持续更新的 Claude Code 最佳实践知识库，覆盖 Agents、Commands、Skills 与编排工作流。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "shanraisshan/claude-code-best-practice",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/4c1291122f3daed107c5/",
+      "tags": [
+        "RAG 检索",
+        "多智能体",
+        "技能生态"
+      ],
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-23T09:21:57+08:00",
+        "date": "2026-12-23",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "claude",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-23T09:21:57+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-22T06:32:15Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 418,
+            "created_at": "2025-10-31",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 75183,
+            "velocity": 180
+          },
+          "stars": 75183,
+          "verdict": "pass",
+          "verified_date": "2026-12-23"
+        },
+        "stars": 75183
+      }
     },
     {
       "category": "studyGPT",

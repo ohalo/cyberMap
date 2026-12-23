@@ -54,6 +54,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="Leonxlnx/cinetic" title="Leonxlnx/cinetic" url="https://github.com/Leonxlnx/cinetic" htmlUrl="https://github.com/Leonxlnx/cinetic" description="面向编码智能体的动态设计技能，用代码脚本与动画制作产品发布短片并保留可编辑源码。" />
         <outline type="link" text="givemotion/givemotion" title="givemotion/givemotion" url="https://github.com/givemotion/givemotion" htmlUrl="https://github.com/givemotion/givemotion" description="开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。" />
         <outline type="link" text="mrbizarro/phosphene" title="mrbizarro/phosphene" url="https://github.com/mrbizarro/phosphene" htmlUrl="https://github.com/mrbizarro/phosphene" description="面向 Apple Silicon 的本地多模态创作应用，离线生成 AI 视频、图片、语音与歌曲。" />
         <outline type="link" text="Demoly" title="Demoly" url="https://demoly.ai/" htmlUrl="https://demoly.ai/" description="贴入产品网址即可让 AI 智能体在真实浏览器操作并自动生成产品演示视频，支持旁白、剪辑与多语言字幕。" />
@@ -88,6 +89,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="JJordan0C/owlr-ai" title="JJordan0C/owlr-ai" url="https://github.com/JJordan0C/owlr-ai" htmlUrl="https://github.com/JJordan0C/owlr-ai" description="VS Code 扩展，实时按提示词分组回放 Claude Code 与 Codex 的代码编辑过程，便于审查调试。" />
         <outline type="link" text="sai2fast/zword" title="sai2fast/zword" url="https://github.com/sai2fast/zword" htmlUrl="https://github.com/sai2fast/zword" description="为 AI 智能体打造的逆向工程引擎，数秒反编译整个二进制，答案可回溯原始字节，内置原生 MCP 服务器。" />
         <outline type="link" text="papapitufo/atlas" title="papapitufo/atlas" url="https://github.com/papapitufo/atlas" htmlUrl="https://github.com/papapitufo/atlas" description="Claude Code 插件，把代码库画成层层嵌套的架构框图并按 git 历史标出改动，帮助人与智能体先理解再编辑。" />
         <outline type="link" text="awslabs/cli-agent-orchestrator" title="awslabs/cli-agent-orchestrator" url="https://github.com/awslabs/cli-agent-orchestrator" htmlUrl="https://github.com/awslabs/cli-agent-orchestrator" description="AWS Labs 开源的多智能体编排工具，用隔离的 tmux 会话协调 Claude Code、Codex 等编码 CLI 并行协作。" />
@@ -254,6 +256,8 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="lightseekorg/tokenspeed" title="lightseekorg/tokenspeed" url="https://github.com/lightseekorg/tokenspeed" htmlUrl="https://github.com/lightseekorg/tokenspeed" description="面向智能体负载的开源 LLM 推理引擎，分离 C++ 控制平面与 Python 执行平面并支持可插拔内核。" />
+        <outline type="link" text="mit-han-lab/EvolvingInfra" title="mit-han-lab/EvolvingInfra" url="https://github.com/mit-han-lab/EvolvingInfra" htmlUrl="https://github.com/mit-han-lab/EvolvingInfra" description="面向多样化、动态智能体负载的自适应大模型推理框架，聚焦推理调度与系统优化。" />
         <outline type="link" text="nobodywho-ooo/nobodywho" title="nobodywho-ooo/nobodywho" url="https://github.com/nobodywho-ooo/nobodywho" htmlUrl="https://github.com/nobodywho-ooo/nobodywho" description="跨平台本地大模型推理引擎，可在手机、桌面与游戏引擎中高效运行 GGUF 格式模型。" />
         <outline type="link" text="AtomicBot-ai/Atomic-Chat" title="AtomicBot-ai/Atomic-Chat" url="https://github.com/AtomicBot-ai/Atomic-Chat" htmlUrl="https://github.com/AtomicBot-ai/Atomic-Chat" description="本地 AI 聊天应用与推理引擎，完全离线运行开源大模型，对话与 API 密钥都留在本机。" />
         <outline type="link" text="sgl-project/sglang-omni" title="sgl-project/sglang-omni" url="https://github.com/sgl-project/sglang-omni" htmlUrl="https://github.com/sgl-project/sglang-omni" description="SGLang 团队的多模态高性能推理运行时，统一服务文本、语音识别与语音生成模型。" />
@@ -309,6 +313,7 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="Bessouat40/RAGLight" title="Bessouat40/RAGLight" url="https://github.com/Bessouat40/RAGLight" htmlUrl="https://github.com/Bessouat40/RAGLight" description="模块化 RAG 框架，可插拔 LLM、嵌入模型与向量库，并支持 Agentic RAG 与 MCP 工具接入。" />
         <outline type="link" text="CodeBendKit/codeseek" title="CodeBendKit/codeseek" url="https://github.com/CodeBendKit/codeseek" htmlUrl="https://github.com/CodeBendKit/codeseek" description="Rust 编写的代码智能命令行工具，为 AI 编程智能体构建调用图与稠密+稀疏混合语义检索索引，可作原生 MCP 工具。" />
         <outline type="link" text="LeDat98/NexusRAG" title="LeDat98/NexusRAG" url="https://github.com/LeDat98/NexusRAG" htmlUrl="https://github.com/LeDat98/NexusRAG" description="融合向量检索、知识图谱与交叉编码重排的混合 RAG 系统，支持文档解析、表格理解与带引用问答。" />
         <outline type="link" text="NirDiamant/Controllable-RAG-Agent" title="NirDiamant/Controllable-RAG-Agent" url="https://github.com/NirDiamant/Controllable-RAG-Agent" htmlUrl="https://github.com/NirDiamant/Controllable-RAG-Agent" description="基于图算法的可控 RAG 智能体示例，用确定性流程处理简单语义检索难以回答的复杂问题。" />
@@ -369,6 +374,9 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="ftooling/fcode" title="ftooling/fcode" url="https://github.com/ftooling/fcode" htmlUrl="https://github.com/ftooling/fcode" description="原生 Rust 编码智能体运行框架，提供 CLI、TUI 与桌面端，支持 MCP、ACP 及 /swarm 模式。" />
+        <outline type="link" text="jackwener/OpenCLI" title="jackwener/OpenCLI" url="https://github.com/jackwener/OpenCLI" htmlUrl="https://github.com/jackwener/OpenCLI" description="把网站转为命令行工具的浏览器自动化项目，复用已登录 Chrome 供 AI 智能体调用，内置 170+ 站点适配器。" />
+        <outline type="link" text="google-gemini/gemini-skills" title="google-gemini/gemini-skills" url="https://github.com/google-gemini/gemini-skills" htmlUrl="https://github.com/google-gemini/gemini-skills" description="Google 官方维护的 Gemini API、SDK 与模型交互技能库，供 AI 智能体按需加载使用。" />
         <outline type="link" text="hejingzhouai/geminidock" title="hejingzhouai/geminidock" url="https://github.com/hejingzhouai/geminidock" htmlUrl="https://github.com/hejingzhouai/geminidock" description="把 macOS 本机 Gemini.app 任务模式变成纯后台零弹窗的 CLI 与 MCP 子代理，供 Codex、Claude Code、Cursor 直接调用。" />
         <outline type="link" text="lymvista/DeskDive" title="lymvista/DeskDive" url="https://github.com/lymvista/DeskDive" htmlUrl="https://github.com/lymvista/DeskDive" description="Rust 编写的开源桌面控制智能体，OpenAI Skydive 的开源替代，支持三平台、可接任意模型并自带 MCP 服务器。" />
         <outline type="link" text="okf-memory/okf-agent-memory" title="okf-memory/okf-agent-memory" url="https://github.com/okf-memory/okf-agent-memory" htmlUrl="https://github.com/okf-memory/okf-agent-memory" description="面向 AI 编程智能体的 Git 原生持久化记忆，实现 Google OKF 规范，300µs 级 BM25 检索与嵌入式 MCP 服务器。" />
@@ -499,6 +507,8 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="rohitg00/ai-engineering-from-scratch" title="rohitg00/ai-engineering-from-scratch" url="https://github.com/rohitg00/ai-engineering-from-scratch" htmlUrl="https://github.com/rohitg00/ai-engineering-from-scratch" description="开源 AI 工程实战学习库，覆盖模型、检索管线与智能体运行时，提供多语言从零实现课程。" />
+        <outline type="link" text="shanraisshan/claude-code-best-practice" title="shanraisshan/claude-code-best-practice" url="https://github.com/shanraisshan/claude-code-best-practice" htmlUrl="https://github.com/shanraisshan/claude-code-best-practice" description="持续更新的 Claude Code 最佳实践知识库，覆盖 Agents、Commands、Skills 与编排工作流。" />
         <outline type="link" text="microsoft/ai-agents-for-beginners" title="microsoft/ai-agents-for-beginners" url="https://github.com/microsoft/ai-agents-for-beginners" htmlUrl="https://github.com/microsoft/ai-agents-for-beginners" description="微软出品的 18 课 AI 智能体入门教程，覆盖基础概念、设计模式、多智能体与生产部署。" />
         <outline type="link" text="microsoft/generative-ai-for-beginners" title="microsoft/generative-ai-for-beginners" url="https://github.com/microsoft/generative-ai-for-beginners" htmlUrl="https://github.com/microsoft/generative-ai-for-beginners" description="微软开源的生成式 AI 入门课程，21 节课覆盖提示词、模型与构建实战并附可运行示例，适合系统自学。" />
         <outline type="link" text="l0K1ngg/how-to-train-your-gpt-zh" title="l0K1ngg/how-to-train-your-gpt-zh" url="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" htmlUrl="https://github.com/l0K1ngg/how-to-train-your-gpt-zh" description="《How to Train Your GPT》中文版教程，从零手写 GPT 覆盖分词、注意力、训练推理与 LoRA/DPO 微调。" />

@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-21（18 个站点）</title>
+      <title>AI 收录周报 · 2026-12-21（28 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-21</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>sai2fast/zword［编程与开发］为 AI 智能体打造的逆向工程引擎，数秒反编译整个二进制，答案可回溯原始字节，内置原生 MCP 服务器。 — https://github.com/sai2fast/zword
+      <description>Leonxlnx/cinetic［视频与音频］面向编码智能体的动态设计技能，用代码脚本与动画制作产品发布短片并保留可编辑源码。 — https://github.com/Leonxlnx/cinetic
+JJordan0C/owlr-ai［编程与开发］VS Code 扩展，实时按提示词分组回放 Claude Code 与 Codex 的代码编辑过程，便于审查调试。 — https://github.com/JJordan0C/owlr-ai
+lightseekorg/tokenspeed［推理与训练框架］面向智能体负载的开源 LLM 推理引擎，分离 C++ 控制平面与 Python 执行平面并支持可插拔内核。 — https://github.com/lightseekorg/tokenspeed
+mit-han-lab/EvolvingInfra［推理与训练框架］面向多样化、动态智能体负载的自适应大模型推理框架，聚焦推理调度与系统优化。 — https://github.com/mit-han-lab/EvolvingInfra
+Bessouat40/RAGLight［RAG 与知识库］模块化 RAG 框架，可插拔 LLM、嵌入模型与向量库，并支持 Agentic RAG 与 MCP 工具接入。 — https://github.com/Bessouat40/RAGLight
+ftooling/fcode［智能体框架］原生 Rust 编码智能体运行框架，提供 CLI、TUI 与桌面端，支持 MCP、ACP 及 /swarm 模式。 — https://github.com/ftooling/fcode
+jackwener/OpenCLI［智能体框架］把网站转为命令行工具的浏览器自动化项目，复用已登录 Chrome 供 AI 智能体调用，内置 170+ 站点适配器。 — https://github.com/jackwener/OpenCLI
+google-gemini/gemini-skills［智能体框架］Google 官方维护的 Gemini API、SDK 与模型交互技能库，供 AI 智能体按需加载使用。 — https://github.com/google-gemini/gemini-skills
+rohitg00/ai-engineering-from-scratch［提示词与教程］开源 AI 工程实战学习库，覆盖模型、检索管线与智能体运行时，提供多语言从零实现课程。 — https://github.com/rohitg00/ai-engineering-from-scratch
+shanraisshan/claude-code-best-practice［提示词与教程］持续更新的 Claude Code 最佳实践知识库，覆盖 Agents、Commands、Skills 与编排工作流。 — https://github.com/shanraisshan/claude-code-best-practice
+sai2fast/zword［编程与开发］为 AI 智能体打造的逆向工程引擎，数秒反编译整个二进制，答案可回溯原始字节，内置原生 MCP 服务器。 — https://github.com/sai2fast/zword
 papapitufo/atlas［编程与开发］Claude Code 插件，把代码库画成层层嵌套的架构框图并按 git 历史标出改动，帮助人与智能体先理解再编辑。 — https://github.com/papapitufo/atlas
 truefoundry/trueforge［智能体与自动化］TrueFoundry 开源的智能体运行层（agent harness），把大模型接入 MCP 工具、技能、沙箱与人工审批，变成可上线的生产级智能体。 — https://github.com/truefoundry/trueforge
 CodeBendKit/codeseek［RAG 与知识库］Rust 编写的代码智能命令行工具，为 AI 编程智能体构建调用图与稠密+稀疏混合语义检索索引，可作原生 MCP 工具。 — https://github.com/CodeBendKit/codeseek

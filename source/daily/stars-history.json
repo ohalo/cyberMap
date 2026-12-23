@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:17:33+08:00",
+  "generated_at": "2026-12-23T09:22:32+08:00",
   "note": "只归档采集器真实观测到的 stars（changes 中的 star 点与最近一次探测值）；同一天去重取最后观测值；单点项目仅建基线不进涨星榜；不伪造任何历史。",
   "ranking": [
     "github.com/jesdga95/basalt",
@@ -10,10 +10,10 @@
     "github.com/alesha-pro/llm.asm",
     "github.com/justvugg/colibri",
     "github.com/jingyaogong/minimind",
+    "github.com/zhulinsen/daily_stock_analysis",
     "github.com/tauricresearch/tradingagents",
-    "github.com/alibaba/open-code-review",
     "github.com/k-dense-ai/scientific-agent-skills",
-    "github.com/zhulinsen/daily_stock_analysis"
+    "github.com/alibaba/open-code-review"
   ],
   "repos": {
     "github.com/0xplaygrounds/rig": {
@@ -141,14 +141,10 @@
     "github.com/aientech/dossier": {
       "category": "githubGPT",
       "days": 6,
-      "delta": 300,
-      "latest": 6270,
+      "delta": 321,
+      "latest": 6302,
       "name": "AienTech/dossier",
       "points": [
-        {
-          "date": "2026-12-15",
-          "stars": 5970
-        },
         {
           "date": "2026-12-16",
           "stars": 5981
@@ -168,11 +164,15 @@
         {
           "date": "2026-12-22",
           "stars": 6270
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 6302
         }
       ],
       "span": [
-        "2026-12-15",
-        "2026-12-22"
+        "2026-12-16",
+        "2026-12-23"
       ],
       "url": "https://github.com/AienTech/dossier"
     },
@@ -291,14 +291,10 @@
     "github.com/amintacccp/githubstarsmanager": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 16,
-      "latest": 4082,
+      "delta": 10,
+      "latest": 4086,
       "name": "AmintaCCCP/GithubStarsManager",
       "points": [
-        {
-          "date": "2026-12-19",
-          "stars": 4066
-        },
         {
           "date": "2026-12-21",
           "stars": 4076
@@ -306,25 +302,25 @@
         {
           "date": "2026-12-22",
           "stars": 4082
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 4086
         }
       ],
       "span": [
-        "2026-12-19",
-        "2026-12-22"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "url": "https://github.com/AmintaCCCP/GithubStarsManager"
     },
     "github.com/beenuar/aisoc": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 155,
-      "latest": 9300,
+      "delta": 163,
+      "latest": 9420,
       "name": "beenuar/AiSOC",
       "points": [
-        {
-          "date": "2026-12-19",
-          "stars": 9145
-        },
         {
           "date": "2026-12-21",
           "stars": 9257
@@ -332,11 +328,15 @@
         {
           "date": "2026-12-22",
           "stars": 9300
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 9420
         }
       ],
       "span": [
-        "2026-12-19",
-        "2026-12-22"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "url": "https://github.com/beenuar/AiSOC"
     },
@@ -509,14 +509,10 @@
     "github.com/cloudflare/kitesurf": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 11,
-      "latest": 2913,
+      "delta": 10,
+      "latest": 2918,
       "name": "cloudflare/kitesurf",
       "points": [
-        {
-          "date": "2026-12-19",
-          "stars": 2902
-        },
         {
           "date": "2026-12-21",
           "stars": 2908
@@ -524,11 +520,15 @@
         {
           "date": "2026-12-22",
           "stars": 2913
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 2918
         }
       ],
       "span": [
-        "2026-12-19",
-        "2026-12-22"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "url": "https://github.com/cloudflare/kitesurf"
     },
@@ -961,14 +961,10 @@
     "github.com/github/spec-kit": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 1666,
-      "latest": 156485,
+      "delta": 1244,
+      "latest": 156590,
       "name": "github/spec-kit",
       "points": [
-        {
-          "date": "2026-12-10",
-          "stars": 154819
-        },
         {
           "date": "2026-12-13",
           "stars": 155346
@@ -976,11 +972,15 @@
         {
           "date": "2026-12-22",
           "stars": 156485
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 156590
         }
       ],
       "span": [
-        "2026-12-10",
-        "2026-12-22"
+        "2026-12-13",
+        "2026-12-23"
       ],
       "url": "https://github.com/github/spec-kit"
     },
@@ -1009,14 +1009,10 @@
     "github.com/google/skills": {
       "category": "githubGPT",
       "days": 4,
-      "delta": 291,
-      "latest": 26475,
+      "delta": 498,
+      "latest": 26745,
       "name": "google/skills",
       "points": [
-        {
-          "date": "2026-12-17",
-          "stars": 26184
-        },
         {
           "date": "2026-12-19",
           "stars": 26247
@@ -1028,11 +1024,15 @@
         {
           "date": "2026-12-22",
           "stars": 26475
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 26745
         }
       ],
       "span": [
-        "2026-12-17",
-        "2026-12-22"
+        "2026-12-19",
+        "2026-12-23"
       ],
       "url": "https://github.com/google/skills"
     },
@@ -1149,14 +1149,10 @@
     "github.com/homeassistant-ai/ha-mcp": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 83,
-      "latest": 8525,
+      "delta": 79,
+      "latest": 8542,
       "name": "homeassistant-ai/ha-mcp",
       "points": [
-        {
-          "date": "2026-12-15",
-          "stars": 8442
-        },
         {
           "date": "2026-12-17",
           "stars": 8463
@@ -1164,11 +1160,15 @@
         {
           "date": "2026-12-22",
           "stars": 8525
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 8542
         }
       ],
       "span": [
-        "2026-12-15",
-        "2026-12-22"
+        "2026-12-17",
+        "2026-12-23"
       ],
       "url": "https://github.com/homeassistant-ai/ha-mcp"
     },
@@ -1359,14 +1359,10 @@
     "github.com/josssphzhou/poki": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 109,
-      "latest": 2891,
+      "delta": 32,
+      "latest": 2901,
       "name": "JosssphZhou/poki",
       "points": [
-        {
-          "date": "2026-12-19",
-          "stars": 2782
-        },
         {
           "date": "2026-12-21",
           "stars": 2869
@@ -1374,11 +1370,15 @@
         {
           "date": "2026-12-22",
           "stars": 2891
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 2901
         }
       ],
       "span": [
-        "2026-12-19",
-        "2026-12-22"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "url": "https://github.com/JosssphZhou/poki"
     },
@@ -1410,7 +1410,7 @@
     },
     "github.com/juneo-lab/decision-forge": {
       "category": "githubGPT",
-      "days": 6,
+      "days": 7,
       "delta": 109,
       "latest": 808,
       "name": "Juneo-Lab/decision-forge",
@@ -1438,11 +1438,15 @@
         {
           "date": "2026-12-22",
           "stars": 808
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 808
         }
       ],
       "span": [
         "2026-12-14",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "url": "https://github.com/Juneo-Lab/decision-forge"
     },
@@ -1479,14 +1483,10 @@
     "github.com/k-dense-ai/scientific-agent-skills": {
       "category": "githubGPT",
       "days": 5,
-      "delta": 596,
-      "latest": 61254,
+      "delta": 638,
+      "latest": 61396,
       "name": "K-Dense-AI/scientific-agent-skills",
       "points": [
-        {
-          "date": "2026-12-16",
-          "stars": 60658
-        },
         {
           "date": "2026-12-17",
           "stars": 60758
@@ -1502,25 +1502,25 @@
         {
           "date": "2026-12-22",
           "stars": 61254
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 61396
         }
       ],
       "span": [
-        "2026-12-16",
-        "2026-12-22"
+        "2026-12-17",
+        "2026-12-23"
       ],
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
     },
     "github.com/karakeep-app/karakeep": {
       "category": "githubGPT",
       "days": 4,
-      "delta": 136,
-      "latest": 31348,
+      "delta": 110,
+      "latest": 31368,
       "name": "karakeep-app/karakeep",
       "points": [
-        {
-          "date": "2026-12-13",
-          "stars": 31212
-        },
         {
           "date": "2026-12-15",
           "stars": 31258
@@ -1532,11 +1532,15 @@
         {
           "date": "2026-12-22",
           "stars": 31348
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 31368
         }
       ],
       "span": [
-        "2026-12-13",
-        "2026-12-22"
+        "2026-12-15",
+        "2026-12-23"
       ],
       "url": "https://github.com/karakeep-app/karakeep"
     },
@@ -1599,14 +1603,10 @@
     "github.com/luka0x12/lyra": {
       "category": "githubGPT",
       "days": 6,
-      "delta": 67,
-      "latest": 2057,
+      "delta": 65,
+      "latest": 2062,
       "name": "luka0x12/Lyra",
       "points": [
-        {
-          "date": "2026-12-15",
-          "stars": 1990
-        },
         {
           "date": "2026-12-16",
           "stars": 1997
@@ -1626,11 +1626,15 @@
         {
           "date": "2026-12-22",
           "stars": 2057
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 2062
         }
       ],
       "span": [
-        "2026-12-15",
-        "2026-12-22"
+        "2026-12-16",
+        "2026-12-23"
       ],
       "url": "https://github.com/luka0x12/Lyra"
     },
@@ -1677,14 +1681,10 @@
     "github.com/max-sixty/worktrunk": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 15,
-      "latest": 13092,
+      "delta": 12,
+      "latest": 13103,
       "name": "max-sixty/worktrunk",
       "points": [
-        {
-          "date": "2026-12-19",
-          "stars": 13077
-        },
         {
           "date": "2026-12-21",
           "stars": 13091
@@ -1692,11 +1692,15 @@
         {
           "date": "2026-12-22",
           "stars": 13092
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 13103
         }
       ],
       "span": [
-        "2026-12-19",
-        "2026-12-22"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "url": "https://github.com/max-sixty/worktrunk"
     },
@@ -1721,8 +1725,8 @@
     "github.com/modelflare-ai/anymodelbot": {
       "category": "githubGPT",
       "days": 5,
-      "delta": 8,
-      "latest": 5402,
+      "delta": 9,
+      "latest": 5403,
       "name": "modelflare-ai/AnyModelBot",
       "points": [
         {
@@ -1742,13 +1746,13 @@
           "stars": 5406
         },
         {
-          "date": "2026-12-22",
-          "stars": 5402
+          "date": "2026-12-23",
+          "stars": 5403
         }
       ],
       "span": [
         "2026-12-16",
-        "2026-12-22"
+        "2026-12-23"
       ],
       "url": "https://github.com/modelflare-ai/AnyModelBot"
     },
@@ -1861,14 +1865,10 @@
     "github.com/nv-tlabs/lyra": {
       "category": "githubGPT",
       "days": 6,
-      "delta": 16,
-      "latest": 3039,
+      "delta": 17,
+      "latest": 3041,
       "name": "nv-tlabs/lyra",
       "points": [
-        {
-          "date": "2026-12-15",
-          "stars": 3023
-        },
         {
           "date": "2026-12-16",
           "stars": 3024
@@ -1888,11 +1888,15 @@
         {
           "date": "2026-12-22",
           "stars": 3039
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 3041
         }
       ],
       "span": [
-        "2026-12-15",
-        "2026-12-22"
+        "2026-12-16",
+        "2026-12-23"
       ],
       "url": "https://github.com/nv-tlabs/Lyra"
     },
@@ -1925,14 +1929,10 @@
     "github.com/nvidia/auto-ontology": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 584,
-      "latest": 20738,
+      "delta": 451,
+      "latest": 20805,
       "name": "NVIDIA/auto-ontology",
       "points": [
-        {
-          "date": "2026-12-15",
-          "stars": 20154
-        },
         {
           "date": "2026-12-17",
           "stars": 20354
@@ -1940,11 +1940,15 @@
         {
           "date": "2026-12-22",
           "stars": 20738
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 20805
         }
       ],
       "span": [
-        "2026-12-15",
-        "2026-12-22"
+        "2026-12-17",
+        "2026-12-23"
       ],
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
@@ -2021,14 +2025,10 @@
     "github.com/open-compass/opencompass": {
       "category": "githubGPT",
       "days": 4,
-      "delta": 12,
-      "latest": 7709,
+      "delta": 8,
+      "latest": 7712,
       "name": "open-compass/opencompass",
       "points": [
-        {
-          "date": "2026-12-17",
-          "stars": 7697
-        },
         {
           "date": "2026-12-19",
           "stars": 7704
@@ -2040,11 +2040,15 @@
         {
           "date": "2026-12-22",
           "stars": 7709
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 7712
         }
       ],
       "span": [
-        "2026-12-17",
-        "2026-12-22"
+        "2026-12-19",
+        "2026-12-23"
       ],
       "url": "https://github.com/open-compass/opencompass"
     },
@@ -2133,14 +2137,10 @@
     "github.com/purpledoubled/locally-uncensored": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 209,
-      "latest": 10053,
+      "delta": 99,
+      "latest": 10103,
       "name": "PurpleDoubleD/locally-uncensored",
       "points": [
-        {
-          "date": "2026-12-19",
-          "stars": 9844
-        },
         {
           "date": "2026-12-21",
           "stars": 10004
@@ -2148,11 +2148,15 @@
         {
           "date": "2026-12-22",
           "stars": 10053
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 10103
         }
       ],
       "span": [
-        "2026-12-19",
-        "2026-12-22"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
     },
@@ -2217,14 +2221,10 @@
     "github.com/sgaofen/humanizer-local-model": {
       "category": "githubGPT",
       "days": 6,
-      "delta": 15,
-      "latest": 1377,
+      "delta": 16,
+      "latest": 1379,
       "name": "sgaofen/humanizer-local-model",
       "points": [
-        {
-          "date": "2026-12-15",
-          "stars": 1362
-        },
         {
           "date": "2026-12-16",
           "stars": 1363
@@ -2244,11 +2244,15 @@
         {
           "date": "2026-12-22",
           "stars": 1377
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 1379
         }
       ],
       "span": [
-        "2026-12-15",
-        "2026-12-22"
+        "2026-12-16",
+        "2026-12-23"
       ],
       "url": "https://github.com/sgaofen/humanizer-local-model"
     },
@@ -2451,14 +2455,10 @@
     "github.com/tauricresearch/tradingagents": {
       "category": "githubGPT",
       "days": 4,
-      "delta": 791,
-      "latest": 126989,
+      "delta": 735,
+      "latest": 127089,
       "name": "TauricResearch/TradingAgents",
       "points": [
-        {
-          "date": "2026-12-13",
-          "stars": 126198
-        },
         {
           "date": "2026-12-15",
           "stars": 126354
@@ -2470,11 +2470,15 @@
         {
           "date": "2026-12-22",
           "stars": 126989
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 127089
         }
       ],
       "span": [
-        "2026-12-13",
-        "2026-12-22"
+        "2026-12-15",
+        "2026-12-23"
       ],
       "url": "https://github.com/TauricResearch/TradingAgents"
     },
@@ -2565,14 +2569,10 @@
     "github.com/thu-maic/openmaic": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 1171,
-      "latest": 48499,
+      "delta": 1133,
+      "latest": 48754,
       "name": "THU-MAIC/OpenMAIC",
       "points": [
-        {
-          "date": "2026-12-15",
-          "stars": 47328
-        },
         {
           "date": "2026-12-17",
           "stars": 47621
@@ -2580,11 +2580,15 @@
         {
           "date": "2026-12-22",
           "stars": 48499
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 48754
         }
       ],
       "span": [
-        "2026-12-15",
-        "2026-12-22"
+        "2026-12-17",
+        "2026-12-23"
       ],
       "url": "https://github.com/THU-MAIC/OpenMAIC"
     },
@@ -2789,14 +2793,10 @@
     "github.com/zhulinsen/daily_stock_analysis": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 590,
-      "latest": 78152,
+      "delta": 792,
+      "latest": 78548,
       "name": "ZhuLinsen/daily_stock_analysis",
       "points": [
-        {
-          "date": "2026-12-19",
-          "stars": 77562
-        },
         {
           "date": "2026-12-21",
           "stars": 77756
@@ -2804,11 +2804,15 @@
         {
           "date": "2026-12-22",
           "stars": 78152
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 78548
         }
       ],
       "span": [
-        "2026-12-19",
-        "2026-12-22"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
     }
@@ -2818,9 +2822,9 @@
   "source": "source/daily/updates.json :: repos[*].changes(kind=star) + last_checked/stars",
   "summary": {
     "baseline_only": 34,
-    "observed_dates": 22,
+    "observed_dates": 23,
     "repos": 114,
-    "total_points": 300,
+    "total_points": 301,
     "window_days": 30,
     "with_trend": 80
   },

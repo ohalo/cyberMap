@@ -401,6 +401,10 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: Leonxlnx/cinetic
+    url: https://github.com/Leonxlnx/cinetic
+    img: https://github.com/favicon.ico
+    description: "面向编码智能体的动态设计技能，用代码脚本与动画制作产品发布短片并保留可编辑源码。 · 2026-12-23 收录"
   - name: givemotion/givemotion
     url: https://github.com/givemotion/givemotion
     img: https://github.com/favicon.ico
@@ -531,6 +535,10 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: JJordan0C/owlr-ai
+    url: https://github.com/JJordan0C/owlr-ai
+    img: https://github.com/favicon.ico
+    description: "VS Code 扩展，实时按提示词分组回放 Claude Code 与 Codex 的代码编辑过程，便于审查调试。 · 2026-12-23 收录"
   - name: sai2fast/zword
     url: https://github.com/sai2fast/zword
     img: https://github.com/favicon.ico
@@ -1156,6 +1164,14 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: lightseekorg/tokenspeed
+    url: https://github.com/lightseekorg/tokenspeed
+    img: https://github.com/favicon.ico
+    description: "面向智能体负载的开源 LLM 推理引擎，分离 C++ 控制平面与 Python 执行平面并支持可插拔内核。 · 2026-12-23 收录"
+  - name: mit-han-lab/EvolvingInfra
+    url: https://github.com/mit-han-lab/EvolvingInfra
+    img: https://github.com/favicon.ico
+    description: "面向多样化、动态智能体负载的自适应大模型推理框架，聚焦推理调度与系统优化。 · 2026-12-23 收录"
   - name: nobodywho-ooo/nobodywho
     url: https://github.com/nobodywho-ooo/nobodywho
     img: https://github.com/favicon.ico
@@ -1371,6 +1387,14 @@ aiFrameworks:
     description: "主流深度学习框架，提供张量计算与自动微分能力。"
 
 studyGPT:
+  - name: rohitg00/ai-engineering-from-scratch
+    url: https://github.com/rohitg00/ai-engineering-from-scratch
+    img: https://github.com/favicon.ico
+    description: "开源 AI 工程实战学习库，覆盖模型、检索管线与智能体运行时，提供多语言从零实现课程。 · 2026-12-23 收录"
+  - name: shanraisshan/claude-code-best-practice
+    url: https://github.com/shanraisshan/claude-code-best-practice
+    img: https://github.com/favicon.ico
+    description: "持续更新的 Claude Code 最佳实践知识库，覆盖 Agents、Commands、Skills 与编排工作流。 · 2026-12-23 收录"
   - name: microsoft/ai-agents-for-beginners
     url: https://github.com/microsoft/ai-agents-for-beginners
     img: https://github.com/favicon.ico
@@ -1579,6 +1603,10 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: Bessouat40/RAGLight
+    url: https://github.com/Bessouat40/RAGLight
+    img: https://github.com/favicon.ico
+    description: "模块化 RAG 框架，可插拔 LLM、嵌入模型与向量库，并支持 Agentic RAG 与 MCP 工具接入。 · 2026-12-23 收录"
   - name: CodeBendKit/codeseek
     url: https://github.com/CodeBendKit/codeseek
     img: https://github.com/favicon.ico
@@ -1813,6 +1841,18 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: ftooling/fcode
+    url: https://github.com/ftooling/fcode
+    img: https://github.com/favicon.ico
+    description: "原生 Rust 编码智能体运行框架，提供 CLI、TUI 与桌面端，支持 MCP、ACP 及 /swarm 模式。 · 2026-12-23 收录"
+  - name: jackwener/OpenCLI
+    url: https://github.com/jackwener/OpenCLI
+    img: https://github.com/favicon.ico
+    description: "把网站转为命令行工具的浏览器自动化项目，复用已登录 Chrome 供 AI 智能体调用，内置 170+ 站点适配器。 · 2026-12-23 收录"
+  - name: google-gemini/gemini-skills
+    url: https://github.com/google-gemini/gemini-skills
+    img: https://github.com/favicon.ico
+    description: "Google 官方维护的 Gemini API、SDK 与模型交互技能库，供 AI 智能体按需加载使用。 · 2026-12-23 收录"
   - name: hejingzhouai/geminidock
     url: https://github.com/hejingzhouai/geminidock
     img: https://github.com/favicon.ico

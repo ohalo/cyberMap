@@ -940,6 +940,30 @@
         }
       ],
       "review": 1
+    },
+    "2026-12-23": {
+      "added": 10,
+      "checked": 18,
+      "fail": 1,
+      "pass": 15,
+      "rejected": [
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/redai-studio/RedRSI-Serve",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/fxsjy/AirMind",
+          "verdict": "review"
+        },
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "verdict": "fail"
+        }
+      ],
+      "review": 2
     }
   },
   "evidence": {
@@ -1909,6 +1933,34 @@
       "title": "GitHub - OpenHands/OpenHands: 🙌 OpenHands: AI-Driven Development · GitHub",
       "verdict": "pass"
     },
+    "github.com/amd-agi/hyperloom": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "inference",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:50+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-22T23:30:26Z",
+      "star_velocity": {
+        "age_days": 271,
+        "created_at": "2026-03-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 336,
+        "velocity": 1
+      },
+      "stars": 336,
+      "title": "An agentic system that auto-optimizes LLM workloads on AMD GPUs.",
+      "verdict": "pass"
+    },
     "github.com/amd/gaia": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -1986,6 +2038,35 @@
       },
       "stars": 1115,
       "title": "GitHub - amitshekhariitbhu/ai-system-design: AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/annyfee/agent-craft": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "openai",
+        "rag\\b",
+        "智能体"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:22:01+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-10-27T01:50:17Z",
+      "star_velocity": {
+        "age_days": 426,
+        "created_at": "2025-10-23",
+        "label": "正常",
+        "level": "steady",
+        "stars": 544,
+        "velocity": 1
+      },
+      "stars": 544,
+      "title": "AI Agent 教学仓库 | 系统化 LangChain、RAG、LangGraph、MCP 全栈实战代码 | 万字博客详解 | 开源可运行示例 | 从零构建智能体",
       "verdict": "pass"
     },
     "github.com/anomalyco/browse": {
@@ -2507,6 +2588,36 @@
       },
       "stars": 7133,
       "title": "GitHub - beenuar/AiSOC: Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent ",
+      "verdict": "pass"
+    },
+    "github.com/bessouat40/raglight": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "embedding",
+        "hugging\\s?face",
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:46+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-17T15:49:45Z",
+      "star_velocity": {
+        "age_days": 741,
+        "created_at": "2024-12-12",
+        "label": "正常",
+        "level": "steady",
+        "stars": 671,
+        "velocity": 1
+      },
+      "stars": 671,
+      "title": "RAGLight is a modular framework for Retrieval-Augmented Generation (RAG). It makes it easy to plug in different LLMs, embeddings, and vector stores, and now includes seamless MCP i",
       "verdict": "pass"
     },
     "github.com/bilibili/index-translate": {
@@ -4505,6 +4616,33 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/ftooling/fcode": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:52+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-22T22:02:09Z",
+      "star_velocity": {
+        "age_days": 6,
+        "created_at": "2026-12-17",
+        "label": "正常",
+        "level": "steady",
+        "stars": 349,
+        "velocity": 58
+      },
+      "stars": 349,
+      "title": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "verdict": "pass"
+    },
     "github.com/furongjun-1999/dsh-memory": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -4825,6 +4963,32 @@
       },
       "stars": 108945,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/google-gemini/gemini-skills": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:56+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-18T16:38:38Z",
+      "star_velocity": {
+        "age_days": 320,
+        "created_at": "2026-02-06",
+        "label": "正常",
+        "level": "steady",
+        "stars": 7765,
+        "velocity": 24
+      },
+      "stars": 7765,
+      "title": "Skills for the Gemini API, SDK and model/agent interactions",
       "verdict": "pass"
     },
     "github.com/google-labs-code/stitch-skills": {
@@ -5928,6 +6092,34 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/jackwener/opencli": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:22:00+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T18:06:25Z",
+      "star_velocity": {
+        "age_days": 284,
+        "created_at": "2026-03-14",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 33729,
+        "velocity": 119
+      },
+      "stars": 33729,
+      "title": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "verdict": "pass"
+    },
     "github.com/jaikydota/bullflow": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -6057,6 +6249,34 @@
       },
       "stars": 66051,
       "title": "GitHub - jingyaogong/minimind: 🧠 Train a 64M-parameter LLM from scratch in just 2h! · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/jjordan0c/owlr-ai": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "prompt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:54+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-22T21:00:32Z",
+      "star_velocity": {
+        "age_days": 16,
+        "created_at": "2026-12-07",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1201,
+        "velocity": 75
+      },
+      "stars": 1201,
+      "title": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
       "verdict": "pass"
     },
     "github.com/joeseesun/subcast": {
@@ -6822,6 +7042,32 @@
       "title": "Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), ag",
       "verdict": "pass"
     },
+    "github.com/leonxlnx/cinetic": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:58+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T21:40:49Z",
+      "star_velocity": {
+        "age_days": 86,
+        "created_at": "2026-09-28",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 10467,
+        "velocity": 122
+      },
+      "stars": 10467,
+      "title": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "verdict": "pass"
+    },
     "github.com/leonxlnx/taste-skill": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -6875,6 +7121,32 @@
       },
       "stars": 3936,
       "title": "GitHub - letta-ai/letta-code: Agents that self-improve with experience · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/lightseekorg/tokenspeed": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "inference",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:48+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T00:49:04Z",
+      "star_velocity": {
+        "age_days": 231,
+        "created_at": "2026-05-06",
+        "label": "正常",
+        "level": "steady",
+        "stars": 3116,
+        "velocity": 13
+      },
+      "stars": 3116,
+      "title": "TokenSpeed is a speed-of-light LLM inference engine.",
       "verdict": "pass"
     },
     "github.com/liyupi/ai-promo-video-maker": {
@@ -7069,6 +7341,33 @@
       },
       "stars": 18424,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/manifold-security/chicane": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:53+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T23:18:39Z",
+      "star_velocity": {
+        "age_days": 6,
+        "created_at": "2026-12-17",
+        "label": "正常",
+        "level": "steady",
+        "stars": 215,
+        "velocity": 36
+      },
+      "stars": 215,
+      "title": "Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials, decoy APIs and simulated writes. Written in Go.",
       "verdict": "pass"
     },
     "github.com/marker-inc-korea/autorag": {
@@ -7808,6 +8107,33 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/mit-han-lab/evolvinginfra": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "inference",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:51+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-15T07:44:11Z",
+      "star_velocity": {
+        "age_days": 43,
+        "created_at": "2026-11-10",
+        "label": "正常",
+        "level": "steady",
+        "stars": 466,
+        "velocity": 11
+      },
+      "stars": 466,
+      "title": "An inference framework that adapt to diverse and dynamic agent workloads",
+      "verdict": "pass"
+    },
     "github.com/miurla/morphic": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -7833,6 +8159,34 @@
       },
       "stars": 9372,
       "title": "GitHub - miurla/morphic: An AI-powered search engine with a generative UI · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/mksglu/context-mode": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "agent",
+        "claude",
+        "copilot",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:54+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-22T17:19:36Z",
+      "star_velocity": {
+        "age_days": 303,
+        "created_at": "2026-02-23",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 43938,
+        "velocity": 145
+      },
+      "stars": 43938,
+      "title": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, ",
       "verdict": "pass"
     },
     "github.com/mnemox-ai/idea-reality-mcp": {
@@ -9314,6 +9668,32 @@
       "title": "GitHub - openai/openai-agents-python: A lightweight, powerful framework for multi-agent workflows · GitHub",
       "verdict": "pass"
     },
+    "github.com/openai/plugins": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:55+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": null,
+      "pushed_at": "2026-12-22T21:11:29Z",
+      "star_velocity": {
+        "age_days": 294,
+        "created_at": "2026-03-04",
+        "label": "正常",
+        "level": "steady",
+        "stars": 12793,
+        "velocity": 44
+      },
+      "stars": 12793,
+      "title": "OpenAI Plugins",
+      "verdict": "pass"
+    },
     "github.com/openbmb/ultrarag": {
       "ai_hits": 8,
       "ai_keywords": [
@@ -10243,6 +10623,33 @@
       "title": "GitHub - rohitg00/agentmemory: #1 Persistent memory for AI coding agents based on real-world benchmarks · GitHub",
       "verdict": "pass"
     },
+    "github.com/rohitg00/ai-engineering-from-scratch": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:59+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T14:07:05Z",
+      "star_velocity": {
+        "age_days": 280,
+        "created_at": "2026-03-18",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 83916,
+        "velocity": 300
+      },
+      "stars": 83916,
+      "title": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "verdict": "pass"
+    },
     "github.com/runanywhereai/trnrt": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -10508,6 +10915,35 @@
       },
       "stars": 1359,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/shanraisshan/claude-code-best-practice": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-23T09:21:57+08:00",
+      "date": "2026-12-23",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-22T06:32:15Z",
+      "star_velocity": {
+        "age_days": 418,
+        "created_at": "2025-10-31",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 75183,
+        "velocity": 180
+      },
+      "stars": 75183,
+      "title": "from vibe coding to agentic engineering - practice makes claude perfect",
       "verdict": "pass"
     },
     "github.com/shinpr/mcp-local-rag": {
@@ -13612,13 +14048,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 356,
-    "checked": 610,
-    "days": 40,
-    "fail": 78,
-    "pass": 493,
-    "review": 39,
-    "verified_sites": 468
+    "added": 366,
+    "checked": 628,
+    "days": 41,
+    "fail": 79,
+    "pass": 508,
+    "review": 41,
+    "verified_sites": 483
   },
   "warnings": []
 }
