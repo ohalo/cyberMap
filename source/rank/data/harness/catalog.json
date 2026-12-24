@@ -40,7 +40,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 84.79,
+    "score": 84.82,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -49,8 +49,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.939,
-        "contribution": 23.48
+        "normalized": 0.9319,
+        "contribution": 23.3
       },
       "maturity": {
         "weight": 0.2,
@@ -59,13 +59,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4723,
-        "contribution": 7.08
+        "normalized": 0.4729,
+        "contribution": 7.09
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -76,7 +76,7 @@
       "topics": 4,
       "org_backed": true
     },
-    "rank": 5
+    "rank": 4
   },
   {
     "id": "claude-code",
@@ -114,7 +114,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-18T01:53:13+00:00"
     },
-    "score": 71.1,
+    "score": 71.13,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -123,8 +123,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6893,
-        "contribution": 17.23
+        "normalized": 0.682,
+        "contribution": 17.05
       },
       "maturity": {
         "weight": 0.2,
@@ -133,13 +133,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7666,
-        "contribution": 11.5
+        "normalized": 0.7671,
+        "contribution": 11.51
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -150,7 +150,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 35
+    "rank": 36
   },
   {
     "id": "codex",
@@ -188,7 +188,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-18T01:53:14+00:00"
     },
-    "score": 70.54,
+    "score": 70.57,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -197,8 +197,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6647,
-        "contribution": 16.62
+        "normalized": 0.6575,
+        "contribution": 16.44
       },
       "maturity": {
         "weight": 0.2,
@@ -207,13 +207,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7392,
-        "contribution": 11.09
+        "normalized": 0.7397,
+        "contribution": 11.1
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -224,7 +224,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 37
+    "rank": 38
   },
   {
     "id": "gemini-cli",
@@ -270,7 +270,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-18T01:53:14+00:00"
     },
-    "score": 77.85,
+    "score": 77.82,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -279,8 +279,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8442,
-        "contribution": 21.1
+        "normalized": 0.8345,
+        "contribution": 20.86
       },
       "maturity": {
         "weight": 0.2,
@@ -289,13 +289,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.737,
-        "contribution": 11.05
+        "normalized": 0.7375,
+        "contribution": 11.06
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -344,7 +344,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-18T01:53:15+00:00"
     },
-    "score": 68.17,
+    "score": 68.2,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -353,8 +353,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7827,
-        "contribution": 19.57
+        "normalized": 0.7755,
+        "contribution": 19.39
       },
       "maturity": {
         "weight": 0.2,
@@ -363,13 +363,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7299,
-        "contribution": 10.95
+        "normalized": 0.7304,
+        "contribution": 10.96
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -432,7 +432,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 67.49,
+    "score": 67.68,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -441,8 +441,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.1159,
-        "contribution": 2.9
+        "normalized": 0.1151,
+        "contribution": 2.88
       },
       "maturity": {
         "weight": 0.2,
@@ -456,8 +456,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -468,7 +468,7 @@
       "topics": 13,
       "org_backed": true
     },
-    "rank": 50
+    "rank": 49
   },
   {
     "id": "qwen-code",
@@ -519,7 +519,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 74.86,
+    "score": 74.89,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -528,8 +528,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6844,
-        "contribution": 17.11
+        "normalized": 0.6771,
+        "contribution": 16.93
       },
       "maturity": {
         "weight": 0.2,
@@ -538,13 +538,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6986,
-        "contribution": 10.48
+        "normalized": 0.6992,
+        "contribution": 10.49
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -555,7 +555,7 @@
       "topics": 12,
       "org_backed": true
     },
-    "rank": 26
+    "rank": 27
   },
   {
     "id": "kimi-code",
@@ -593,17 +593,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 61.13,
+    "score": 60.74,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4962,
-        "contribution": 14.89
+        "normalized": 0.4823,
+        "contribution": 14.47
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6671,
-        "contribution": 16.68
+        "normalized": 0.6599,
+        "contribution": 16.5
       },
       "maturity": {
         "weight": 0.2,
@@ -612,13 +612,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5178,
-        "contribution": 7.77
+        "normalized": 0.5184,
+        "contribution": 7.78
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -629,7 +629,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 76
+    "rank": 77
   },
   {
     "id": "grok-build",
@@ -667,7 +667,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 60.61,
+    "score": 60.75,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -676,8 +676,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5636,
-        "contribution": 14.09
+        "normalized": 0.5606,
+        "contribution": 14.02
       },
       "maturity": {
         "weight": 0.2,
@@ -686,13 +686,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4888,
-        "contribution": 7.33
+        "normalized": 0.4893,
+        "contribution": 7.34
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -703,7 +703,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 77
+    "rank": 76
   },
   {
     "id": "copilot-cli",
@@ -741,17 +741,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.46,
+    "score": 64.07,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5681,
-        "contribution": 17.04
+        "normalized": 0.5542,
+        "contribution": 16.63
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6648,
-        "contribution": 16.62
+        "normalized": 0.6577,
+        "contribution": 16.44
       },
       "maturity": {
         "weight": 0.2,
@@ -765,8 +765,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -829,7 +829,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 72.21,
+    "score": 72.25,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -838,8 +838,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6696,
-        "contribution": 16.74
+        "normalized": 0.6624,
+        "contribution": 16.56
       },
       "maturity": {
         "weight": 0.2,
@@ -848,13 +848,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6844,
+        "normalized": 0.6849,
         "contribution": 10.27
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -865,7 +865,7 @@
       "topics": 13,
       "org_backed": true
     },
-    "rank": 33
+    "rank": 34
   },
   {
     "id": "openclaw",
@@ -911,7 +911,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-18T01:53:15+00:00"
     },
-    "score": 77.37,
+    "score": 77.4,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -920,8 +920,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7434,
-        "contribution": 18.58
+        "normalized": 0.7361,
+        "contribution": 18.4
       },
       "maturity": {
         "weight": 0.2,
@@ -930,13 +930,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6159,
-        "contribution": 9.24
+        "normalized": 0.6164,
+        "contribution": 9.25
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -985,17 +985,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 66.44,
+    "score": 66.29,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6274,
-        "contribution": 18.82
+        "normalized": 0.6217,
+        "contribution": 18.65
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7057,
-        "contribution": 17.64
+        "normalized": 0.6977,
+        "contribution": 17.44
       },
       "maturity": {
         "weight": 0.2,
@@ -1004,13 +1004,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5458,
+        "normalized": 0.5463,
         "contribution": 8.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1021,7 +1021,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 52
+    "rank": 54
   },
   {
     "id": "deepcode",
@@ -1063,17 +1063,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.72,
+    "score": 75.45,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6286,
-        "contribution": 18.86
+        "normalized": 0.6204,
+        "contribution": 18.61
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8493,
-        "contribution": 21.23
+        "normalized": 0.8396,
+        "contribution": 20.99
       },
       "maturity": {
         "weight": 0.2,
@@ -1082,13 +1082,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7222,
-        "contribution": 10.83
+        "normalized": 0.7227,
+        "contribution": 10.84
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1099,7 +1099,7 @@
       "topics": 3,
       "org_backed": true
     },
-    "rank": 23
+    "rank": 25
   },
   {
     "id": "codewhale",
@@ -1156,7 +1156,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 79.37,
+    "score": 79.34,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1165,8 +1165,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8885,
-        "contribution": 22.21
+        "normalized": 0.8788,
+        "contribution": 21.97
       },
       "maturity": {
         "weight": 0.2,
@@ -1175,13 +1175,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5852,
-        "contribution": 8.78
+        "normalized": 0.5858,
+        "contribution": 8.79
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1243,17 +1243,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 68.26,
+    "score": 68.12,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6778,
-        "contribution": 20.33
+        "normalized": 0.6721,
+        "contribution": 20.16
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6894,
-        "contribution": 17.24
+        "normalized": 0.6823,
+        "contribution": 17.06
       },
       "maturity": {
         "weight": 0.2,
@@ -1262,13 +1262,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5929,
-        "contribution": 8.89
+        "normalized": 0.5934,
+        "contribution": 8.9
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1279,7 +1279,7 @@
       "topics": 12,
       "org_backed": false
     },
-    "rank": 45
+    "rank": 47
   },
   {
     "id": "ruflo",
@@ -1338,7 +1338,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 80.53,
+    "score": 80.5,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1347,8 +1347,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8394,
-        "contribution": 20.99
+        "normalized": 0.8298,
+        "contribution": 20.75
       },
       "maturity": {
         "weight": 0.2,
@@ -1357,13 +1357,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7118,
+        "normalized": 0.7123,
         "contribution": 10.68
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1421,7 +1421,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 83.09,
+    "score": 83.06,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1430,8 +1430,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9132,
-        "contribution": 22.83
+        "normalized": 0.9036,
+        "contribution": 22.59
       },
       "maturity": {
         "weight": 0.2,
@@ -1440,13 +1440,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5858,
+        "normalized": 0.5863,
         "contribution": 8.79
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1457,7 +1457,7 @@
       "topics": 8,
       "org_backed": false
     },
-    "rank": 8
+    "rank": 9
   },
   {
     "id": "openhuman",
@@ -1508,7 +1508,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 78.18,
+    "score": 78.15,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1517,8 +1517,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8347,
-        "contribution": 20.87
+        "normalized": 0.8252,
+        "contribution": 20.63
       },
       "maturity": {
         "weight": 0.2,
@@ -1527,13 +1527,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5688,
-        "contribution": 8.53
+        "normalized": 0.5693,
+        "contribution": 8.54
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1601,7 +1601,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 50.03,
+    "score": 50.1,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1610,8 +1610,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5668,
-        "contribution": 14.17
+        "normalized": 0.5619,
+        "contribution": 14.05
       },
       "maturity": {
         "weight": 0.2,
@@ -1620,13 +1620,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.2848,
-        "contribution": 4.27
+        "normalized": 0.2853,
+        "contribution": 4.28
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [
@@ -1683,7 +1683,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 55.91,
+    "score": 55.94,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1692,8 +1692,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9462,
-        "contribution": 23.66
+        "normalized": 0.939,
+        "contribution": 23.48
       },
       "maturity": {
         "weight": 0.2,
@@ -1702,13 +1702,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.537,
-        "contribution": 8.05
+        "normalized": 0.5375,
+        "contribution": 8.06
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1719,7 +1719,7 @@
       "topics": 5,
       "org_backed": false
     },
-    "rank": 94
+    "rank": 92
   },
   {
     "id": "aster",
@@ -1766,7 +1766,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 43.78,
+    "score": 43.89,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1775,8 +1775,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.4647,
-        "contribution": 11.62
+        "normalized": 0.4604,
+        "contribution": 11.51
       },
       "maturity": {
         "weight": 0.2,
@@ -1785,13 +1785,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4833,
-        "contribution": 7.25
+        "normalized": 0.4838,
+        "contribution": 7.26
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1842,7 +1842,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.3,
+    "score": 49.27,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1851,8 +1851,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.894,
-        "contribution": 22.35
+        "normalized": 0.8846,
+        "contribution": 22.11
       },
       "maturity": {
         "weight": 0.2,
@@ -1861,13 +1861,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.469,
+        "normalized": 0.4696,
         "contribution": 7.04
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -1933,7 +1933,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 54.94,
+    "score": 54.98,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1942,8 +1942,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9178,
-        "contribution": 22.94
+        "normalized": 0.9109,
+        "contribution": 22.77
       },
       "maturity": {
         "weight": 0.2,
@@ -1952,13 +1952,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4603,
-        "contribution": 6.9
+        "normalized": 0.4608,
+        "contribution": 6.91
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2018,7 +2018,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.53,
+    "score": 49.59,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2027,8 +2027,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8335,
-        "contribution": 20.84
+        "normalized": 0.8275,
+        "contribution": 20.69
       },
       "maturity": {
         "weight": 0.2,
@@ -2037,13 +2037,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.457,
-        "contribution": 6.85
+        "normalized": 0.4575,
+        "contribution": 6.86
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2109,7 +2109,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 53.16,
+    "score": 53.21,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2118,8 +2118,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8839,
-        "contribution": 22.1
+        "normalized": 0.8774,
+        "contribution": 21.93
       },
       "maturity": {
         "weight": 0.2,
@@ -2128,13 +2128,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4285,
-        "contribution": 6.43
+        "normalized": 0.429,
+        "contribution": 6.44
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2201,7 +2201,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.47,
+    "score": 49.44,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2210,8 +2210,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.714,
-        "contribution": 17.85
+        "normalized": 0.7044,
+        "contribution": 17.61
       },
       "maturity": {
         "weight": 0.2,
@@ -2220,13 +2220,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5408,
-        "contribution": 8.11
+        "normalized": 0.5414,
+        "contribution": 8.12
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2292,7 +2292,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 54.11,
+    "score": 54.09,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2301,8 +2301,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8621,
-        "contribution": 21.55
+        "normalized": 0.8526,
+        "contribution": 21.32
       },
       "maturity": {
         "weight": 0.2,
@@ -2311,13 +2311,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4504,
+        "normalized": 0.451,
         "contribution": 6.76
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2377,7 +2377,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 80.02,
+    "score": 80.05,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2386,8 +2386,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6999,
-        "contribution": 17.5
+        "normalized": 0.6924,
+        "contribution": 17.31
       },
       "maturity": {
         "weight": 0.2,
@@ -2396,13 +2396,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.697,
-        "contribution": 10.45
+        "normalized": 0.6975,
+        "contribution": 10.46
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2459,17 +2459,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 78.91,
+    "score": 78.64,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6538,
-        "contribution": 19.62
+        "normalized": 0.6456,
+        "contribution": 19.37
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8129,
-        "contribution": 20.32
+        "normalized": 0.8034,
+        "contribution": 20.09
       },
       "maturity": {
         "weight": 0.2,
@@ -2478,13 +2478,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.9452,
-        "contribution": 14.18
+        "normalized": 0.9458,
+        "contribution": 14.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2543,7 +2543,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 83.72,
+    "score": 83.76,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2552,8 +2552,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.795,
-        "contribution": 19.88
+        "normalized": 0.7878,
+        "contribution": 19.69
       },
       "maturity": {
         "weight": 0.2,
@@ -2562,13 +2562,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.9562,
-        "contribution": 14.34
+        "normalized": 0.9567,
+        "contribution": 14.35
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2579,7 +2579,7 @@
       "topics": 9,
       "org_backed": true
     },
-    "rank": 6
+    "rank": 7
   },
   {
     "id": "orca",
@@ -2628,7 +2628,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 52.81,
+    "score": 52.78,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2637,8 +2637,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8837,
-        "contribution": 22.09
+        "normalized": 0.8741,
+        "contribution": 21.85
       },
       "maturity": {
         "weight": 0.2,
@@ -2647,13 +2647,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4471,
-        "contribution": 6.71
+        "normalized": 0.4477,
+        "contribution": 6.72
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2711,7 +2711,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 57.39,
+    "score": 57.43,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2720,8 +2720,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9109,
-        "contribution": 22.77
+        "normalized": 0.904,
+        "contribution": 22.6
       },
       "maturity": {
         "weight": 0.2,
@@ -2730,13 +2730,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5523,
-        "contribution": 8.28
+        "normalized": 0.5529,
+        "contribution": 8.29
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2806,7 +2806,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 48.92,
+    "score": 48.95,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2815,8 +2815,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6819,
-        "contribution": 17.05
+        "normalized": 0.6747,
+        "contribution": 16.87
       },
       "maturity": {
         "weight": 0.2,
@@ -2825,13 +2825,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5101,
-        "contribution": 7.65
+        "normalized": 0.5107,
+        "contribution": 7.66
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2880,17 +2880,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 56.16,
+    "score": 55.85,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2686,
-        "contribution": 8.06
+        "normalized": 0.2573,
+        "contribution": 7.72
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7753,
-        "contribution": 19.38
+        "normalized": 0.7681,
+        "contribution": 19.2
       },
       "maturity": {
         "weight": 0.2,
@@ -2899,13 +2899,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4614,
-        "contribution": 6.92
+        "normalized": 0.4619,
+        "contribution": 6.93
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -2916,7 +2916,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 92
+    "rank": 93
   },
   {
     "id": "cline",
@@ -2954,7 +2954,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 80.01,
+    "score": 80.04,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2963,8 +2963,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7386,
-        "contribution": 18.47
+        "normalized": 0.7314,
+        "contribution": 18.29
       },
       "maturity": {
         "weight": 0.2,
@@ -2973,13 +2973,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.8932,
-        "contribution": 13.4
+        "normalized": 0.8937,
+        "contribution": 13.41
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3028,7 +3028,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 43.47,
+    "score": 43.63,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3037,8 +3037,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.1086,
-        "contribution": 2.71
+        "normalized": 0.1079,
+        "contribution": 2.7
       },
       "maturity": {
         "weight": 0.2,
@@ -3047,13 +3047,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.579,
+        "normalized": 0.5796,
         "contribution": 8.69
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [
@@ -3117,7 +3117,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.62,
+    "score": 75.65,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3126,8 +3126,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.709,
-        "contribution": 17.72
+        "normalized": 0.7017,
+        "contribution": 17.54
       },
       "maturity": {
         "weight": 0.2,
@@ -3136,13 +3136,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7578,
-        "contribution": 11.37
+        "normalized": 0.7584,
+        "contribution": 11.38
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3153,7 +3153,7 @@
       "topics": 12,
       "org_backed": true
     },
-    "rank": 24
+    "rank": 23
   },
   {
     "id": "continue",
@@ -3197,7 +3197,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 78.33,
+    "score": 78.37,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3206,8 +3206,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7049,
-        "contribution": 17.62
+        "normalized": 0.6983,
+        "contribution": 17.46
       },
       "maturity": {
         "weight": 0.2,
@@ -3221,8 +3221,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3271,17 +3271,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 37.02,
+    "score": 36.84,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5448,
-        "contribution": 16.34
+        "normalized": 0.5309,
+        "contribution": 15.93
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.171,
-        "contribution": 4.27
+        "normalized": 0.1703,
+        "contribution": 4.26
       },
       "maturity": {
         "weight": 0.2,
@@ -3290,13 +3290,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4574,
-        "contribution": 6.86
+        "normalized": 0.4579,
+        "contribution": 6.87
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [
@@ -3356,17 +3356,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 73.85,
+    "score": 73.74,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7219,
-        "contribution": 21.66
+        "normalized": 0.7194,
+        "contribution": 21.58
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8124,
-        "contribution": 20.31
+        "normalized": 0.8028,
+        "contribution": 20.07
       },
       "maturity": {
         "weight": 0.2,
@@ -3375,13 +3375,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4723,
-        "contribution": 7.08
+        "normalized": 0.4729,
+        "contribution": 7.09
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3392,7 +3392,7 @@
       "topics": 8,
       "org_backed": true
     },
-    "rank": 29
+    "rank": 30
   },
   {
     "id": "dsh-desktop-alt",
@@ -3442,17 +3442,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 69.91,
+    "score": 69.56,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5826,
-        "contribution": 17.48
+        "normalized": 0.5719,
+        "contribution": 17.16
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8222,
-        "contribution": 20.56
+        "normalized": 0.8126,
+        "contribution": 20.31
       },
       "maturity": {
         "weight": 0.2,
@@ -3461,13 +3461,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4723,
-        "contribution": 7.08
+        "normalized": 0.4729,
+        "contribution": 7.09
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3478,7 +3478,7 @@
       "topics": 11,
       "org_backed": true
     },
-    "rank": 39
+    "rank": 41
   },
   {
     "id": "happy",
@@ -3526,17 +3526,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 72.98,
+    "score": 72.94,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6803,
-        "contribution": 20.41
+        "normalized": 0.6778,
+        "contribution": 20.33
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6991,
-        "contribution": 17.48
+        "normalized": 0.6919,
+        "contribution": 17.3
       },
       "maturity": {
         "weight": 0.2,
@@ -3545,13 +3545,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6866,
-        "contribution": 10.3
+        "normalized": 0.6871,
+        "contribution": 10.31
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3562,7 +3562,7 @@
       "topics": 9,
       "org_backed": true
     },
-    "rank": 31
+    "rank": 32
   },
   {
     "id": "aionui",
@@ -3621,7 +3621,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 70.42,
+    "score": 70.52,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3630,8 +3630,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5041,
-        "contribution": 12.6
+        "normalized": 0.4996,
+        "contribution": 12.49
       },
       "maturity": {
         "weight": 0.2,
@@ -3640,13 +3640,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6756,
-        "contribution": 10.13
+        "normalized": 0.6762,
+        "contribution": 10.14
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3657,7 +3657,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 38
+    "rank": 39
   },
   {
     "id": "pi-desktop",
@@ -3711,17 +3711,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 69.36,
+    "score": 68.89,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4842,
-        "contribution": 14.53
+        "normalized": 0.4678,
+        "contribution": 14.04
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7214,
-        "contribution": 18.03
+        "normalized": 0.7142,
+        "contribution": 17.86
       },
       "maturity": {
         "weight": 0.2,
@@ -3735,8 +3735,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3747,7 +3747,7 @@
       "topics": 15,
       "org_backed": false
     },
-    "rank": 42
+    "rank": 43
   },
   {
     "id": "looptroop",
@@ -3800,7 +3800,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 55.25,
+    "score": 55.22,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3809,8 +3809,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8688,
-        "contribution": 21.72
+        "normalized": 0.8591,
+        "contribution": 21.48
       },
       "maturity": {
         "weight": 0.2,
@@ -3819,13 +3819,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5616,
-        "contribution": 8.42
+        "normalized": 0.5622,
+        "contribution": 8.43
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3836,7 +3836,7 @@
       "topics": 14,
       "org_backed": false
     },
-    "rank": 96
+    "rank": 95
   },
   {
     "id": "dsh-studio",
@@ -3886,7 +3886,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 45.14,
+    "score": 45.21,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3895,8 +3895,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5541,
-        "contribution": 13.85
+        "normalized": 0.5484,
+        "contribution": 13.71
       },
       "maturity": {
         "weight": 0.2,
@@ -3905,13 +3905,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4712,
-        "contribution": 7.07
+        "normalized": 0.4718,
+        "contribution": 7.08
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -3981,7 +3981,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 52.47,
+    "score": 52.44,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3990,8 +3990,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7927,
-        "contribution": 19.82
+        "normalized": 0.7831,
+        "contribution": 19.58
       },
       "maturity": {
         "weight": 0.2,
@@ -4000,13 +4000,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4482,
-        "contribution": 6.72
+        "normalized": 0.4488,
+        "contribution": 6.73
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4070,17 +4070,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 63.75,
+    "score": 63.62,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6847,
-        "contribution": 20.54
+        "normalized": 0.6791,
+        "contribution": 20.37
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7686,
-        "contribution": 19.22
+        "normalized": 0.7616,
+        "contribution": 19.04
       },
       "maturity": {
         "weight": 0.2,
@@ -4089,13 +4089,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5463,
-        "contribution": 8.19
+        "normalized": 0.5468,
+        "contribution": 8.2
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4162,7 +4162,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 84.81,
+    "score": 84.77,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4171,8 +4171,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.896,
-        "contribution": 22.4
+        "normalized": 0.8864,
+        "contribution": 22.16
       },
       "maturity": {
         "weight": 0.2,
@@ -4186,8 +4186,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4198,7 +4198,7 @@
       "topics": 17,
       "org_backed": false
     },
-    "rank": 4
+    "rank": 5
   },
   {
     "id": "nanoclaw",
@@ -4247,7 +4247,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.17,
+    "score": 75.2,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4256,8 +4256,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7189,
-        "contribution": 17.97
+        "normalized": 0.7118,
+        "contribution": 17.79
       },
       "maturity": {
         "weight": 0.2,
@@ -4266,13 +4266,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5786,
-        "contribution": 8.68
+        "normalized": 0.5792,
+        "contribution": 8.69
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4283,7 +4283,7 @@
       "topics": 10,
       "org_backed": true
     },
-    "rank": 25
+    "rank": 26
   },
   {
     "id": "qwenpaw",
@@ -4338,7 +4338,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 74.55,
+    "score": 74.58,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4347,8 +4347,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7263,
-        "contribution": 18.16
+        "normalized": 0.7192,
+        "contribution": 17.98
       },
       "maturity": {
         "weight": 0.2,
@@ -4357,13 +4357,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5655,
-        "contribution": 8.48
+        "normalized": 0.566,
+        "contribution": 8.49
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4374,7 +4374,7 @@
       "topics": 16,
       "org_backed": true
     },
-    "rank": 27
+    "rank": 28
   },
   {
     "id": "munder-difflin",
@@ -4433,17 +4433,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 67.6,
+    "score": 67.22,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5385,
-        "contribution": 16.15
+        "normalized": 0.5246,
+        "contribution": 15.74
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7583,
-        "contribution": 18.96
+        "normalized": 0.7511,
+        "contribution": 18.78
       },
       "maturity": {
         "weight": 0.2,
@@ -4452,13 +4452,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5129,
-        "contribution": 7.69
+        "normalized": 0.5134,
+        "contribution": 7.7
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4469,7 +4469,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 49
+    "rank": 53
   },
   {
     "id": "rocketride",
@@ -4528,17 +4528,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 72.49,
+    "score": 72.35,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7106,
-        "contribution": 21.32
+        "normalized": 0.7049,
+        "contribution": 21.15
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7114,
-        "contribution": 17.79
+        "normalized": 0.7042,
+        "contribution": 17.6
       },
       "maturity": {
         "weight": 0.2,
@@ -4547,13 +4547,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5726,
-        "contribution": 8.59
+        "normalized": 0.5732,
+        "contribution": 8.6
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4564,7 +4564,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 32
+    "rank": 33
   },
   {
     "id": "deer-flow",
@@ -4621,7 +4621,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 83.26,
+    "score": 83.23,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4630,8 +4630,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8073,
-        "contribution": 20.18
+        "normalized": 0.7976,
+        "contribution": 19.94
       },
       "maturity": {
         "weight": 0.2,
@@ -4640,13 +4640,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.726,
-        "contribution": 10.89
+        "normalized": 0.7266,
+        "contribution": 10.9
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4657,7 +4657,7 @@
       "topics": 18,
       "org_backed": true
     },
-    "rank": 7
+    "rank": 8
   },
   {
     "id": "yao",
@@ -4713,17 +4713,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 68.02,
+    "score": 67.51,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4653,
-        "contribution": 13.96
+        "normalized": 0.4489,
+        "contribution": 13.47
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8107,
-        "contribution": 20.27
+        "normalized": 0.8018,
+        "contribution": 20.05
       },
       "maturity": {
         "weight": 0.2,
@@ -4737,8 +4737,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4749,7 +4749,7 @@
       "topics": 17,
       "org_backed": true
     },
-    "rank": 47
+    "rank": 50
   },
   {
     "id": "soduwork",
@@ -4808,17 +4808,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 67.88,
+    "score": 67.44,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5277,
-        "contribution": 15.83
+        "normalized": 0.5139,
+        "contribution": 15.42
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.832,
-        "contribution": 20.8
+        "normalized": 0.8224,
+        "contribution": 20.56
       },
       "maturity": {
         "weight": 0.2,
@@ -4827,13 +4827,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4301,
-        "contribution": 6.45
+        "normalized": 0.4307,
+        "contribution": 6.46
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4844,7 +4844,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 48
+    "rank": 51
   },
   {
     "id": "holaos",
@@ -4903,17 +4903,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 61.37,
+    "score": 60.89,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5195,
-        "contribution": 15.59
+        "normalized": 0.5032,
+        "contribution": 15.09
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7487,
-        "contribution": 18.72
+        "normalized": 0.7409,
+        "contribution": 18.52
       },
       "maturity": {
         "weight": 0.2,
@@ -4922,13 +4922,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5512,
-        "contribution": 8.27
+        "normalized": 0.5518,
+        "contribution": 8.28
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -4998,17 +4998,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 52.69,
+    "score": 52.39,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2352,
-        "contribution": 7.06
+        "normalized": 0.2238,
+        "contribution": 6.72
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5892,
-        "contribution": 14.73
+        "normalized": 0.5819,
+        "contribution": 14.55
       },
       "maturity": {
         "weight": 0.2,
@@ -5017,13 +5017,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6077,
+        "normalized": 0.6082,
         "contribution": 9.12
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5079,7 +5079,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 46.33,
+    "score": 46.37,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5088,8 +5088,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7066,
-        "contribution": 17.67
+        "normalized": 0.6995,
+        "contribution": 17.49
       },
       "maturity": {
         "weight": 0.2,
@@ -5098,13 +5098,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5238,
-        "contribution": 7.86
+        "normalized": 0.5244,
+        "contribution": 7.87
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5170,17 +5170,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 66.24,
+    "score": 65.86,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5763,
-        "contribution": 17.29
+        "normalized": 0.5624,
+        "contribution": 16.87
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6622,
-        "contribution": 16.56
+        "normalized": 0.655,
+        "contribution": 16.37
       },
       "maturity": {
         "weight": 0.2,
@@ -5189,13 +5189,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5068,
-        "contribution": 7.6
+        "normalized": 0.5074,
+        "contribution": 7.61
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5206,7 +5206,7 @@
       "topics": 16,
       "org_backed": true
     },
-    "rank": 54
+    "rank": 56
   },
   {
     "id": "qm",
@@ -5249,17 +5249,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.64,
+    "score": 64.42,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6154,
-        "contribution": 18.46
+        "normalized": 0.6072,
+        "contribution": 18.22
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6868,
-        "contribution": 17.17
+        "normalized": 0.6796,
+        "contribution": 16.99
       },
       "maturity": {
         "weight": 0.2,
@@ -5268,13 +5268,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4805,
-        "contribution": 7.21
+        "normalized": 0.4811,
+        "contribution": 7.22
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5285,7 +5285,7 @@
       "topics": 4,
       "org_backed": true
     },
-    "rank": 61
+    "rank": 59
   },
   {
     "id": "trellis",
@@ -5329,17 +5329,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 59.27,
+    "score": 59.1,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5656,
-        "contribution": 16.97
+        "normalized": 0.5574,
+        "contribution": 16.72
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.4714,
-        "contribution": 11.79
+        "normalized": 0.4659,
+        "contribution": 11.65
       },
       "maturity": {
         "weight": 0.2,
@@ -5348,13 +5348,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5814,
-        "contribution": 8.72
+        "normalized": 0.5819,
+        "contribution": 8.73
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5365,7 +5365,7 @@
       "topics": 5,
       "org_backed": true
     },
-    "rank": 79
+    "rank": 81
   },
   {
     "id": "hive",
@@ -5418,17 +5418,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 65.46,
+    "score": 65.16,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6299,
-        "contribution": 18.9
+        "normalized": 0.6185,
+        "contribution": 18.56
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6372,
-        "contribution": 15.93
+        "normalized": 0.6304,
+        "contribution": 15.76
       },
       "maturity": {
         "weight": 0.2,
@@ -5437,13 +5437,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.589,
+        "normalized": 0.5896,
         "contribution": 8.84
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5454,7 +5454,7 @@
       "topics": 14,
       "org_backed": true
     },
-    "rank": 56
+    "rank": 58
   },
   {
     "id": "raven",
@@ -5513,17 +5513,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.75,
+    "score": 64.39,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3569,
-        "contribution": 10.71
+        "normalized": 0.3455,
+        "contribution": 10.37
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8591,
-        "contribution": 21.48
+        "normalized": 0.8495,
+        "contribution": 21.24
       },
       "maturity": {
         "weight": 0.2,
@@ -5532,13 +5532,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5184,
+        "normalized": 0.5189,
         "contribution": 7.78
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5608,7 +5608,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 59.11,
+    "score": 59.1,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5617,8 +5617,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8565,
-        "contribution": 21.41
+        "normalized": 0.8475,
+        "contribution": 21.19
       },
       "maturity": {
         "weight": 0.2,
@@ -5627,13 +5627,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5107,
-        "contribution": 7.66
+        "normalized": 0.5112,
+        "contribution": 7.67
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5644,7 +5644,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 81
+    "rank": 80
   },
   {
     "id": "openrig",
@@ -5694,17 +5694,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 62.7,
+    "score": 62.24,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4874,
-        "contribution": 14.62
+        "normalized": 0.471,
+        "contribution": 14.13
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7237,
-        "contribution": 18.09
+        "normalized": 0.7165,
+        "contribution": 17.91
       },
       "maturity": {
         "weight": 0.2,
@@ -5713,13 +5713,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5458,
+        "normalized": 0.5463,
         "contribution": 8.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5784,7 +5784,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 47.01,
+    "score": 47.03,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5793,8 +5793,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6273,
-        "contribution": 15.68
+        "normalized": 0.6195,
+        "contribution": 15.49
       },
       "maturity": {
         "weight": 0.2,
@@ -5803,13 +5803,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5836,
-        "contribution": 8.75
+        "normalized": 0.5841,
+        "contribution": 8.76
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5879,17 +5879,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 63.13,
+    "score": 62.61,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3575,
-        "contribution": 10.73
+        "normalized": 0.3411,
+        "contribution": 10.23
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8198,
-        "contribution": 20.49
+        "normalized": 0.8101,
+        "contribution": 20.25
       },
       "maturity": {
         "weight": 0.2,
@@ -5898,13 +5898,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4745,
-        "contribution": 7.12
+        "normalized": 0.4751,
+        "contribution": 7.13
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -5974,17 +5974,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 63.37,
+    "score": 62.92,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3985,
-        "contribution": 11.95
+        "normalized": 0.3846,
+        "contribution": 11.54
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8665,
-        "contribution": 21.66
+        "normalized": 0.8569,
+        "contribution": 21.42
       },
       "maturity": {
         "weight": 0.2,
@@ -5993,13 +5993,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5304,
+        "normalized": 0.531,
         "contribution": 7.96
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6069,7 +6069,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 58.25,
+    "score": 58.22,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6078,8 +6078,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8934,
-        "contribution": 22.33
+        "normalized": 0.8837,
+        "contribution": 22.09
       },
       "maturity": {
         "weight": 0.2,
@@ -6088,13 +6088,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5216,
-        "contribution": 7.82
+        "normalized": 0.5222,
+        "contribution": 7.83
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6105,7 +6105,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 85
+    "rank": 84
   },
   {
     "id": "deepagents",
@@ -6152,7 +6152,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.83,
+    "score": 75.8,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6161,8 +6161,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8345,
-        "contribution": 20.86
+        "normalized": 0.8249,
+        "contribution": 20.62
       },
       "maturity": {
         "weight": 0.2,
@@ -6171,13 +6171,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6816,
-        "contribution": 10.22
+        "normalized": 0.6822,
+        "contribution": 10.23
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6188,7 +6188,7 @@
       "topics": 8,
       "org_backed": true
     },
-    "rank": 22
+    "rank": 21
   },
   {
     "id": "langgraph",
@@ -6245,7 +6245,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 81.83,
+    "score": 81.8,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6254,8 +6254,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.805,
-        "contribution": 20.12
+        "normalized": 0.7954,
+        "contribution": 19.88
       },
       "maturity": {
         "weight": 0.2,
@@ -6269,8 +6269,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6281,7 +6281,7 @@
       "topics": 18,
       "org_backed": true
     },
-    "rank": 9
+    "rank": 10
   },
   {
     "id": "crewai",
@@ -6325,7 +6325,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 85.44,
+    "score": 85.47,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6334,8 +6334,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7803,
-        "contribution": 19.51
+        "normalized": 0.773,
+        "contribution": 19.33
       },
       "maturity": {
         "weight": 0.2,
@@ -6349,8 +6349,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6410,7 +6410,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 58.91,
+    "score": 58.97,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6419,8 +6419,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5742,
-        "contribution": 14.35
+        "normalized": 0.5693,
+        "contribution": 14.23
       },
       "maturity": {
         "weight": 0.2,
@@ -6434,8 +6434,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [
@@ -6494,7 +6494,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 81.69,
+    "score": 81.66,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6503,8 +6503,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9081,
-        "contribution": 22.7
+        "normalized": 0.8984,
+        "contribution": 22.46
       },
       "maturity": {
         "weight": 0.2,
@@ -6513,13 +6513,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7573,
-        "contribution": 11.36
+        "normalized": 0.7578,
+        "contribution": 11.37
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6530,7 +6530,7 @@
       "topics": 7,
       "org_backed": true
     },
-    "rank": 10
+    "rank": 11
   },
   {
     "id": "adk-python",
@@ -6585,17 +6585,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.93,
+    "score": 75.79,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7163,
-        "contribution": 21.49
+        "normalized": 0.7106,
+        "contribution": 21.32
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7385,
-        "contribution": 18.46
+        "normalized": 0.7312,
+        "contribution": 18.28
       },
       "maturity": {
         "weight": 0.2,
@@ -6604,13 +6604,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7458,
+        "normalized": 0.7463,
         "contribution": 11.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6621,7 +6621,7 @@
       "topics": 16,
       "org_backed": true
     },
-    "rank": 21
+    "rank": 22
   },
   {
     "id": "agent-kit",
@@ -6665,7 +6665,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 45.33,
+    "score": 45.53,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6674,8 +6674,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.1309,
-        "contribution": 3.27
+        "normalized": 0.1303,
+        "contribution": 3.26
       },
       "maturity": {
         "weight": 0.2,
@@ -6684,13 +6684,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.8192,
-        "contribution": 12.29
+        "normalized": 0.8197,
+        "contribution": 12.3
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6760,7 +6760,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 53.68,
+    "score": 53.69,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6769,8 +6769,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6911,
-        "contribution": 17.28
+        "normalized": 0.6827,
+        "contribution": 17.07
       },
       "maturity": {
         "weight": 0.2,
@@ -6779,13 +6779,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4904,
+        "normalized": 0.491,
         "contribution": 7.36
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6853,7 +6853,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 86.85,
+    "score": 86.82,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6862,8 +6862,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8566,
-        "contribution": 21.42
+        "normalized": 0.847,
+        "contribution": 21.18
       },
       "maturity": {
         "weight": 0.2,
@@ -6872,13 +6872,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.829,
+        "normalized": 0.8296,
         "contribution": 12.44
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -6944,7 +6944,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.44,
+    "score": 49.42,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6953,8 +6953,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.826,
-        "contribution": 20.65
+        "normalized": 0.8167,
+        "contribution": 20.42
       },
       "maturity": {
         "weight": 0.2,
@@ -6963,13 +6963,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4395,
-        "contribution": 6.59
+        "normalized": 0.44,
+        "contribution": 6.6
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7039,7 +7039,7 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 56.7,
+    "score": 56.73,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7048,8 +7048,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6673,
-        "contribution": 16.68
+        "normalized": 0.6601,
+        "contribution": 16.5
       },
       "maturity": {
         "weight": 0.2,
@@ -7058,13 +7058,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6564,
+        "normalized": 0.657,
         "contribution": 9.85
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7075,7 +7075,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 89
+    "rank": 90
   },
   {
     "id": "openhands-sdk",
@@ -7116,17 +7116,17 @@
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 56.36,
+    "score": 56.25,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2711,
-        "contribution": 8.13
+        "normalized": 0.2661,
+        "contribution": 7.98
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6573,
-        "contribution": 16.43
+        "normalized": 0.6501,
+        "contribution": 16.25
       },
       "maturity": {
         "weight": 0.2,
@@ -7135,13 +7135,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6668,
-        "contribution": 10.0
+        "normalized": 0.6674,
+        "contribution": 10.01
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7189,20 +7189,20 @@
       "repo_fetched_at": "2026-12-18T01:53:13+00:00",
       "repo_note": null,
       "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-23T01:46:58+00:00",
+      "query_fetched_at": "2026-12-24T01:42:43+00:00",
       "npm_fetched_at": null
     },
-    "score": 40.64,
+    "score": 40.41,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2995,
-        "contribution": 8.98
+        "normalized": 0.2881,
+        "contribution": 8.64
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.4109,
-        "contribution": 10.27
+        "normalized": 0.4068,
+        "contribution": 10.17
       },
       "maturity": {
         "weight": 0.2,
@@ -7211,13 +7211,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5726,
-        "contribution": 8.59
+        "normalized": 0.5732,
+        "contribution": 8.6
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7278,20 +7278,20 @@
       "repo_fetched_at": "2026-12-20T02:05:52+00:00",
       "repo_note": null,
       "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-23T01:46:58+00:00",
+      "query_fetched_at": "2026-12-24T01:42:43+00:00",
       "npm_fetched_at": null
     },
-    "score": 61.77,
+    "score": 61.4,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2024,
-        "contribution": 6.07
+        "normalized": 0.191,
+        "contribution": 5.73
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8762,
-        "contribution": 21.9
+        "normalized": 0.8665,
+        "contribution": 21.66
       },
       "maturity": {
         "weight": 0.2,
@@ -7300,13 +7300,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6,
-        "contribution": 9.0
+        "normalized": 0.6005,
+        "contribution": 9.01
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7372,20 +7372,20 @@
       "repo_fetched_at": "2026-12-23T01:47:09+00:00",
       "repo_note": null,
       "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-23T01:46:58+00:00",
+      "query_fetched_at": "2026-12-24T01:42:43+00:00",
       "npm_fetched_at": null
     },
-    "score": 65.62,
+    "score": 60.37,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2219,
-        "contribution": 6.66
+        "normalized": 0.2106,
+        "contribution": 6.32
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9603,
-        "contribution": 24.01
+        "normalized": 0.9502,
+        "contribution": 23.75
       },
       "maturity": {
         "weight": 0.2,
@@ -7394,206 +7394,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5523,
-        "contribution": 8.28
+        "normalized": 0.5529,
+        "contribution": 8.29
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.9672,
-        "contribution": 9.67
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
-    "star_delta": 35,
+    "star_delta": 0,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 19,
       "org_backed": false
     },
-    "rank": 55
-  },
-  {
-    "id": "androoagi--starnet",
-    "name": "starnet",
-    "slug": "androoagi/starnet",
-    "category": "ide",
-    "origin": "discovered",
-    "confidence": "medium",
-    "npm": null,
-    "metrics": {
-      "stars": 2103,
-      "forks": 448,
-      "open_issues": 111,
-      "pushed_at": "2026-12-09T05:57:33Z",
-      "created_at": "2026-06-14T23:11:55Z",
-      "license": "MIT",
-      "topics": [
-        "agent-harness",
-        "ai",
-        "ai-agents",
-        "byok",
-        "desktop-app",
-        "game-ui",
-        "llm",
-        "local-first",
-        "multi-agent",
-        "openrouter",
-        "pixel-art",
-        "tauri"
-      ],
-      "language": "JavaScript",
-      "homepage": "https://github.com/androoAGI/starnet-releases/releases/latest",
-      "description": "A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run.",
-      "owner": "androoAGI",
-      "owner_type": "User",
-      "archived": false,
-      "fork": false,
-      "has_wiki": false,
-      "has_pages": false,
-      "url": "https://github.com/androoAGI/starnet",
-      "downloads": null
-    },
-    "evidence": {
-      "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-20T02:05:52+00:00",
-      "repo_note": null,
-      "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-23T01:46:58+00:00",
-      "npm_fetched_at": null
-    },
-    "score": 53.04,
-    "score_breakdown": {
-      "reach": {
-        "weight": 0.3,
-        "normalized": 0.2364,
-        "contribution": 7.09
-      },
-      "activity": {
-        "weight": 0.25,
-        "normalized": 0.6631,
-        "contribution": 16.58
-      },
-      "maturity": {
-        "weight": 0.2,
-        "normalized": 0.85,
-        "contribution": 17.0
-      },
-      "longevity": {
-        "weight": 0.15,
-        "normalized": 0.5052,
-        "contribution": 7.58
-      },
-      "momentum": {
-        "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
-      }
-    },
-    "penalties": [],
-    "star_delta": 0,
-    "maturity_detail": {
-      "license": true,
-      "docs": true,
-      "topics": 12,
-      "org_backed": false
-    },
-    "rank": null
-  },
-  {
-    "id": "zhnt--loushang",
-    "name": "loushang",
-    "slug": "zhnt/loushang",
-    "category": "multi",
-    "origin": "discovered",
-    "confidence": "medium",
-    "npm": null,
-    "metrics": {
-      "stars": 2111,
-      "forks": 330,
-      "open_issues": 46,
-      "pushed_at": "2026-12-20T01:59:03Z",
-      "created_at": "2026-05-29T17:25:11Z",
-      "license": "Apache-2.0",
-      "topics": [
-        "agent",
-        "agent-harness",
-        "agentic",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "coding",
-        "deepseek",
-        "dynamic-workflows",
-        "glm",
-        "harness",
-        "kimi",
-        "minimax",
-        "parallel-agents",
-        "python",
-        "skills",
-        "vibe-coding",
-        "workflow"
-      ],
-      "language": "Python",
-      "homepage": "",
-      "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, Kimi, GLM, and MiniMax.",
-      "owner": "zhnt",
-      "owner_type": "User",
-      "archived": false,
-      "fork": false,
-      "has_wiki": true,
-      "has_pages": false,
-      "url": "https://github.com/zhnt/loushang",
-      "downloads": null
-    },
-    "evidence": {
-      "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-20T02:05:52+00:00",
-      "repo_note": null,
-      "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-23T01:46:58+00:00",
-      "npm_fetched_at": null
-    },
-    "score": 56.5,
-    "score_breakdown": {
-      "reach": {
-        "weight": 0.3,
-        "normalized": 0.2169,
-        "contribution": 6.51
-      },
-      "activity": {
-        "weight": 0.25,
-        "normalized": 0.8197,
-        "contribution": 20.49
-      },
-      "maturity": {
-        "weight": 0.2,
-        "normalized": 0.85,
-        "contribution": 17.0
-      },
-      "longevity": {
-        "weight": 0.15,
-        "normalized": 0.514,
-        "contribution": 7.71
-      },
-      "momentum": {
-        "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
-      }
-    },
-    "penalties": [],
-    "star_delta": 0,
-    "maturity_detail": {
-      "license": true,
-      "docs": true,
-      "topics": 20,
-      "org_backed": false
-    },
-    "rank": 90
+    "rank": 78
   },
   {
     "id": "ccch1mneyyy--dsh-go",
@@ -7640,20 +7458,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 65.4,
+    "score": 65.36,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7926,
-        "contribution": 23.78
+        "normalized": 0.79,
+        "contribution": 23.7
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7337,
-        "contribution": 18.34
+        "normalized": 0.7265,
+        "contribution": 18.16
       },
       "maturity": {
         "weight": 0.2,
@@ -7662,13 +7480,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4323,
-        "contribution": 6.48
+        "normalized": 0.4329,
+        "contribution": 6.49
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7722,10 +7540,10 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 88.6,
+    "score": 88.57,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7734,8 +7552,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9113,
-        "contribution": 22.78
+        "normalized": 0.9018,
+        "contribution": 22.54
       },
       "maturity": {
         "weight": 0.2,
@@ -7749,8 +7567,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7817,20 +7635,20 @@
       "repo_fetched_at": "2026-12-23T01:47:09+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 80.87,
+    "score": 75.52,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.575,
-        "contribution": 17.25
+        "normalized": 0.5668,
+        "contribution": 17.01
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8131,
-        "contribution": 20.33
+        "normalized": 0.8054,
+        "contribution": 20.13
       },
       "maturity": {
         "weight": 0.2,
@@ -7839,24 +7657,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.8915,
-        "contribution": 13.37
+        "normalized": 0.8921,
+        "contribution": 13.38
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.9918,
-        "contribution": 9.92
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
-    "star_delta": 346,
+    "star_delta": 0,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 11
+    "rank": 24
   },
   {
     "id": "rlaope--oh-my-hermes",
@@ -7908,20 +7726,20 @@
       "repo_fetched_at": "2026-12-21T03:34:46+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.52,
+    "score": 62.06,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4168,
-        "contribution": 12.5
+        "normalized": 0.4004,
+        "contribution": 12.01
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8223,
-        "contribution": 20.56
+        "normalized": 0.8148,
+        "contribution": 20.37
       },
       "maturity": {
         "weight": 0.2,
@@ -7930,13 +7748,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5112,
-        "contribution": 7.67
+        "normalized": 0.5118,
+        "contribution": 7.68
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -7992,20 +7810,20 @@
       "repo_fetched_at": "2026-12-20T02:05:52+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 69.1,
+    "score": 68.62,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4382,
-        "contribution": 13.15
+        "normalized": 0.4218,
+        "contribution": 12.65
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7915,
-        "contribution": 19.79
+        "normalized": 0.7833,
+        "contribution": 19.58
       },
       "maturity": {
         "weight": 0.2,
@@ -8014,13 +7832,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7584,
+        "normalized": 0.7589,
         "contribution": 11.38
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8031,7 +7849,7 @@
       "topics": 9,
       "org_backed": true
     },
-    "rank": 43
+    "rank": 44
   },
   {
     "id": "bytepioneer-ai--codex-host",
@@ -8079,20 +7897,20 @@
       "repo_fetched_at": "2026-12-23T01:47:09+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 64.85,
+    "score": 59.26,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3411,
-        "contribution": 10.23
+        "normalized": 0.3247,
+        "contribution": 9.74
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.818,
-        "contribution": 20.45
+        "normalized": 0.8103,
+        "contribution": 20.26
       },
       "maturity": {
         "weight": 0.2,
@@ -8101,24 +7919,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4833,
-        "contribution": 7.25
+        "normalized": 0.4838,
+        "contribution": 7.26
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.9918,
-        "contribution": 9.92
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
-    "star_delta": 227,
+    "star_delta": 0,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 12,
       "org_backed": false
     },
-    "rank": 58
+    "rank": 79
   },
   {
     "id": "commandcodeai--command-code",
@@ -8167,20 +7985,20 @@
       "repo_fetched_at": "2026-12-18T01:53:13+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 57.44,
+    "score": 57.08,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3203,
-        "contribution": 9.61
+        "normalized": 0.3064,
+        "contribution": 9.19
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5613,
-        "contribution": 14.03
+        "normalized": 0.5555,
+        "contribution": 13.89
       },
       "maturity": {
         "weight": 0.2,
@@ -8194,8 +8012,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8206,7 +8024,7 @@
       "topics": 13,
       "org_backed": true
     },
-    "rank": 87
+    "rank": 89
   },
   {
     "id": "dsh-app--dsha",
@@ -8252,20 +8070,20 @@
       "repo_fetched_at": "2026-12-18T01:53:13+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 50.61,
+    "score": 50.34,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2724,
-        "contribution": 8.17
+        "normalized": 0.261,
+        "contribution": 7.83
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6227,
-        "contribution": 15.57
+        "normalized": 0.6169,
+        "contribution": 15.42
       },
       "maturity": {
         "weight": 0.2,
@@ -8274,13 +8092,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4718,
+        "normalized": 0.4723,
         "contribution": 7.08
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8334,20 +8152,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 50.89,
+    "score": 50.6,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2856,
-        "contribution": 8.57
+        "normalized": 0.2718,
+        "contribution": 8.15
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.2878,
-        "contribution": 7.2
+        "normalized": 0.2842,
+        "contribution": 7.11
       },
       "maturity": {
         "weight": 0.2,
@@ -8356,13 +8174,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6888,
-        "contribution": 10.33
+        "normalized": 0.6893,
+        "contribution": 10.34
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8427,20 +8245,20 @@
       "repo_fetched_at": "2026-12-18T01:53:13+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 72.06,
+    "score": 71.62,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3298,
-        "contribution": 9.89
+        "normalized": 0.3159,
+        "contribution": 9.48
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8949,
-        "contribution": 22.37
+        "normalized": 0.8856,
+        "contribution": 22.14
       },
       "maturity": {
         "weight": 0.2,
@@ -8454,8 +8272,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8466,7 +8284,7 @@
       "topics": 18,
       "org_backed": true
     },
-    "rank": 34
+    "rank": 35
   },
   {
     "id": "itayinbarr--little-coder",
@@ -8514,20 +8332,20 @@
       "repo_fetched_at": "2026-12-18T01:53:13+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 45.25,
+    "score": 45.0,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2308,
-        "contribution": 6.92
+        "normalized": 0.2194,
+        "contribution": 6.58
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.4573,
-        "contribution": 11.43
+        "normalized": 0.4522,
+        "contribution": 11.3
       },
       "maturity": {
         "weight": 0.2,
@@ -8536,13 +8354,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5403,
-        "contribution": 8.1
+        "normalized": 0.5408,
+        "contribution": 8.11
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8609,20 +8427,20 @@
       "repo_fetched_at": "2026-12-20T02:05:52+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 59.13,
+    "score": 58.75,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2005,
-        "contribution": 6.02
+        "normalized": 0.1892,
+        "contribution": 5.67
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8933,
-        "contribution": 22.33
+        "normalized": 0.8835,
+        "contribution": 22.09
       },
       "maturity": {
         "weight": 0.2,
@@ -8631,13 +8449,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5989,
-        "contribution": 8.98
+        "normalized": 0.5995,
+        "contribution": 8.99
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8648,7 +8466,7 @@
       "topics": 20,
       "org_backed": false
     },
-    "rank": 80
+    "rank": 83
   },
   {
     "id": "nimbalyst--nimbalyst",
@@ -8701,20 +8519,20 @@
       "repo_fetched_at": "2026-12-20T02:05:52+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-23T01:47:04+00:00",
+      "query_fetched_at": "2026-12-24T01:42:48+00:00",
       "npm_fetched_at": null
     },
-    "score": 58.01,
+    "score": 57.62,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2301,
-        "contribution": 6.9
+        "normalized": 0.2163,
+        "contribution": 6.49
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6745,
-        "contribution": 16.86
+        "normalized": 0.6671,
+        "contribution": 16.68
       },
       "maturity": {
         "weight": 0.2,
@@ -8723,13 +8541,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6296,
-        "contribution": 9.44
+        "normalized": 0.6301,
+        "contribution": 9.45
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8740,7 +8558,7 @@
       "topics": 17,
       "org_backed": true
     },
-    "rank": 86
+    "rank": 87
   },
   {
     "id": "coleam00--archon",
@@ -8786,10 +8604,10 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 74.49,
+    "score": 74.46,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -8798,8 +8616,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7976,
-        "contribution": 19.94
+        "normalized": 0.788,
+        "contribution": 19.7
       },
       "maturity": {
         "weight": 0.2,
@@ -8808,13 +8626,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7748,
-        "contribution": 11.62
+        "normalized": 0.7753,
+        "contribution": 11.63
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8825,7 +8643,85 @@
       "topics": 10,
       "org_backed": false
     },
-    "rank": 28
+    "rank": 29
+  },
+  {
+    "id": "micro--go-micro",
+    "name": "go-micro",
+    "slug": "micro/go-micro",
+    "category": "framework",
+    "origin": "discovered",
+    "confidence": "medium",
+    "npm": null,
+    "metrics": {
+      "stars": 23076,
+      "forks": 2429,
+      "open_issues": 6,
+      "pushed_at": "2026-12-23T21:19:45Z",
+      "created_at": "2015-01-13T23:30:18Z",
+      "license": "Apache-2.0",
+      "topics": [
+        "go",
+        "golang",
+        "micro"
+      ],
+      "language": "Go",
+      "homepage": "https://go-micro.dev",
+      "description": " An agent harness and service framework for Go.",
+      "owner": "micro",
+      "owner_type": "Organization",
+      "archived": false,
+      "fork": false,
+      "has_wiki": false,
+      "has_pages": true,
+      "url": "https://github.com/micro/go-micro",
+      "downloads": null
+    },
+    "evidence": {
+      "repo_source": "discovery-search",
+      "repo_fetched_at": "2026-12-24T01:42:54+00:00",
+      "repo_note": null,
+      "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
+      "npm_fetched_at": null
+    },
+    "score": 84.46,
+    "score_breakdown": {
+      "reach": {
+        "weight": 0.3,
+        "normalized": 0.6734,
+        "contribution": 20.2
+      },
+      "activity": {
+        "weight": 0.25,
+        "normalized": 0.9701,
+        "contribution": 24.25
+      },
+      "maturity": {
+        "weight": 0.2,
+        "normalized": 1.0,
+        "contribution": 20.0
+      },
+      "longevity": {
+        "weight": 0.15,
+        "normalized": 1.0,
+        "contribution": 15.0
+      },
+      "momentum": {
+        "weight": 0.1,
+        "normalized": 0.5,
+        "contribution": 5.0
+      }
+    },
+    "penalties": [],
+    "star_delta": 0,
+    "maturity_detail": {
+      "license": true,
+      "docs": true,
+      "topics": 3,
+      "org_backed": true
+    },
+    "rank": 6
   },
   {
     "id": "browser-use--browser-harness",
@@ -8881,20 +8777,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 69.77,
+    "score": 69.56,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6166,
-        "contribution": 18.5
+        "normalized": 0.6084,
+        "contribution": 18.25
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7367,
-        "contribution": 18.42
+        "normalized": 0.7297,
+        "contribution": 18.24
       },
       "maturity": {
         "weight": 0.2,
@@ -8903,13 +8799,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.537,
-        "contribution": 8.05
+        "normalized": 0.5375,
+        "contribution": 8.06
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -8920,7 +8816,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 41
+    "rank": 40
   },
   {
     "id": "strands-agents--harness-sdk",
@@ -8976,20 +8872,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 68.35,
+    "score": 67.96,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5265,
-        "contribution": 15.79
+        "normalized": 0.5126,
+        "contribution": 15.38
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.677,
-        "contribution": 16.92
+        "normalized": 0.6698,
+        "contribution": 16.74
       },
       "maturity": {
         "weight": 0.2,
@@ -8998,13 +8894,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7222,
-        "contribution": 10.83
+        "normalized": 0.7227,
+        "contribution": 10.84
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9015,7 +8911,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 44
+    "rank": 48
   },
   {
     "id": "zai-org--zcode",
@@ -9050,20 +8946,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 66.32,
+    "score": 65.97,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5612,
-        "contribution": 16.83
+        "normalized": 0.5498,
+        "contribution": 16.49
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8368,
-        "contribution": 20.92
+        "normalized": 0.8279,
+        "contribution": 20.7
       },
       "maturity": {
         "weight": 0.2,
@@ -9072,13 +8968,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4515,
-        "contribution": 6.77
+        "normalized": 0.4521,
+        "contribution": 6.78
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9089,7 +8985,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 53
+    "rank": 55
   },
   {
     "id": "phone-harness--phone-harness",
@@ -9131,20 +9027,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.3,
+    "score": 61.85,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4622,
-        "contribution": 13.87
+        "normalized": 0.4458,
+        "contribution": 13.37
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7804,
-        "contribution": 19.51
+        "normalized": 0.7732,
+        "contribution": 19.33
       },
       "maturity": {
         "weight": 0.2,
@@ -9153,13 +9049,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4756,
-        "contribution": 7.13
+        "normalized": 0.4762,
+        "contribution": 7.14
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9212,20 +9108,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 64.13,
+    "score": 63.67,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4332,
-        "contribution": 12.99
+        "normalized": 0.4168,
+        "contribution": 12.5
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7632,
-        "contribution": 19.08
+        "normalized": 0.756,
+        "contribution": 18.9
       },
       "maturity": {
         "weight": 0.2,
@@ -9234,13 +9130,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4838,
-        "contribution": 7.26
+        "normalized": 0.4844,
+        "contribution": 7.27
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9301,20 +9197,20 @@
       "repo_fetched_at": "2026-12-18T01:53:13+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 55.96,
+    "score": 55.5,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.43,
-        "contribution": 12.9
+        "normalized": 0.4136,
+        "contribution": 12.41
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7163,
-        "contribution": 17.91
+        "normalized": 0.7091,
+        "contribution": 17.73
       },
       "maturity": {
         "weight": 0.2,
@@ -9323,13 +9219,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4236,
-        "contribution": 6.35
+        "normalized": 0.4241,
+        "contribution": 6.36
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9340,7 +9236,7 @@
       "topics": 14,
       "org_backed": true
     },
-    "rank": 93
+    "rank": 94
   },
   {
     "id": "minglink--dsh-infinite-gen-n",
@@ -9375,20 +9271,20 @@
       "repo_fetched_at": "2026-12-20T02:05:52+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 55.39,
+    "score": 55.0,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4174,
-        "contribution": 12.52
+        "normalized": 0.4035,
+        "contribution": 12.11
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9499,
-        "contribution": 23.75
+        "normalized": 0.9425,
+        "contribution": 23.56
       },
       "maturity": {
         "weight": 0.2,
@@ -9397,13 +9293,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4214,
-        "contribution": 6.32
+        "normalized": 0.4219,
+        "contribution": 6.33
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9414,7 +9310,7 @@
       "topics": 0,
       "org_backed": false
     },
-    "rank": 95
+    "rank": 96
   },
   {
     "id": "waishnav--devspace",
@@ -9457,20 +9353,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.08,
+    "score": 61.56,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4042,
-        "contribution": 12.12
+        "normalized": 0.3878,
+        "contribution": 11.63
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8231,
-        "contribution": 20.58
+        "normalized": 0.8137,
+        "contribution": 20.34
       },
       "maturity": {
         "weight": 0.2,
@@ -9479,13 +9375,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5052,
-        "contribution": 7.58
+        "normalized": 0.5058,
+        "contribution": 7.59
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9496,7 +9392,7 @@
       "topics": 7,
       "org_backed": false
     },
-    "rank": 72
+    "rank": 73
   },
   {
     "id": "omdsh-dev--dsh-better-sidebar",
@@ -9539,20 +9435,20 @@
       "repo_fetched_at": "2026-12-22T02:01:00+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 58.29,
+    "score": 57.83,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3909,
-        "contribution": 11.73
+        "normalized": 0.3745,
+        "contribution": 11.24
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7854,
-        "contribution": 19.64
+        "normalized": 0.7779,
+        "contribution": 19.45
       },
       "maturity": {
         "weight": 0.2,
@@ -9561,13 +9457,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4756,
-        "contribution": 7.13
+        "normalized": 0.4762,
+        "contribution": 7.14
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9578,7 +9474,81 @@
       "topics": 7,
       "org_backed": true
     },
-    "rank": 84
+    "rank": 86
+  },
+  {
+    "id": "agnesai-labs--agnes-harness",
+    "name": "agnes-harness",
+    "slug": "agnesai-labs/agnes-harness",
+    "category": "framework",
+    "origin": "discovered",
+    "confidence": "medium",
+    "npm": null,
+    "metrics": {
+      "stars": 4907,
+      "forks": 718,
+      "open_issues": 8,
+      "pushed_at": "2026-12-22T01:26:35Z",
+      "created_at": "2026-09-22T17:18:54Z",
+      "license": "Apache-2.0",
+      "topics": [],
+      "language": "TypeScript",
+      "homepage": null,
+      "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+      "owner": "AgnesAI-Labs",
+      "owner_type": "Organization",
+      "archived": false,
+      "fork": false,
+      "has_wiki": false,
+      "has_pages": false,
+      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+      "downloads": null
+    },
+    "evidence": {
+      "repo_source": "discovery-search",
+      "repo_fetched_at": "2026-12-22T02:01:00+00:00",
+      "repo_note": null,
+      "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
+      "npm_fetched_at": null
+    },
+    "score": 58.07,
+    "score_breakdown": {
+      "reach": {
+        "weight": 0.3,
+        "normalized": 0.3701,
+        "contribution": 11.1
+      },
+      "activity": {
+        "weight": 0.25,
+        "normalized": 0.9281,
+        "contribution": 23.2
+      },
+      "maturity": {
+        "weight": 0.2,
+        "normalized": 0.6,
+        "contribution": 12.0
+      },
+      "longevity": {
+        "weight": 0.15,
+        "normalized": 0.451,
+        "contribution": 6.76
+      },
+      "momentum": {
+        "weight": 0.1,
+        "normalized": 0.5,
+        "contribution": 5.0
+      }
+    },
+    "penalties": [],
+    "star_delta": 0,
+    "maturity_detail": {
+      "license": true,
+      "docs": false,
+      "topics": 0,
+      "org_backed": true
+    },
+    "rank": 85
   },
   {
     "id": "evoscientist--evoscientist",
@@ -9618,20 +9588,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 64.82,
+    "score": 64.38,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3625,
-        "contribution": 10.88
+        "normalized": 0.3487,
+        "contribution": 10.46
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8173,
-        "contribution": 20.43
+        "normalized": 0.8077,
+        "contribution": 20.19
       },
       "maturity": {
         "weight": 0.2,
@@ -9640,13 +9610,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5814,
-        "contribution": 8.72
+        "normalized": 0.5819,
+        "contribution": 8.73
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9657,81 +9627,7 @@
       "topics": 4,
       "org_backed": true
     },
-    "rank": 59
-  },
-  {
-    "id": "agnesai-labs--agnes-harness",
-    "name": "agnes-harness",
-    "slug": "agnesai-labs/agnes-harness",
-    "category": "framework",
-    "origin": "discovered",
-    "confidence": "medium",
-    "npm": null,
-    "metrics": {
-      "stars": 4907,
-      "forks": 718,
-      "open_issues": 8,
-      "pushed_at": "2026-12-22T01:26:35Z",
-      "created_at": "2026-09-22T17:18:54Z",
-      "license": "Apache-2.0",
-      "topics": [],
-      "language": "TypeScript",
-      "homepage": null,
-      "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
-      "owner": "AgnesAI-Labs",
-      "owner_type": "Organization",
-      "archived": false,
-      "fork": false,
-      "has_wiki": false,
-      "has_pages": false,
-      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
-      "downloads": null
-    },
-    "evidence": {
-      "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-22T02:01:00+00:00",
-      "repo_note": null,
-      "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
-      "npm_fetched_at": null
-    },
-    "score": 58.6,
-    "score_breakdown": {
-      "reach": {
-        "weight": 0.3,
-        "normalized": 0.3865,
-        "contribution": 11.6
-      },
-      "activity": {
-        "weight": 0.25,
-        "normalized": 0.9382,
-        "contribution": 23.45
-      },
-      "maturity": {
-        "weight": 0.2,
-        "normalized": 0.6,
-        "contribution": 12.0
-      },
-      "longevity": {
-        "weight": 0.15,
-        "normalized": 0.4504,
-        "contribution": 6.76
-      },
-      "momentum": {
-        "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
-      }
-    },
-    "penalties": [],
-    "star_delta": 0,
-    "maturity_detail": {
-      "license": true,
-      "docs": false,
-      "topics": 0,
-      "org_backed": true
-    },
-    "rank": 83
+    "rank": 61
   },
   {
     "id": "thirdlayerinc--autoagent",
@@ -9766,20 +9662,20 @@
       "repo_fetched_at": "2026-12-20T02:05:52+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 50.36,
+    "score": 49.88,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3493,
-        "contribution": 10.48
+        "normalized": 0.3329,
+        "contribution": 9.99
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7563,
-        "contribution": 18.91
+        "normalized": 0.7482,
+        "contribution": 18.7
       },
       "maturity": {
         "weight": 0.2,
@@ -9788,13 +9684,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5452,
-        "contribution": 8.18
+        "normalized": 0.5458,
+        "contribution": 8.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9859,20 +9755,20 @@
       "repo_fetched_at": "2026-12-18T01:53:13+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 69.84,
+    "score": 69.39,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3165,
-        "contribution": 9.5
+        "normalized": 0.3026,
+        "contribution": 9.08
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8221,
-        "contribution": 20.55
+        "normalized": 0.8124,
+        "contribution": 20.31
       },
       "maturity": {
         "weight": 0.2,
@@ -9886,8 +9782,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -9898,7 +9794,7 @@
       "topics": 18,
       "org_backed": true
     },
-    "rank": 40
+    "rank": 42
   },
   {
     "id": "hellohub1212--dsh-windows-mcp",
@@ -9942,20 +9838,20 @@
       "repo_fetched_at": "2026-12-23T01:47:09+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 59.68,
+    "score": 54.25,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2503,
-        "contribution": 7.51
+        "normalized": 0.239,
+        "contribution": 7.17
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9462,
-        "contribution": 23.66
+        "normalized": 0.939,
+        "contribution": 23.48
       },
       "maturity": {
         "weight": 0.2,
@@ -9964,24 +9860,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.44,
-        "contribution": 6.6
+        "normalized": 0.4405,
+        "contribution": 6.61
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.9918,
-        "contribution": 9.92
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
-    "star_delta": 326,
+    "star_delta": 0,
     "maturity_detail": {
       "license": true,
       "docs": false,
       "topics": 8,
       "org_backed": false
     },
-    "rank": 78
+    "rank": 98
   },
   {
     "id": "google-antigravity--antigravity-cli",
@@ -10016,20 +9912,20 @@
       "repo_fetched_at": "2026-12-23T01:47:09+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:06+00:00",
+      "query_fetched_at": "2026-12-24T01:42:51+00:00",
       "npm_fetched_at": null
     },
-    "score": 54.36,
+    "score": 49.0,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2818,
-        "contribution": 8.46
+        "normalized": 0.268,
+        "contribution": 8.04
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6923,
-        "contribution": 17.31
+        "normalized": 0.6846,
+        "contribution": 17.12
       },
       "maturity": {
         "weight": 0.2,
@@ -10038,24 +9934,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5227,
-        "contribution": 7.84
+        "normalized": 0.5233,
+        "contribution": 7.85
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.9754,
-        "contribution": 9.75
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
-    "star_delta": 143,
+    "star_delta": 0,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 98
+    "rank": null
   },
   {
     "id": "herdrdev--herdr",
@@ -10109,10 +10005,10 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:09+00:00",
+      "query_fetched_at": "2026-12-24T01:42:53+00:00",
       "npm_fetched_at": null
     },
-    "score": 73.15,
+    "score": 73.14,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -10121,8 +10017,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7354,
-        "contribution": 18.39
+        "normalized": 0.7266,
+        "contribution": 18.17
       },
       "maturity": {
         "weight": 0.2,
@@ -10131,13 +10027,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5485,
-        "contribution": 8.23
+        "normalized": 0.549,
+        "contribution": 8.24
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -10148,7 +10044,7 @@
       "topics": 18,
       "org_backed": true
     },
-    "rank": 30
+    "rank": 31
   },
   {
     "id": "ai-openshell--openshell",
@@ -10183,20 +10079,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:09+00:00",
+      "query_fetched_at": "2026-12-24T01:42:53+00:00",
       "npm_fetched_at": null
     },
-    "score": 67.45,
+    "score": 67.24,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6545,
-        "contribution": 19.63
+        "normalized": 0.6463,
+        "contribution": 19.39
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7016,
-        "contribution": 17.54
+        "normalized": 0.6943,
+        "contribution": 17.36
       },
       "maturity": {
         "weight": 0.2,
@@ -10205,13 +10101,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5655,
-        "contribution": 8.48
+        "normalized": 0.566,
+        "contribution": 8.49
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -10222,7 +10118,86 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 51
+    "rank": 52
+  },
+  {
+    "id": "open-gsd--gsd-core",
+    "name": "gsd-core",
+    "slug": "open-gsd/gsd-core",
+    "category": "framework",
+    "origin": "discovered",
+    "confidence": "medium",
+    "npm": null,
+    "metrics": {
+      "stars": 12533,
+      "forks": 921,
+      "open_issues": 482,
+      "pushed_at": "2026-12-24T01:35:02Z",
+      "created_at": "2026-05-22T11:36:21Z",
+      "license": "MIT",
+      "topics": [
+        "claude-code",
+        "context-engineering",
+        "meta-prompting",
+        "spec-driven-development"
+      ],
+      "language": "JavaScript",
+      "homepage": "https://opengsd.net",
+      "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+      "owner": "open-gsd",
+      "owner_type": "Organization",
+      "archived": false,
+      "fork": false,
+      "has_wiki": true,
+      "has_pages": false,
+      "url": "https://github.com/open-gsd/gsd-core",
+      "downloads": null
+    },
+    "evidence": {
+      "repo_source": "discovery-search",
+      "repo_fetched_at": "2026-12-24T01:42:54+00:00",
+      "repo_note": null,
+      "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
+      "query_fetched_at": "2026-12-24T01:42:53+00:00",
+      "npm_fetched_at": null
+    },
+    "score": 68.24,
+    "score_breakdown": {
+      "reach": {
+        "weight": 0.3,
+        "normalized": 0.5435,
+        "contribution": 16.31
+      },
+      "activity": {
+        "weight": 0.25,
+        "normalized": 0.7664,
+        "contribution": 19.16
+      },
+      "maturity": {
+        "weight": 0.2,
+        "normalized": 1.0,
+        "contribution": 20.0
+      },
+      "longevity": {
+        "weight": 0.15,
+        "normalized": 0.5184,
+        "contribution": 7.78
+      },
+      "momentum": {
+        "weight": 0.1,
+        "normalized": 0.5,
+        "contribution": 5.0
+      }
+    },
+    "penalties": [],
+    "star_delta": 0,
+    "maturity_detail": {
+      "license": true,
+      "docs": true,
+      "topics": 4,
+      "org_backed": true
+    },
+    "rank": 45
   },
   {
     "id": "nasiko-labs--nasiko",
@@ -10269,20 +10244,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:09+00:00",
+      "query_fetched_at": "2026-12-24T01:42:53+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.56,
+    "score": 62.2,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6148,
-        "contribution": 18.44
+        "normalized": 0.6034,
+        "contribution": 18.1
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7897,
-        "contribution": 19.74
+        "normalized": 0.7804,
+        "contribution": 19.51
       },
       "maturity": {
         "weight": 0.2,
@@ -10291,13 +10266,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5721,
-        "contribution": 8.58
+        "normalized": 0.5726,
+        "contribution": 8.59
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -10363,20 +10338,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:09+00:00",
+      "query_fetched_at": "2026-12-24T01:42:53+00:00",
       "npm_fetched_at": null
     },
-    "score": 71.08,
+    "score": 70.72,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.517,
-        "contribution": 15.51
+        "normalized": 0.5057,
+        "contribution": 15.17
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9034,
-        "contribution": 22.58
+        "normalized": 0.8937,
+        "contribution": 22.34
       },
       "maturity": {
         "weight": 0.2,
@@ -10385,13 +10360,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5463,
-        "contribution": 8.19
+        "normalized": 0.5468,
+        "contribution": 8.2
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -10402,7 +10377,7 @@
       "topics": 19,
       "org_backed": true
     },
-    "rank": 36
+    "rank": 37
   },
   {
     "id": "openbitfun--openbitfun",
@@ -10451,20 +10426,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:09+00:00",
+      "query_fetched_at": "2026-12-24T01:42:53+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.11,
+    "score": 61.73,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3354,
-        "contribution": 10.06
+        "normalized": 0.3216,
+        "contribution": 9.65
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7435,
-        "contribution": 18.59
+        "normalized": 0.7364,
+        "contribution": 18.41
       },
       "maturity": {
         "weight": 0.2,
@@ -10473,13 +10448,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5775,
-        "contribution": 8.66
+        "normalized": 0.5781,
+        "contribution": 8.67
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -10539,20 +10514,20 @@
       "repo_fetched_at": "2026-12-17T01:45:22+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-23T01:47:09+00:00",
+      "query_fetched_at": "2026-12-24T01:42:53+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.04,
+    "score": 61.59,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2724,
-        "contribution": 8.17
+        "normalized": 0.2585,
+        "contribution": 7.76
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8738,
-        "contribution": 21.85
+        "normalized": 0.8642,
+        "contribution": 21.61
       },
       "maturity": {
         "weight": 0.2,
@@ -10561,13 +10536,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4816,
-        "contribution": 7.22
+        "normalized": 0.4822,
+        "contribution": 7.23
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.4795,
-        "contribution": 4.8
+        "normalized": 0.5,
+        "contribution": 5.0
       }
     },
     "penalties": [],
@@ -10578,6 +10553,6 @@
       "topics": 13,
       "org_backed": true
     },
-    "rank": 73
+    "rank": 72
   }
 ]
