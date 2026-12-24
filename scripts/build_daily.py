@@ -408,6 +408,35 @@ body.night .dy-tagbtn.active{color:#0b1020}
 .dy-receipt-arrow{color:var(--dy-muted);font-size:12px}
 .dy-receipt-meta{margin-top:10px;font-size:11.5px;color:var(--dy-muted);line-height:1.7}
 .dy-receipt-meta a{color:var(--dy-accent);font-weight:650}
+/* 收录漏斗反例审计：折叠列出当日未收录候选与真实淘汰理由 */
+.dy-rejects{margin-top:10px;border-top:1px dashed var(--dy-border-strong);padding-top:9px}
+.dy-rejects>summary{
+  cursor:pointer;font-size:11.5px;font-weight:650;color:var(--dy-soft);
+  list-style:none;display:flex;align-items:center;gap:7px;flex-wrap:wrap;
+}
+.dy-rejects>summary::-webkit-details-marker{display:none}
+.dy-rejects>summary::before{content:"▸";color:var(--dy-accent);font-size:11px}
+.dy-rejects[open]>summary::before{content:"▾"}
+.dy-rejects-count{
+  padding:1px 6px;border-radius:5px;background:var(--dy-warn-bg);
+  color:var(--dy-warn);font-size:10px;font-family:var(--dy-mono,monospace)
+}
+.dy-rejects-list{margin:9px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.dy-reject-item{
+  display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;
+  font-size:11px;line-height:1.55;color:var(--dy-muted)
+}
+.dy-reject-verdict{
+  flex:none;padding:1px 6px;border-radius:5px;font-size:10px;font-weight:700;
+  background:var(--dy-warn-bg);color:var(--dy-warn)
+}
+.dy-reject-verdict.fail{background:var(--dy-bad-bg);color:var(--dy-bad)}
+.dy-reject-url{
+  color:var(--dy-soft);font-family:var(--dy-mono,monospace);font-size:10.5px;
+  text-decoration:none;word-break:break-all
+}
+.dy-reject-url:hover{color:var(--dy-accent);text-decoration:underline}
+.dy-reject-reason{color:var(--dy-muted)}
 /* 站点健康度：卡片小圆点 + 页顶汇总条（低频复检，非每日收录） */
 .dy-health{
   display:inline-flex;align-items:center;gap:5px;
@@ -696,6 +725,26 @@ body.night .dy-receipt{
 }
 body.night .dy-receipt-head,body.night .dy-receipt-flow,
 body.night .dy-receipt-meta{display:none}
+body.night .dy-rejects{
+  margin-top:11px;padding-top:8px;border-top:1px solid #12303f
+}
+body.night .dy-rejects>summary{
+  font-family:"CM Mono",monospace;font-size:10px;letter-spacing:.06em;
+  color:#00e5ff;cursor:pointer
+}
+body.night .dy-rejects>summary::before{content:"[+]";color:#ff2ea6;font-size:10px}
+body.night .dy-rejects[open]>summary::before{content:"[-]"}
+body.night .dy-rejects-count{
+  border-radius:0;background:rgba(255,176,32,.12);color:#ffb020
+}
+body.night .dy-reject-item{
+  font-family:"CM Mono",monospace;font-size:10px;color:#8aa0b0
+}
+body.night .dy-reject-verdict{border-radius:0;background:rgba(255,176,32,.12);color:#ffb020}
+body.night .dy-reject-verdict.fail{background:rgba(255,46,166,.12);color:#ff2ea6}
+body.night .dy-reject-url{color:#e6f5ff;font-size:10px}
+body.night .dy-reject-url:hover{color:#00e5ff;text-decoration:none}
+body.night .dy-reject-reason{color:#8aa0b0}
 body.night .dy-funnel{display:grid!important}
 body.night .dy-funnel-title{
   margin-bottom:10px;font-family:"CM Mono",monospace;font-size:10px;
@@ -1685,6 +1734,39 @@ def receipt_html(verify: dict, days) -> str:
     total_pass = totals.get("pass", 0)
     total_added = totals.get("added", 0)
     rate = (total_added / total_checked * 100) if total_checked else 0
+    # 收录漏斗反例审计：仅搬运 verify.json.days[当日].rejected 既有证据，零新增探测
+    rejected = stat.get("rejected")
+    rejects_html = ""
+    if isinstance(rejected, list) and rejected:
+        verdict_label = {"review": "复核未收", "fail": "淘汰"}
+        items = []
+        for rec in rejected:
+            if not isinstance(rec, dict):
+                continue
+            url = str(rec.get("url") or "").strip()
+            verdict = str(rec.get("verdict") or "").strip()
+            reason = str(rec.get("reason") or "未附理由").strip()
+            if not url:
+                continue
+            short = url[len("https://github.com/"):] if url.startswith("https://github.com/") else url
+            vcls = " fail" if verdict == "fail" else ""
+            vtext = verdict_label.get(verdict, verdict or "未收录")
+            items.append(
+                '<li class="dy-reject-item">'
+                f'<span class="dy-reject-verdict{vcls}">{esc(vtext)}</span>'
+                f'<a class="dy-reject-url" href="{esc(url)}" target="_blank" '
+                f'rel="noopener noreferrer" title="{esc(url)}">{esc(short)}</a>'
+                f'<span class="dy-reject-reason">{esc(reason)}</span>'
+                '</li>'
+            )
+        if items:
+            rejects_html = (
+                '<details class="dy-rejects" id="dy-rejects">'
+                '<summary>未收录候选与理由 / REJECTION AUDIT'
+                f'<span class="dy-rejects-count">{len(items)} 条</span>'
+                '（当日核验复核 / 淘汰明细，不代表站点失效）</summary>'
+                '<ul class="dy-rejects-list">' + "".join(items) + '</ul></details>'
+            )
     return (
         '<section class="dy-receipt" aria-label="收录质量回执">'
         '<div class="dy-funnel dy-design-only">'
@@ -1705,7 +1787,9 @@ def receipt_html(verify: dict, days) -> str:
         '「复核 / 淘汰」为经人工判断未收录的候选，不代表站点失效。'
         '完整证据数据：<a href="/daily/verify.json">/daily/verify.json</a>，'
         '每张卡片的徽章可悬停查看单条明细。'
-        "</div></section>"
+        "</div>"
+        f"{rejects_html}"
+        "</section>"
     )
 
 
@@ -2057,6 +2141,10 @@ def main() -> None:
             if (verify.get("evidence") or {}).get(norm_url(e["url"]))
         ),
         "quality_receipt": bool(verify.get("days") and days),
+        "rejection_audit": len(
+            (((verify.get("days") or {}).get(days[0][0]) or {}).get("rejected") or [])
+            if days else []
+        ),
         "health_checked": len(health_map),
         "health_down": sum(1 for r in health_map.values() if r.get("status") == "down"),
         "health_bar": bool(health.get("summary", {}).get("checked")),
