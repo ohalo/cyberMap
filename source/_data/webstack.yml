@@ -401,6 +401,10 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: mirli-ai/soundbox
+    url: https://github.com/mirli-ai/soundbox
+    img: https://github.com/favicon.ico
+    description: "开源本地音效与音乐工作站，提供 AI 音效、带词歌曲、语音克隆与 49 个 MCP 工具。 · 2026-12-24 收录"
   - name: Leonxlnx/cinetic
     url: https://github.com/Leonxlnx/cinetic
     img: https://github.com/favicon.ico
@@ -535,6 +539,10 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: 1jehuang/jcode
+    url: https://github.com/1jehuang/jcode
+    img: https://github.com/favicon.ico
+    description: "Rust 编写的高性能终端编码智能体，支持多智能体并行协作与共享后台守护进程。 · 2026-12-24 收录"
   - name: JJordan0C/owlr-ai
     url: https://github.com/JJordan0C/owlr-ai
     img: https://github.com/favicon.ico
@@ -705,6 +713,10 @@ aiCode:
     description: 这是一个AI网站生成工具,可以自动设计和生成网站。
 
 aiOffice:
+  - name: fastrepl/anarlog
+    url: https://github.com/fastrepl/anarlog
+    img: https://github.com/favicon.ico
+    description: "本地优先的开源 AI 会议笔记工具，不派机器人入会，音频转写与笔记存本机 SQLite。 · 2026-12-24 收录"
   - name: freestylefly/WeChatBridge
     url: https://github.com/freestylefly/WeChatBridge
     img: https://github.com/favicon.ico
@@ -807,6 +819,10 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: walidboulanouar/freefall
+    url: https://github.com/walidboulanouar/freefall
+    img: https://github.com/favicon.ico
+    description: "模型无关的开源语音与屏幕桌面智能体，说一句话即可流式识别屏幕并规划鼠标键盘操作。 · 2026-12-24 收录"
   - name: truefoundry/trueforge
     url: https://github.com/truefoundry/trueforge
     img: https://github.com/favicon.ico
@@ -1038,6 +1054,10 @@ GPTModels:
     description: Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。
 
 githubGPT:
+  - name: NVIDIA/garak
+    url: https://github.com/NVIDIA/garak
+    img: https://github.com/favicon.ico
+    description: "NVIDIA 开源的 LLM 漏洞扫描器，内置大量探针检测越狱、提示注入与信息泄露等风险。 · 2026-12-24 收录"
   - name: PurpleDoubleD/locally-uncensored
     url: https://github.com/PurpleDoubleD/locally-uncensored
     img: https://github.com/favicon.ico
@@ -1164,6 +1184,14 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: deepseek-ai/3FS
+    url: https://github.com/deepseek-ai/3FS
+    img: https://github.com/favicon.ico
+    description: "面向 AI 训练与推理负载的高性能分布式文件系统，聚合 SSD 与网络带宽提供共享存储层。 · 2026-12-24 收录"
+  - name: antirez/ds4
+    url: https://github.com/antirez/ds4
+    img: https://github.com/favicon.ico
+    description: "针对少数大型开源模型特化的本地推理引擎，支持 Metal、CUDA 与 ROCm 及 SSD 流式加载。 · 2026-12-24 收录"
   - name: lightseekorg/tokenspeed
     url: https://github.com/lightseekorg/tokenspeed
     img: https://github.com/favicon.ico
@@ -1531,6 +1559,10 @@ techBlog:
     description: 【笔记】跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）
 
 aiNav:
+  - name: sickn33/agentic-awesome-skills
+    url: https://github.com/sickn33/agentic-awesome-skills
+    img: https://github.com/favicon.ico
+    description: "收录 3900 多个可复用 AI 智能体技能的开源目录，提供本地检索、计划预览与 CLI/MCP 接入。 · 2026-12-24 收录"
   - name: AIbase
     url: https://www.aibase.com
     img: https://www.aibase.com/favicon.ico
@@ -1603,6 +1635,10 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: StarTrail-org/LEANN
+    url: https://github.com/StarTrail-org/LEANN
+    img: https://github.com/favicon.ico
+    description: "离线优先的个人设备 RAG 引擎，用图结构替代逐块向量存储，宣称节省约 97% 索引空间。 · 2026-12-24 收录"
   - name: Bessouat40/RAGLight
     url: https://github.com/Bessouat40/RAGLight
     img: https://github.com/favicon.ico
@@ -1841,6 +1877,10 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: HarnessRouter/harnessrouter
+    url: https://github.com/HarnessRouter/harnessrouter
+    img: https://github.com/favicon.ico
+    description: "自托管的统一编码智能体调度层，用一套 API 管理 Codex、Claude Code 等多种 harness 会话。 · 2026-12-24 收录"
   - name: ftooling/fcode
     url: https://github.com/ftooling/fcode
     img: https://github.com/favicon.ico

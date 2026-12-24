@@ -54,6 +54,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="mirli-ai/soundbox" title="mirli-ai/soundbox" url="https://github.com/mirli-ai/soundbox" htmlUrl="https://github.com/mirli-ai/soundbox" description="开源本地音效与音乐工作站，提供 AI 音效、带词歌曲、语音克隆与 49 个 MCP 工具。" />
         <outline type="link" text="Leonxlnx/cinetic" title="Leonxlnx/cinetic" url="https://github.com/Leonxlnx/cinetic" htmlUrl="https://github.com/Leonxlnx/cinetic" description="面向编码智能体的动态设计技能，用代码脚本与动画制作产品发布短片并保留可编辑源码。" />
         <outline type="link" text="givemotion/givemotion" title="givemotion/givemotion" url="https://github.com/givemotion/givemotion" htmlUrl="https://github.com/givemotion/givemotion" description="开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。" />
         <outline type="link" text="mrbizarro/phosphene" title="mrbizarro/phosphene" url="https://github.com/mrbizarro/phosphene" htmlUrl="https://github.com/mrbizarro/phosphene" description="面向 Apple Silicon 的本地多模态创作应用，离线生成 AI 视频、图片、语音与歌曲。" />
@@ -89,6 +90,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="1jehuang/jcode" title="1jehuang/jcode" url="https://github.com/1jehuang/jcode" htmlUrl="https://github.com/1jehuang/jcode" description="Rust 编写的高性能终端编码智能体，支持多智能体并行协作与共享后台守护进程。" />
         <outline type="link" text="JJordan0C/owlr-ai" title="JJordan0C/owlr-ai" url="https://github.com/JJordan0C/owlr-ai" htmlUrl="https://github.com/JJordan0C/owlr-ai" description="VS Code 扩展，实时按提示词分组回放 Claude Code 与 Codex 的代码编辑过程，便于审查调试。" />
         <outline type="link" text="sai2fast/zword" title="sai2fast/zword" url="https://github.com/sai2fast/zword" htmlUrl="https://github.com/sai2fast/zword" description="为 AI 智能体打造的逆向工程引擎，数秒反编译整个二进制，答案可回溯原始字节，内置原生 MCP 服务器。" />
         <outline type="link" text="papapitufo/atlas" title="papapitufo/atlas" url="https://github.com/papapitufo/atlas" htmlUrl="https://github.com/papapitufo/atlas" description="Claude Code 插件，把代码库画成层层嵌套的架构框图并按 git 历史标出改动，帮助人与智能体先理解再编辑。" />
@@ -133,6 +135,7 @@
         <outline type="link" text="Hocoos" title="Hocoos" url="http://Hocoos.com" htmlUrl="http://Hocoos.com" description="这是一个AI网站生成工具,可以自动设计和生成网站。" />
       </outline>
       <outline text="办公与效率" title="办公与效率">
+        <outline type="link" text="fastrepl/anarlog" title="fastrepl/anarlog" url="https://github.com/fastrepl/anarlog" htmlUrl="https://github.com/fastrepl/anarlog" description="本地优先的开源 AI 会议笔记工具，不派机器人入会，音频转写与笔记存本机 SQLite。" />
         <outline type="link" text="freestylefly/WeChatBridge" title="freestylefly/WeChatBridge" url="https://github.com/freestylefly/WeChatBridge" htmlUrl="https://github.com/freestylefly/WeChatBridge" description="macOS 原生工具，一键把微信聊天记录转发给 AI 智能体或 Obsidian，便于整理与检索对话内容。" />
         <outline type="link" text="Edwardxlai/easyread" title="Edwardxlai/easyread" url="https://github.com/Edwardxlai/easyread" htmlUrl="https://github.com/Edwardxlai/easyread" description="本地 PDF 论文翻译工具，提供原文对照、边读边问与文献管理，方便中文读者阅读英文论文。" />
         <outline type="link" text="Open-Less/openless" title="Open-Less/openless" url="https://github.com/Open-Less/openless" htmlUrl="https://github.com/Open-Less/openless" description="开源本地语音输入工具，按住键说话松开后，AI 润色过的文字即出现在任意应用光标处，不采集用户数据。" />
@@ -160,6 +163,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="walidboulanouar/freefall" title="walidboulanouar/freefall" url="https://github.com/walidboulanouar/freefall" htmlUrl="https://github.com/walidboulanouar/freefall" description="模型无关的开源语音与屏幕桌面智能体，说一句话即可流式识别屏幕并规划鼠标键盘操作。" />
         <outline type="link" text="truefoundry/trueforge" title="truefoundry/trueforge" url="https://github.com/truefoundry/trueforge" htmlUrl="https://github.com/truefoundry/trueforge" description="TrueFoundry 开源的智能体运行层（agent harness），把大模型接入 MCP 工具、技能、沙箱与人工审批，变成可上线的生产级智能体。" />
         <outline type="link" text="RinDig/icm-architect" title="RinDig/icm-architect" url="https://github.com/RinDig/icm-architect" htmlUrl="https://github.com/RinDig/icm-architect" description="Agent Skill 工具，把任意流程或想法设计成 ICM 工作区，用目录结构承载多智能体架构与上下文。" />
         <outline type="link" text="HKUDS/vibe-trading" title="HKUDS/vibe-trading" url="https://github.com/HKUDS/vibe-trading" htmlUrl="https://github.com/HKUDS/vibe-trading" description="港大开源的个人交易智能体，把大语言模型与多智能体用于金融研究、策略回测和量化交易辅助。" />
@@ -223,6 +227,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="NVIDIA/garak" title="NVIDIA/garak" url="https://github.com/NVIDIA/garak" htmlUrl="https://github.com/NVIDIA/garak" description="NVIDIA 开源的 LLM 漏洞扫描器，内置大量探针检测越狱、提示注入与信息泄露等风险。" />
         <outline type="link" text="PurpleDoubleD/locally-uncensored" title="PurpleDoubleD/locally-uncensored" url="https://github.com/PurpleDoubleD/locally-uncensored" htmlUrl="https://github.com/PurpleDoubleD/locally-uncensored" description="一体化桌面本地 AI 工作台，集成对话、图像与视频生成及编码智能体，无需 Docker 与云端。" />
         <outline type="link" text="sgaofen/humanizer-local-model" title="sgaofen/humanizer-local-model" url="https://github.com/sgaofen/humanizer-local-model" htmlUrl="https://github.com/sgaofen/humanizer-local-model" description="本地运行的文本改写工具，把 AI 生成的草稿改写得更像人写，同时保留原始事实信息。" />
         <outline type="link" text="AienTech/dossier" title="AienTech/dossier" url="https://github.com/AienTech/dossier" htmlUrl="https://github.com/AienTech/dossier" description="自托管的求职与简历生成应用，根据个人资料撰写定制简历和求职信并追踪投递进度。" />
@@ -256,6 +261,8 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="deepseek-ai/3FS" title="deepseek-ai/3FS" url="https://github.com/deepseek-ai/3FS" htmlUrl="https://github.com/deepseek-ai/3FS" description="面向 AI 训练与推理负载的高性能分布式文件系统，聚合 SSD 与网络带宽提供共享存储层。" />
+        <outline type="link" text="antirez/ds4" title="antirez/ds4" url="https://github.com/antirez/ds4" htmlUrl="https://github.com/antirez/ds4" description="针对少数大型开源模型特化的本地推理引擎，支持 Metal、CUDA 与 ROCm 及 SSD 流式加载。" />
         <outline type="link" text="lightseekorg/tokenspeed" title="lightseekorg/tokenspeed" url="https://github.com/lightseekorg/tokenspeed" htmlUrl="https://github.com/lightseekorg/tokenspeed" description="面向智能体负载的开源 LLM 推理引擎，分离 C++ 控制平面与 Python 执行平面并支持可插拔内核。" />
         <outline type="link" text="mit-han-lab/EvolvingInfra" title="mit-han-lab/EvolvingInfra" url="https://github.com/mit-han-lab/EvolvingInfra" htmlUrl="https://github.com/mit-han-lab/EvolvingInfra" description="面向多样化、动态智能体负载的自适应大模型推理框架，聚焦推理调度与系统优化。" />
         <outline type="link" text="nobodywho-ooo/nobodywho" title="nobodywho-ooo/nobodywho" url="https://github.com/nobodywho-ooo/nobodywho" htmlUrl="https://github.com/nobodywho-ooo/nobodywho" description="跨平台本地大模型推理引擎，可在手机、桌面与游戏引擎中高效运行 GGUF 格式模型。" />
@@ -313,6 +320,7 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="StarTrail-org/LEANN" title="StarTrail-org/LEANN" url="https://github.com/StarTrail-org/LEANN" htmlUrl="https://github.com/StarTrail-org/LEANN" description="离线优先的个人设备 RAG 引擎，用图结构替代逐块向量存储，宣称节省约 97% 索引空间。" />
         <outline type="link" text="Bessouat40/RAGLight" title="Bessouat40/RAGLight" url="https://github.com/Bessouat40/RAGLight" htmlUrl="https://github.com/Bessouat40/RAGLight" description="模块化 RAG 框架，可插拔 LLM、嵌入模型与向量库，并支持 Agentic RAG 与 MCP 工具接入。" />
         <outline type="link" text="CodeBendKit/codeseek" title="CodeBendKit/codeseek" url="https://github.com/CodeBendKit/codeseek" htmlUrl="https://github.com/CodeBendKit/codeseek" description="Rust 编写的代码智能命令行工具，为 AI 编程智能体构建调用图与稠密+稀疏混合语义检索索引，可作原生 MCP 工具。" />
         <outline type="link" text="LeDat98/NexusRAG" title="LeDat98/NexusRAG" url="https://github.com/LeDat98/NexusRAG" htmlUrl="https://github.com/LeDat98/NexusRAG" description="融合向量检索、知识图谱与交叉编码重排的混合 RAG 系统，支持文档解析、表格理解与带引用问答。" />
@@ -374,6 +382,7 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="HarnessRouter/harnessrouter" title="HarnessRouter/harnessrouter" url="https://github.com/HarnessRouter/harnessrouter" htmlUrl="https://github.com/HarnessRouter/harnessrouter" description="自托管的统一编码智能体调度层，用一套 API 管理 Codex、Claude Code 等多种 harness 会话。" />
         <outline type="link" text="ftooling/fcode" title="ftooling/fcode" url="https://github.com/ftooling/fcode" htmlUrl="https://github.com/ftooling/fcode" description="原生 Rust 编码智能体运行框架，提供 CLI、TUI 与桌面端，支持 MCP、ACP 及 /swarm 模式。" />
         <outline type="link" text="jackwener/OpenCLI" title="jackwener/OpenCLI" url="https://github.com/jackwener/OpenCLI" htmlUrl="https://github.com/jackwener/OpenCLI" description="把网站转为命令行工具的浏览器自动化项目，复用已登录 Chrome 供 AI 智能体调用，内置 170+ 站点适配器。" />
         <outline type="link" text="google-gemini/gemini-skills" title="google-gemini/gemini-skills" url="https://github.com/google-gemini/gemini-skills" htmlUrl="https://github.com/google-gemini/gemini-skills" description="Google 官方维护的 Gemini API、SDK 与模型交互技能库，供 AI 智能体按需加载使用。" />
@@ -546,6 +555,7 @@
         <outline type="link" text="跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" title="跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" url="https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai" htmlUrl="https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai" description="【笔记】跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" />
       </outline>
       <outline text="AI 导航站" title="AI 导航站">
+        <outline type="link" text="sickn33/agentic-awesome-skills" title="sickn33/agentic-awesome-skills" url="https://github.com/sickn33/agentic-awesome-skills" htmlUrl="https://github.com/sickn33/agentic-awesome-skills" description="收录 3900 多个可复用 AI 智能体技能的开源目录，提供本地检索、计划预览与 CLI/MCP 接入。" />
         <outline type="link" text="AIbase" title="AIbase" url="https://www.aibase.com" htmlUrl="https://www.aibase.com" description="中文 AI 资讯与 AI 工具库，提供产品收录与榜单。" />
         <outline type="link" text="AIHub" title="AIHub" url="https://www.aihub.cn" htmlUrl="https://www.aihub.cn" description="中文 AI 工具与资源导航，覆盖办公、设计与开发场景。" />
         <outline type="link" text="Future Tools" title="Future Tools" url="https://www.futuretools.io" htmlUrl="https://www.futuretools.io" description="curated AI 工具目录，标注免费与付费并附简介。" />

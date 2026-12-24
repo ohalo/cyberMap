@@ -964,6 +964,45 @@
         }
       ],
       "review": 2
+    },
+    "2026-12-24": {
+      "added": 10,
+      "checked": 20,
+      "fail": 1,
+      "pass": 14,
+      "rejected": [
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/biqiufeng/ai-nav-hub",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/zhitongblog/tobefree",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/oschina/MDSS",
+          "verdict": "review"
+        },
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/casvisor/casvisor",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/hibuka-labs/phimint",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/xuxueli/xxl-ai",
+          "verdict": "review"
+        }
+      ],
+      "review": 5
     }
   },
   "evidence": {
@@ -1325,6 +1364,35 @@
       },
       "stars": 3531,
       "title": "GitHub - 0xsline/OpenChatCut: Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion renderin",
+      "verdict": "pass"
+    },
+    "github.com/1jehuang/jcode": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:54+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-24T01:03:51Z",
+      "star_velocity": {
+        "age_days": 353,
+        "created_at": "2026-01-05",
+        "label": "正常",
+        "level": "steady",
+        "stars": 23963,
+        "velocity": 68
+      },
+      "stars": 23963,
+      "title": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "verdict": "pass"
     },
     "github.com/1panel-dev/maxkb": {
@@ -2145,6 +2213,31 @@
       },
       "stars": 196062,
       "title": "GitHub - anthropics/skills: Public repository for Agent Skills · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/antirez/ds4": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "inference"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:53+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-19T11:08:59Z",
+      "star_velocity": {
+        "age_days": 232,
+        "created_at": "2026-05-06",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 25253,
+        "velocity": 109
+      },
+      "stars": 25253,
+      "title": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "verdict": "pass"
     },
     "github.com/aoci-spec/aoci-code": {
@@ -3678,6 +3771,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/deepseek-ai/3fs": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "inference"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:48+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T07:09:17Z",
+      "star_velocity": {
+        "age_days": 665,
+        "created_at": "2025-02-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 12550,
+        "velocity": 19
+      },
+      "stars": 12550,
+      "title": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "verdict": "pass"
+    },
     "github.com/deepseek-ai/deepinfer": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -4482,6 +4601,31 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/fastrepl/anarlog": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:45+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-24T01:02:31Z",
+      "star_velocity": {
+        "age_days": 745,
+        "created_at": "2024-12-09",
+        "label": "正常",
+        "level": "steady",
+        "stars": 13817,
+        "velocity": 19
+      },
+      "stars": 13817,
+      "title": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "verdict": "pass"
+    },
     "github.com/fengzhenfei/carrel": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -5258,6 +5402,34 @@
       },
       "stars": 10378,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/harnessrouter/harnessrouter": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:49+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-24T00:12:50Z",
+      "star_velocity": {
+        "age_days": 137,
+        "created_at": "2026-08-09",
+        "label": "正常",
+        "level": "steady",
+        "stars": 4804,
+        "velocity": 35
+      },
+      "stars": 4804,
+      "title": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API",
       "verdict": "pass"
     },
     "github.com/harry0703/moneyprinterturbo": {
@@ -6545,6 +6717,32 @@
       },
       "stars": 13731,
       "title": "GitHub - kajisho5/ffmpeg-skill: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, ca",
+      "verdict": "pass"
+    },
+    "github.com/kalil0321/reverse-api-engineer": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:48+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T04:26:08Z",
+      "star_velocity": {
+        "age_days": 366,
+        "created_at": "2025-12-23",
+        "label": "正常",
+        "level": "steady",
+        "stars": 8642,
+        "velocity": 24
+      },
+      "stars": 8642,
+      "title": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "verdict": "pass"
     },
     "github.com/kantord/seagoat": {
@@ -8107,6 +8305,34 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/mirli-ai/soundbox": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "llm",
+        "text[- ]to[- ]"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:50+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T15:11:47Z",
+      "star_velocity": {
+        "age_days": 72,
+        "created_at": "2026-10-13",
+        "label": "正常",
+        "level": "steady",
+        "stars": 565,
+        "velocity": 8
+      },
+      "stars": 565,
+      "title": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS ",
+      "verdict": "pass"
+    },
     "github.com/mit-han-lab/evolvinginfra": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -9172,6 +9398,58 @@
       "title": "GitHub - NVIDIA/auto-ontology: Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better ",
       "verdict": "pass"
     },
+    "github.com/nvidia/garak": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:46+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-22T20:49:28Z",
+      "star_velocity": {
+        "age_days": 1324,
+        "created_at": "2023-05-10",
+        "label": "正常",
+        "level": "steady",
+        "stars": 12915,
+        "velocity": 10
+      },
+      "stars": 12915,
+      "title": "the LLM vulnerability scanner",
+      "verdict": "pass"
+    },
+    "github.com/nvidia/noca": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "gpt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:47+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T04:48:08Z",
+      "star_velocity": {
+        "age_days": 156,
+        "created_at": "2026-07-21",
+        "label": "正常",
+        "level": "steady",
+        "stars": 11196,
+        "velocity": 72
+      },
+      "stars": 11196,
+      "title": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "verdict": "pass"
+    },
     "github.com/nvidia/openshell": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -9749,6 +10027,33 @@
       },
       "stars": 30441,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/openhackai/openhack": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:54+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-23T20:02:13Z",
+      "star_velocity": {
+        "age_days": 215,
+        "created_at": "2026-05-23",
+        "label": "正常",
+        "level": "steady",
+        "stars": 5761,
+        "velocity": 27
+      },
+      "stars": 5761,
+      "title": "The #1 Open Source Pentest Harness",
       "verdict": "pass"
     },
     "github.com/openhands/openhands": {
@@ -10999,6 +11304,33 @@
       "title": "GitHub - shootthesound/Fizgig: Fizgig — LoRA &amp; Fine-tune Studio for Klein 9B, Krea 2, MiniMax H3, Qwen Image 2.1, Anima &amp; Z-Image Turbo and Ace-Step XL: train, fine-tune, p",
       "verdict": "pass"
     },
+    "github.com/sickn33/agentic-awesome-skills": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:42+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T16:57:50Z",
+      "star_velocity": {
+        "age_days": 344,
+        "created_at": "2026-01-14",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 54701,
+        "velocity": 159
+      },
+      "stars": 54701,
+      "title": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "verdict": "pass"
+    },
     "github.com/significant-gravitas/autogpt": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -11348,6 +11680,35 @@
       },
       "stars": 671,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/startrail-org/leann": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "gpt",
+        "llm",
+        "ollama",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:55+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T08:51:57Z",
+      "star_velocity": {
+        "age_days": 563,
+        "created_at": "2025-06-09",
+        "label": "正常",
+        "level": "steady",
+        "stars": 13881,
+        "velocity": 25
+      },
+      "stars": 13881,
+      "title": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application o",
       "verdict": "pass"
     },
     "github.com/startrail-org/pixelrag": {
@@ -12528,6 +12889,33 @@
       "title": "GitHub - volcengine/OpenViking: Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. · GitHub",
       "verdict": "pass"
     },
+    "github.com/vshulcz/deja-vu": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:56+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-24T01:13:08Z",
+      "star_velocity": {
+        "age_days": 163,
+        "created_at": "2026-07-14",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1979,
+        "velocity": 12
+      },
+      "stars": 1979,
+      "title": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
+      "verdict": "pass"
+    },
     "github.com/vstorm-co/agenticos": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -12610,6 +12998,35 @@
       },
       "stars": 206,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/walidboulanouar/freefall": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-24T09:20:44+08:00",
+      "date": "2026-12-24",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-23T22:29:55Z",
+      "star_velocity": {
+        "age_days": 9,
+        "created_at": "2026-12-15",
+        "label": "星速异常",
+        "level": "spike",
+        "stars": 41651,
+        "velocity": 4628
+      },
+      "stars": 41651,
+      "title": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "verdict": "pass"
     },
     "github.com/wangzan101/mika": {
@@ -14048,13 +14465,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 366,
-    "checked": 628,
-    "days": 41,
-    "fail": 79,
-    "pass": 508,
-    "review": 41,
-    "verified_sites": 483
+    "added": 376,
+    "checked": 648,
+    "days": 42,
+    "fail": 80,
+    "pass": 522,
+    "review": 46,
+    "verified_sites": 497
   },
   "warnings": []
 }

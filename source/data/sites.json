@@ -13,25 +13,25 @@
       "name": "图像与设计"
     },
     {
-      "count": 33,
+      "count": 34,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
     },
     {
-      "count": 42,
+      "count": 43,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
     },
     {
-      "count": 25,
+      "count": 26,
       "group": "AI 工具箱",
       "key": "aiOffice",
       "name": "办公与效率"
     },
     {
-      "count": 36,
+      "count": 37,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -43,25 +43,25 @@
       "name": "大语言模型"
     },
     {
-      "count": 31,
+      "count": 32,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
     },
     {
-      "count": 55,
+      "count": 57,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 59,
+      "count": 60,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 129,
+      "count": 130,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -79,7 +79,7 @@
       "name": "技术博客"
     },
     {
-      "count": 10,
+      "count": 11,
       "group": "学习与资源",
       "key": "aiNav",
       "name": "AI 导航站"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 477,
-    "sites": 525,
-    "verified": 359
+    "sites": 535,
+    "verified": 369
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 179,
+      "count": 183,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 295,
+      "count": 300,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 47,
+      "count": 48,
       "name": "学习与资源"
     },
     {
@@ -1422,6 +1422,57 @@
     {
       "category": "aiVideo",
       "category_name": "视频与音频",
+      "date": "2026-12-24",
+      "description": "开源本地音效与音乐工作站，提供 AI 音效、带词歌曲、语音克隆与 49 个 MCP 工具。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mirli-ai/soundbox",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/dc38d05ebc916257c4bd/",
+      "tags": [
+        "MCP",
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/mirli-ai/soundbox",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-24T09:20:50+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "claude",
+            "llm",
+            "text[- ]to[- ]"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:50+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-23T15:11:47Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 72,
+            "created_at": "2026-10-13",
+            "label": "正常",
+            "level": "steady",
+            "stars": 565,
+            "velocity": 8
+          },
+          "stars": 565,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 565
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
       "date": "2026-12-23",
       "description": "面向编码智能体的动态设计技能，用代码脚本与动画制作产品发布短片并保留可编辑源码。",
       "group": "AI 工具箱",
@@ -2635,6 +2686,56 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-24",
+      "description": "Rust 编写的高性能终端编码智能体，支持多智能体并行协作与共享后台守护进程。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "1jehuang/jcode",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/7540157c4b0fbcd57e6a/",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/1jehuang/jcode",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-24T09:20:54+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:54+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-24T01:03:51Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 353,
+            "created_at": "2026-01-05",
+            "label": "正常",
+            "level": "steady",
+            "stars": 23963,
+            "velocity": 68
+          },
+          "stars": 23963,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 23963
+      }
     },
     {
       "category": "aiCode",
@@ -4169,6 +4270,52 @@
     {
       "category": "aiOffice",
       "category_name": "办公与效率",
+      "date": "2026-12-24",
+      "description": "本地优先的开源 AI 会议笔记工具，不派机器人入会，音频转写与笔记存本机 SQLite。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "fastrepl/anarlog",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/1d1e6b20a53ef0bfd63e/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/fastrepl/anarlog",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-24T09:20:45+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:45+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-24T01:02:31Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 745,
+            "created_at": "2024-12-09",
+            "label": "正常",
+            "level": "steady",
+            "stars": 13817,
+            "velocity": 19
+          },
+          "stars": 13817,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 13817
+      }
+    },
+    {
+      "category": "aiOffice",
+      "category_name": "办公与效率",
       "date": "2026-12-07",
       "description": "macOS 原生工具，一键把微信聊天记录转发给 AI 智能体或 Obsidian，便于整理与检索对话内容。",
       "group": "AI 工具箱",
@@ -4849,6 +4996,57 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-24",
+      "description": "模型无关的开源语音与屏幕桌面智能体，说一句话即可流式识别屏幕并规划鼠标键盘操作。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "walidboulanouar/freefall",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/fabc7d36dd96e54ef5b2/",
+      "tags": [
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/walidboulanouar/freefall",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-24T09:20:44+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:44+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-23T22:29:55Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 9,
+            "created_at": "2026-12-15",
+            "label": "星速异常",
+            "level": "spike",
+            "stars": 41651,
+            "velocity": 4628
+          },
+          "stars": 41651,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 41651
+      }
     },
     {
       "category": "aiAgent",
@@ -6837,6 +7035,53 @@
     {
       "category": "githubGPT",
       "category_name": "GitHub 项目",
+      "date": "2026-12-24",
+      "description": "NVIDIA 开源的 LLM 漏洞扫描器，内置大量探针检测越狱、提示注入与信息泄露等风险。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "NVIDIA/garak",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/38f36029a1652c44b606/",
+      "tags": [
+        "安全审计"
+      ],
+      "url": "https://github.com/NVIDIA/garak",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-24T09:20:46+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:46+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-22T20:49:28Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1324,
+            "created_at": "2023-05-10",
+            "label": "正常",
+            "level": "steady",
+            "stars": 12915,
+            "velocity": 10
+          },
+          "stars": 12915,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 12915
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
       "date": "2026-12-13",
       "description": "一体化桌面本地 AI 工作台，集成对话、图像与视频生成及编码智能体，无需 Docker 与云端。",
       "group": "模型与开源",
@@ -8142,6 +8387,101 @@
       ],
       "url": "https://github.com/yetone/openai-translator",
       "verified": null
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-24",
+      "description": "面向 AI 训练与推理负载的高性能分布式文件系统，聚合 SSD 与网络带宽提供共享存储层。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "deepseek-ai/3FS",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/74bf27d41a110aa7ee87/",
+      "tags": [
+        "推理引擎",
+        "训练微调"
+      ],
+      "url": "https://github.com/deepseek-ai/3FS",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-24T09:20:48+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "inference"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:48+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-23T07:09:17Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 665,
+            "created_at": "2025-02-27",
+            "label": "正常",
+            "level": "steady",
+            "stars": 12550,
+            "velocity": 19
+          },
+          "stars": 12550,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 12550
+      }
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-24",
+      "description": "针对少数大型开源模型特化的本地推理引擎，支持 Metal、CUDA 与 ROCm 及 SSD 流式加载。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "antirez/ds4",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/5d240301aa2098817919/",
+      "tags": [
+        "推理引擎",
+        "本地运行"
+      ],
+      "url": "https://github.com/antirez/ds4",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-24T09:20:53+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "inference"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:53+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-19T11:08:59Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 232,
+            "created_at": "2026-05-06",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 25253,
+            "velocity": 109
+          },
+          "stars": 25253,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 25253
+      }
     },
     {
       "category": "aiFrameworks",
@@ -10415,6 +10755,56 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-24",
+      "description": "离线优先的个人设备 RAG 引擎，用图结构替代逐块向量存储，宣称节省约 97% 索引空间。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "StarTrail-org/LEANN",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/ffe50ff05f428a645292/",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/StarTrail-org/LEANN",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-24T09:20:55+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "gpt",
+            "llm",
+            "ollama",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:55+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-23T08:51:57Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 563,
+            "created_at": "2025-06-09",
+            "label": "正常",
+            "level": "steady",
+            "stars": 13881,
+            "velocity": 25
+          },
+          "stars": 13881,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 13881
+      }
     },
     {
       "category": "ragKnowledge",
@@ -13093,6 +13483,55 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-24",
+      "description": "自托管的统一编码智能体调度层，用一套 API 管理 Codex、Claude Code 等多种 harness 会话。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "HarnessRouter/harnessrouter",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9b65286643f347b5d7b6/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/HarnessRouter/harnessrouter",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-24T09:20:49+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:49+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-24T00:12:50Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 137,
+            "created_at": "2026-08-09",
+            "label": "正常",
+            "level": "steady",
+            "stars": 4804,
+            "velocity": 35
+          },
+          "stars": 4804,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 4804
+      }
     },
     {
       "category": "agentFrameworks",
@@ -20098,6 +20537,56 @@
       ],
       "url": "https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai",
       "verified": null
+    },
+    {
+      "category": "aiNav",
+      "category_name": "AI 导航站",
+      "date": "2026-12-24",
+      "description": "收录 3900 多个可复用 AI 智能体技能的开源目录，提供本地检索、计划预览与 CLI/MCP 接入。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "sickn33/agentic-awesome-skills",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/b43cfacc12a5a5255300/",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "技能生态"
+      ],
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-24T09:20:42+08:00",
+        "date": "2026-12-24",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-24T09:20:42+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-23T16:57:50Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 344,
+            "created_at": "2026-01-14",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 54701,
+            "velocity": 159
+          },
+          "stars": 54701,
+          "verdict": "pass",
+          "verified_date": "2026-12-24"
+        },
+        "stars": 54701
+      }
     },
     {
       "category": "aiNav",
