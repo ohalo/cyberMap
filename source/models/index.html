@@ -50,7 +50,7 @@ a{color:inherit;text-decoration:none}
 .hero p{margin:0;color:var(--soft);font-size:15px;max-width:880px}
 .tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
  color:var(--accent);font-size:12px;margin-bottom:14px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 28px}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:8px 0 28px}
 .stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
  box-shadow:var(--shadow);padding:14px 16px}
 .stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
@@ -67,6 +67,15 @@ section.panel{border:1px solid var(--border);border-radius:14px;background:var(-
 .chg.new{background:rgba(13,148,136,.12);color:var(--good)}
 .chg.upd{background:rgba(217,119,6,.12);color:var(--warn)}
 .chg.plan{background:rgba(255,46,166,.12);color:var(--accent2)}
+.badges{display:inline-flex;align-items:center;gap:8px}
+.opn{display:inline-block;padding:2px 9px;border-radius:12px;font-size:11px;font-weight:700;
+ border:1px solid transparent;white-space:nowrap}
+.opn.open{background:rgba(6,182,212,.14);color:#0e7490}
+.opn.closed{background:rgba(100,116,139,.14);color:#475569}
+.opn.pending{background:rgba(217,119,6,.12);color:var(--warn)}
+.opn.unknown{background:transparent;border-color:var(--border2);color:var(--muted)}
+.opn-line{margin:-4px 0 10px;font-size:11.5px;color:var(--muted);line-height:1.6}
+.opn-note{display:inline-block;padding:2px 8px;border-left:2px solid var(--border2)}
 .date{font-family:var(--mono);font-size:11px;color:var(--muted)}
 .card h3{font-size:16px;margin:0 0 2px}
 .vendor{font-size:12px;color:var(--accent2)}
@@ -87,6 +96,7 @@ section.panel{border:1px solid var(--border);border-radius:14px;background:var(-
 .note{font-size:12.5px;color:var(--soft);line-height:1.8;margin:8px 0 0}
 .empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
 .foot{color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:34px;padding:26px 0 50px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
 /* ---- 设计稿 05 号板：模型发布雷达赛博态（仅 body.night 生效，经典态零改动） ---- */
 .dy-md-design-only{display:none!important}
@@ -107,11 +117,17 @@ body.night .srclabel,body.night .card .meta{font-family:"CM Mono",monospace;bord
 body.night .chg.new{background:rgba(57,255,136,.12);color:#39ff88}
 body.night .chg.upd{background:rgba(255,176,32,.12);color:#ffb020}
 body.night .chg.plan{background:rgba(255,46,166,.12);color:#ff2ea6}
+body.night .opn,body.night .opn-note{font-family:"CM Mono",monospace;border-radius:0}
+body.night .opn.open{background:rgba(0,229,255,.12);color:#00e5ff}
+body.night .opn.closed{background:rgba(139,160,189,.14);color:#8ba0bd}
+body.night .opn.pending{background:rgba(255,176,32,.12);color:#ffb020}
+body.night .opn.unknown{border-color:#12303f;color:#8ba0bd}
+body.night .opn-note{border-left-color:#12303f;color:#8ba0bd}
 @media (prefers-reduced-motion:reduce){body.night::after{background:none}}
 </style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
 </head>
 <body>
-<div class="cm-hudbar cm-design-only dy-md-design-only cm-u-hud cm-u-only" id="mdHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 13 // MODEL RELEASE RADAR · 2026-12-25 · 6 TODAY · 6 / 30D · 21 IN CATALOG</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<div class="cm-hudbar cm-design-only dy-md-design-only cm-u-hud cm-u-only" id="mdHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 13 // MODEL RELEASE RADAR · 2026-12-25 · 6 TODAY · 4 OPEN · 1 CLOSED · 6 / 30D · 21 IN CATALOG</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
 <header class="top navbar user-info-navbar cm-u-nav">
 <a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
 <nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/" class="">首页</a><a href="/daily/" class="is-active">每日速递</a><a href="/weekly/" class="">周报</a><a href="/rank/" class="">插件榜</a><a href="/data/" class="">开放数据</a><a href="/recipes/" class="">配方库</a><a href="/compare/" class="">对比矩阵</a><a href="/picker/" class="">选型罗盘</a><a href="/timeline/" class="">采纳时间线</a><a href="/coverage/" class="">版图缺口雷达</a><a href="/constellation/" class="">AI 版图星图</a><a href="/uptime/" class="">可用性账本</a><a href="/posts/" class="">技术文章</a><a href="/models/" class="">模型雷达</a><a href="/tools/" class="">自研工具</a><a href="/learn/" class="">学习中心</a><a href="/about/" class="">关于</a></nav>
@@ -129,20 +145,22 @@ body.night .chg.plan{background:rgba(255,46,166,.12);color:#ff2ea6}
   </section>
   <section class="stats">
     <div class="stat"><b>6</b><span>2026-12-25 新/变更模型</span></div>
+    <div class="stat"><b>4</b><span>其中开源</span></div>
+    <div class="stat"><b>1</b><span>其中闭源</span></div>
+    <div class="stat"><b>1</b><span>权重待发布</span></div>
     <div class="stat"><b>6</b><span>近 30 天模型动态</span></div>
-    <div class="stat"><b>5</b><span>其中新发布</span></div>
     <div class="stat"><b>21</b><span>站内大语言模型库条目</span></div>
   </section>
   <section class="panel" id="md-today">
     <h2>今日模型发布 / 变更</h2>
     <p class="sub">基准日 2026-12-25 · release_date 为官方发布日，采集日与发布日可能不同；计划调整明确标注「尚未发布」。</p>
     <div class="grid">
-<article class="card" data-change="new"><div class="card-top"><span class="chg new">新发布</span><span class="date">2026-12-25</span></div><h3>NavInOne-8B</h3><div class="vendor">商汤</div><p class="sum">商汤在 Hugging Face 发布的多模态导航模型，面向连续多目标导航任务，基于约 1303 万条样本训练并开放权重与评测参考代码。</p><div class="meta"><span class="srclabel">媒体报道（含官方模型卡线索）</span><a href="https://tech.ifeng.com/c/8z8WXh7gHAq" target="_blank" rel="noopener noreferrer" title="https://tech.ifeng.com/c/8z8WXh7gHAq">查看来源 ↗</a></div></article>
-<article class="card" data-change="new"><div class="card-top"><span class="chg new">新发布</span><span class="date">2026-12-25</span></div><h3>LLaVA-OneVision-2.5 4B / 9B</h3><div class="vendor">格灵深瞳灵感实验室 × LMMs-Lab</div><p class="sum">联合开源的 4B 与 9B 视频理解模型，把低成本视频理解与实时流式交互整合在同一套权重中，代码、权重与流式问答数据均已开放。</p><div class="meta"><span class="srclabel">媒体报道</span><a href="https://mypensa.cloud/daily" target="_blank" rel="noopener noreferrer" title="https://mypensa.cloud/daily">查看来源 ↗</a></div></article>
-<article class="card" data-change="upd"><div class="card-top"><span class="chg upd">版本变更</span><span class="date">2026-12-25</span></div><h3>Grok 4.8（循环架构调整）</h3><div class="vendor">xAI</div><p class="sum">xAI 宣布 Grok 4.8 改用 1.8 万亿参数循环模型（Looped Model），取代原定 1.7 万亿参数非循环版本，已进入强化学习阶段、测试版尚未发布。</p><div class="meta"><span class="srclabel">媒体报道（官方 X 公告转述）</span><a href="https://www.ithome.com/1/047/273.htm" target="_blank" rel="noopener noreferrer" title="https://www.ithome.com/1/047/273.htm">查看来源 ↗</a></div></article>
-<article class="card" data-change="new"><div class="card-top"><span class="chg new">新发布</span><span class="date">2026-12-24</span></div><h3>Hy4.1 flash</h3><div class="vendor">腾讯混元</div><p class="sum">腾讯混元发布的轻量开源多模态模型，开放模型权重与四点量化版本，面向办公改稿、前端编程与电脑操作，支持最长 100 万 Token 上下文。</p><div class="meta"><span class="srclabel">官方模型卡</span><a href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener noreferrer" title="https://huggingface.co/tencent/Hy4.1-flash">查看来源 ↗</a></div></article>
-<article class="card" data-change="new"><div class="card-top"><span class="chg new">新发布</span><span class="date">2026-12-23</span></div><h3>MiniCPM-o 5.5</h3><div class="vendor">面壁智能 × 清华大学</div><p class="sum">35B-A3B MoE 全双工全模态模型，将实时音视频交互、推理与工具调用融入同一流程，支持对话中途调用工具，调用接口已上线、权重待发布。</p><div class="meta"><span class="srclabel">官方仓库说明</span><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank" rel="noopener noreferrer" title="https://github.com/OpenBMB/MiniCPM-o">查看来源 ↗</a></div></article>
-<article class="card" data-change="new"><div class="card-top"><span class="chg new">新发布</span><span class="date">2026-12-23</span></div><h3>GLM-5.4</h3><div class="vendor">智谱 Z.ai</div><p class="sum">智谱旗舰模型，754B 环状 MoE 架构，支持文本、图像与视频输入及 100 万 Token 上下文，完整权重与部署说明已在 Hugging Face 公开。</p><div class="meta"><span class="srclabel">官方模型卡</span><a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer" title="https://huggingface.co/zai-org/GLM-5.4">查看来源 ↗</a></div></article>
+<article class="card" data-change="new" data-openness="open"><div class="card-top"><span class="chg new">新发布</span><span class="badges"><span class="opn open" title="开源：权重 / 代码已按官方公告或模型卡公开可下载">开源</span><span class="date">2026-12-25</span></span></div><h3>NavInOne-8B</h3><div class="vendor">商汤</div><p class="sum">商汤在 Hugging Face 发布的多模态导航模型，面向连续多目标导航任务，基于约 1303 万条样本训练并开放权重与评测参考代码。</p><p class="opn-line"><span class="opn-note">报道称已开放权重与评测参考代码</span></p><div class="meta"><span class="srclabel">媒体报道（含官方模型卡线索）</span><a href="https://tech.ifeng.com/c/8z8WXh7gHAq" target="_blank" rel="noopener noreferrer" title="https://tech.ifeng.com/c/8z8WXh7gHAq">查看来源 ↗</a></div></article>
+<article class="card" data-change="new" data-openness="open"><div class="card-top"><span class="chg new">新发布</span><span class="badges"><span class="opn open" title="开源：权重 / 代码已按官方公告或模型卡公开可下载">开源</span><span class="date">2026-12-25</span></span></div><h3>LLaVA-OneVision-2.5 4B / 9B</h3><div class="vendor">格灵深瞳灵感实验室 × LMMs-Lab</div><p class="sum">联合开源的 4B 与 9B 视频理解模型，把低成本视频理解与实时流式交互整合在同一套权重中，代码、权重与流式问答数据均已开放。</p><p class="opn-line"><span class="opn-note">代码、权重与流式问答数据均已开放</span></p><div class="meta"><span class="srclabel">媒体报道</span><a href="https://mypensa.cloud/daily" target="_blank" rel="noopener noreferrer" title="https://mypensa.cloud/daily">查看来源 ↗</a></div></article>
+<article class="card" data-change="upd" data-openness="closed"><div class="card-top"><span class="chg upd">版本变更</span><span class="badges"><span class="opn closed" title="闭源：未公开权重，仅接口或内部可用">闭源</span><span class="date">2026-12-25</span></span></div><h3>Grok 4.8（循环架构调整）</h3><div class="vendor">xAI</div><p class="sum">xAI 宣布 Grok 4.8 改用 1.8 万亿参数循环模型（Looped Model），取代原定 1.7 万亿参数非循环版本，已进入强化学习阶段、测试版尚未发布。</p><p class="opn-line"><span class="opn-note">xAI 闭源，测试版尚未发布</span></p><div class="meta"><span class="srclabel">媒体报道（官方 X 公告转述）</span><a href="https://www.ithome.com/1/047/273.htm" target="_blank" rel="noopener noreferrer" title="https://www.ithome.com/1/047/273.htm">查看来源 ↗</a></div></article>
+<article class="card" data-change="new" data-openness="open"><div class="card-top"><span class="chg new">新发布</span><span class="badges"><span class="opn open" title="开源：权重 / 代码已按官方公告或模型卡公开可下载">开源</span><span class="date">2026-12-24</span></span></div><h3>Hy4.1 flash</h3><div class="vendor">腾讯混元</div><p class="sum">腾讯混元发布的轻量开源多模态模型，开放模型权重与四点量化版本，面向办公改稿、前端编程与电脑操作，支持最长 100 万 Token 上下文。</p><p class="opn-line"><span class="opn-note">官方模型卡开放权重与四点量化版本</span></p><div class="meta"><span class="srclabel">官方模型卡</span><a href="https://huggingface.co/tencent/Hy4.1-flash" target="_blank" rel="noopener noreferrer" title="https://huggingface.co/tencent/Hy4.1-flash">查看来源 ↗</a></div></article>
+<article class="card" data-change="new" data-openness="pending"><div class="card-top"><span class="chg new">新发布</span><span class="badges"><span class="opn pending" title="权重待发布：官方称将开放权重，当前仅接口或公告可用">权重待发布</span><span class="date">2026-12-23</span></span></div><h3>MiniCPM-o 5.5</h3><div class="vendor">面壁智能 × 清华大学</div><p class="sum">35B-A3B MoE 全双工全模态模型，将实时音视频交互、推理与工具调用融入同一流程，支持对话中途调用工具，调用接口已上线、权重待发布。</p><p class="opn-line"><span class="opn-note">调用接口已上线、权重待发布</span></p><div class="meta"><span class="srclabel">官方仓库说明</span><a href="https://github.com/OpenBMB/MiniCPM-o" target="_blank" rel="noopener noreferrer" title="https://github.com/OpenBMB/MiniCPM-o">查看来源 ↗</a></div></article>
+<article class="card" data-change="new" data-openness="open"><div class="card-top"><span class="chg new">新发布</span><span class="badges"><span class="opn open" title="开源：权重 / 代码已按官方公告或模型卡公开可下载">开源</span><span class="date">2026-12-23</span></span></div><h3>GLM-5.4</h3><div class="vendor">智谱 Z.ai</div><p class="sum">智谱旗舰模型，754B 环状 MoE 架构，支持文本、图像与视频输入及 100 万 Token 上下文，完整权重与部署说明已在 Hugging Face 公开。</p><p class="opn-line"><span class="opn-note">完整权重与部署说明已在 Hugging Face 公开</span></p><div class="meta"><span class="srclabel">官方模型卡</span><a href="https://huggingface.co/zai-org/GLM-5.4" target="_blank" rel="noopener noreferrer" title="https://huggingface.co/zai-org/GLM-5.4">查看来源 ↗</a></div></article>
     </div>
     
   </section>
@@ -161,7 +179,8 @@ body.night .chg.plan{background:rgba(255,46,166,.12);color:#ff2ea6}
     <p class="note">① 采集：每日收录流程用 WebSearch 中英文定向检索当天新发布 / 版本变更模型，优先官方模型卡（Hugging Face / 魔搭）、官方仓库与 GitHub Release，其次可核查的媒体报道，写明来源性质与原始 URL。</p>
     <p class="note">② 严谨性：只搬运已公开文本中的模型名称、厂商、日期与客观摘要，不臆造参数、评测分数、权重可用性或发布时间；模型上线接口但尚未开放权重时明确标注。</p>
     <p class="note">③ 边界：本页记录模型动态，不自动改写 webstack.yml 与站内分类；模型官方页 / 仓库若要加入导航，仍须通过每日收录的 HTTP 实探、GitHub API、AI 相关性与去重验证（verify pass）。</p>
-    <p class="note">④ 实现：构建期只读 skill state 的 models-YYYY-MM-DD.json 与站内既有证据，零新增网络探测、幂等、前端零请求。</p>
+    <p class="note">④ 开源 / 闭源标注：采集时按官方模型卡、仓库或公告判断并写入 <code>openness</code> 字段——<b>开源</b>（权重 / 代码已公开可下载）、<b>闭源</b>（未公开权重，仅接口或内部可用）、<b>权重待发布</b>（官方称将开放但当前仅接口 / 公告可用）、<b>未标注</b>（采集未确认，不推测）；徽章悬停给出该分类定义，摘要与 <code>openness_note</code> 保留官方原话线索。</p>
+    <p class="note">⑤ 实现：构建期只读 skill state 的 models-YYYY-MM-DD.json 与站内既有证据，零新增网络探测、幂等、前端零请求。</p>
   </section>
   <section class="foot">模型发布雷达与每日速递、版图缺口雷达、开放数据层正交：这里回答「今天模型世界发生了什么」，那边回答「我们收录了什么、还缺什么」。</section>
 </div>

@@ -11,6 +11,8 @@
 数据纪律
 --------
 * 只搬运真实可核查的公告与来源 URL；不臆造参数、分数、发布日期或「已收录」。
+* 每条可带 openness 标注开源状态：open 开源 / closed 闭源 / pending 权重待发布 /
+  unknown 未标注（缺省），依据官方模型卡、仓库或公告判断，不推测。
 * 雷达条目与导航收录正交：模型进入导航站仍须另走 verify pass 与 entries 流程。
 * 页面不写生成时间戳、set/dict 迭代 sorted、不写 webstack.yml，--check 只校验。
 * 赛博态遵循设计稿 05 号板（仅 body.night 生效，经典态零改动），
@@ -40,6 +42,14 @@ WINDOW_DAYS = 30
 REQUIRED = ("name", "vendor", "change", "release_date", "summary", "source", "source_label")
 CHANGE_LABEL = {"new": "新发布", "update": "版本变更", "planned": "计划调整"}
 CHANGE_CLS = {"new": "new", "update": "upd", "planned": "plan"}
+OPENNESS_LABEL = {"open": "开源", "closed": "闭源", "pending": "权重待发布", "unknown": "未标注"}
+OPENNESS_CLS = {"open": "open", "closed": "closed", "pending": "pending", "unknown": "unknown"}
+OPENNESS_TITLE = {
+    "open": "开源：权重 / 代码已按官方公告或模型卡公开可下载",
+    "closed": "闭源：未公开权重，仅接口或内部可用",
+    "pending": "权重待发布：官方称将开放权重，当前仅接口或公告可用",
+    "unknown": "采集未确认开放状态，不推测",
+}
 
 CM_HEX = ('<svg viewBox="0 0 32 32" aria-hidden="true">'
           '<path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/>'
@@ -107,7 +117,13 @@ def load_reports(state_dir: Path, ref_day: date) -> tuple[dict[str, list[dict]],
             if str(rec["source"]).startswith(("http://", "https://")) is False:
                 warnings.append(f"{path.name} 有条目来源不是 http(s) URL，已跳过")
                 continue
-            clean.append({k: str(rec[k]).strip() for k in REQUIRED})
+            row = {k: str(rec[k]).strip() for k in REQUIRED}
+            opv = str(rec.get("openness") or "unknown").strip().lower()
+            if opv not in OPENNESS_LABEL:
+                opv = "unknown"
+            row["openness"] = opv
+            row["openness_note"] = str(rec.get("openness_note") or "").strip()
+            clean.append(row)
         clean.sort(key=lambda r: (r["release_date"], r["name"]), reverse=True)
         if clean:
             reports[day.isoformat()] = clean
@@ -126,13 +142,21 @@ def card_html(rec: dict, e) -> str:
     ch = rec["change"]
     cls = CHANGE_CLS.get(ch, "new")
     label = CHANGE_LABEL.get(ch, ch)
+    op = rec.get("openness") or "unknown"
+    op_cls = OPENNESS_CLS.get(op, "unknown")
+    op_label = OPENNESS_LABEL.get(op, "未标注")
+    op_title = OPENNESS_TITLE.get(op, OPENNESS_TITLE["unknown"])
+    op_note = rec.get("openness_note") or ""
+    note_html = f'<span class="opn-note">{e(op_note)}</span>' if op_note else ''
     return (
-        f'<article class="card" data-change="{e(cls)}">'
+        f'<article class="card" data-change="{e(cls)}" data-openness="{e(op_cls)}">'
         f'<div class="card-top"><span class="chg {cls}">{e(label)}</span>'
-        f'<span class="date">{e(rec["release_date"])}</span></div>'
+        f'<span class="badges"><span class="opn {e(op_cls)}" title="{e(op_title)}">{e(op_label)}</span>'
+        f'<span class="date">{e(rec["release_date"])}</span></span></div>'
         f'<h3>{e(rec["name"])}</h3>'
         f'<div class="vendor">{e(rec["vendor"])}</div>'
         f'<p class="sum">{e(rec["summary"])}</p>'
+        f'{f"<p class=\"opn-line\">{note_html}</p>" if note_html else ""}'
         f'<div class="meta"><span class="srclabel">{e(rec["source_label"])}</span>'
         f'<a href="{e(rec["source"])}" target="_blank" rel="noopener noreferrer" '
         f'title="{e(rec["source"])}">查看来源 ↗</a></div>'
@@ -202,7 +226,7 @@ a{color:inherit;text-decoration:none}
 .hero p{margin:0;color:var(--soft);font-size:15px;max-width:880px}
 .tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
  color:var(--accent);font-size:12px;margin-bottom:14px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 28px}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:8px 0 28px}
 .stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
  box-shadow:var(--shadow);padding:14px 16px}
 .stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
@@ -219,6 +243,15 @@ section.panel{border:1px solid var(--border);border-radius:14px;background:var(-
 .chg.new{background:rgba(13,148,136,.12);color:var(--good)}
 .chg.upd{background:rgba(217,119,6,.12);color:var(--warn)}
 .chg.plan{background:rgba(255,46,166,.12);color:var(--accent2)}
+.badges{display:inline-flex;align-items:center;gap:8px}
+.opn{display:inline-block;padding:2px 9px;border-radius:12px;font-size:11px;font-weight:700;
+ border:1px solid transparent;white-space:nowrap}
+.opn.open{background:rgba(6,182,212,.14);color:#0e7490}
+.opn.closed{background:rgba(100,116,139,.14);color:#475569}
+.opn.pending{background:rgba(217,119,6,.12);color:var(--warn)}
+.opn.unknown{background:transparent;border-color:var(--border2);color:var(--muted)}
+.opn-line{margin:-4px 0 10px;font-size:11.5px;color:var(--muted);line-height:1.6}
+.opn-note{display:inline-block;padding:2px 8px;border-left:2px solid var(--border2)}
 .date{font-family:var(--mono);font-size:11px;color:var(--muted)}
 .card h3{font-size:16px;margin:0 0 2px}
 .vendor{font-size:12px;color:var(--accent2)}
@@ -239,6 +272,7 @@ section.panel{border:1px solid var(--border);border-radius:14px;background:var(-
 .note{font-size:12.5px;color:var(--soft);line-height:1.8;margin:8px 0 0}
 .empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
 .foot{color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:34px;padding:26px 0 50px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
 /* ---- 设计稿 05 号板：模型发布雷达赛博态（仅 body.night 生效，经典态零改动） ---- */
 .dy-md-design-only{display:none!important}
@@ -259,6 +293,12 @@ body.night .srclabel,body.night .card .meta{font-family:"CM Mono",monospace;bord
 body.night .chg.new{background:rgba(57,255,136,.12);color:#39ff88}
 body.night .chg.upd{background:rgba(255,176,32,.12);color:#ffb020}
 body.night .chg.plan{background:rgba(255,46,166,.12);color:#ff2ea6}
+body.night .opn,body.night .opn-note{font-family:"CM Mono",monospace;border-radius:0}
+body.night .opn.open{background:rgba(0,229,255,.12);color:#00e5ff}
+body.night .opn.closed{background:rgba(139,160,189,.14);color:#8ba0bd}
+body.night .opn.pending{background:rgba(255,176,32,.12);color:#ffb020}
+body.night .opn.unknown{border-color:#12303f;color:#8ba0bd}
+body.night .opn-note{border-left-color:#12303f;color:#8ba0bd}
 @media (prefers-reduced-motion:reduce){body.night::after{background:none}}
 """
 
@@ -271,7 +311,9 @@ def render_page(reports: dict[str, list[dict]], sites: list[dict],
     today_catalog = [s for s in sites if s.get("date") == ref_day
                      and (s.get("category") == "GPTModels" or "模型" in (s.get("name") or ""))]
     total_30d = sum(len(v) for v in reports.values())
-    new_cnt = sum(1 for v in reports.values() for r in v if r["change"] == "new")
+    open_today = sum(1 for r in today_models if r.get("openness") == "open")
+    closed_today = sum(1 for r in today_models if r.get("openness") == "closed")
+    pending_today = sum(1 for r in today_models if r.get("openness") == "pending")
     brand, nav = unified_nav('/daily/')
     today_cards = '\n'.join(card_html(r, e) for r in today_models) or (
         '<div class="empty">今日暂无经官方公告或媒体报道核实的新/变更模型（不臆造）。</div>')
@@ -286,7 +328,8 @@ def render_page(reports: dict[str, list[dict]], sites: list[dict],
         )
     history_html = '\n'.join(history) or '<div class="empty">近 30 天暂无更早的模型采集归档。</div>'
     hud = (f'SECTION 13 // MODEL RELEASE RADAR · {e(ref_day)} · '
-           f'{len(today_models)} TODAY · {total_30d} / 30D · {len(catalog)} IN CATALOG')
+           f'{len(today_models)} TODAY · {open_today} OPEN · {closed_today} CLOSED · '
+           f'{total_30d} / 30D · {len(catalog)} IN CATALOG')
     warn_html = (f'<p class="note">采集提示：{e("；".join(warnings[:5]))}</p>'
                  if warnings else '')
     return f"""<!DOCTYPE html>
@@ -322,8 +365,10 @@ def render_page(reports: dict[str, list[dict]], sites: list[dict],
   </section>
   <section class="stats">
     <div class="stat"><b>{len(today_models)}</b><span>{e(ref_day)} 新/变更模型</span></div>
+    <div class="stat"><b>{open_today}</b><span>其中开源</span></div>
+    <div class="stat"><b>{closed_today}</b><span>其中闭源</span></div>
+    <div class="stat"><b>{pending_today}</b><span>权重待发布</span></div>
     <div class="stat"><b>{total_30d}</b><span>近 30 天模型动态</span></div>
-    <div class="stat"><b>{new_cnt}</b><span>其中新发布</span></div>
     <div class="stat"><b>{len(catalog)}</b><span>站内大语言模型库条目</span></div>
   </section>
   <section class="panel" id="md-today">
@@ -349,7 +394,8 @@ def render_page(reports: dict[str, list[dict]], sites: list[dict],
     <p class="note">① 采集：每日收录流程用 WebSearch 中英文定向检索当天新发布 / 版本变更模型，优先官方模型卡（Hugging Face / 魔搭）、官方仓库与 GitHub Release，其次可核查的媒体报道，写明来源性质与原始 URL。</p>
     <p class="note">② 严谨性：只搬运已公开文本中的模型名称、厂商、日期与客观摘要，不臆造参数、评测分数、权重可用性或发布时间；模型上线接口但尚未开放权重时明确标注。</p>
     <p class="note">③ 边界：本页记录模型动态，不自动改写 webstack.yml 与站内分类；模型官方页 / 仓库若要加入导航，仍须通过每日收录的 HTTP 实探、GitHub API、AI 相关性与去重验证（verify pass）。</p>
-    <p class="note">④ 实现：构建期只读 skill state 的 models-YYYY-MM-DD.json 与站内既有证据，零新增网络探测、幂等、前端零请求。</p>
+    <p class="note">④ 开源 / 闭源标注：采集时按官方模型卡、仓库或公告判断并写入 <code>openness</code> 字段——<b>开源</b>（权重 / 代码已公开可下载）、<b>闭源</b>（未公开权重，仅接口或内部可用）、<b>权重待发布</b>（官方称将开放但当前仅接口 / 公告可用）、<b>未标注</b>（采集未确认，不推测）；徽章悬停给出该分类定义，摘要与 <code>openness_note</code> 保留官方原话线索。</p>
+    <p class="note">⑤ 实现：构建期只读 skill state 的 models-YYYY-MM-DD.json 与站内既有证据，零新增网络探测、幂等、前端零请求。</p>
   </section>
   <section class="foot">模型发布雷达与每日速递、版图缺口雷达、开放数据层正交：这里回答「今天模型世界发生了什么」，那边回答「我们收录了什么、还缺什么」。</section>
 </div>
@@ -370,8 +416,11 @@ def render_page(reports: dict[str, list[dict]], sites: list[dict],
 
 
 def validate(html_text: str, ref_day: str, today_count: int) -> list[str]:
-    for marker in ("SECTION 13", "模型发布雷达", 'id="md-today"', 'id="md-catalog"',
-                   'id="md-history"', 'id="md-method"', ref_day):
+    markers = ["SECTION 13", "模型发布雷达", 'id="md-today"', 'id="md-catalog"',
+               'id="md-history"', 'id="md-method"', "开源 / 闭源标注", ref_day]
+    if today_count:
+        markers.append('class="opn ')
+    for marker in markers:
         if marker not in html_text:
             raise ValueError(f"产物缺少关键内容：{marker}")
     return [f"schema={SCHEMA}", f"ref_day={ref_day}", f"today={today_count}"]
@@ -401,8 +450,13 @@ def main() -> int:
                          ensure_ascii=False, indent=2))
         return 1
 
+    today_models = reports.get(ref_day, [])
     result = {"ok": True, "schema": SCHEMA,
               "stats": {"ref_day": ref_day, "today": today_count,
+                        "open": sum(1 for r in today_models if r.get("openness") == "open"),
+                        "closed": sum(1 for r in today_models if r.get("openness") == "closed"),
+                        "pending": sum(1 for r in today_models if r.get("openness") == "pending"),
+                        "unknown": sum(1 for r in today_models if r.get("openness") == "unknown"),
                         "days": len(reports),
                         "total_30d": sum(len(v) for v in reports.values()),
                         "catalog": sum(1 for s in sites if s.get("category") == "GPTModels")},
