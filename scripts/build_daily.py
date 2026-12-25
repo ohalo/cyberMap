@@ -1817,7 +1817,7 @@ def poster_card_html(days) -> str:
         return ""
     latest = days[0][0]
     return (
-        '<section class="dy-poster" aria-label="每日收录一图流">'
+        '<section class="dy-poster" id="dy-poster" aria-label="每日收录一图流">'
         '<div class="dy-poster-head">'
         '<b>每日收录一图流 / DAILY DIGEST POSTER</b>'
         f'<span>构建期静态 SVG · 基准日 {esc(latest)} · 可作公众号配图</span>'
