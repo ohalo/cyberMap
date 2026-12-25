@@ -14,7 +14,7 @@
 * 雷达条目与导航收录正交：模型进入导航站仍须另走 verify pass 与 entries 流程。
 * 页面不写生成时间戳、set/dict 迭代 sorted、不写 webstack.yml，--check 只校验。
 * 赛博态遵循设计稿 05 号板（仅 body.night 生效，经典态零改动），
-  SECTION 13 HUD，接 /css/cm-unified-header.css 契约（15 入口口径不变）。
+  SECTION 13 HUD，接 /css/cm-unified-header.css 契约（2026-12-25 起统一顶栏 17 入口：含周报 /weekly/ 与模型雷达 /models/）。
 * 靠 _config.yml 的 ``skip_render: models/**`` 原样发布。
 
 用法：
@@ -54,12 +54,12 @@ def atomic_write(path: Path, text: str) -> None:
 
 
 def unified_nav(active: str) -> tuple[str, str]:
-    links = [('/', '首页'), ('/daily/', '每日速递'), ('/rank/', '插件榜'),
+    links = [('/', '首页'), ('/daily/', '每日速递'), ('/weekly/', '周报'), ('/rank/', '插件榜'),
              ('/data/', '开放数据'), ('/recipes/', '配方库'),
              ('/compare/', '对比矩阵'), ('/picker/', '选型罗盘'),
              ('/timeline/', '采纳时间线'), ('/coverage/', '版图缺口雷达'),
              ('/constellation/', 'AI 版图星图'), ('/uptime/', '可用性账本'),
-             ('/posts/', '技术文章'), ('/tools/', '自研工具'),
+             ('/posts/', '技术文章'), ('/models/', '模型雷达'), ('/tools/', '自研工具'),
              ('/learn/', '学习中心'), ('/about/', '关于')]
     parts = []
     for href, label in links:

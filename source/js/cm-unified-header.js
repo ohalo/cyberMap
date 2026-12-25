@@ -24,26 +24,27 @@
    设计原则：不改动原 15 个 <a> 的 HTML（线上核对链 grep 依赖它们），
    只在 body.night 下由 CSS 隐藏平铺链接，并把它们重新组织为
    「3 常驻 + 全部栏目 4 组下拉 + ⌘K 命令面板」。经典态零改动。
-   分组与常驻只按 path 映射，入口清单始终以 DOM 里的 15 个 <a> 为准，
+   分组与常驻只按 path 映射，入口清单始终以 DOM 里的 17 个 <a> 为准，
    以后加入口只需改导航数组，菜单自动跟随。幂等：about 页可能重复加载。
+   2026-12-25：全部栏目纳入 /weekly/（周报，03 数据情报）与 /models/（模型雷达，01 探索发现）。
    ========================================================================== */
 (function () {
   if (window.__cmNavMenuBooted) return;
   window.__cmNavMenuBooted = true;
 
   var GROUPS = [
-    { num: '01', en: 'EXPLORE', cn: '探索发现', paths: ['/posts/', '/learn/', '/constellation/'] },
+    { num: '01', en: 'EXPLORE', cn: '探索发现', paths: ['/posts/', '/models/', '/learn/', '/constellation/'] },
     { num: '02', en: 'TOOLKIT', cn: '工具方法', paths: ['/recipes/', '/compare/', '/picker/', '/tools/'] },
-    { num: '03', en: 'INTELLIGENCE', cn: '数据情报', paths: ['/data/', '/coverage/', '/uptime/'] },
+    { num: '03', en: 'INTELLIGENCE', cn: '数据情报', paths: ['/data/', '/coverage/', '/uptime/', '/weekly/'] },
     { num: '04', en: 'SYSTEM', cn: '站点系统', paths: ['/timeline/', '/about/', '/daily/', '/rank/', '/'] }
   ];
   var PERSIST = ['/', '/daily/', '/rank/'];
   var DESC = {
     '/': '导航矩阵与全站入口', '/daily/': '今日收录与质量回执', '/rank/': 'Agent 插件生态排名',
-    '/posts/': '原创实测文落地页', '/learn/': '大模型课件与文档', '/constellation/': '分类星系关联图',
+    '/posts/': '原创实测文落地页', '/models/': '每日模型发布雷达', '/learn/': '大模型课件与文档', '/constellation/': '分类星系关联图',
     '/recipes/': '场景化工具组合', '/compare/': '同类项目多维横评', '/picker/': '四步问答匹配工具',
     '/tools/': '本站开发的实用工具', '/data/': '结构化目录与 OPML', '/coverage/': '分类覆盖与饥饿诊断',
-    '/uptime/': '站点健康快照趋势', '/timeline/': '收录历史与节奏', '/about/': '站点说明与联系'
+    '/uptime/': '站点健康快照趋势', '/weekly/': '每周收录与增长回顾', '/timeline/': '收录历史与节奏', '/about/': '站点说明与联系'
   };
   var GROUP_OF = {};
   GROUPS.forEach(function (g) { g.paths.forEach(function (p) { GROUP_OF[p] = g; }); });
@@ -115,7 +116,7 @@
     menu.innerHTML =
       '<button class="cm-navx-btn" type="button" aria-expanded="false" aria-label="展开全部栏目">全部栏目 <b>▾</b></button>' +
       '<div class="cm-navx-mega"><div class="cm-navx-mega-grid">' + grid + '</div>' +
-      '<div class="cm-navx-mega-foot"><span>15 <b>LINKS</b> / 4 <b>GROUPS</b></span>' +
+      '<div class="cm-navx-mega-foot"><span>' + links.length + ' <b>LINKS</b> / ' + GROUPS.length + ' <b>GROUPS</b></span>' +
       '<span class="hint">快速直达 <kbd>⌘ K</kbd></span></div></div>';
     box.appendChild(menu);
 
@@ -136,7 +137,7 @@
         '<div class="cm-navx-panel-head"><span class="pf">⌕</span>' +
         '<input type="text" placeholder="搜索栏目名称或路径，如「雷达」或 /uptime/" autocomplete="off">' +
         '<kbd>ESC</kbd></div>' +
-        '<div class="cm-navx-panel-count">15 COMMANDS</div>' +
+        '<div class="cm-navx-panel-count">' + links.length + ' COMMANDS</div>' +
         '<div class="cm-navx-panel-list"></div>' +
         '<div class="cm-navx-panel-foot"><span><kbd>↑</kbd><kbd>↓</kbd> 选择</span><span><kbd>↵</kbd> 打开</span><span><kbd>ESC</kbd> 关闭</span></div>' +
         '</div>';
