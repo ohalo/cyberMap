@@ -745,6 +745,21 @@ body.night .dy-reject-verdict.fail{background:rgba(255,46,166,.12);color:#ff2ea6
 body.night .dy-reject-url{color:#e6f5ff;font-size:10px}
 body.night .dy-reject-url:hover{color:#00e5ff;text-decoration:none}
 body.night .dy-reject-reason{color:#8aa0b0}
+/* 每日收录一图流 / daily digest poster：构建期静态 SVG，双主题自适应 */
+.dy-poster{
+  margin:12px 0;border:1px solid var(--dy-border-strong);border-radius:12px;
+  padding:14px 16px;background:var(--dy-surface)
+}
+.dy-poster-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}
+.dy-poster-head b{font-size:13px;color:var(--dy-text)}
+.dy-poster-head span{font-size:11px;color:var(--dy-muted)}
+.dy-poster-head a{margin-left:auto;font-size:11px;color:var(--dy-accent);font-weight:650}
+.dy-poster img{display:block;width:100%;max-width:960px;height:auto;border-radius:6px}
+body.night .dy-poster{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86)}
+body.night .dy-poster-head b{font-family:"CM Mono",monospace;font-size:11px;letter-spacing:.08em;color:#00e5ff}
+body.night .dy-poster-head span{font-family:"CM Mono",monospace;font-size:10px;color:#8aa0b0}
+body.night .dy-poster-head a{font-family:"CM Mono",monospace;font-size:10px;color:#ff2ea6}
+body.night .dy-poster img{border-radius:0;border:1px solid #12303f}
 body.night .dy-funnel{display:grid!important}
 body.night .dy-funnel-title{
   margin-bottom:10px;font-family:"CM Mono",monospace;font-size:10px;
@@ -1710,6 +1725,109 @@ def knowledgebar_html(entries: list[dict]) -> str:
     )
 
 
+def _svg_trim(text, limit: int) -> str:
+    s = html.escape(str(text or ""))
+    return s if len(s) <= limit else s[:limit - 1] + "…"
+
+
+def poster_svg(days, verify: dict, total_sites: int) -> str:
+    """每日收录一图流 / daily digest poster SVG（构建期静态生成、零新增探测、幂等）。
+
+    只搬运当日 days[0] 的条目与 verify.json.days[latest] 的既有漏斗数据；
+    不写生成时间戳，基准日取站内最新收录日，同日连跑字节一致（1200×630，
+    可直接作公众号配图 / OG 卡片，赛博 05 号板配色）。
+    """
+    e = html.escape
+    latest, today_items = days[0] if days else ("—", [])
+    stat = ((verify.get("days") or {}).get(latest) or {}) if days else {}
+    checked = int(stat.get("checked", 0) or 0)
+    passed = int(stat.get("pass", 0) or 0)
+    added = int(stat.get("added", 0) or 0)
+    rejected = int(stat.get("fail", 0) or 0) + int(stat.get("review", 0) or 0)
+    cat_counts: dict[str, int] = {}
+    for item in today_items:
+        c = item.get("category") or ""
+        cat_counts[c] = cat_counts.get(c, 0) + 1
+    cats = sorted(cat_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:6]
+    max_cat = max((n for _, n in cats), default=1)
+    cat_rows = []
+    for i, (key, n) in enumerate(cats):
+        y = 226 + i * 21
+        label = (CATEGORY_LABELS.get(key) or (key, key))[0]
+        bar_w = round(150 * n / max_cat)
+        cat_rows.append(
+            f'<text x="348" y="{y}" fill="#b7c9df" font-size="12" font-family="CM Mono,monospace">{_svg_trim(label, 12)}</text>'
+            f'<rect x="470" y="{y - 10}" width="150" height="11" fill="#0b121b" stroke="#12303f"/>'
+            f'<rect x="470" y="{y - 10}" width="{bar_w}" height="11" fill="#00e5ff" opacity=".85"/>'
+            f'<text x="632" y="{y}" fill="#39ff88" font-size="12" font-family="CM Mono,monospace">{n}</text>'
+        )
+    if not cat_rows:
+        cat_rows.append('<text x="348" y="240" fill="#8aa0b0" font-size="12" font-family="CM Mono,monospace">今日暂无分类分布数据</text>')
+    chips = []
+    for i, item in enumerate(today_items[:9]):
+        col, row = i % 3, i // 3
+        x, y = 48 + col * 372, 398 + row * 46
+        name = _svg_trim(item.get("name", ""), 26)
+        cat = (CATEGORY_LABELS.get(item.get("category", "")) or (item.get("category", ""), ""))[0]
+        chips.append(
+            f'<rect x="{x}" y="{y}" width="356" height="38" fill="#0b121b" stroke="#12303f"/>'
+            f'<rect x="{x}" y="{y}" width="3" height="38" fill="#ff2ea6"/>'
+            f'<text x="{x + 14}" y="{y + 24}" fill="#e6f5ff" font-size="13" font-family="CM Chakra,Chakra Petch,sans-serif">{name}</text>'
+            f'<text x="{x + 342}" y="{y + 24}" text-anchor="end" fill="#8aa0b0" font-size="10" font-family="CM Mono,monospace">{_svg_trim(cat, 8)}</text>'
+        )
+    if not chips:
+        chips.append('<text x="48" y="420" fill="#8aa0b0" font-size="13" font-family="CM Mono,monospace">今日暂无收录条目</text>')
+    grid = "".join(
+        f'<line x1="0" y1="{y}" x2="1200" y2="{y}" stroke="#12303f" stroke-width="1" opacity=".28"/>'
+        for y in range(60, 630, 40)
+    ) + "".join(
+        f'<line x1="{x}" y1="0" x2="{x}" y2="630" stroke="#12303f" stroke-width="1" opacity=".20"/>'
+        for x in range(40, 1200, 40)
+    )
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="cyberMap 每日收录一图流 {e(latest)}">
+<defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5ff" stop-opacity=".12"/><stop offset="1" stop-color="#ff2ea6" stop-opacity=".10"/></linearGradient></defs>
+<rect width="1200" height="630" fill="#05070b"/>
+<rect width="1200" height="630" fill="url(#g1)"/>
+{grid}
+<rect x="0" y="0" width="1200" height="3" fill="#00e5ff"/>
+<text x="48" y="46" fill="#00e5ff" font-size="20" font-family="CM Orbitron,Orbitron,sans-serif" font-weight="900" letter-spacing="1">cyberMap // DAILY DIGEST</text>
+<text x="1152" y="46" text-anchor="end" fill="#ff2ea6" font-size="16" font-family="CM Mono,monospace">{e(latest)}</text>
+<text x="48" y="116" fill="#e6f5ff" font-size="42" font-family="CM Chakra,Chakra Petch,sans-serif" font-weight="700">每日收录一图流</text>
+<text x="48" y="146" fill="#8aa0b0" font-size="13" font-family="CM Mono,monospace">AI 工具与开源项目 · 逐条 verify pass · 来源可追溯 · 全站累计 {total_sites} 站</text>
+<rect x="48" y="175" width="252" height="170" fill="#0b121b" stroke="#12303f"/>
+<text x="68" y="202" fill="#00e5ff" font-size="11" font-family="CM Mono,monospace" letter-spacing="1">TODAY ADDED</text>
+<text x="68" y="268" fill="#39ff88" font-size="64" font-family="CM Orbitron,Orbitron,sans-serif" font-weight="900">{len(today_items)}</text>
+<line x1="68" y1="286" x2="280" y2="286" stroke="#12303f"/>
+<text x="68" y="311" fill="#b7c9df" font-size="12" font-family="CM Mono,monospace">候选 {checked} → 通过 {passed} → 收录 {added}</text>
+<text x="68" y="332" fill="#8aa0b0" font-size="11" font-family="CM Mono,monospace">复核 / 淘汰 {rejected} · 均经证据核验</text>
+<rect x="320" y="175" width="832" height="170" fill="#0b121b" stroke="#12303f"/>
+<text x="348" y="202" fill="#00e5ff" font-size="11" font-family="CM Mono,monospace" letter-spacing="1">CATEGORY DISTRIBUTION</text>
+{''.join(cat_rows)}
+<text x="48" y="373" fill="#00e5ff" font-size="11" font-family="CM Mono,monospace" letter-spacing="1">TODAY SITES / 当日收录清单</text>
+{''.join(chips)}
+<line x1="48" y1="576" x2="1152" y2="576" stroke="#12303f"/>
+<text x="48" y="602" fill="#8aa0b0" font-size="12" font-family="CM Mono,monospace">cybermap.halo26812.eu.org/daily/ · 证据 /daily/verify.json · 缺口 /coverage/</text>
+<text x="1152" y="602" text-anchor="end" fill="#ffb020" font-size="11" font-family="CM Mono,monospace">SECTION 01 // DIGEST POSTER</text>
+</svg>'''
+
+
+def poster_card_html(days) -> str:
+    """在 /daily/ 页顶展示一图流海报并提供 SVG 下载（前端零请求）。"""
+    if not days:
+        return ""
+    latest = days[0][0]
+    return (
+        '<section class="dy-poster" aria-label="每日收录一图流">'
+        '<div class="dy-poster-head">'
+        '<b>每日收录一图流 / DAILY DIGEST POSTER</b>'
+        f'<span>构建期静态 SVG · 基准日 {esc(latest)} · 可作公众号配图</span>'
+        '<a href="/daily/poster.svg" download="cybermap-digest-' + esc(latest) + '.svg">下载 SVG</a>'
+        '</div>'
+        '<img src="/daily/poster.svg" alt="cyberMap 每日收录一图流 ' + esc(latest) + '" loading="lazy">'
+        '</section>'
+    )
+
+
 def receipt_html(verify: dict, days) -> str:
     """页顶「收录质量回执」：展示最新一日的候选→通过→收录漏斗与累计数据。"""
     vdays = verify.get("days") or {}
@@ -1881,6 +1999,7 @@ def build_html(entries: list[dict], days, undated, site_url: str, generated: dat
         '<span class="dy-top-spacer"></span>',
         '<span class="cm-u-util">',
         '<a class="dy-top-link" href="/weekly/" title="每周收录周报：本周新增 / 验证漏斗 / 活跃项目 / 方向分布">周报</a>',
+        '<a class="dy-top-link" href="/models/" title="每日模型发布雷达：当天新发布 / 版本变更的模型与证据">模型雷达</a>',
         f'<a class="dy-top-link" href="/daily/feed.xml" title="RSS 2.0 订阅源">{ICON_RSS}<span>RSS 订阅</span></a>',
         f'<button class="dy-theme" id="dy-theme" type="button" title="切换外观：经典模式 / 赛博模式" aria-label="切换外观：经典模式或赛博模式">{ICON_MOON}</button>',
         "</span></header>",
@@ -1899,6 +2018,7 @@ def build_html(entries: list[dict], days, undated, site_url: str, generated: dat
         f'<div class="dy-stat"><span>生成时间</span><strong>{generated.strftime("%m-%d %H:%M")}</strong></div>',
         "</div></section>",
         '<div class="dy-console">',
+        poster_card_html(days),
         receipt_html(verify, days),
         healthbar_html(health),
         watchbar_html(updates),
@@ -2145,6 +2265,7 @@ def main() -> None:
             (((verify.get("days") or {}).get(days[0][0]) or {}).get("rejected") or [])
             if days else []
         ),
+        "digest_poster": bool(days),
         "health_checked": len(health_map),
         "health_down": sum(1 for r in health_map.values() if r.get("status") == "down"),
         "health_bar": bool(health.get("summary", {}).get("checked")),
@@ -2195,9 +2316,11 @@ def main() -> None:
     for filename in feeds:
         if f'href="/daily/{filename}"' not in html_text:
             fail(f"index.html 缺少订阅入口 {filename}，未写入")
-    # 每周周报入口（页面 + 独立 RSS alternate）必须存在
+    # 每周周报入口（页面 + 独立 RSS alternate）/ 模型雷达入口 / 一图流海报必须存在
     if 'href="/weekly/"' not in html_text or 'href="/weekly/feed.xml"' not in html_text:
         fail("index.html 缺少每周周报入口或 RSS alternate，未写入")
+    if 'href="/models/"' not in html_text or 'href="/daily/poster.svg"' not in html_text:
+        fail("index.html 缺少模型雷达入口或每日收录一图流海报，未写入")
     # AI 发现知识库工具条必须存在（搜索框 + 标签云 + 每张卡片带方向标签）
     if 'class="dy-kb"' not in html_text or 'id="dy-search"' not in html_text:
         fail("index.html 缺少 AI 发现知识库工具条，未写入")
@@ -2232,9 +2355,15 @@ def main() -> None:
         if 'href="/daily/stars-history.json"' not in html_text:
             fail("index.html 缺少 stars-history.json 数据入口，未写入")
 
+    poster = poster_svg(days, verify, len(entries))
+    if "<svg" not in poster or (days and days[0][0] not in poster):
+        fail("每日收录一图流 SVG 自检未通过，未写入")
+
     index_path = out_dir / "index.html"
+    poster_path = out_dir / "poster.svg"
     try:
         atomic_write(index_path, html_text.encode("utf-8"))
+        atomic_write(poster_path, poster.encode("utf-8"))
         for filename, blob in feeds.items():
             atomic_write(out_dir / filename, blob)
     except OSError as exc:
@@ -2243,6 +2372,8 @@ def main() -> None:
     summary["outputs"] = {
         "index": str(index_path),
         "index_bytes": index_path.stat().st_size,
+        "poster": str(poster_path),
+        "poster_bytes": poster_path.stat().st_size,
         "feeds": {name: str(out_dir / name) for name in feeds},
         "feed_items": {name: len(ET.fromstring(blob).findall("./channel/item"))
                        for name, blob in feeds.items()},

@@ -479,6 +479,12 @@ def render_html(payload: dict) -> str:
         <h3>单站证据护照</h3>
         <p>每个站内项目一个静态护照页：收录→核验→健康→上游变更的证据链时间线，附可嵌入 SVG 徽章与 canonical 地址；sites.json 每条带 passport_url。</p>
         <div class="path">/data/p/&lt;slug&gt;/</div>
+      </a>
+      <a class="card" href="/models/">
+        <div class="ext">HTML · text/html</div>
+        <h3>每日模型发布雷达</h3>
+        <p>按日搜集当天新发布与版本变更的 AI 模型，逐条附官方模型卡 / 仓库 / 媒体报道来源；与站内导航收录正交。</p>
+        <div class="path">/models/</div>
       </a>"""
 
     field_rows = [

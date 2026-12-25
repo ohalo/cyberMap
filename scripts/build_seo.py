@@ -56,7 +56,7 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
     """收集 URL 清单。返回 (url 记录, 警告, 分类计数)。"""
     urls: list[dict] = []
     warnings: list[str] = []
-    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "constellation": 0, "uptime": 0, "posts": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0, "passport": 0}
+    counts = {"home": 0, "en": 0, "daily": 0, "data": 0, "weekly": 0, "compare": 0, "recipes": 0, "picker": 0, "timeline": 0, "coverage": 0, "constellation": 0, "uptime": 0, "posts": 0, "models": 0, "tools": 0, "learn": 0, "feed": 0, "rank": 0, "rank_detail": 0, "passport": 0}
 
     def add(path: str, src: Path, priority: str, freq: str, kind: str):
         if not src.is_file():
@@ -105,6 +105,8 @@ def collect(repo: Path) -> tuple[list[dict], list[str], dict]:
             if post.is_dir() and (post / "index.html").is_file():
                 add("/posts/" + post.name + "/", post / "index.html",
                     "0.6", "monthly", "posts")
+    # 每日模型发布雷达 /models/，由 build_models.py 从当日模型采集与站内证据聚合生成
+    add("/models/", repo / "source/models/index.html", "0.7", "daily", "models")
     # 自研小工具：列表页 + 每个工具的详情页（静态手写，不随每日流水线重建）
     add("/tools/", repo / "source/tools/index.html", "0.7", "monthly", "tools")
     add("/tools/syscontrol/", repo / "source/tools/syscontrol/index.html", "0.7", "monthly", "tools")
