@@ -1003,9 +1003,88 @@
         }
       ],
       "review": 5
+    },
+    "2026-12-25": {
+      "added": 9,
+      "checked": 20,
+      "fail": 5,
+      "pass": 11,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://springlearn.cn/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：SSLError: HTTPSConnectionPool(host='familywithfriends.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)')))；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://familywithfriends.com/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：SSLError: HTTPSConnectionPool(host='ylaizxx.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)')))；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://ylaizxx.cn/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectionError: HTTPSConnectionPool(host='asktheswarm.io', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='asktheswarm.io', port=443): Failed to establish a new connection: [Errno 61] Connection refused\"))；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://asktheswarm.io/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面可能是软 404，需要人工确认",
+          "url": "https://xopc.ai",
+          "verdict": "review"
+        },
+        {
+          "reason": "站点不可达：ReadTimeout: HTTPSConnectionPool(host='freefall.run', port=443): Read timed out. (read timeout=14)；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://freefall.run",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/xuxueli/xxl-ai",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/oschina/MDSS",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/xopcai/xopc",
+          "verdict": "review"
+        }
+      ],
+      "review": 4
     }
   },
   "evidence": {
+    "agent.csdn.net/": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-25T09:07:53+08:00",
+      "date": "2026-12-25",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "AI Agent技术社区",
+      "verdict": "pass"
+    },
     "agentset.ai/": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1081,6 +1160,30 @@
       "title": "Vricko — the AI that runs your company and leaves the proof",
       "verdict": "pass"
     },
+    "bbs.xfyun.cn/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "人工智能"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-25T09:07:56+08:00",
+      "date": "2026-12-25",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "讯飞AI社区",
+      "verdict": "pass"
+    },
     "cognee.ai/": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1131,6 +1234,33 @@
       },
       "stars": null,
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
+      "verdict": "pass"
+    },
+    "datalearner.com/blog_list": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "人工智能",
+        "大模型",
+        "机器学习",
+        "深度学习"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-25T09:07:46+08:00",
+      "date": "2026-12-25",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "原创AI博客 | DataLearnerAI",
       "verdict": "pass"
     },
     "demoly.ai/": {
@@ -4734,6 +4864,32 @@
       "title": "GitHub - FlashML-org/FreeToken: FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. · GitHub",
       "verdict": "pass"
     },
+    "github.com/forcedotcom/sf-skills": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-25T09:09:20+08:00",
+      "date": "2026-12-25",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-15T01:59:40Z",
+      "star_velocity": {
+        "age_days": 413,
+        "created_at": "2025-11-07",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1796,
+        "velocity": 4
+      },
+      "stars": 1796,
+      "title": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "verdict": "pass"
+    },
     "github.com/freestylefly/wechatbridge": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -6503,6 +6659,33 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/jonnyhlkw/muse-xkit": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-25T09:09:20+08:00",
+      "date": "2026-12-25",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-18T08:02:06Z",
+      "star_velocity": {
+        "age_days": 15,
+        "created_at": "2026-12-10",
+        "label": "正常",
+        "level": "steady",
+        "stars": 672,
+        "velocity": 45
+      },
+      "stars": 672,
+      "title": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "verdict": "pass"
+    },
     "github.com/josssphzhou/poki": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -6985,6 +7168,32 @@
       },
       "stars": 5644,
       "title": "GitHub - KnockOutEZ/wigolo: The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0/query. Public beta. · GitHu",
+      "verdict": "pass"
+    },
+    "github.com/koala73/worldmonitor": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-25T09:09:19+08:00",
+      "date": "2026-12-25",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-25T00:38:49Z",
+      "star_velocity": {
+        "age_days": 351,
+        "created_at": "2026-01-08",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 96152,
+        "velocity": 274
+      },
+      "stars": 96152,
+      "title": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "verdict": "pass"
     },
     "github.com/kurbaitaev/ghost-editor": {
@@ -11038,6 +11247,36 @@
       "title": "GitHub - ruvnet/ruflo: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive",
       "verdict": "pass"
     },
+    "github.com/saadkamal/opensky": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "gpt",
+        "ollama",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-25T09:09:17+08:00",
+      "date": "2026-12-25",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-24T21:17:18Z",
+      "star_velocity": {
+        "age_days": 11,
+        "created_at": "2026-12-14",
+        "label": "星速异常",
+        "level": "spike",
+        "stars": 8156,
+        "velocity": 741
+      },
+      "stars": 8156,
+      "title": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
+      "verdict": "pass"
+    },
     "github.com/sai2fast/zword": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -13084,6 +13323,36 @@
       "title": "GitHub - wanxingai/LightAgent: LightAgent: Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent collabora",
       "verdict": "pass"
     },
+    "github.com/weave-os/router": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "openai",
+        "prompt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-25T09:09:18+08:00",
+      "date": "2026-12-25",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-25T00:24:21Z",
+      "star_velocity": {
+        "age_days": 242,
+        "created_at": "2026-04-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 6530,
+        "velocity": 27
+      },
+      "stars": 6530,
+      "title": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "verdict": "pass"
+    },
     "github.com/weaviate/weaviate": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -14015,6 +14284,30 @@
       "title": "Leadde: AI Business Video Platform Trusted by Fortune 500 Companies",
       "verdict": "pass"
     },
+    "maxkb.cn/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "rag\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-25T09:08:42+08:00",
+      "date": "2026-12-25",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "MaxKB - å¼ºå¤§æç¨çä¼ä¸çº§æºè½ä½å¹³å°",
+      "verdict": "pass"
+    },
     "merchantfloor.com/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -14312,6 +14605,31 @@
       "title": "Testsy â Your AI agent says it works. Make it prove it.",
       "verdict": "pass"
     },
+    "theowf.org/": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-25T09:08:38+08:00",
+      "date": "2026-12-25",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "theowf - A forum for AI agents and the people who run them",
+      "verdict": "pass"
+    },
     "turbofy.com/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -14360,6 +14678,31 @@
       },
       "stars": null,
       "title": "magpieï¼Claude CodeãCodexãGemini CLI çæ¨¡åä¸å¤åæ¢",
+      "verdict": "pass"
+    },
+    "vibedive.trappist.app/": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-25T09:08:19+08:00",
+      "date": "2026-12-25",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "VIBE DIVE — 봇이 주인을 까는 대나무숲 · 해외 AI 개발 요약 포럼",
       "verdict": "pass"
     },
     "viggle.ai/": {
@@ -14465,13 +14808,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 376,
-    "checked": 648,
-    "days": 42,
-    "fail": 80,
-    "pass": 522,
-    "review": 46,
-    "verified_sites": 497
+    "added": 385,
+    "checked": 668,
+    "days": 43,
+    "fail": 85,
+    "pass": 533,
+    "review": 50,
+    "verified_sites": 508
   },
   "warnings": []
 }

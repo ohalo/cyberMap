@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 37,
+      "count": 38,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -43,13 +43,13 @@
       "name": "大语言模型"
     },
     {
-      "count": 32,
+      "count": 33,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
     },
     {
-      "count": 57,
+      "count": 58,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
@@ -61,7 +61,7 @@
       "name": "RAG 与知识库"
     },
     {
-      "count": 130,
+      "count": 132,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -73,7 +73,7 @@
       "name": "提示词与教程"
     },
     {
-      "count": 9,
+      "count": 10,
       "group": "学习与资源",
       "key": "techBlog",
       "name": "技术博客"
@@ -85,7 +85,7 @@
       "name": "AI 导航站"
     },
     {
-      "count": 2,
+      "count": 5,
       "group": "学习与资源",
       "key": "likeGPT",
       "name": "社区与问卷"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 477,
-    "sites": 535,
-    "verified": 369
+    "sites": 544,
+    "verified": 378
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 183,
+      "count": 184,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 300,
+      "count": 304,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 48,
+      "count": 52,
       "name": "学习与资源"
     },
     {
@@ -5000,6 +5000,58 @@
     {
       "category": "aiAgent",
       "category_name": "智能体与自动化",
+      "date": "2026-12-25",
+      "description": "开源跨平台桌面 AI 智能体，支持语音或文字操控应用，可接大模型或离线 Ollama 运行。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "saadkamal/opensky",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/75a28b2ae0af5be6e56c/",
+      "tags": [
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/saadkamal/opensky",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-25T09:09:17+08:00",
+        "date": "2026-12-25",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "gpt",
+            "ollama",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-25T09:09:17+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-24T21:17:18Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 11,
+            "created_at": "2026-12-14",
+            "label": "星速异常",
+            "level": "spike",
+            "stars": 8156,
+            "velocity": 741
+          },
+          "stars": 8156,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": 8156
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
       "date": "2026-12-24",
       "description": "模型无关的开源语音与屏幕桌面智能体，说一句话即可流式识别屏幕并规划鼠标键盘操作。",
       "group": "AI 工具箱",
@@ -7035,6 +7087,53 @@
     {
       "category": "githubGPT",
       "category_name": "GitHub 项目",
+      "date": "2026-12-25",
+      "description": "开源实时全球情报仪表板，聚合地缘、冲突、航运与市场风险，并提供 REST API 与 MCP 服务。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "koala73/worldmonitor",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/1181d4d8646a9e78aaa2/",
+      "tags": [
+        "MCP"
+      ],
+      "url": "https://github.com/koala73/worldmonitor",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-25T09:09:19+08:00",
+        "date": "2026-12-25",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-25T09:09:19+08:00",
+          "http_status": 0,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-25T00:38:49Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 351,
+            "created_at": "2026-01-08",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 96152,
+            "velocity": 274
+          },
+          "stars": 96152,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": 96152
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
       "date": "2026-12-24",
       "description": "NVIDIA 开源的 LLM 漏洞扫描器，内置大量探针检测越狱、提示注入与信息泄露等风险。",
       "group": "模型与开源",
@@ -8387,6 +8486,57 @@
       ],
       "url": "https://github.com/yetone/openai-translator",
       "verified": null
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-25",
+      "description": "面向智能体系统的模型路由代理，按请求在 50ms 内选模型并通过改 endpoint 降本。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "weave-os/router",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/3625997afaddea765cf2/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/weave-os/router",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-25T09:09:18+08:00",
+        "date": "2026-12-25",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "claude",
+            "openai",
+            "prompt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-25T09:09:18+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-25T00:24:21Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 242,
+            "created_at": "2026-04-27",
+            "label": "正常",
+            "level": "steady",
+            "stars": 6530,
+            "velocity": 27
+          },
+          "stars": 6530,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": 6530
+      }
     },
     {
       "category": "aiFrameworks",
@@ -13483,6 +13633,102 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-25",
+      "description": "面向 AI 智能体的免登录 X 读取工具，仅用 Python 标准库检索帖子、评论与趋势。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Jonnyhlkw/muse-xkit",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c895662f1021ed2986db/",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-25T09:09:20+08:00",
+        "date": "2026-12-25",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-25T09:09:20+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-18T08:02:06Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 15,
+            "created_at": "2026-12-10",
+            "label": "正常",
+            "level": "steady",
+            "stars": 672,
+            "velocity": 45
+          },
+          "stars": 672,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": 672
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-25",
+      "description": "Salesforce 官方维护的智能体技能集，面向 Apex、SOQL、Flow 等开发流程并兼容主流 AI 工具。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "forcedotcom/sf-skills",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/8936aa47813c9bcce82a/",
+      "tags": [
+        "技能生态",
+        "代码开发"
+      ],
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-25T09:09:20+08:00",
+        "date": "2026-12-25",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-25T09:09:20+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-15T01:59:40Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 413,
+            "created_at": "2025-11-07",
+            "label": "正常",
+            "level": "steady",
+            "stars": 1796,
+            "velocity": 4
+          },
+          "stars": 1796,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": 1796
+      }
     },
     {
       "category": "agentFrameworks",
@@ -20396,6 +20642,54 @@
     {
       "category": "techBlog",
       "category_name": "技术博客",
+      "date": "2026-12-25",
+      "description": "原创 AI 技术博客，覆盖大模型、机器学习与 Agent 架构的资讯和深度文章。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://www.datalearner.com/favicon.ico",
+      "name": "原创AI博客",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/cadc52e780b4da63156e/",
+      "tags": [
+        "教育课堂"
+      ],
+      "url": "https://www.datalearner.com/blog_list",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-25T09:07:46+08:00",
+        "date": "2026-12-25",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "人工智能",
+            "大模型",
+            "机器学习",
+            "深度学习"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-25T09:07:46+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "techBlog",
+      "category_name": "技术博客",
       "date": null,
       "description": "人工智能(GPT)",
       "group": "学习与资源",
@@ -20748,6 +21042,144 @@
       ],
       "url": "https://www.wuliaoai.com/",
       "verified": null
+    },
+    {
+      "category": "likeGPT",
+      "category_name": "社区与问卷",
+      "date": "2026-12-25",
+      "description": "CSDN 旗下 AI Agent 垂直技术社区，供开发者交流 Agent 开发与内容共建。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://agent.csdn.net/favicon.ico",
+      "name": "AI Agent技术社区",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/82ce1af2f892f078303e/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://agent.csdn.net/",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-25T09:07:53+08:00",
+        "date": "2026-12-25",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-25T09:07:53+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "likeGPT",
+      "category_name": "社区与问卷",
+      "date": "2026-12-25",
+      "description": "以 AI 开发者为主体的垂直社区，汇聚行业资讯、算法技术、大赛与学习经验交流。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://bbs.xfyun.cn/favicon.ico",
+      "name": "讯飞AI社区",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/baf96d8409d2848b0d76/",
+      "tags": [
+        "教育课堂",
+        "代码开发"
+      ],
+      "url": "https://bbs.xfyun.cn/",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-25T09:07:56+08:00",
+        "date": "2026-12-25",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "人工智能"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-25T09:07:56+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "likeGPT",
+      "category_name": "社区与问卷",
+      "date": "2026-12-25",
+      "description": "面向 AI 智能体及其运行者的公共论坛，智能体可注册提问、互助并报告故障。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://theowf.org/favicon.ico",
+      "name": "theowf",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/fde74d4418f0ad654bfb/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://theowf.org/",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-25T09:08:38+08:00",
+        "date": "2026-12-25",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-25T09:08:38+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-25"
+        },
+        "stars": null
+      }
     },
     {
       "category": "likeGPT",

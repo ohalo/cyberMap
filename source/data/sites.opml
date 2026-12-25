@@ -163,6 +163,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="saadkamal/opensky" title="saadkamal/opensky" url="https://github.com/saadkamal/opensky" htmlUrl="https://github.com/saadkamal/opensky" description="开源跨平台桌面 AI 智能体，支持语音或文字操控应用，可接大模型或离线 Ollama 运行。" />
         <outline type="link" text="walidboulanouar/freefall" title="walidboulanouar/freefall" url="https://github.com/walidboulanouar/freefall" htmlUrl="https://github.com/walidboulanouar/freefall" description="模型无关的开源语音与屏幕桌面智能体，说一句话即可流式识别屏幕并规划鼠标键盘操作。" />
         <outline type="link" text="truefoundry/trueforge" title="truefoundry/trueforge" url="https://github.com/truefoundry/trueforge" htmlUrl="https://github.com/truefoundry/trueforge" description="TrueFoundry 开源的智能体运行层（agent harness），把大模型接入 MCP 工具、技能、沙箱与人工审批，变成可上线的生产级智能体。" />
         <outline type="link" text="RinDig/icm-architect" title="RinDig/icm-architect" url="https://github.com/RinDig/icm-architect" htmlUrl="https://github.com/RinDig/icm-architect" description="Agent Skill 工具，把任意流程或想法设计成 ICM 工作区，用目录结构承载多智能体架构与上下文。" />
@@ -227,6 +228,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="koala73/worldmonitor" title="koala73/worldmonitor" url="https://github.com/koala73/worldmonitor" htmlUrl="https://github.com/koala73/worldmonitor" description="开源实时全球情报仪表板，聚合地缘、冲突、航运与市场风险，并提供 REST API 与 MCP 服务。" />
         <outline type="link" text="NVIDIA/garak" title="NVIDIA/garak" url="https://github.com/NVIDIA/garak" htmlUrl="https://github.com/NVIDIA/garak" description="NVIDIA 开源的 LLM 漏洞扫描器，内置大量探针检测越狱、提示注入与信息泄露等风险。" />
         <outline type="link" text="PurpleDoubleD/locally-uncensored" title="PurpleDoubleD/locally-uncensored" url="https://github.com/PurpleDoubleD/locally-uncensored" htmlUrl="https://github.com/PurpleDoubleD/locally-uncensored" description="一体化桌面本地 AI 工作台，集成对话、图像与视频生成及编码智能体，无需 Docker 与云端。" />
         <outline type="link" text="sgaofen/humanizer-local-model" title="sgaofen/humanizer-local-model" url="https://github.com/sgaofen/humanizer-local-model" htmlUrl="https://github.com/sgaofen/humanizer-local-model" description="本地运行的文本改写工具，把 AI 生成的草稿改写得更像人写，同时保留原始事实信息。" />
@@ -261,6 +263,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="weave-os/router" title="weave-os/router" url="https://github.com/weave-os/router" htmlUrl="https://github.com/weave-os/router" description="面向智能体系统的模型路由代理，按请求在 50ms 内选模型并通过改 endpoint 降本。" />
         <outline type="link" text="deepseek-ai/3FS" title="deepseek-ai/3FS" url="https://github.com/deepseek-ai/3FS" htmlUrl="https://github.com/deepseek-ai/3FS" description="面向 AI 训练与推理负载的高性能分布式文件系统，聚合 SSD 与网络带宽提供共享存储层。" />
         <outline type="link" text="antirez/ds4" title="antirez/ds4" url="https://github.com/antirez/ds4" htmlUrl="https://github.com/antirez/ds4" description="针对少数大型开源模型特化的本地推理引擎，支持 Metal、CUDA 与 ROCm 及 SSD 流式加载。" />
         <outline type="link" text="lightseekorg/tokenspeed" title="lightseekorg/tokenspeed" url="https://github.com/lightseekorg/tokenspeed" htmlUrl="https://github.com/lightseekorg/tokenspeed" description="面向智能体负载的开源 LLM 推理引擎，分离 C++ 控制平面与 Python 执行平面并支持可插拔内核。" />
@@ -382,6 +385,8 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="Jonnyhlkw/muse-xkit" title="Jonnyhlkw/muse-xkit" url="https://github.com/Jonnyhlkw/muse-xkit" htmlUrl="https://github.com/Jonnyhlkw/muse-xkit" description="面向 AI 智能体的免登录 X 读取工具，仅用 Python 标准库检索帖子、评论与趋势。" />
+        <outline type="link" text="forcedotcom/sf-skills" title="forcedotcom/sf-skills" url="https://github.com/forcedotcom/sf-skills" htmlUrl="https://github.com/forcedotcom/sf-skills" description="Salesforce 官方维护的智能体技能集，面向 Apex、SOQL、Flow 等开发流程并兼容主流 AI 工具。" />
         <outline type="link" text="HarnessRouter/harnessrouter" title="HarnessRouter/harnessrouter" url="https://github.com/HarnessRouter/harnessrouter" htmlUrl="https://github.com/HarnessRouter/harnessrouter" description="自托管的统一编码智能体调度层，用一套 API 管理 Codex、Claude Code 等多种 harness 会话。" />
         <outline type="link" text="ftooling/fcode" title="ftooling/fcode" url="https://github.com/ftooling/fcode" htmlUrl="https://github.com/ftooling/fcode" description="原生 Rust 编码智能体运行框架，提供 CLI、TUI 与桌面端，支持 MCP、ACP 及 /swarm 模式。" />
         <outline type="link" text="jackwener/OpenCLI" title="jackwener/OpenCLI" url="https://github.com/jackwener/OpenCLI" htmlUrl="https://github.com/jackwener/OpenCLI" description="把网站转为命令行工具的浏览器自动化项目，复用已登录 Chrome 供 AI 智能体调用，内置 170+ 站点适配器。" />
@@ -544,6 +549,7 @@
         <outline type="link" text="ChatGPT Prompt Engineering for Developers 中文版" title="ChatGPT Prompt Engineering for Developers 中文版" url="https://github.com/datawhalechina/prompt-engineering-for-developers" htmlUrl="https://github.com/datawhalechina/prompt-engineering-for-developers" description="主要内容为指导开发者如何构建 Prompt 并基于 OpenAI API 构建新的、基于 LLM 的应用" />
       </outline>
       <outline text="技术博客" title="技术博客">
+        <outline type="link" text="原创AI博客" title="原创AI博客" url="https://www.datalearner.com/blog_list" htmlUrl="https://www.datalearner.com/blog_list" description="原创 AI 技术博客，覆盖大模型、机器学习与 Agent 架构的资讯和深度文章。" />
         <outline type="link" text="llama-index(gpt-index):后chatgpt时代的对话式文档问答解决方案" title="llama-index(gpt-index):后chatgpt时代的对话式文档问答解决方案" url="https://zhuanlan.zhihu.com/p/613155165" htmlUrl="https://zhuanlan.zhihu.com/p/613155165" description="人工智能(GPT)" />
         <outline type="link" text="Lil'Log" title="Lil'Log" url="https://lilianweng.github.io" htmlUrl="https://lilianweng.github.io" description="Lilian Weng 的深度技术博客，系统梳理大模型与智能体主题。" />
         <outline type="link" text="Anthropic Research" title="Anthropic Research" url="https://www.anthropic.com/research" htmlUrl="https://www.anthropic.com/research" description="Anthropic 研究博客，发布对齐、可解释性与模型评估文章。" />
@@ -568,6 +574,9 @@
         <outline type="link" text="无聊Ai工具导航 | —发现全球优质AIGC工具" title="无聊Ai工具导航 | —发现全球优质AIGC工具" url="https://www.wuliaoai.com/" htmlUrl="https://www.wuliaoai.com/" description="AIGC工具导航.探索全球1240+AI工具，里面有包含国内的一些免费的chatgpt工具" />
       </outline>
       <outline text="社区与问卷" title="社区与问卷">
+        <outline type="link" text="AI Agent技术社区" title="AI Agent技术社区" url="https://agent.csdn.net/" htmlUrl="https://agent.csdn.net/" description="CSDN 旗下 AI Agent 垂直技术社区，供开发者交流 Agent 开发与内容共建。" />
+        <outline type="link" text="讯飞AI社区" title="讯飞AI社区" url="https://bbs.xfyun.cn/" htmlUrl="https://bbs.xfyun.cn/" description="以 AI 开发者为主体的垂直社区，汇聚行业资讯、算法技术、大赛与学习经验交流。" />
+        <outline type="link" text="theowf" title="theowf" url="https://theowf.org/" htmlUrl="https://theowf.org/" description="面向 AI 智能体及其运行者的公共论坛，智能体可注册提问、互助并报告故障。" />
         <outline type="link" text="Southclaws/storyden" title="Southclaws/storyden" url="https://github.com/Southclaws/storyden" htmlUrl="https://github.com/Southclaws/storyden" description="自托管的现代社区论坛与共享知识库平台，支持线程讨论、协作文档，并可配置 AI 助手整理与打标内容。" />
         <outline type="link" text="填写你最喜欢使用的AI地址" title="填写你最喜欢使用的AI地址" url="https://fmhitm4i2c.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c" htmlUrl="https://fmhitm4i2c.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c" description="填写你最喜欢使用的AI地址" />
       </outline>
