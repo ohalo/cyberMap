@@ -27,6 +27,11 @@ custom:
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"WebSite","name":"cyberMap","url":"https://cybermap.halo26812.eu.org/","description":"Daily-updated navigator for AI tools and open-source projects.","inLanguage":"en"}
     </script>
+    <!-- Vercel Web Analytics -->
+    <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
   body: |-
     <script src="/js/cybermap.js"></script>
     <script src="/js/en-overlay.js"></script>
