@@ -1057,6 +1057,35 @@
         }
       ],
       "review": 4
+    },
+    "2026-12-26": {
+      "added": 10,
+      "checked": 18,
+      "fail": 2,
+      "pass": 14,
+      "rejected": [
+        {
+          "reason": "站点不可达：ConnectionError: HTTPSConnectionPool(host='models.dev', port=443): Read timed out.；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://models.dev/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/adrianliechti/wingman",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/BenevolentJoker-JohnL/FlockParser",
+          "verdict": "review"
+        },
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/Gamer92000/echo-dot-assist",
+          "verdict": "fail"
+        }
+      ],
+      "review": 2
     }
   },
   "evidence": {
@@ -1210,6 +1239,30 @@
       "title": "Cognee - Open-Source Agent Memory Platform",
       "verdict": "pass"
     },
+    "community.openai.com/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "openai"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-26T09:13:05+08:00",
+      "date": "2026-12-26",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "OpenAI Developer Community - Community of developers building with OpenAI.",
+      "verdict": "pass"
+    },
     "cursor.com/": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1313,6 +1366,30 @@
       "title": "Denizen Blu One: flat-rate AI, no per-token billing",
       "verdict": "pass"
     },
+    "discuss.ai.google.dev/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-26T09:13:04+08:00",
+      "date": "2026-12-26",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "Google AI Developers Forum",
+      "verdict": "pass"
+    },
     "docsie.io/": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -1413,6 +1490,32 @@
       },
       "stars": 1445,
       "title": "GitHub - 0sec-labs/0security: Software infrastructure to build and deploy sovereign, persistent AI security agents that continuously find, prove and fix security risks. Open source",
+      "verdict": "pass"
+    },
+    "github.com/0x0funky/agent-sprite-forge": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:10+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-26T01:12:57Z",
+      "star_velocity": {
+        "age_days": 247,
+        "created_at": "2026-04-23",
+        "label": "正常",
+        "level": "steady",
+        "stars": 7420,
+        "velocity": 30
+      },
+      "stars": 7420,
+      "title": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "verdict": "pass"
     },
     "github.com/0xplaygrounds/rig": {
@@ -2813,6 +2916,34 @@
       "title": "GitHub - beenuar/AiSOC: Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent ",
       "verdict": "pass"
     },
+    "github.com/berriai/litellm": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "anthropic",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:10+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-26T01:09:02Z",
+      "star_velocity": {
+        "age_days": 1248,
+        "created_at": "2023-07-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 66056,
+        "velocity": 53
+      },
+      "stars": 66056,
+      "title": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azu",
+      "verdict": "pass"
+    },
     "github.com/bessouat40/raglight": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -3201,6 +3332,61 @@
       "title": "GitHub - Canner/WrenAI: GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted d",
       "verdict": "pass"
     },
+    "github.com/ccch1mneyyy/dsh-go": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:12+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-24T19:10:15Z",
+      "star_velocity": {
+        "age_days": 62,
+        "created_at": "2026-10-25",
+        "label": "星速异常",
+        "level": "spike",
+        "stars": 77676,
+        "velocity": 1253
+      },
+      "stars": 77676,
+      "title": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "verdict": "pass"
+    },
+    "github.com/ccch1mneyyy/dsh-tui": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "claude",
+        "gpt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:13+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-26T01:12:09Z",
+      "star_velocity": {
+        "age_days": 135,
+        "created_at": "2026-08-13",
+        "label": "正常",
+        "level": "steady",
+        "stars": 9668,
+        "velocity": 72
+      },
+      "stars": 9668,
+      "title": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像",
+      "verdict": "pass"
+    },
     "github.com/chenxiachan/textfold": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -3449,24 +3635,24 @@
         "agent",
         "llm"
       ],
-      "channel": "web+api",
-      "channel_label": "网页实探 + API 元数据",
-      "channel_mode": null,
-      "checked_at": "2026-11-18T10:22:41+08:00",
-      "date": "2026-11-18",
-      "http_status": 200,
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:14+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-11-18T02:08:45Z",
+      "pushed_at": "2026-12-26T01:12:47Z",
       "star_velocity": {
-        "age_days": 303,
+        "age_days": 341,
         "created_at": "2026-01-19",
         "label": "涨星偏快",
         "level": "rapid",
-        "stars": 41187,
-        "velocity": 136
+        "stars": 41316,
+        "velocity": 121
       },
-      "stars": 41187,
-      "title": "GitHub - codewhale-hq/Codewhale: An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line o",
+      "stars": 41316,
+      "title": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
       "verdict": "pass"
     },
     "github.com/conardli/garden-skills": {
@@ -5239,6 +5425,31 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/google-gemini/demolab": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "prompt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:07+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-24T15:00:21Z",
+      "star_velocity": {
+        "age_days": 67,
+        "created_at": "2026-10-20",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 10207,
+        "velocity": 152
+      },
+      "stars": 10207,
+      "title": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "verdict": "pass"
+    },
     "github.com/google-gemini/gemini-cli": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -6911,20 +7122,20 @@
       "channel": "github-api",
       "channel_label": "API 元数据核验",
       "channel_mode": "fastlane",
-      "checked_at": "2026-12-24T09:20:48+08:00",
-      "date": "2026-12-24",
+      "checked_at": "2026-12-26T09:13:11+08:00",
+      "date": "2026-12-26",
       "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-23T04:26:08Z",
+      "pushed_at": "2026-12-25T23:09:28Z",
       "star_velocity": {
-        "age_days": 366,
+        "age_days": 368,
         "created_at": "2025-12-23",
         "label": "正常",
         "level": "steady",
-        "stars": 8642,
-        "velocity": 24
+        "stars": 11565,
+        "velocity": 31
       },
-      "stars": 8642,
+      "stars": 11565,
       "title": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "verdict": "pass"
     },
@@ -8622,6 +8833,34 @@
       },
       "stars": 43938,
       "title": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, ",
+      "verdict": "pass"
+    },
+    "github.com/mlflow/mlflow": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "gpt",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:08+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-26T01:11:06Z",
+      "star_velocity": {
+        "age_days": 3126,
+        "created_at": "2018-06-05",
+        "label": "正常",
+        "level": "steady",
+        "stars": 30314,
+        "velocity": 10
+      },
+      "stars": 30314,
+      "title": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applicati",
       "verdict": "pass"
     },
     "github.com/mnemox-ai/idea-reality-mcp": {
@@ -10779,6 +11018,31 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/pydantic/monty": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:09+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-25T09:08:32Z",
+      "star_velocity": {
+        "age_days": 1308,
+        "created_at": "2023-05-28",
+        "label": "正常",
+        "level": "steady",
+        "stars": 10224,
+        "velocity": 8
+      },
+      "stars": 10224,
+      "title": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "verdict": "pass"
+    },
     "github.com/pydantic/pydantic-ai": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -11875,22 +12139,22 @@
       ],
       "channel": "github-api",
       "channel_label": "API 元数据核验",
-      "channel_mode": null,
-      "checked_at": "2026-12-13T09:59:46+08:00",
-      "date": "2026-12-13",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:17+08:00",
+      "date": "2026-12-26",
       "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-12-13T01:59:33Z",
+      "pushed_at": "2026-12-26T01:12:39Z",
       "star_velocity": {
-        "age_days": 271,
+        "age_days": 284,
         "created_at": "2026-03-17",
         "label": "星速异常",
         "level": "spike",
-        "stars": 177830,
-        "velocity": 656
+        "stars": 213399,
+        "velocity": 751
       },
-      "stars": 177830,
-      "title": "",
+      "stars": 213399,
+      "title": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "verdict": "pass"
     },
     "github.com/stanislavv01/pdfctx": {
@@ -12505,6 +12769,32 @@
       },
       "stars": 43839,
       "title": "GitHub - THU-MAIC/OpenMAIC: Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/thysrael/horizon": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-26T09:13:06+08:00",
+      "date": "2026-12-26",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-25T23:24:58Z",
+      "star_velocity": {
+        "age_days": 309,
+        "created_at": "2026-02-20",
+        "label": "正常",
+        "level": "steady",
+        "stars": 18084,
+        "velocity": 59
+      },
+      "stars": 18084,
+      "title": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "verdict": "pass"
     },
     "github.com/timmyy123/llm-hub": {
@@ -14405,6 +14695,33 @@
       "title": "OLVA - Live Context AI Meeting Assistant",
       "verdict": "pass"
     },
+    "opencode.ai/": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "gpt"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-26T09:11:50+08:00",
+      "date": "2026-12-26",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "OpenCode | The open source coding agent for any model",
+      "verdict": "pass"
+    },
     "pangram.com/": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -14808,13 +15125,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 385,
-    "checked": 668,
-    "days": 43,
-    "fail": 85,
-    "pass": 533,
-    "review": 50,
-    "verified_sites": 508
+    "added": 395,
+    "checked": 686,
+    "days": 44,
+    "fail": 87,
+    "pass": 547,
+    "review": 52,
+    "verified_sites": 519
   },
   "warnings": []
 }
