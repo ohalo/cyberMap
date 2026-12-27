@@ -1086,6 +1086,45 @@
         }
       ],
       "review": 2
+    },
+    "2026-12-27": {
+      "added": 10,
+      "checked": 17,
+      "fail": 2,
+      "pass": 11,
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://fieldtofit.top/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://www.moziaier.com/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/RH-RunningHub/RH-H3-Infinite",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/Kevinxnova/FieldToFit",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/Scorp1o117/FIT-GGUF",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/TheRofli/mneme-d1",
+          "verdict": "review"
+        }
+      ],
+      "review": 4
     }
   },
   "evidence": {
@@ -1187,6 +1226,34 @@
       },
       "stars": null,
       "title": "Vricko — the AI that runs your company and leaves the proof",
+      "verdict": "pass"
+    },
+    "basicmemory.com/": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-27T12:47:29+08:00",
+      "date": "2026-12-27",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "Basic Memory: Open Source AI Memory &amp; Knowledge Base (MCP)",
       "verdict": "pass"
     },
     "bbs.xfyun.cn/": {
@@ -1463,6 +1530,32 @@
       },
       "stars": null,
       "title": "Fairwai : agent vocal, chatbot et comptes rendus IA",
+      "verdict": "pass"
+    },
+    "fastgpt.cn/": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "gpt",
+        "rag\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-27T12:47:50+08:00",
+      "date": "2026-12-27",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "FastGPT - ä¼ä¸çº§ AI æºè½ä½æå»ºå¹³å° | å¼æº RAG ç³»ç»",
       "verdict": "pass"
     },
     "github.com/0sec-labs/0": {
@@ -1820,6 +1913,31 @@
       },
       "stars": 21026,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/agegr/pi-web": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-27T12:47:58+08:00",
+      "date": "2026-12-27",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-27T02:46:35Z",
+      "star_velocity": {
+        "age_days": 280,
+        "created_at": "2026-03-22",
+        "label": "正常",
+        "level": "steady",
+        "stars": 9352,
+        "velocity": 33
+      },
+      "stars": 9352,
+      "title": "Web UI for the pi coding agent",
       "verdict": "pass"
     },
     "github.com/agent-field/agentfield": {
@@ -2396,6 +2514,33 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/anthropics/claude-code-action": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "anthropic",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-27T12:47:56+08:00",
+      "date": "2026-12-27",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-24T04:04:43Z",
+      "star_velocity": {
+        "age_days": 587,
+        "created_at": "2025-05-19",
+        "label": "正常",
+        "level": "steady",
+        "stars": 11058,
+        "velocity": 19
+      },
+      "stars": 11058,
+      "title": "",
+      "verdict": "pass"
+    },
     "github.com/anthropics/knowledge-work-plugins": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -2608,6 +2753,34 @@
       },
       "stars": 1118,
       "title": "GitHub - ArcadeAI/arcade-mcp: MCP Server Framework and Tool Development library for building custom capabilities into agents. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/arize-ai/phoenix": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-27T12:47:54+08:00",
+      "date": "2026-12-27",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-26T13:17:07Z",
+      "star_velocity": {
+        "age_days": 1509,
+        "created_at": "2022-11-09",
+        "label": "正常",
+        "level": "steady",
+        "stars": 12822,
+        "velocity": 8
+      },
+      "stars": 12822,
+      "title": "AI Observability & Evaluation",
       "verdict": "pass"
     },
     "github.com/artokun/comfyui-mcp": {
@@ -2886,6 +3059,33 @@
       },
       "stars": 14178,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/basicmachines-co/basic-memory": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-27T12:47:53+08:00",
+      "date": "2026-12-27",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-25T05:54:02Z",
+      "star_velocity": {
+        "age_days": 755,
+        "created_at": "2024-12-02",
+        "label": "正常",
+        "level": "steady",
+        "stars": 5105,
+        "velocity": 7
+      },
+      "stars": 5105,
+      "title": "AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN",
       "verdict": "pass"
     },
     "github.com/beenuar/aisoc": {
@@ -3330,6 +3530,36 @@
       },
       "stars": 18425,
       "title": "GitHub - Canner/WrenAI: GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted d",
+      "verdict": "pass"
+    },
+    "github.com/casibase/casibase": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "gpt",
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-27T12:47:55+08:00",
+      "date": "2026-12-27",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-19T18:03:18Z",
+      "star_velocity": {
+        "age_days": 2403,
+        "created_at": "2020-05-29",
+        "label": "正常",
+        "level": "steady",
+        "stars": 5800,
+        "velocity": 2
+      },
+      "stars": 5800,
+      "title": "⚡️next-generation personal AI assistant powered by LLM, RAG and agent loops, supporting computer-use, browser-use and coding agent, demo: https://demo.openagentai.org",
       "verdict": "pass"
     },
     "github.com/ccch1mneyyy/dsh-go": {
@@ -10452,6 +10682,33 @@
       "title": "GitHub - OpenBMB/UltraRAG: A Low-Code MCP Framework for Building Complex and Innovative RAG Pipelines · GitHub",
       "verdict": "pass"
     },
+    "github.com/opendatalab/mineru": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-27T12:48:00+08:00",
+      "date": "2026-12-27",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-27T03:22:19Z",
+      "star_velocity": {
+        "age_days": 1032,
+        "created_at": "2024-02-29",
+        "label": "正常",
+        "level": "steady",
+        "stars": 86470,
+        "velocity": 84
+      },
+      "stars": 86470,
+      "title": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "verdict": "pass"
+    },
     "github.com/opendataloader-project/opendataloader-pdf": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -14622,6 +14879,30 @@
       "title": "AI Product Photos &amp; Descriptions - Try it free | MerchantFloor",
       "verdict": "pass"
     },
+    "mindmax.me/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-27T12:47:42+08:00",
+      "date": "2026-12-27",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "AI PDF Reader &amp; Local Markdown Editor â Read, Think, Write | MindMax",
+      "verdict": "pass"
+    },
     "mythesis.ai/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -14823,6 +15104,30 @@
       "title": "Unified Revenue Engine for Revenue Teams | Quantum Heaps",
       "verdict": "pass"
     },
+    "railwise.cn/products/desktop": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-27T12:47:48+08:00",
+      "date": "2026-12-27",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "RailWise AI · 本地优先的桌面 AI 工作台",
+      "verdict": "pass"
+    },
     "rigspark.si/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -14893,6 +15198,31 @@
       },
       "stars": null,
       "title": "All-in-One CRM and AI CRM for Growing Teams | SoftSync",
+      "verdict": "pass"
+    },
+    "tavily.com/": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-27T12:47:50+08:00",
+      "date": "2026-12-27",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "Tavily",
       "verdict": "pass"
     },
     "testsy.dev/": {
@@ -15125,13 +15455,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 395,
-    "checked": 686,
-    "days": 44,
-    "fail": 87,
-    "pass": 547,
-    "review": 52,
-    "verified_sites": 519
+    "added": 405,
+    "checked": 703,
+    "days": 45,
+    "fail": 89,
+    "pass": 558,
+    "review": 56,
+    "verified_sites": 530
   },
   "warnings": []
 }

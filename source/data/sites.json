@@ -19,7 +19,7 @@
       "name": "视频与音频"
     },
     {
-      "count": 45,
+      "count": 47,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 39,
+      "count": 40,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -43,7 +43,7 @@
       "name": "大语言模型"
     },
     {
-      "count": 34,
+      "count": 35,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
@@ -55,7 +55,7 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 60,
+      "count": 62,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
@@ -91,7 +91,7 @@
       "name": "社区与问卷"
     },
     {
-      "count": 3,
+      "count": 7,
       "group": "站点与常用",
       "key": "hotTools",
       "name": "常用工具"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 554,
-    "sites": 554,
-    "verified": 388
+    "sites": 564,
+    "verified": 398
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 188,
+      "count": 191,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 307,
+      "count": 310,
       "name": "模型与开源"
     },
     {
@@ -149,7 +149,7 @@
         "hotTools",
         "myBlog"
       ],
-      "count": 4,
+      "count": 8,
       "name": "站点与常用"
     }
   ],
@@ -2738,6 +2738,101 @@
     {
       "category": "aiCode",
       "category_name": "编程与开发",
+      "date": "2026-12-27",
+      "description": "Anthropic 官方 GitHub Action，在仓库工作流中调用 Claude 自动回答代码问题、审查 PR 并实施变更。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "anthropics/claude-code-action",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/bee16ef8e7d07f94339b/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/anthropics/claude-code-action",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-27T12:47:56+08:00",
+        "date": "2026-12-27",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "anthropic",
+            "claude",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-27T12:47:56+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-24T04:04:43Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 587,
+            "created_at": "2025-05-19",
+            "label": "正常",
+            "level": "steady",
+            "stars": 11058,
+            "velocity": 19
+          },
+          "stars": 11058,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": 11058
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-27",
+      "description": "为 pi 编码智能体提供的 Web 界面，可通过浏览器会话驱动编程任务并查看执行过程。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "agegr/pi-web",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c8c813eb1eb5756d62f4/",
+      "tags": [
+        "浏览器自动化",
+        "前端 UI"
+      ],
+      "url": "https://github.com/agegr/pi-web",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-27T12:47:58+08:00",
+        "date": "2026-12-27",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-27T12:47:58+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-27T02:46:35Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 280,
+            "created_at": "2026-03-22",
+            "label": "正常",
+            "level": "steady",
+            "stars": 9352,
+            "velocity": 33
+          },
+          "stars": 9352,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": 9352
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
       "date": "2026-12-26",
       "description": "开源编码智能体，提供桌面、终端与移动端，支持连接 200 多家模型供应商。",
       "group": "AI 工具箱",
@@ -5143,6 +5238,58 @@
     {
       "category": "aiAgent",
       "category_name": "智能体与自动化",
+      "date": "2026-12-27",
+      "description": "基于 LLM、RAG 与智能体循环的个人 AI 助手（原 casibase/casibase），支持电脑操作、浏览器与编码任务。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "the-open-agent/openagent",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/40ef426df37ed6758933/",
+      "tags": [
+        "浏览器自动化",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/casibase/casibase",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-27T12:47:55+08:00",
+        "date": "2026-12-27",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "gpt",
+            "llm",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-27T12:47:55+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-19T18:03:18Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 2403,
+            "created_at": "2020-05-29",
+            "label": "正常",
+            "level": "steady",
+            "stars": 5800,
+            "velocity": 2
+          },
+          "stars": 5800,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": 5800
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
       "date": "2026-12-26",
       "description": "Python 开源 AI 新闻雷达，聚合多来源资讯并生成中英文每日简报，支持飞书与 Webhook 分发。",
       "group": "AI 工具箱",
@@ -7273,6 +7420,55 @@
       ],
       "url": "https://github.com/CVI-SZU/Linly",
       "verified": null
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
+      "date": "2026-12-27",
+      "description": "开源 AI 可观测性与评估平台，追踪智能体运行链路、评分并管理数据集与实验，支持本地自托管。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Arize-ai/phoenix",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/adbb53ecc5f421a304b3/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/Arize-ai/phoenix",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-27T12:47:54+08:00",
+        "date": "2026-12-27",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-27T12:47:54+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-26T13:17:07Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1509,
+            "created_at": "2022-11-09",
+            "label": "正常",
+            "level": "steady",
+            "stars": 12822,
+            "velocity": 8
+          },
+          "stars": 12822,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": 12822
+      }
     },
     {
       "category": "githubGPT",
@@ -11144,6 +11340,102 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-27",
+      "description": "开源的企业级 AI 智能体构建平台，提供可视化工作流、多格式知识库导入、RAG 混合检索与私有化部署。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://fastgpt.cn/favicon.ico",
+      "name": "FastGPT",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/258a52f3a5f89de88d94/",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://fastgpt.cn/",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-27T12:47:50+08:00",
+        "date": "2026-12-27",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "gpt",
+            "rag\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-27T12:47:50+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2026-12-27",
+      "description": "将 PDF 与 Office 等复杂文档解析为适合大模型读取的 Markdown/JSON，服务 RAG 与智能体数据链路。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "opendatalab/MinerU",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/e437317e1e6f1fb7b703/",
+      "tags": [
+        "办公文档",
+        "RAG 检索"
+      ],
+      "url": "https://github.com/opendatalab/MinerU",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-27T12:48:00+08:00",
+        "date": "2026-12-27",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "agent",
+            "llm",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-27T12:48:00+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-27T03:22:19Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1032,
+            "created_at": "2024-02-29",
+            "label": "正常",
+            "level": "steady",
+            "stars": 86470,
+            "velocity": 84
+          },
+          "stars": 86470,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": 86470
+      }
     },
     {
       "category": "ragKnowledge",
@@ -21720,6 +22012,196 @@
       ],
       "url": "https://fmhitm4i2c.feishu.cn/share/base/form/shrcnVmzXGaoLJWDf84a8fstb7c",
       "verified": null
+    },
+    {
+      "category": "hotTools",
+      "category_name": "常用工具",
+      "date": "2026-12-27",
+      "description": "本地优先的开源 AI 记忆与知识库，用 Markdown 文件通过 MCP 让 Claude、Codex 等客户端读写共享上下文。",
+      "group": "站点与常用",
+      "health": null,
+      "img": "https://basicmemory.com/favicon.ico",
+      "name": "Basic Memory",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c0a084b14dcae17c81bd/",
+      "tags": [
+        "RAG 检索",
+        "记忆",
+        "MCP"
+      ],
+      "url": "https://basicmemory.com/",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-27T12:47:29+08:00",
+        "date": "2026-12-27",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "claude",
+            "gpt"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-27T12:47:29+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "hotTools",
+      "category_name": "常用工具",
+      "date": "2026-12-27",
+      "description": "本地优先的桌面 AI 阅读、思考与写作工作台，直接打开已有文件夹并附带本地 MCP 服务与原文引文核对。",
+      "group": "站点与常用",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "MindMax",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/86d401ba620194599b9d/",
+      "tags": [
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://mindmax.me/",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-27T12:47:42+08:00",
+        "date": "2026-12-27",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-27T12:47:42+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "hotTools",
+      "category_name": "常用工具",
+      "date": "2026-12-27",
+      "description": "面向 AI 智能体的实时网页搜索 API，通过单一接口返回新鲜、结构化的网页上下文供智能体调用。",
+      "group": "站点与常用",
+      "health": null,
+      "img": "https://tavily.com/favicon.ico",
+      "name": "Tavily",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/4490d3a43096a4fd7081/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://tavily.com/",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-27T12:47:50+08:00",
+        "date": "2026-12-27",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-27T12:47:50+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "hotTools",
+      "category_name": "常用工具",
+      "date": "2026-12-27",
+      "description": "本地优先的工程测量与 AI 协作桌面工作台，集成平差计算、离线规范知识库检索、本地编程与 MCP 扩展。",
+      "group": "站点与常用",
+      "health": null,
+      "img": "https://www.railwise.cn/favicon.ico",
+      "name": "RailWise AI",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9811a038cbb6e3687df2/",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://www.railwise.cn/products/desktop/",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-27T12:47:48+08:00",
+        "date": "2026-12-27",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-27T12:47:48+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-27"
+        },
+        "stars": null
+      }
     },
     {
       "category": "hotTools",

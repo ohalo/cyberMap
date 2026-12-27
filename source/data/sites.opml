@@ -91,6 +91,8 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="anthropics/claude-code-action" title="anthropics/claude-code-action" url="https://github.com/anthropics/claude-code-action" htmlUrl="https://github.com/anthropics/claude-code-action" description="Anthropic 官方 GitHub Action，在仓库工作流中调用 Claude 自动回答代码问题、审查 PR 并实施变更。" />
+        <outline type="link" text="agegr/pi-web" title="agegr/pi-web" url="https://github.com/agegr/pi-web" htmlUrl="https://github.com/agegr/pi-web" description="为 pi 编码智能体提供的 Web 界面，可通过浏览器会话驱动编程任务并查看执行过程。" />
         <outline type="link" text="OpenCode" title="OpenCode" url="https://opencode.ai/" htmlUrl="https://opencode.ai/" description="开源编码智能体，提供桌面、终端与移动端，支持连接 200 多家模型供应商。" />
         <outline type="link" text="kalil0321/reverse-api-engineer" title="kalil0321/reverse-api-engineer" url="https://github.com/kalil0321/reverse-api-engineer" htmlUrl="https://github.com/kalil0321/reverse-api-engineer" description="把网站实际网络请求逆向为带类型的 API 客户端，兼容 Claude Code、Codex 等编码助手。" />
         <outline type="link" text="1jehuang/jcode" title="1jehuang/jcode" url="https://github.com/1jehuang/jcode" htmlUrl="https://github.com/1jehuang/jcode" description="Rust 编写的高性能终端编码智能体，支持多智能体并行协作与共享后台守护进程。" />
@@ -166,6 +168,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="the-open-agent/openagent" title="the-open-agent/openagent" url="https://github.com/casibase/casibase" htmlUrl="https://github.com/casibase/casibase" description="基于 LLM、RAG 与智能体循环的个人 AI 助手（原 casibase/casibase），支持电脑操作、浏览器与编码任务。" />
         <outline type="link" text="Thysrael/Horizon" title="Thysrael/Horizon" url="https://github.com/Thysrael/Horizon" htmlUrl="https://github.com/Thysrael/Horizon" description="Python 开源 AI 新闻雷达，聚合多来源资讯并生成中英文每日简报，支持飞书与 Webhook 分发。" />
         <outline type="link" text="saadkamal/opensky" title="saadkamal/opensky" url="https://github.com/saadkamal/opensky" htmlUrl="https://github.com/saadkamal/opensky" description="开源跨平台桌面 AI 智能体，支持语音或文字操控应用，可接大模型或离线 Ollama 运行。" />
         <outline type="link" text="walidboulanouar/freefall" title="walidboulanouar/freefall" url="https://github.com/walidboulanouar/freefall" htmlUrl="https://github.com/walidboulanouar/freefall" description="模型无关的开源语音与屏幕桌面智能体，说一句话即可流式识别屏幕并规划鼠标键盘操作。" />
@@ -232,6 +235,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="Arize-ai/phoenix" title="Arize-ai/phoenix" url="https://github.com/Arize-ai/phoenix" htmlUrl="https://github.com/Arize-ai/phoenix" description="开源 AI 可观测性与评估平台，追踪智能体运行链路、评分并管理数据集与实验，支持本地自托管。" />
         <outline type="link" text="mlflow/mlflow" title="mlflow/mlflow" url="https://github.com/mlflow/mlflow" htmlUrl="https://github.com/mlflow/mlflow" description="开源 AI 工程平台，为智能体与大模型应用提供追踪、评估、监控和提示词管理。" />
         <outline type="link" text="koala73/worldmonitor" title="koala73/worldmonitor" url="https://github.com/koala73/worldmonitor" htmlUrl="https://github.com/koala73/worldmonitor" description="开源实时全球情报仪表板，聚合地缘、冲突、航运与市场风险，并提供 REST API 与 MCP 服务。" />
         <outline type="link" text="NVIDIA/garak" title="NVIDIA/garak" url="https://github.com/NVIDIA/garak" htmlUrl="https://github.com/NVIDIA/garak" description="NVIDIA 开源的 LLM 漏洞扫描器，内置大量探针检测越狱、提示注入与信息泄露等风险。" />
@@ -328,6 +332,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="FastGPT" title="FastGPT" url="https://fastgpt.cn/" htmlUrl="https://fastgpt.cn/" description="开源的企业级 AI 智能体构建平台，提供可视化工作流、多格式知识库导入、RAG 混合检索与私有化部署。" />
+        <outline type="link" text="opendatalab/MinerU" title="opendatalab/MinerU" url="https://github.com/opendatalab/MinerU" htmlUrl="https://github.com/opendatalab/MinerU" description="将 PDF 与 Office 等复杂文档解析为适合大模型读取的 Markdown/JSON，服务 RAG 与智能体数据链路。" />
         <outline type="link" text="StarTrail-org/LEANN" title="StarTrail-org/LEANN" url="https://github.com/StarTrail-org/LEANN" htmlUrl="https://github.com/StarTrail-org/LEANN" description="离线优先的个人设备 RAG 引擎，用图结构替代逐块向量存储，宣称节省约 97% 索引空间。" />
         <outline type="link" text="Bessouat40/RAGLight" title="Bessouat40/RAGLight" url="https://github.com/Bessouat40/RAGLight" htmlUrl="https://github.com/Bessouat40/RAGLight" description="模块化 RAG 框架，可插拔 LLM、嵌入模型与向量库，并支持 Agentic RAG 与 MCP 工具接入。" />
         <outline type="link" text="CodeBendKit/codeseek" title="CodeBendKit/codeseek" url="https://github.com/CodeBendKit/codeseek" htmlUrl="https://github.com/CodeBendKit/codeseek" description="Rust 编写的代码智能命令行工具，为 AI 编程智能体构建调用图与稠密+稀疏混合语义检索索引，可作原生 MCP 工具。" />
@@ -593,6 +599,10 @@
     </outline>
     <outline text="站点与常用">
       <outline text="常用工具" title="常用工具">
+        <outline type="link" text="Basic Memory" title="Basic Memory" url="https://basicmemory.com/" htmlUrl="https://basicmemory.com/" description="本地优先的开源 AI 记忆与知识库，用 Markdown 文件通过 MCP 让 Claude、Codex 等客户端读写共享上下文。" />
+        <outline type="link" text="MindMax" title="MindMax" url="https://mindmax.me/" htmlUrl="https://mindmax.me/" description="本地优先的桌面 AI 阅读、思考与写作工作台，直接打开已有文件夹并附带本地 MCP 服务与原文引文核对。" />
+        <outline type="link" text="Tavily" title="Tavily" url="https://tavily.com/" htmlUrl="https://tavily.com/" description="面向 AI 智能体的实时网页搜索 API，通过单一接口返回新鲜、结构化的网页上下文供智能体调用。" />
+        <outline type="link" text="RailWise AI" title="RailWise AI" url="https://www.railwise.cn/products/desktop/" htmlUrl="https://www.railwise.cn/products/desktop/" description="本地优先的工程测量与 AI 协作桌面工作台，集成平差计算、离线规范知识库检索、本地编程与 MCP 扩展。" />
         <outline type="link" text="Pangram AI Detector" title="Pangram AI Detector" url="https://www.pangram.com" htmlUrl="https://www.pangram.com" description="AI 文本检测服务，识别 ChatGPT、Claude、Gemini 等生成的文章与文档内容。" />
         <outline type="link" text="Spring-cloud-gateway 中文文档" title="Spring-cloud-gateway 中文文档" url="https://spring-cloud-gateway.lowff.net/" htmlUrl="https://spring-cloud-gateway.lowff.net/" description="该项目是基于Spring生态系统构建的API网关，包括Spring 6、Spring Boot 3和Project Reactor" />
         <outline type="link" text="xmind转化xls工具" title="xmind转化xls工具" url="http://39.104.72.229/" htmlUrl="http://39.104.72.229/" description="xmind转化xls工具" />

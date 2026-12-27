@@ -543,6 +543,14 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: anthropics/claude-code-action
+    url: https://github.com/anthropics/claude-code-action
+    img: https://github.com/favicon.ico
+    description: "Anthropic 官方 GitHub Action，在仓库工作流中调用 Claude 自动回答代码问题、审查 PR 并实施变更。 · 2026-12-27 收录"
+  - name: agegr/pi-web
+    url: https://github.com/agegr/pi-web
+    img: https://github.com/favicon.ico
+    description: "为 pi 编码智能体提供的 Web 界面，可通过浏览器会话驱动编程任务并查看执行过程。 · 2026-12-27 收录"
   - name: OpenCode
     url: https://opencode.ai/
     img: https://opencode.ai/favicon.ico
@@ -831,6 +839,10 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: the-open-agent/openagent
+    url: https://github.com/casibase/casibase
+    img: https://github.com/favicon.ico
+    description: "基于 LLM、RAG 与智能体循环的个人 AI 助手（原 casibase/casibase），支持电脑操作、浏览器与编码任务。 · 2026-12-27 收录"
   - name: Thysrael/Horizon
     url: https://github.com/Thysrael/Horizon
     img: https://github.com/favicon.ico
@@ -1074,6 +1086,10 @@ GPTModels:
     description: Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。
 
 githubGPT:
+  - name: Arize-ai/phoenix
+    url: https://github.com/Arize-ai/phoenix
+    img: https://github.com/favicon.ico
+    description: "开源 AI 可观测性与评估平台，追踪智能体运行链路、评分并管理数据集与实验，支持本地自托管。 · 2026-12-27 收录"
   - name: mlflow/mlflow
     url: https://github.com/mlflow/mlflow
     img: https://github.com/favicon.ico
@@ -1675,6 +1691,22 @@ likeGPT:
     description: 填写你最喜欢使用的AI地址
 
 hotTools:
+  - name: "Basic Memory"
+    url: https://basicmemory.com/
+    img: https://basicmemory.com/favicon.ico
+    description: "本地优先的开源 AI 记忆与知识库，用 Markdown 文件通过 MCP 让 Claude、Codex 等客户端读写共享上下文。 · 2026-12-27 收录"
+  - name: MindMax
+    url: https://mindmax.me/
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "本地优先的桌面 AI 阅读、思考与写作工作台，直接打开已有文件夹并附带本地 MCP 服务与原文引文核对。 · 2026-12-27 收录"
+  - name: Tavily
+    url: https://tavily.com/
+    img: https://tavily.com/favicon.ico
+    description: "面向 AI 智能体的实时网页搜索 API，通过单一接口返回新鲜、结构化的网页上下文供智能体调用。 · 2026-12-27 收录"
+  - name: "RailWise AI"
+    url: https://www.railwise.cn/products/desktop/
+    img: https://www.railwise.cn/favicon.ico
+    description: "本地优先的工程测量与 AI 协作桌面工作台，集成平差计算、离线规范知识库检索、本地编程与 MCP 扩展。 · 2026-12-27 收录"
   - name: "Pangram AI Detector"
     url: https://www.pangram.com
     img: https://www.pangram.com/favicon.ico
@@ -1695,6 +1727,14 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: FastGPT
+    url: https://fastgpt.cn/
+    img: https://fastgpt.cn/favicon.ico
+    description: "开源的企业级 AI 智能体构建平台，提供可视化工作流、多格式知识库导入、RAG 混合检索与私有化部署。 · 2026-12-27 收录"
+  - name: opendatalab/MinerU
+    url: https://github.com/opendatalab/MinerU
+    img: https://github.com/favicon.ico
+    description: "将 PDF 与 Office 等复杂文档解析为适合大模型读取的 Markdown/JSON，服务 RAG 与智能体数据链路。 · 2026-12-27 收录"
   - name: StarTrail-org/LEANN
     url: https://github.com/StarTrail-org/LEANN
     img: https://github.com/favicon.ico
