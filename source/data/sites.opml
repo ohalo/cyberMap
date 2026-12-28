@@ -55,6 +55,8 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="facebookresearch/ActionMeshV2" title="facebookresearch/ActionMeshV2" url="https://github.com/facebookresearch/ActionMeshV2" htmlUrl="https://github.com/facebookresearch/ActionMeshV2" description="Meta 开源的视频驱动 3D 动作生成模型，从参考视频输出带动画的网格或 3D Gaussian 资产。" />
+        <outline type="link" text="jamiepine/voicebox" title="jamiepine/voicebox" url="https://github.com/jamiepine/voicebox" htmlUrl="https://github.com/jamiepine/voicebox" description="开源本地 AI 语音工作室，支持声音克隆、语音听写与配音创作，可在 Mac 本地运行。" />
         <outline type="link" text="mirli-ai/soundbox" title="mirli-ai/soundbox" url="https://github.com/mirli-ai/soundbox" htmlUrl="https://github.com/mirli-ai/soundbox" description="开源本地音效与音乐工作站，提供 AI 音效、带词歌曲、语音克隆与 49 个 MCP 工具。" />
         <outline type="link" text="Leonxlnx/cinetic" title="Leonxlnx/cinetic" url="https://github.com/Leonxlnx/cinetic" htmlUrl="https://github.com/Leonxlnx/cinetic" description="面向编码智能体的动态设计技能，用代码脚本与动画制作产品发布短片并保留可编辑源码。" />
         <outline type="link" text="givemotion/givemotion" title="givemotion/givemotion" url="https://github.com/givemotion/givemotion" htmlUrl="https://github.com/givemotion/givemotion" description="开源视频引擎，让编码智能体用 HTML/CSS 制作动效、自检预览并渲染为 MP4。" />
@@ -91,6 +93,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="Google Antigravity" title="Google Antigravity" url="https://antigravity.google/" htmlUrl="https://antigravity.google/" description="谷歌 Gemini 驱动的 AI 智能体开发与运行平台，提供桌面端、IDE、CLI 与 Python SDK。" />
         <outline type="link" text="anthropics/claude-code-action" title="anthropics/claude-code-action" url="https://github.com/anthropics/claude-code-action" htmlUrl="https://github.com/anthropics/claude-code-action" description="Anthropic 官方 GitHub Action，在仓库工作流中调用 Claude 自动回答代码问题、审查 PR 并实施变更。" />
         <outline type="link" text="agegr/pi-web" title="agegr/pi-web" url="https://github.com/agegr/pi-web" htmlUrl="https://github.com/agegr/pi-web" description="为 pi 编码智能体提供的 Web 界面，可通过浏览器会话驱动编程任务并查看执行过程。" />
         <outline type="link" text="OpenCode" title="OpenCode" url="https://opencode.ai/" htmlUrl="https://opencode.ai/" description="开源编码智能体，提供桌面、终端与移动端，支持连接 200 多家模型供应商。" />
@@ -235,6 +238,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="nomic-ai/gpt4all" title="nomic-ai/gpt4all" url="https://github.com/nomic-ai/gpt4all" htmlUrl="https://github.com/nomic-ai/gpt4all" description="开源本地大模型桌面运行工具，支持在普通设备上离线对话与推理，可商用。" />
         <outline type="link" text="Arize-ai/phoenix" title="Arize-ai/phoenix" url="https://github.com/Arize-ai/phoenix" htmlUrl="https://github.com/Arize-ai/phoenix" description="开源 AI 可观测性与评估平台，追踪智能体运行链路、评分并管理数据集与实验，支持本地自托管。" />
         <outline type="link" text="mlflow/mlflow" title="mlflow/mlflow" url="https://github.com/mlflow/mlflow" htmlUrl="https://github.com/mlflow/mlflow" description="开源 AI 工程平台，为智能体与大模型应用提供追踪、评估、监控和提示词管理。" />
         <outline type="link" text="koala73/worldmonitor" title="koala73/worldmonitor" url="https://github.com/koala73/worldmonitor" htmlUrl="https://github.com/koala73/worldmonitor" description="开源实时全球情报仪表板，聚合地缘、冲突、航运与市场风险，并提供 REST API 与 MCP 服务。" />
@@ -332,6 +336,7 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="nashsu/llm_wiki" title="nashsu/llm_wiki" url="https://github.com/nashsu/llm_wiki" htmlUrl="https://github.com/nashsu/llm_wiki" description="跨平台桌面应用，用大模型把文档增量整理成互链持久知识库，而非每次重新检索回答。" />
         <outline type="link" text="FastGPT" title="FastGPT" url="https://fastgpt.cn/" htmlUrl="https://fastgpt.cn/" description="开源的企业级 AI 智能体构建平台，提供可视化工作流、多格式知识库导入、RAG 混合检索与私有化部署。" />
         <outline type="link" text="opendatalab/MinerU" title="opendatalab/MinerU" url="https://github.com/opendatalab/MinerU" htmlUrl="https://github.com/opendatalab/MinerU" description="将 PDF 与 Office 等复杂文档解析为适合大模型读取的 Markdown/JSON，服务 RAG 与智能体数据链路。" />
         <outline type="link" text="StarTrail-org/LEANN" title="StarTrail-org/LEANN" url="https://github.com/StarTrail-org/LEANN" htmlUrl="https://github.com/StarTrail-org/LEANN" description="离线优先的个人设备 RAG 引擎，用图结构替代逐块向量存储，宣称节省约 97% 索引空间。" />
@@ -396,6 +401,8 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="rahilp/second-brain-cloudflare" title="rahilp/second-brain-cloudflare" url="https://github.com/rahilp/second-brain-cloudflare" htmlUrl="https://github.com/rahilp/second-brain-cloudflare" description="基于 Cloudflare 自托管的共享 AI 记忆层，通过 MCP 供 Claude、Cursor 等客户端读写召回。" />
+        <outline type="link" text="EschatiaLabs/localdive" title="EschatiaLabs/localdive" url="https://github.com/EschatiaLabs/localdive" htmlUrl="https://github.com/EschatiaLabs/localdive" description="全本地开源语音桌面智能体，用本地模型听懂指令并操作鼠标键盘，也可作为 MCP 工具。" />
         <outline type="link" text="BerriAI/litellm" title="BerriAI/litellm" url="https://github.com/BerriAI/litellm" htmlUrl="https://github.com/BerriAI/litellm" description="开源 AI 网关，Rust 核心配 Python SDK，以统一格式调用 100 多家模型 API 并做成本追踪。" />
         <outline type="link" text="codewhale-hq/Codewhale" title="codewhale-hq/Codewhale" url="https://github.com/codewhale-hq/Codewhale" htmlUrl="https://github.com/codewhale-hq/Codewhale" description="Rust 开源编码智能体，覆盖终端、网页与桌面端，支持多智能体协作、MCP 与插件扩展。" />
         <outline type="link" text="Jonnyhlkw/muse-xkit" title="Jonnyhlkw/muse-xkit" url="https://github.com/Jonnyhlkw/muse-xkit" htmlUrl="https://github.com/Jonnyhlkw/muse-xkit" description="面向 AI 智能体的免登录 X 读取工具，仅用 Python 标准库检索帖子、评论与趋势。" />
@@ -563,6 +570,9 @@
         <outline type="link" text="ChatGPT Prompt Engineering for Developers 中文版" title="ChatGPT Prompt Engineering for Developers 中文版" url="https://github.com/datawhalechina/prompt-engineering-for-developers" htmlUrl="https://github.com/datawhalechina/prompt-engineering-for-developers" description="主要内容为指导开发者如何构建 Prompt 并基于 OpenAI API 构建新的、基于 LLM 的应用" />
       </outline>
       <outline text="技术博客" title="技术博客">
+        <outline type="link" text="许江涛 · 实践与思考" title="许江涛 · 实践与思考" url="https://xujiangtao.com/" htmlUrl="https://xujiangtao.com/" description="记录 AI 进入真实工程的项目复盘与个人技术文章，涵盖多模型协作与运维失误反思。" />
+        <outline type="link" text="AI超元域的博客" title="AI超元域的博客" url="https://www.aivi.fyi/" htmlUrl="https://www.aivi.fyi/" description="聚焦大模型、AI Agent 与提示词工程的中文技术博客，含多款模型与工具的实测文章。" />
+        <outline type="link" text="徐康的技术博客" title="徐康的技术博客" url="https://www.xukangr.com/blog" htmlUrl="https://www.xukangr.com/blog" description="分享全栈开发、云原生与 AI 应用的个人技术博客，含 LLM 上下文预算与回归基准实践。" />
         <outline type="link" text="原创AI博客" title="原创AI博客" url="https://www.datalearner.com/blog_list" htmlUrl="https://www.datalearner.com/blog_list" description="原创 AI 技术博客，覆盖大模型、机器学习与 Agent 架构的资讯和深度文章。" />
         <outline type="link" text="llama-index(gpt-index):后chatgpt时代的对话式文档问答解决方案" title="llama-index(gpt-index):后chatgpt时代的对话式文档问答解决方案" url="https://zhuanlan.zhihu.com/p/613155165" htmlUrl="https://zhuanlan.zhihu.com/p/613155165" description="人工智能(GPT)" />
         <outline type="link" text="Lil'Log" title="Lil'Log" url="https://lilianweng.github.io" htmlUrl="https://lilianweng.github.io" description="Lilian Weng 的深度技术博客，系统梳理大模型与智能体主题。" />

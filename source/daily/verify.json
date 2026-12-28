@@ -1125,6 +1125,40 @@
         }
       ],
       "review": 4
+    },
+    "2026-12-28": {
+      "added": 10,
+      "checked": 18,
+      "fail": 5,
+      "pass": 13,
+      "rejected": [
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/anomalyco/blood",
+          "verdict": "fail"
+        },
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/abhigyanpatwari/GitNexus",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "http://phantom9999.github.io/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://blog.yeyubaka.top/",
+          "verdict": "fail"
+        },
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://blood-lang.org/",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -1204,6 +1238,58 @@
       "title": "Planet&#x27;s agentic AI — Satellite Imagery Explorer",
       "verdict": "pass"
     },
+    "aivi.fyi/": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "agent",
+        "rag\\b",
+        "大模型",
+        "提示词"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-28T09:17:03+08:00",
+      "date": "2026-12-28",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "AI超元域的博客",
+      "verdict": "pass"
+    },
+    "antigravity.google/": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-28T09:17:10+08:00",
+      "date": "2026-12-28",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "Google Antigravity — AI Agent Platform for Coding &amp; Work",
+      "verdict": "pass"
+    },
     "app.vricko.app/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -1278,6 +1364,31 @@
       },
       "stars": null,
       "title": "讯飞AI社区",
+      "verdict": "pass"
+    },
+    "chandlerblog.com/": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "rag\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-28T09:17:00+08:00",
+      "date": "2026-12-28",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "Chandlerçåå®¢",
       "verdict": "pass"
     },
     "cognee.ai/": {
@@ -4989,6 +5100,34 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/eschatialabs/localdive": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-28T09:16:45+08:00",
+      "date": "2026-12-28",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-27T20:40:27Z",
+      "star_velocity": {
+        "age_days": 13,
+        "created_at": "2026-12-15",
+        "label": "正常",
+        "level": "steady",
+        "stars": 696,
+        "velocity": 54
+      },
+      "stars": 696,
+      "title": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models ",
+      "verdict": "pass"
+    },
     "github.com/ethanplusai/designtaste": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -5068,6 +5207,31 @@
       },
       "stars": 8751,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/facebookresearch/actionmeshv2": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-28T09:16:41+08:00",
+      "date": "2026-12-28",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-22T13:08:04Z",
+      "star_velocity": {
+        "age_days": 13,
+        "created_at": "2026-12-15",
+        "label": "正常",
+        "level": "steady",
+        "stars": 458,
+        "velocity": 35
+      },
+      "stars": 458,
+      "title": "A fast model to generate animated meshes or animated 3D Gaussians from video",
       "verdict": "pass"
     },
     "github.com/facebookresearch/universal-brain": {
@@ -6939,6 +7103,31 @@
       },
       "stars": 12978,
       "title": "GitHub - jakubkrehel/skills: A collection of agent skills that help you build great interfaces. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/jamiepine/voicebox": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-28T09:16:46+08:00",
+      "date": "2026-12-28",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-16T05:30:15Z",
+      "star_velocity": {
+        "age_days": 337,
+        "created_at": "2026-01-25",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 63892,
+        "velocity": 190
+      },
+      "stars": 63892,
+      "title": "The open-source AI voice studio. Clone, dictate, create.",
       "verdict": "pass"
     },
     "github.com/jesdga95/basalt": {
@@ -9613,6 +9802,32 @@
       "title": "GitHub - nanocodexyz/nanocode: SDK for Frontier Embedded Agents. · GitHub",
       "verdict": "pass"
     },
+    "github.com/nashsu/llm_wiki": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-28T09:16:46+08:00",
+      "date": "2026-12-28",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-10-21T11:17:29Z",
+      "star_velocity": {
+        "age_days": 264,
+        "created_at": "2026-04-08",
+        "label": "正常",
+        "level": "steady",
+        "stars": 22489,
+        "velocity": 85
+      },
+      "stars": 22489,
+      "title": "LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-a",
+      "verdict": "pass"
+    },
     "github.com/nasiko-labs/nasiko": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -9962,6 +10177,34 @@
       },
       "stars": 1735,
       "title": "NobodyWho is an inference engine that lets you run LLMs locally and efficiently on any device.  ",
+      "verdict": "pass"
+    },
+    "github.com/nomic-ai/gpt4all": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "gpt",
+        "inference",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-28T09:16:50+08:00",
+      "date": "2026-12-28",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2025-05-27T20:05:19Z",
+      "star_velocity": {
+        "age_days": 1372,
+        "created_at": "2023-03-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 77338,
+        "velocity": 56
+      },
+      "stars": 77338,
+      "title": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
       "verdict": "pass"
     },
     "github.com/nousresearch/hermes-agent": {
@@ -11463,6 +11706,35 @@
       },
       "stars": 8656,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/rahilp/second-brain-cloudflare": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "chatgpt",
+        "claude",
+        "gpt",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-28T09:16:43+08:00",
+      "date": "2026-12-28",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-27T14:03:38Z",
+      "star_velocity": {
+        "age_days": 233,
+        "created_at": "2026-05-09",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1048,
+        "velocity": 4
+      },
+      "stars": 1048,
+      "title": "One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.",
       "verdict": "pass"
     },
     "github.com/rasbt/llms-from-scratch": {
@@ -13079,6 +13351,33 @@
       },
       "stars": 679,
       "title": "GitHub - timmyy123/LLM-Hub: Local LLM, image&amp;video&amp;music generator, run 26b moe models on 8gb phones · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/tinyhumansai/openhuman": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-28T09:16:47+08:00",
+      "date": "2026-12-28",
+      "http_status": 0,
+      "license": "GPL-3.0",
+      "pushed_at": "2026-12-15T11:30:52Z",
+      "star_velocity": {
+        "age_days": 313,
+        "created_at": "2026-02-18",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 43352,
+        "velocity": 139
+      },
+      "stars": 43352,
+      "title": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
       "verdict": "pass"
     },
     "github.com/topoteretes/cognee": {
@@ -15200,6 +15499,30 @@
       "title": "All-in-One CRM and AI CRM for Growing Teams | SoftSync",
       "verdict": "pass"
     },
+    "talljack.me/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-28T09:17:06+08:00",
+      "date": "2026-12-28",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "Talljack — Independent Builder",
+      "verdict": "pass"
+    },
     "tavily.com/": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -15401,6 +15724,54 @@
       "title": "Collaborative Intelligence | webAI",
       "verdict": "pass"
     },
+    "xujiangtao.com/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-28T09:16:56+08:00",
+      "date": "2026-12-28",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "许江涛 · 实践与思考",
+      "verdict": "pass"
+    },
+    "xukangr.com/blog": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-28T09:17:09+08:00",
+      "date": "2026-12-28",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "åå®¢ | Xu Kang - Full Stack Developer",
+      "verdict": "pass"
+    },
     "youart.ai/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -15455,13 +15826,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 405,
-    "checked": 703,
-    "days": 45,
-    "fail": 89,
-    "pass": 558,
+    "added": 415,
+    "checked": 721,
+    "days": 46,
+    "fail": 94,
+    "pass": 571,
     "review": 56,
-    "verified_sites": 530
+    "verified_sites": 543
   },
   "warnings": []
 }

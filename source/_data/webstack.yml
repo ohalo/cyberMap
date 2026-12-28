@@ -405,6 +405,14 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: facebookresearch/ActionMeshV2
+    url: https://github.com/facebookresearch/ActionMeshV2
+    img: https://github.com/favicon.ico
+    description: "Meta 开源的视频驱动 3D 动作生成模型，从参考视频输出带动画的网格或 3D Gaussian 资产。 · 2026-12-28 收录"
+  - name: jamiepine/voicebox
+    url: https://github.com/jamiepine/voicebox
+    img: https://github.com/favicon.ico
+    description: "开源本地 AI 语音工作室，支持声音克隆、语音听写与配音创作，可在 Mac 本地运行。 · 2026-12-28 收录"
   - name: mirli-ai/soundbox
     url: https://github.com/mirli-ai/soundbox
     img: https://github.com/favicon.ico
@@ -543,6 +551,10 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: "Google Antigravity"
+    url: https://antigravity.google/
+    img: https://antigravity.google/favicon.ico
+    description: "谷歌 Gemini 驱动的 AI 智能体开发与运行平台，提供桌面端、IDE、CLI 与 Python SDK。 · 2026-12-28 收录"
   - name: anthropics/claude-code-action
     url: https://github.com/anthropics/claude-code-action
     img: https://github.com/favicon.ico
@@ -1086,6 +1098,10 @@ GPTModels:
     description: Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。
 
 githubGPT:
+  - name: nomic-ai/gpt4all
+    url: https://github.com/nomic-ai/gpt4all
+    img: https://github.com/favicon.ico
+    description: "开源本地大模型桌面运行工具，支持在普通设备上离线对话与推理，可商用。 · 2026-12-28 收录"
   - name: Arize-ai/phoenix
     url: https://github.com/Arize-ai/phoenix
     img: https://github.com/favicon.ico
@@ -1573,6 +1589,18 @@ studyGPT:
     description: 主要内容为指导开发者如何构建 Prompt 并基于 OpenAI API 构建新的、基于 LLM 的应用
 
 techBlog:
+  - name: "许江涛 · 实践与思考"
+    url: https://xujiangtao.com/
+    img: https://xujiangtao.com/favicon.ico
+    description: "记录 AI 进入真实工程的项目复盘与个人技术文章，涵盖多模型协作与运维失误反思。 · 2026-12-28 收录"
+  - name: "AI超元域的博客"
+    url: https://www.aivi.fyi/
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "聚焦大模型、AI Agent 与提示词工程的中文技术博客，含多款模型与工具的实测文章。 · 2026-12-28 收录"
+  - name: "徐康的技术博客"
+    url: https://www.xukangr.com/blog
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "分享全栈开发、云原生与 AI 应用的个人技术博客，含 LLM 上下文预算与回归基准实践。 · 2026-12-28 收录"
   - name: "原创AI博客"
     url: https://www.datalearner.com/blog_list
     img: https://www.datalearner.com/favicon.ico
@@ -1727,6 +1755,10 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: nashsu/llm_wiki
+    url: https://github.com/nashsu/llm_wiki
+    img: https://github.com/favicon.ico
+    description: "跨平台桌面应用，用大模型把文档增量整理成互链持久知识库，而非每次重新检索回答。 · 2026-12-28 收录"
   - name: FastGPT
     url: https://fastgpt.cn/
     img: https://fastgpt.cn/favicon.ico
@@ -1977,6 +2009,14 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: rahilp/second-brain-cloudflare
+    url: https://github.com/rahilp/second-brain-cloudflare
+    img: https://github.com/favicon.ico
+    description: "基于 Cloudflare 自托管的共享 AI 记忆层，通过 MCP 供 Claude、Cursor 等客户端读写召回。 · 2026-12-28 收录"
+  - name: EschatiaLabs/localdive
+    url: https://github.com/EschatiaLabs/localdive
+    img: https://github.com/favicon.ico
+    description: "全本地开源语音桌面智能体，用本地模型听懂指令并操作鼠标键盘，也可作为 MCP 工具。 · 2026-12-28 收录"
   - name: BerriAI/litellm
     url: https://github.com/BerriAI/litellm
     img: https://github.com/favicon.ico

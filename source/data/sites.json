@@ -13,13 +13,13 @@
       "name": "图像与设计"
     },
     {
-      "count": 34,
+      "count": 36,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
     },
     {
-      "count": 47,
+      "count": 48,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -43,7 +43,7 @@
       "name": "大语言模型"
     },
     {
-      "count": 35,
+      "count": 36,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
@@ -55,13 +55,13 @@
       "name": "推理与训练框架"
     },
     {
-      "count": 62,
+      "count": 63,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 134,
+      "count": 136,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -73,7 +73,7 @@
       "name": "提示词与教程"
     },
     {
-      "count": 10,
+      "count": 13,
       "group": "学习与资源",
       "key": "techBlog",
       "name": "技术博客"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 554,
-    "sites": 564,
-    "verified": 398
+    "sites": 574,
+    "verified": 408
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 191,
+      "count": 194,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 310,
+      "count": 314,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 55,
+      "count": 58,
       "name": "学习与资源"
     },
     {
@@ -1470,6 +1470,99 @@
     {
       "category": "aiVideo",
       "category_name": "视频与音频",
+      "date": "2026-12-28",
+      "description": "Meta 开源的视频驱动 3D 动作生成模型，从参考视频输出带动画的网格或 3D Gaussian 资产。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "facebookresearch/ActionMeshV2",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/5810dbb1cd62a96ad3e3/",
+      "tags": [
+        "视频图像"
+      ],
+      "url": "https://github.com/facebookresearch/ActionMeshV2",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-28T09:16:41+08:00",
+        "date": "2026-12-28",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-28T09:16:41+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-22T13:08:04Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 13,
+            "created_at": "2026-12-15",
+            "label": "正常",
+            "level": "steady",
+            "stars": 458,
+            "velocity": 35
+          },
+          "stars": 458,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": 458
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-28",
+      "description": "开源本地 AI 语音工作室，支持声音克隆、语音听写与配音创作，可在 Mac 本地运行。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "jamiepine/voicebox",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/0f287919d0a9791bf8e5/",
+      "tags": [
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/jamiepine/voicebox",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-28T09:16:46+08:00",
+        "date": "2026-12-28",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-28T09:16:46+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-16T05:30:15Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 337,
+            "created_at": "2026-01-25",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 63892,
+            "velocity": 190
+          },
+          "stars": 63892,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": 63892
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
       "date": "2026-12-24",
       "description": "开源本地音效与音乐工作站，提供 AI 音效、带词歌曲、语音克隆与 49 个 MCP 工具。",
       "group": "AI 工具箱",
@@ -2734,6 +2827,53 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-28",
+      "description": "谷歌 Gemini 驱动的 AI 智能体开发与运行平台，提供桌面端、IDE、CLI 与 Python SDK。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://antigravity.google/favicon.ico",
+      "name": "Google Antigravity",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/bbd381b6dbba477c7119/",
+      "tags": [
+        "代码开发",
+        "本地运行"
+      ],
+      "url": "https://antigravity.google/",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-28T09:17:10+08:00",
+        "date": "2026-12-28",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-28T09:17:10+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": null
+      }
     },
     {
       "category": "aiCode",
@@ -7424,6 +7564,56 @@
     {
       "category": "githubGPT",
       "category_name": "GitHub 项目",
+      "date": "2026-12-28",
+      "description": "开源本地大模型桌面运行工具，支持在普通设备上离线对话与推理，可商用。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nomic-ai/gpt4all",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9ebb96c76b44a0d10d85/",
+      "tags": [
+        "推理引擎",
+        "本地运行"
+      ],
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-28T09:16:50+08:00",
+        "date": "2026-12-28",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "gpt",
+            "inference",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-28T09:16:50+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2025-05-27T20:05:19Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1372,
+            "created_at": "2023-03-27",
+            "label": "正常",
+            "level": "steady",
+            "stars": 77338,
+            "velocity": 56
+          },
+          "stars": 77338,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": 77338
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
       "date": "2026-12-27",
       "description": "开源 AI 可观测性与评估平台，追踪智能体运行链路、评分并管理数据集与实验，支持本地自托管。",
       "group": "模型与开源",
@@ -11344,6 +11534,55 @@
     {
       "category": "ragKnowledge",
       "category_name": "RAG 与知识库",
+      "date": "2026-12-28",
+      "description": "跨平台桌面应用，用大模型把文档增量整理成互链持久知识库，而非每次重新检索回答。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nashsu/llm_wiki",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/843bb33ec271a71a31d6/",
+      "tags": [
+        "办公文档",
+        "RAG 检索",
+        "本地运行"
+      ],
+      "url": "https://github.com/nashsu/llm_wiki",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-28T09:16:46+08:00",
+        "date": "2026-12-28",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "llm",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-28T09:16:46+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-10-21T11:17:29Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 264,
+            "created_at": "2026-04-08",
+            "label": "正常",
+            "level": "steady",
+            "stars": 22489,
+            "velocity": 85
+          },
+          "stars": 22489,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": 22489
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
       "date": "2026-12-27",
       "description": "开源的企业级 AI 智能体构建平台，提供可视化工作流、多格式知识库导入、RAG 混合检索与私有化部署。",
       "group": "模型与开源",
@@ -14164,6 +14403,108 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-28",
+      "description": "基于 Cloudflare 自托管的共享 AI 记忆层，通过 MCP 供 Claude、Cursor 等客户端读写召回。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "rahilp/second-brain-cloudflare",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9ddf277247b8f5e8f4a3/",
+      "tags": [
+        "记忆",
+        "MCP"
+      ],
+      "url": "https://github.com/rahilp/second-brain-cloudflare",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-28T09:16:43+08:00",
+        "date": "2026-12-28",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "chatgpt",
+            "claude",
+            "gpt",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-28T09:16:43+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-27T14:03:38Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 233,
+            "created_at": "2026-05-09",
+            "label": "正常",
+            "level": "steady",
+            "stars": 1048,
+            "velocity": 4
+          },
+          "stars": 1048,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": 1048
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-28",
+      "description": "全本地开源语音桌面智能体，用本地模型听懂指令并操作鼠标键盘，也可作为 MCP 工具。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "EschatiaLabs/localdive",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/d37dfdd34bc5aec0efa9/",
+      "tags": [
+        "MCP",
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-28T09:16:45+08:00",
+        "date": "2026-12-28",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-28T09:16:45+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-27T20:40:27Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 13,
+            "created_at": "2026-12-15",
+            "label": "正常",
+            "level": "steady",
+            "stars": 696,
+            "velocity": 54
+          },
+          "stars": 696,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": 696
+      }
     },
     {
       "category": "agentFrameworks",
@@ -21316,6 +21657,144 @@
       ],
       "url": "https://github.com/datawhalechina/prompt-engineering-for-developers",
       "verified": null
+    },
+    {
+      "category": "techBlog",
+      "category_name": "技术博客",
+      "date": "2026-12-28",
+      "description": "记录 AI 进入真实工程的项目复盘与个人技术文章，涵盖多模型协作与运维失误反思。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://xujiangtao.com/favicon.ico",
+      "name": "许江涛 · 实践与思考",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/31286ec6c5b09ee87e52/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://xujiangtao.com/",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-28T09:16:56+08:00",
+        "date": "2026-12-28",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-28T09:16:56+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "techBlog",
+      "category_name": "技术博客",
+      "date": "2026-12-28",
+      "description": "聚焦大模型、AI Agent 与提示词工程的中文技术博客，含多款模型与工具的实测文章。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "AI超元域的博客",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/52612e4d4617c1d72291/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://www.aivi.fyi/",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-28T09:17:03+08:00",
+        "date": "2026-12-28",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "agent",
+            "rag\\b",
+            "大模型",
+            "提示词"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-28T09:17:03+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "techBlog",
+      "category_name": "技术博客",
+      "date": "2026-12-28",
+      "description": "分享全栈开发、云原生与 AI 应用的个人技术博客，含 LLM 上下文预算与回归基准实践。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "徐康的技术博客",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/032cd23fcb252fb96472/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://www.xukangr.com/blog",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-28T09:17:09+08:00",
+        "date": "2026-12-28",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-28T09:17:09+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-28"
+        },
+        "stars": null
+      }
     },
     {
       "category": "techBlog",
