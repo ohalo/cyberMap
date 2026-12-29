@@ -13,7 +13,7 @@
       "name": "图像与设计"
     },
     {
-      "count": 36,
+      "count": 37,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 40,
+      "count": 42,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -61,13 +61,13 @@
       "name": "RAG 与知识库"
     },
     {
-      "count": 136,
+      "count": 137,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 27,
+      "count": 28,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -79,13 +79,13 @@
       "name": "技术博客"
     },
     {
-      "count": 11,
+      "count": 14,
       "group": "学习与资源",
       "key": "aiNav",
       "name": "AI 导航站"
     },
     {
-      "count": 7,
+      "count": 9,
       "group": "学习与资源",
       "key": "likeGPT",
       "name": "社区与问卷"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 554,
-    "sites": 574,
-    "verified": 408
+    "sites": 584,
+    "verified": 418
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 194,
+      "count": 197,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 314,
+      "count": 315,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 58,
+      "count": 64,
       "name": "学习与资源"
     },
     {
@@ -1466,6 +1466,55 @@
       ],
       "url": "https://segment-anything.com/",
       "verified": null
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-29",
+      "description": "Sand.ai 开源音视频生成模型 MAGI-2 的推理代码，支持文生视频、首帧与参考生成。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "SandAI-org/MAGI-2",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/ab753c60a49242b8cb9a/",
+      "tags": [
+        "视频图像",
+        "推理引擎",
+        "代码开发"
+      ],
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-29T09:52:56+08:00",
+        "date": "2026-12-29",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "inference",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-29T09:52:56+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-28T14:07:54Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1,
+            "created_at": "2026-12-28",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 233,
+            "velocity": 233
+          },
+          "stars": 233,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": 233
+      }
     },
     {
       "category": "aiVideo",
@@ -5374,6 +5423,101 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-29",
+      "description": "枫树浏览器创始人推出的智能体专用浏览器，支持人机共用标签与 MCP 工具接入。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "Embiody",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/da1b5901583413174a61/",
+      "tags": [
+        "浏览器自动化",
+        "MCP"
+      ],
+      "url": "https://embiody.com/zh-cn/",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-29T09:51:51+08:00",
+        "date": "2026-12-29",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "claude"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-29T09:51:51+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-29",
+      "description": "开源微信客户端替代实现，让桌面端、命令行、HTTP API 与 AI 智能体共享后端。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "thisnick/agent-wechat",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/28ea8f61384ad5095d59/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/thisnick/agent-wechat",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-29T09:52:53+08:00",
+        "date": "2026-12-29",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "gpt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-29T09:52:53+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-28T11:16:17Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 331,
+            "created_at": "2026-02-01",
+            "label": "正常",
+            "level": "steady",
+            "stars": 3670,
+            "velocity": 11
+          },
+          "stars": 3670,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": 3670
+      }
     },
     {
       "category": "aiAgent",
@@ -14407,6 +14551,56 @@
     {
       "category": "agentFrameworks",
       "category_name": "智能体框架",
+      "date": "2026-12-29",
+      "description": "面向 AI 智能体的互联网读取 CLI，统一多个国内外平台与网页的检索和阅读。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Panniantong/Agent-Reach",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/eb44cfde43a2e9ba738a/",
+      "tags": [
+        "RAG 检索",
+        "代码开发"
+      ],
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-29T09:52:51+08:00",
+        "date": "2026-12-29",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-29T09:52:51+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-28T09:25:09Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 308,
+            "created_at": "2026-02-24",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 128709,
+            "velocity": 418
+          },
+          "stars": 128709,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": 128709
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
       "date": "2026-12-28",
       "description": "基于 Cloudflare 自托管的共享 AI 记忆层，通过 MCP 供 Claude、Cursor 等客户端读写召回。",
       "group": "模型与开源",
@@ -20847,6 +21041,55 @@
     {
       "category": "studyGPT",
       "category_name": "提示词与教程",
+      "date": "2026-12-29",
+      "description": "提示词工程与智能体软件开发实践指南，覆盖提示词评估、规格说明与代码审查。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "O2eg/prompt-and-agent-engineering",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/6b87ecb587037eca1dac/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-29T09:53:14+08:00",
+        "date": "2026-12-29",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "prompt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-29T09:53:14+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-23T20:01:13Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 19,
+            "created_at": "2026-12-10",
+            "label": "正常",
+            "level": "steady",
+            "stars": 1688,
+            "velocity": 89
+          },
+          "stars": 1688,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": 1688
+      }
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
       "date": "2026-12-26",
       "description": "Google Gemini 团队公开的技能、提示词与脚本集合，用于构建和复现 Gemini 模型演示。",
       "group": "学习与资源",
@@ -21992,6 +22235,142 @@
     {
       "category": "aiNav",
       "category_name": "AI 导航站",
+      "date": "2026-12-29",
+      "description": "按免费、免费增值与付费分层的 AI 工具目录，围绕具体任务筛选工具并说明各档成本。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://findaifor.me/favicon.ico",
+      "name": "FindAIForMe",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/a27d116dcbbe70777222/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://findaifor.me",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-29T09:50:33+08:00",
+        "date": "2026-12-29",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-29T09:50:33+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "aiNav",
+      "category_name": "AI 导航站",
+      "date": "2026-12-29",
+      "description": "面向创作者的 AI 工具导航与模型比价站，逐条标注实测结论、价格与同类替代品。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "DoraAI 创作工具导航",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/c4e17e5b136441387d78/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://www.doraai.com",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-29T09:51:04+08:00",
+        "date": "2026-12-29",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-29T09:51:04+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "aiNav",
+      "category_name": "AI 导航站",
+      "date": "2026-12-29",
+      "description": "收录数千款国内外 AI 工具的导航与资讯聚合站，支持快捷检索、MCP 接口与每日热榜。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "AI 导航聚合站",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/06102da6cad28d9a4f83/",
+      "tags": [
+        "RAG 检索",
+        "MCP"
+      ],
+      "url": "https://dlzbkj-ai.pages.dev/",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-29T09:51:31+08:00",
+        "date": "2026-12-29",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-29T09:51:31+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "aiNav",
+      "category_name": "AI 导航站",
       "date": "2026-12-24",
       "description": "收录 3900 多个可复用 AI 智能体技能的开源目录，提供本地检索、计划预览与 CLI/MCP 接入。",
       "group": "学习与资源",
@@ -22199,6 +22578,102 @@
       ],
       "url": "https://www.wuliaoai.com/",
       "verified": null
+    },
+    {
+      "category": "likeGPT",
+      "category_name": "社区与问卷",
+      "date": "2026-12-29",
+      "description": "中文 AI 讨论社区，围绕模型使用、AI 编程、Agent 开发与开源项目交流实战经验。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "大佬AI论坛",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/a12dfb3a7cc62dbbbeec/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://www.dalao.cc/",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-29T09:51:39+08:00",
+        "date": "2026-12-29",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "chatgpt",
+            "claude",
+            "gpt",
+            "openai",
+            "人工智能",
+            "提示词"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-29T09:51:39+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": null
+      }
+    },
+    {
+      "category": "likeGPT",
+      "category_name": "社区与问卷",
+      "date": "2026-12-29",
+      "description": "CSDN 旗下聚焦 OpenClaw 生态的开发者社区，提供技能开发、插件实践与部署交流。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://cybermap.halo26812.eu.org/favicon.ico",
+      "name": "龙虾开发者社区",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/a05837bd954d1b239d81/",
+      "tags": [
+        "技能生态",
+        "代码开发"
+      ],
+      "url": "https://devpress.csdn.net/xclaw",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2026-12-29T09:51:46+08:00",
+        "date": "2026-12-29",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2026-12-29T09:51:46+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2026-12-29"
+        },
+        "stars": null
+      }
     },
     {
       "category": "likeGPT",

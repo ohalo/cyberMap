@@ -405,6 +405,10 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: SandAI-org/MAGI-2
+    url: https://github.com/SandAI-org/MAGI-2
+    img: https://github.com/favicon.ico
+    description: "Sand.ai 开源音视频生成模型 MAGI-2 的推理代码，支持文生视频、首帧与参考生成。 · 2026-12-29 收录"
   - name: facebookresearch/ActionMeshV2
     url: https://github.com/facebookresearch/ActionMeshV2
     img: https://github.com/favicon.ico
@@ -851,6 +855,14 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: Embiody
+    url: https://embiody.com/zh-cn/
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "枫树浏览器创始人推出的智能体专用浏览器，支持人机共用标签与 MCP 工具接入。 · 2026-12-29 收录"
+  - name: thisnick/agent-wechat
+    url: https://github.com/thisnick/agent-wechat
+    img: https://github.com/favicon.ico
+    description: "开源微信客户端替代实现，让桌面端、命令行、HTTP API 与 AI 智能体共享后端。 · 2026-12-29 收录"
   - name: the-open-agent/openagent
     url: https://github.com/casibase/casibase
     img: https://github.com/favicon.ico
@@ -1479,6 +1491,10 @@ aiFrameworks:
     description: "主流深度学习框架，提供张量计算与自动微分能力。"
 
 studyGPT:
+  - name: O2eg/prompt-and-agent-engineering
+    url: https://github.com/O2eg/prompt-and-agent-engineering
+    img: https://github.com/favicon.ico
+    description: "提示词工程与智能体软件开发实践指南，覆盖提示词评估、规格说明与代码审查。 · 2026-12-29 收录"
   - name: google-gemini/demolab
     url: https://github.com/google-gemini/demolab
     img: https://github.com/favicon.ico
@@ -1643,6 +1659,18 @@ techBlog:
     description: 【笔记】跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）
 
 aiNav:
+  - name: FindAIForMe
+    url: https://findaifor.me
+    img: https://findaifor.me/favicon.ico
+    description: "按免费、免费增值与付费分层的 AI 工具目录，围绕具体任务筛选工具并说明各档成本。 · 2026-12-29 收录"
+  - name: "DoraAI 创作工具导航"
+    url: https://www.doraai.com
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "面向创作者的 AI 工具导航与模型比价站，逐条标注实测结论、价格与同类替代品。 · 2026-12-29 收录"
+  - name: "AI 导航聚合站"
+    url: https://dlzbkj-ai.pages.dev/
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "收录数千款国内外 AI 工具的导航与资讯聚合站，支持快捷检索、MCP 接口与每日热榜。 · 2026-12-29 收录"
   - name: sickn33/agentic-awesome-skills
     url: https://github.com/sickn33/agentic-awesome-skills
     img: https://github.com/favicon.ico
@@ -1689,6 +1717,14 @@ aiNav:
     description: AIGC工具导航.探索全球1240+AI工具，里面有包含国内的一些免费的chatgpt工具
 
 likeGPT:
+  - name: "大佬AI论坛"
+    url: https://www.dalao.cc/
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "中文 AI 讨论社区，围绕模型使用、AI 编程、Agent 开发与开源项目交流实战经验。 · 2026-12-29 收录"
+  - name: "龙虾开发者社区"
+    url: https://devpress.csdn.net/xclaw
+    img: https://cybermap.halo26812.eu.org/favicon.ico
+    description: "CSDN 旗下聚焦 OpenClaw 生态的开发者社区，提供技能开发、插件实践与部署交流。 · 2026-12-29 收录"
   - name: "Google AI Developers Forum"
     url: https://discuss.ai.google.dev/
     img: https://discuss.ai.google.dev/favicon.ico
@@ -2009,6 +2045,10 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: Panniantong/Agent-Reach
+    url: https://github.com/Panniantong/Agent-Reach
+    img: https://github.com/favicon.ico
+    description: "面向 AI 智能体的互联网读取 CLI，统一多个国内外平台与网页的检索和阅读。 · 2026-12-29 收录"
   - name: rahilp/second-brain-cloudflare
     url: https://github.com/rahilp/second-brain-cloudflare
     img: https://github.com/favicon.ico

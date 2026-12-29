@@ -1159,6 +1159,45 @@
         }
       ],
       "review": 0
+    },
+    "2026-12-29": {
+      "added": 10,
+      "checked": 20,
+      "fail": 4,
+      "pass": 14,
+      "rejected": [
+        {
+          "reason": "站点不可达：ReadTimeout: HTTPSConnectionPool(host='aitool100.com', port=443): Read timed out. (read timeout=14)；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://aitool100.com",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ConnectionError: HTTPSConnectionPool(host='www.freeaigo.com', port=443): Read timed out.；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://freeaigo.com",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ReadTimeout: HTTPSConnectionPool(host='muse.ai', port=443): Read timed out. (read timeout=14)",
+          "url": "https://muse.ai",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/biqiufeng/ai-nav-hub",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/savorcode/DenoLEM",
+          "verdict": "review"
+        },
+        {
+          "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /xerfanzar/inferra (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x109532990>, 'Connection to github.com timed out. (connect timeout=14)'))；GitHub 仓库不存在或已删除；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/xerfanzar/inferra",
+          "verdict": "fail"
+        }
+      ],
+      "review": 2
     }
   },
   "evidence": {
@@ -1467,6 +1506,35 @@
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
       "verdict": "pass"
     },
+    "dalao.cc/": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "chatgpt",
+        "claude",
+        "gpt",
+        "openai",
+        "人工智能",
+        "提示词"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-29T09:51:39+08:00",
+      "date": "2026-12-29",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "主页 / 大佬AI论坛",
+      "verdict": "pass"
+    },
     "datalearner.com/blog_list": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -1544,6 +1612,30 @@
       "title": "Denizen Blu One: flat-rate AI, no per-token billing",
       "verdict": "pass"
     },
+    "devpress.csdn.net/xclaw": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-29T09:51:46+08:00",
+      "date": "2026-12-29",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "龙虾开发者社区",
+      "verdict": "pass"
+    },
     "discuss.ai.google.dev/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -1566,6 +1658,30 @@
       },
       "stars": null,
       "title": "Google AI Developers Forum",
+      "verdict": "pass"
+    },
+    "dlzbkj-ai.pages.dev/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-29T09:51:31+08:00",
+      "date": "2026-12-29",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "AI 导航聚合站 · 8,381 款国内外主流 AI 工具每日同步",
       "verdict": "pass"
     },
     "docsie.io/": {
@@ -1592,6 +1708,55 @@
       },
       "stars": null,
       "title": "Agentic AI Knowledge Base Platform | Docsie",
+      "verdict": "pass"
+    },
+    "doraai.com/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-29T09:51:04+08:00",
+      "date": "2026-12-29",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "DoraAI 创作工具导航",
+      "verdict": "pass"
+    },
+    "embiody.com/zh-cn": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-29T09:51:51+08:00",
+      "date": "2026-12-29",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "Embiody Browserï¼ä¸ä¸º AI æºè½ä½æé",
       "verdict": "pass"
     },
     "enter.software/": {
@@ -1667,6 +1832,30 @@
       },
       "stars": null,
       "title": "FastGPT - ä¼ä¸çº§ AI æºè½ä½æå»ºå¹³å° | å¼æº RAG ç³»ç»",
+      "verdict": "pass"
+    },
+    "findaifor.me/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2026-12-29T09:50:33+08:00",
+      "date": "2026-12-29",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "FindAIForMe (findaiforme) · Discover free and freemium AI tools",
       "verdict": "pass"
     },
     "github.com/0sec-labs/0": {
@@ -8301,6 +8490,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/lusor-ai/lusor": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:52:52+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-28T22:49:51Z",
+      "star_velocity": {
+        "age_days": 89,
+        "created_at": "2026-10-01",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2642,
+        "velocity": 30
+      },
+      "stars": 2642,
+      "title": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "verdict": "pass"
+    },
     "github.com/lymvista/deskdive": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -8625,6 +8840,37 @@
       },
       "stars": 69142,
       "title": "GitHub - mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/memtensor/memmy-agent": {
+      "ai_hits": 7,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:52:55+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-28T12:34:14Z",
+      "star_velocity": {
+        "age_days": 166,
+        "created_at": "2026-07-16",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2428,
+        "velocity": 15
+      },
+      "stars": 2428,
+      "title": "🍙  A personal AI agent & local memory hub for all AI agents, gives every AI one shared, fully controlled memory and persistent context — all AI remember the same you. Now supports ",
       "verdict": "pass"
     },
     "github.com/memvid/memvid": {
@@ -10452,6 +10698,34 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/o2eg/prompt-and-agent-engineering": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "prompt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:53:14+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-23T20:01:13Z",
+      "star_velocity": {
+        "age_days": 19,
+        "created_at": "2026-12-10",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1688,
+        "velocity": 89
+      },
+      "stars": 1688,
+      "title": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code re",
+      "verdict": "pass"
+    },
     "github.com/oaslananka/kicad-mcp-pro": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -11175,24 +11449,24 @@
         "claude",
         "llm"
       ],
-      "channel": "web+api",
-      "channel_label": "网页实探 + API 元数据",
-      "channel_mode": null,
-      "checked_at": "2026-11-15T09:15:47+08:00",
-      "date": "2026-11-15",
-      "http_status": 200,
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:52:51+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-11-08T02:17:48Z",
+      "pushed_at": "2026-12-28T09:25:09Z",
       "star_velocity": {
-        "age_days": 264,
+        "age_days": 308,
         "created_at": "2026-02-24",
         "label": "涨星偏快",
         "level": "rapid",
-        "stars": 111801,
-        "velocity": 423
+        "stars": 128709,
+        "velocity": 418
       },
-      "stars": 111801,
-      "title": "GitHub - Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API ",
+      "stars": 128709,
+      "title": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "verdict": "pass"
     },
     "github.com/papapitufo/atlas": {
@@ -11489,6 +11763,34 @@
       },
       "stars": 22845,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/priyankavergadia/fde-cookbook": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "generative"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:53:13+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
+      "license": null,
+      "pushed_at": "2026-12-28T17:35:49Z",
+      "star_velocity": {
+        "age_days": 18,
+        "created_at": "2026-12-11",
+        "label": "正常",
+        "level": "steady",
+        "stars": 483,
+        "velocity": 27
+      },
+      "stars": 483,
+      "title": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
       "verdict": "pass"
     },
     "github.com/purpledoubled/locally-uncensored": {
@@ -12094,6 +12396,32 @@
       },
       "stars": 4829,
       "title": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "verdict": "pass"
+    },
+    "github.com/sandai-org/magi-2": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "inference",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:52:56+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-28T14:07:54Z",
+      "star_velocity": {
+        "age_days": 1,
+        "created_at": "2026-12-28",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 233,
+        "velocity": 233
+      },
+      "stars": 233,
+      "title": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
       "verdict": "pass"
     },
     "github.com/sansan0/trendradar": {
@@ -13273,6 +13601,33 @@
       },
       "stars": 4574,
       "title": "GitHub - thirdlayerinc/autoagent: autonomous harness engineering · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/thisnick/agent-wechat": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "gpt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:52:53+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-28T11:16:17Z",
+      "star_velocity": {
+        "age_days": 331,
+        "created_at": "2026-02-01",
+        "label": "正常",
+        "level": "steady",
+        "stars": 3670,
+        "velocity": 11
+      },
+      "stars": 3670,
+      "title": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "verdict": "pass"
     },
     "github.com/thu-maic/openmaic": {
@@ -14665,6 +15020,35 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/yushui2022/moltskin-browser": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "gpt",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-29T09:52:54+08:00",
+      "date": "2026-12-29",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-29T01:44:55Z",
+      "star_velocity": {
+        "age_days": 65,
+        "created_at": "2026-10-25",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1725,
+        "velocity": 27
+      },
+      "stars": 1725,
+      "title": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "verdict": "pass"
+    },
     "github.com/yvgude/lean-ctx": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -15826,13 +16210,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 415,
-    "checked": 721,
-    "days": 46,
-    "fail": 94,
-    "pass": 571,
-    "review": 56,
-    "verified_sites": 543
+    "added": 425,
+    "checked": 741,
+    "days": 47,
+    "fail": 98,
+    "pass": 585,
+    "review": 58,
+    "verified_sites": 556
   },
   "warnings": []
 }

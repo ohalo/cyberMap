@@ -55,6 +55,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="SandAI-org/MAGI-2" title="SandAI-org/MAGI-2" url="https://github.com/SandAI-org/MAGI-2" htmlUrl="https://github.com/SandAI-org/MAGI-2" description="Sand.ai 开源音视频生成模型 MAGI-2 的推理代码，支持文生视频、首帧与参考生成。" />
         <outline type="link" text="facebookresearch/ActionMeshV2" title="facebookresearch/ActionMeshV2" url="https://github.com/facebookresearch/ActionMeshV2" htmlUrl="https://github.com/facebookresearch/ActionMeshV2" description="Meta 开源的视频驱动 3D 动作生成模型，从参考视频输出带动画的网格或 3D Gaussian 资产。" />
         <outline type="link" text="jamiepine/voicebox" title="jamiepine/voicebox" url="https://github.com/jamiepine/voicebox" htmlUrl="https://github.com/jamiepine/voicebox" description="开源本地 AI 语音工作室，支持声音克隆、语音听写与配音创作，可在 Mac 本地运行。" />
         <outline type="link" text="mirli-ai/soundbox" title="mirli-ai/soundbox" url="https://github.com/mirli-ai/soundbox" htmlUrl="https://github.com/mirli-ai/soundbox" description="开源本地音效与音乐工作站，提供 AI 音效、带词歌曲、语音克隆与 49 个 MCP 工具。" />
@@ -171,6 +172,8 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="Embiody" title="Embiody" url="https://embiody.com/zh-cn/" htmlUrl="https://embiody.com/zh-cn/" description="枫树浏览器创始人推出的智能体专用浏览器，支持人机共用标签与 MCP 工具接入。" />
+        <outline type="link" text="thisnick/agent-wechat" title="thisnick/agent-wechat" url="https://github.com/thisnick/agent-wechat" htmlUrl="https://github.com/thisnick/agent-wechat" description="开源微信客户端替代实现，让桌面端、命令行、HTTP API 与 AI 智能体共享后端。" />
         <outline type="link" text="the-open-agent/openagent" title="the-open-agent/openagent" url="https://github.com/casibase/casibase" htmlUrl="https://github.com/casibase/casibase" description="基于 LLM、RAG 与智能体循环的个人 AI 助手（原 casibase/casibase），支持电脑操作、浏览器与编码任务。" />
         <outline type="link" text="Thysrael/Horizon" title="Thysrael/Horizon" url="https://github.com/Thysrael/Horizon" htmlUrl="https://github.com/Thysrael/Horizon" description="Python 开源 AI 新闻雷达，聚合多来源资讯并生成中英文每日简报，支持飞书与 Webhook 分发。" />
         <outline type="link" text="saadkamal/opensky" title="saadkamal/opensky" url="https://github.com/saadkamal/opensky" htmlUrl="https://github.com/saadkamal/opensky" description="开源跨平台桌面 AI 智能体，支持语音或文字操控应用，可接大模型或离线 Ollama 运行。" />
@@ -401,6 +404,7 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="Panniantong/Agent-Reach" title="Panniantong/Agent-Reach" url="https://github.com/Panniantong/Agent-Reach" htmlUrl="https://github.com/Panniantong/Agent-Reach" description="面向 AI 智能体的互联网读取 CLI，统一多个国内外平台与网页的检索和阅读。" />
         <outline type="link" text="rahilp/second-brain-cloudflare" title="rahilp/second-brain-cloudflare" url="https://github.com/rahilp/second-brain-cloudflare" htmlUrl="https://github.com/rahilp/second-brain-cloudflare" description="基于 Cloudflare 自托管的共享 AI 记忆层，通过 MCP 供 Claude、Cursor 等客户端读写召回。" />
         <outline type="link" text="EschatiaLabs/localdive" title="EschatiaLabs/localdive" url="https://github.com/EschatiaLabs/localdive" htmlUrl="https://github.com/EschatiaLabs/localdive" description="全本地开源语音桌面智能体，用本地模型听懂指令并操作鼠标键盘，也可作为 MCP 工具。" />
         <outline type="link" text="BerriAI/litellm" title="BerriAI/litellm" url="https://github.com/BerriAI/litellm" htmlUrl="https://github.com/BerriAI/litellm" description="开源 AI 网关，Rust 核心配 Python SDK，以统一格式调用 100 多家模型 API 并做成本追踪。" />
@@ -541,6 +545,7 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="O2eg/prompt-and-agent-engineering" title="O2eg/prompt-and-agent-engineering" url="https://github.com/O2eg/prompt-and-agent-engineering" htmlUrl="https://github.com/O2eg/prompt-and-agent-engineering" description="提示词工程与智能体软件开发实践指南，覆盖提示词评估、规格说明与代码审查。" />
         <outline type="link" text="google-gemini/demolab" title="google-gemini/demolab" url="https://github.com/google-gemini/demolab" htmlUrl="https://github.com/google-gemini/demolab" description="Google Gemini 团队公开的技能、提示词与脚本集合，用于构建和复现 Gemini 模型演示。" />
         <outline type="link" text="rohitg00/ai-engineering-from-scratch" title="rohitg00/ai-engineering-from-scratch" url="https://github.com/rohitg00/ai-engineering-from-scratch" htmlUrl="https://github.com/rohitg00/ai-engineering-from-scratch" description="开源 AI 工程实战学习库，覆盖模型、检索管线与智能体运行时，提供多语言从零实现课程。" />
         <outline type="link" text="shanraisshan/claude-code-best-practice" title="shanraisshan/claude-code-best-practice" url="https://github.com/shanraisshan/claude-code-best-practice" htmlUrl="https://github.com/shanraisshan/claude-code-best-practice" description="持续更新的 Claude Code 最佳实践知识库，覆盖 Agents、Commands、Skills 与编排工作流。" />
@@ -585,6 +590,9 @@
         <outline type="link" text="跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" title="跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" url="https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai" htmlUrl="https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai" description="【笔记】跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" />
       </outline>
       <outline text="AI 导航站" title="AI 导航站">
+        <outline type="link" text="FindAIForMe" title="FindAIForMe" url="https://findaifor.me" htmlUrl="https://findaifor.me" description="按免费、免费增值与付费分层的 AI 工具目录，围绕具体任务筛选工具并说明各档成本。" />
+        <outline type="link" text="DoraAI 创作工具导航" title="DoraAI 创作工具导航" url="https://www.doraai.com" htmlUrl="https://www.doraai.com" description="面向创作者的 AI 工具导航与模型比价站，逐条标注实测结论、价格与同类替代品。" />
+        <outline type="link" text="AI 导航聚合站" title="AI 导航聚合站" url="https://dlzbkj-ai.pages.dev/" htmlUrl="https://dlzbkj-ai.pages.dev/" description="收录数千款国内外 AI 工具的导航与资讯聚合站，支持快捷检索、MCP 接口与每日热榜。" />
         <outline type="link" text="sickn33/agentic-awesome-skills" title="sickn33/agentic-awesome-skills" url="https://github.com/sickn33/agentic-awesome-skills" htmlUrl="https://github.com/sickn33/agentic-awesome-skills" description="收录 3900 多个可复用 AI 智能体技能的开源目录，提供本地检索、计划预览与 CLI/MCP 接入。" />
         <outline type="link" text="AIbase" title="AIbase" url="https://www.aibase.com" htmlUrl="https://www.aibase.com" description="中文 AI 资讯与 AI 工具库，提供产品收录与榜单。" />
         <outline type="link" text="AIHub" title="AIHub" url="https://www.aihub.cn" htmlUrl="https://www.aihub.cn" description="中文 AI 工具与资源导航，覆盖办公、设计与开发场景。" />
@@ -598,6 +606,8 @@
         <outline type="link" text="无聊Ai工具导航 | —发现全球优质AIGC工具" title="无聊Ai工具导航 | —发现全球优质AIGC工具" url="https://www.wuliaoai.com/" htmlUrl="https://www.wuliaoai.com/" description="AIGC工具导航.探索全球1240+AI工具，里面有包含国内的一些免费的chatgpt工具" />
       </outline>
       <outline text="社区与问卷" title="社区与问卷">
+        <outline type="link" text="大佬AI论坛" title="大佬AI论坛" url="https://www.dalao.cc/" htmlUrl="https://www.dalao.cc/" description="中文 AI 讨论社区，围绕模型使用、AI 编程、Agent 开发与开源项目交流实战经验。" />
+        <outline type="link" text="龙虾开发者社区" title="龙虾开发者社区" url="https://devpress.csdn.net/xclaw" htmlUrl="https://devpress.csdn.net/xclaw" description="CSDN 旗下聚焦 OpenClaw 生态的开发者社区，提供技能开发、插件实践与部署交流。" />
         <outline type="link" text="Google AI Developers Forum" title="Google AI Developers Forum" url="https://discuss.ai.google.dev/" htmlUrl="https://discuss.ai.google.dev/" description="Google 官方 AI 开发者论坛，围绕 Gemini、AI Studio 与 Antigravity 提问求助和经验交流。" />
         <outline type="link" text="OpenAI Developer Community" title="OpenAI Developer Community" url="https://community.openai.com/" htmlUrl="https://community.openai.com/" description="OpenAI 官方开发者社区，围绕 API 平台、Codex 与 ChatGPT 集成展开讨论与技术支持。" />
         <outline type="link" text="AI Agent技术社区" title="AI Agent技术社区" url="https://agent.csdn.net/" htmlUrl="https://agent.csdn.net/" description="CSDN 旗下 AI Agent 垂直技术社区，供开发者交流 Agent 开发与内容共建。" />
