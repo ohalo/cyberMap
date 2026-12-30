@@ -5,6 +5,48 @@
       "checked": 10,
       "fail": 0,
       "pass": 8,
+      "pass_candidates": [
+        {
+          "category": "dailyAI",
+          "name": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use"
+        },
+        {
+          "category": "dailyAI",
+          "name": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "category": "dailyAI",
+          "name": "n8n-io/n8n",
+          "url": "https://github.com/n8n-io/n8n"
+        },
+        {
+          "category": "dailyAI",
+          "name": "ollama/ollama",
+          "url": "https://github.com/ollama/ollama"
+        },
+        {
+          "category": "dailyAI",
+          "name": "open-webui/open-webui",
+          "url": "https://github.com/open-webui/open-webui"
+        },
+        {
+          "category": "dailyAI",
+          "name": "unclecode/crawl4ai",
+          "url": "https://github.com/unclecode/crawl4ai"
+        },
+        {
+          "category": "dailyAI",
+          "name": "Ollama · Run AI models locally and in the cloud",
+          "url": "https://ollama.com"
+        },
+        {
+          "category": "dailyAI",
+          "name": "AI Coding Agent for Building Ambitious Software",
+          "url": "https://www.cursor.com"
+        }
+      ],
       "rejected": [
         {
           "reason": "本机代理拦截该域名（非站点失效），需用其它通道二次验证；未能提取到页面标题，需人工确认站点内容",
@@ -24,6 +66,43 @@
       "checked": 9,
       "fail": 1,
       "pass": 7,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "TauricResearch/TradingAgents",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "github/spec-kit",
+          "url": "https://github.com/github/spec-kit"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Collaborative Intelligence",
+          "url": "https://www.webai.com"
+        }
+      ],
       "rejected": [
         {
           "reason": "HTTP 403（反爬/登录墙），需人工确认站点真实存在",
@@ -43,6 +122,43 @@
       "checked": 10,
       "fail": 2,
       "pass": 7,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Significant-Gravitas/AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "harry0703/MoneyPrinterTurbo",
+          "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "langflow-ai/langflow",
+          "url": "https://github.com/langflow-ai/langflow"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "rasbt/LLMs-from-scratch",
+          "url": "https://github.com/rasbt/LLMs-from-scratch"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "yetone/magpie",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "magpieï¼Claude CodeãCodexãGemini CLI çæ¨¡åä¸å¤åæ¢",
+          "url": "https://usemagpie.ai"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub stars < 200，需人工判断价值",
@@ -67,6 +183,48 @@
       "checked": 10,
       "fail": 2,
       "pass": 8,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "D4Vinci/Scrapling",
+          "url": "https://github.com/D4Vinci/Scrapling"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Gentleman-Programming/engram",
+          "url": "https://github.com/Gentleman-Programming/engram"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "anthropics/knowledge-work-plugins",
+          "url": "https://github.com/anthropics/knowledge-work-plugins"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "topoteretes/cognee",
+          "url": "https://github.com/topoteretes/cognee"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "vercel-labs/agent-desktop",
+          "url": "https://github.com/vercel-labs/agent-desktop"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Cognee",
+          "url": "https://www.cognee.ai"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -86,6 +244,68 @@
       "checked": 14,
       "fail": 1,
       "pass": 12,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "OpenHands/OpenHands",
+          "url": "https://github.com/All-Hands-AI/OpenHands"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "FareedKhan-dev/kimi-k3-in-c",
+          "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "NVIDIA/auto-ontology",
+          "url": "https://github.com/NVIDIA/auto-ontology"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "The-PR-Agent/pr-agent",
+          "url": "https://github.com/The-PR-Agent/pr-agent"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "homeassistant-ai/ha-mcp",
+          "url": "https://github.com/homeassistant-ai/ha-mcp"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "kaushikb11/awesome-llm-agents",
+          "url": "https://github.com/kaushikb11/awesome-llm-agents"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "meta/astryx",
+          "url": "https://github.com/meta/astryx"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "milind-soni/OpenMausBot",
+          "url": "https://github.com/milind-soni/OpenMausBot"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "vercel-labs/agent-browser",
+          "url": "https://github.com/vercel-labs/agent-browser"
+        }
+      ],
       "rejected": [
         {
           "reason": "站内已收录（去重命中）",
@@ -105,6 +325,128 @@
       "checked": 28,
       "fail": 0,
       "pass": 24,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "0sec-labs/0security",
+          "url": "https://github.com/0sec-labs/0"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "ChesterRa/cccc",
+          "url": "https://github.com/ChesterRa/cccc"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "CopilotKit/CopilotKit",
+          "url": "https://github.com/CopilotKit/CopilotKit"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "HKUDS/nanobot",
+          "url": "https://github.com/HKUDS/nanobot"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Orkas-AI/Orkas",
+          "url": "https://github.com/Orkas-AI/Orkas"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "THU-MAIC/OpenMAIC",
+          "url": "https://github.com/THU-MAIC/OpenMAIC"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "autonomous-ai/openharness",
+          "url": "https://github.com/autonomous-ai/openharness"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "codewhale-hq/Codewhale",
+          "url": "https://github.com/codewhale-hq/Codewhale"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "FlashML-org/FreeToken",
+          "url": "https://github.com/flashml-org/FreeToken"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "google/adk-python",
+          "url": "https://github.com/google/adk-python"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "google/elephant-goldfish-model",
+          "url": "https://github.com/google/elephant-goldfish-model"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "hugohe3/ppt-master",
+          "url": "https://github.com/hugohe3/ppt-master"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "iflytek/skillhub",
+          "url": "https://github.com/iflytek/skillhub"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "jingyaogong/minimind",
+          "url": "https://github.com/jingyaogong/minimind"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "mem0ai/mem0",
+          "url": "https://github.com/mem0ai/mem0"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "meta/astryx",
+          "url": "https://github.com/meta/astryx"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "nanocodexyz/nanocode",
+          "url": "https://github.com/nanocodexyz/nanocode"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "pydantic/pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "skyzh/tiny-llm",
+          "url": "https://github.com/skyzh/tiny-llm"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "RigSpark: AI on the machines you already own",
+          "url": "https://rigspark.si"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "云策",
+          "url": "https://www.yuncehub.com"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "YouArt",
+          "url": "https://youart.ai"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub stars < 200，需人工判断价值",
@@ -134,6 +476,68 @@
       "checked": 18,
       "fail": 1,
       "pass": 12,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Tencent/BrowserSkill",
+          "url": "https://github.com/Tencent/BrowserSkill"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Tencent/WeKnora",
+          "url": "https://github.com/Tencent/WeKnora"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "YILS-LIN/short-video-factory",
+          "url": "https://github.com/YILS-LIN/short-video-factory"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "browser-use/video-use",
+          "url": "https://github.com/browser-use/video-use"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "browseros-ai/BrowserOS",
+          "url": "https://github.com/browseros-ai/BrowserOS"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "duixcom/Duix-Avatar",
+          "url": "https://github.com/duixcom/Duix-Avatar"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "incoai/splash",
+          "url": "https://github.com/incoai/splash"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "nace-ai/kapitsa",
+          "url": "https://github.com/nace-ai/kapitsa"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "raullenchai/Rapid-MLX",
+          "url": "https://github.com/raullenchai/Rapid-MLX"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "webbrain-one/webbrain",
+          "url": "https://github.com/webbrain-one/webbrain"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
@@ -173,6 +577,128 @@
       "checked": 29,
       "fail": 3,
       "pass": 24,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_tool",
+          "name": "Planet&#x27;s agentic AI — Satellite Imagery Explorer",
+          "url": "https://ai.planet.com"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Vricko — the AI that runs your company and leaves the proof",
+          "url": "https://app.vricko.app"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Enter",
+          "url": "https://enter.software"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "activepieces/activepieces",
+          "url": "https://github.com/Activepieces/activepieces"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Edge0-AI/Edge0",
+          "url": "https://github.com/Edge0-AI/Edge0"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "HKUDS/RAG-Anything",
+          "url": "https://github.com/HKUDS/RAG-Anything"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "NVIDIA-NeMo/Switchyard",
+          "url": "https://github.com/NVIDIA-NeMo/Switchyard"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "PrimeIntellect-ai/prime-agent",
+          "url": "https://github.com/PrimeIntellect-ai/prime-agent"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Unstructured-IO/unstructured",
+          "url": "https://github.com/Unstructured-IO/unstructured"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "aaif-goose/goose",
+          "url": "https://github.com/aaif-goose/goose"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "ashhart/TensorFold",
+          "url": "https://github.com/ashhart/tensorfold"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "docling-project/docling",
+          "url": "https://github.com/docling-project/docling"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "dograh-hq/dograh",
+          "url": "https://github.com/dograh-hq/dograh"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "google-gemini/gemini-cli",
+          "url": "https://github.com/google-gemini/gemini-cli"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "headroomlabs-ai/headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "karakeep-app/karakeep",
+          "url": "https://github.com/karakeep-app/karakeep"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "mastra-ai/mastra",
+          "url": "https://github.com/mastra-ai/mastra"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "mw00/project-maya",
+          "url": "https://github.com/mw00/project-maya"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "onyx-dot-app/onyx",
+          "url": "https://github.com/onyx-dot-app/onyx"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "pathwaycom/serviette",
+          "url": "https://github.com/pathwaycom/serviette"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Kimi API 开放平台",
+          "url": "https://platform.kimi.com"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Unified Revenue Engine for Revenue Teams",
+          "url": "https://quantumheaps.com"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Start Building a Real App in One Conversation",
+          "url": "https://turbofy.com"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
@@ -207,6 +733,83 @@
       "checked": 17,
       "fail": 1,
       "pass": 15,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "MiniMax-AI/MiniMax-MCP",
+          "url": "https://github.com/MiniMax-AI/MiniMax-MCP"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "agentes-chat/agentes-chat",
+          "url": "https://github.com/agentes-chat/agentes-chat"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "alibaba/zvec",
+          "url": "https://github.com/alibaba/zvec"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "beenuar/AiSOC",
+          "url": "https://github.com/beenuar/AiSOC"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "cactus-compute/cactus",
+          "url": "https://github.com/cactus-compute/cactus"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "deepseek-ai/dsh-superagent-prototype",
+          "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "higurashi-ai/Haru",
+          "url": "https://github.com/higurashi-ai/Haru"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "huawei-csl/MACaQ",
+          "url": "https://github.com/huawei-csl/MACaQ"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "max-sixty/worktrunk",
+          "url": "https://github.com/max-sixty/worktrunk"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "truffle-ai/dexto",
+          "url": "https://github.com/truffle-ai/dexto"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "universal-tool-calling-protocol/code-mode",
+          "url": "https://github.com/universal-tool-calling-protocol/code-mode"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "vercel/eve",
+          "url": "https://github.com/vercel/eve"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "yjid/kensaku",
+          "url": "https://github.com/yjid/kensaku"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "GlobalGPT: ChatGPT, Claude, Gemini, AI Images &amp; Video in One Subscription",
+          "url": "https://glbgpt.com"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "AI Product Photos &amp; Descriptions",
+          "url": "https://www.merchantfloor.com"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -226,6 +829,88 @@
       "checked": 18,
       "fail": 1,
       "pass": 16,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "0xPlaygrounds/rig",
+          "url": "https://github.com/0xPlaygrounds/rig"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Interactive-Active-AI/NextTransformer",
+          "url": "https://github.com/Interactive-Active-AI/NextTransformer"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "NVIDIA/SkillEvaluator",
+          "url": "https://github.com/NVIDIA/SkillEvaluator"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Tencent/LoopForge",
+          "url": "https://github.com/Tencent/LoopForge"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "ZhuLinsen/daily_stock_analysis",
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "ag-ui-protocol/ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "algorithmicsuperintelligence/optillm",
+          "url": "https://github.com/algorithmicsuperintelligence/optillm"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "anomalyco/browse",
+          "url": "https://github.com/anomalyco/browse"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "backnotprop/plannotator",
+          "url": "https://github.com/backnotprop/plannotator"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "dream-num/univer",
+          "url": "https://github.com/dream-num/univer"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "eliasbiondo/antirion",
+          "url": "https://github.com/eliasbiondo/antirion"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "kiwifs/kiwifs",
+          "url": "https://github.com/kiwifs/kiwifs"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "microsoft/VibeVoice",
+          "url": "https://github.com/microsoft/VibeVoice"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "open-compass/opencompass",
+          "url": "https://github.com/open-compass/opencompass"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
@@ -245,6 +930,43 @@
       "checked": 14,
       "fail": 3,
       "pass": 7,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_tool",
+          "name": "Denizen Blu One: flat",
+          "url": "https://denizenblu.com"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "JosssphZhou/poki",
+          "url": "https://github.com/JosssphZhou/poki"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "modelflare-ai/AnyModelBot",
+          "url": "https://github.com/modelflare-ai/AnyModelBot"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "trpc-group/trpc-agent-go",
+          "url": "https://github.com/trpc-group/trpc-agent-go"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "truffle-ai/dexto",
+          "url": "https://github.com/truffle-ai/dexto"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "wanxingai/LightAgent",
+          "url": "https://github.com/wanxingai/LightAgent"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "All",
+          "url": "https://softsync.ai"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub stars < 200，需人工判断价值",
@@ -289,6 +1011,73 @@
       "checked": 14,
       "fail": 0,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_tool",
+          "name": "Fairwai : agent vocal, chatbot et comptes rendus IA",
+          "url": "https://fairw.ai"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "0xPlaygrounds/rig",
+          "url": "https://github.com/0xPlaygrounds/rig"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "JustVugg/colibri",
+          "url": "https://github.com/JustVugg/colibri"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "microsoft/markitdown",
+          "url": "https://github.com/microsoft/markitdown"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "openobserve/openobserve",
+          "url": "https://github.com/openobserve/openobserve"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "pydantic/pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "simplexai-labs/PolyStrata",
+          "url": "https://github.com/simplexai-labs/PolyStrata"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "simplexai-labs/linger",
+          "url": "https://github.com/simplexai-labs/linger"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "sybil-solutions/inference-optimisation-skill",
+          "url": "https://github.com/sybil-solutions/inference-optimisation-skill"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "weaviate/weaviate",
+          "url": "https://github.com/weaviate/weaviate"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Linger — Your personal agent, on your own computer.",
+          "url": "https://heylinger.com"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "OLVA",
+          "url": "https://olva.ai"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
@@ -303,6 +1092,63 @@
       "checked": 15,
       "fail": 4,
       "pass": 11,
+      "pass_candidates": [
+        {
+          "category": "dailyAI_oss",
+          "name": "Juneo-Lab/decision-forge",
+          "url": "https://github.com/Juneo-Lab/decision-forge"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "Skyvern-AI/skyvern",
+          "url": "https://github.com/Skyvern-AI/skyvern"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "conorbronsdon/avoid-ai-writing",
+          "url": "https://github.com/conorbronsdon/avoid-ai-writing"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "didi/helixharness",
+          "url": "https://github.com/didi/helixharness"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "eduwxyz/tucano",
+          "url": "https://github.com/eduwxyz/tucano"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "get-bb/bb",
+          "url": "https://github.com/get-bb/bb"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "karpathy/nanochat",
+          "url": "https://github.com/karpathy/nanochat"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "mvanhorn/cli-printing-press",
+          "url": "https://github.com/mvanhorn/cli-printing-press"
+        },
+        {
+          "category": "dailyAI_oss",
+          "name": "withcoral/coral",
+          "url": "https://github.com/withcoral/coral"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Hydrilla",
+          "url": "https://hydrilla.ai"
+        },
+        {
+          "category": "dailyAI_tool",
+          "name": "Testsy â Your AI agent says it works. Make it prove it.",
+          "url": "https://testsy.dev"
+        }
+      ],
       "rejected": [
         {
           "reason": "HTTP 404，链接已失效；GitHub 仓库不存在或已删除；页面与仓库元数据中未检出 AI 相关性关键词",
@@ -332,6 +1178,73 @@
       "checked": 15,
       "fail": 1,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "DIYgod/pinky",
+          "url": "https://github.com/DIYgod/Pinky"
+        },
+        {
+          "category": "aiCode",
+          "name": "GoogleChrome/modern-web-guidance-src",
+          "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+        },
+        {
+          "category": "aiImage",
+          "name": "OpenMontageInc/OpenMontage",
+          "url": "https://github.com/calesthio/OpenMontage"
+        },
+        {
+          "category": "aiVideo",
+          "name": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio"
+        },
+        {
+          "category": "githubGPT",
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt"
+        },
+        {
+          "category": "aiAgent",
+          "name": "kvcache-ai/AgentENV",
+          "url": "https://github.com/kvcache-ai/AgentENV"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "nkarasiak/qgis-mcp",
+          "url": "https://github.com/nkarasiak/qgis-mcp"
+        },
+        {
+          "category": "githubGPT",
+          "name": "Nutlope/hallmark",
+          "url": "https://github.com/nutlope/hallmark"
+        },
+        {
+          "category": "aiCode",
+          "name": "open-compass/opencompass",
+          "url": "https://github.com/open-compass/opencompass"
+        },
+        {
+          "category": "aiCode",
+          "name": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "category": "aiCode",
+          "name": "pingdotgg/t3code",
+          "url": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "scaleapi/agentenv-framework",
+          "url": "https://github.com/scaleapi/agentenv-framework"
+        },
+        {
+          "category": "aiImage",
+          "name": "Scenetra",
+          "url": "https://www.scenetra.com"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -351,6 +1264,68 @@
       "checked": 15,
       "fail": 2,
       "pass": 12,
+      "pass_candidates": [
+        {
+          "category": "githubGPT",
+          "name": "cloudflare/kitesurf",
+          "url": "https://github.com/cloudflare/kitesurf"
+        },
+        {
+          "category": "githubGPT",
+          "name": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        },
+        {
+          "category": "aiCode",
+          "name": "github/gh-aw",
+          "url": "https://github.com/github/gh-aw"
+        },
+        {
+          "category": "aiCode",
+          "name": "microsoft/TokenEconomizer",
+          "url": "https://github.com/microsoft/TokenEconomizer"
+        },
+        {
+          "category": "githubGPT",
+          "name": "milind-soni/OpenMausBot",
+          "url": "https://github.com/milind-soni/OpenMausBot"
+        },
+        {
+          "category": "githubGPT",
+          "name": "rasbt/LLMs-from-scratch",
+          "url": "https://github.com/rasbt/LLMs-from-scratch"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "vercel-labs/ui",
+          "url": "https://github.com/vercel-labs/ui"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "volcengine/OpenViking",
+          "url": "https://github.com/volcengine/OpenViking"
+        },
+        {
+          "category": "aiVideo",
+          "name": "Viggle",
+          "url": "https://viggle.ai"
+        },
+        {
+          "category": "hotTools",
+          "name": "Thesis: an investment thesis tracker for your stocks",
+          "url": "https://www.mythesis.ai"
+        },
+        {
+          "category": "hotTools",
+          "name": "AI Detector: Free AI Checker for ChatGPT, Claude &amp; Gemini",
+          "url": "https://www.pangram.com"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub stars < 200，需人工判断价值",
@@ -375,6 +1350,73 @@
       "checked": 16,
       "fail": 2,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "aiAgent",
+          "name": "AgnesAI-Labs/agnes-harness",
+          "url": "https://github.com/AgnesAI-Labs/agnes-harness"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "ConardLi/garden-skills",
+          "url": "https://github.com/ConardLi/garden-skills"
+        },
+        {
+          "category": "aiAgent",
+          "name": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything"
+        },
+        {
+          "category": "aiAgent",
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+        },
+        {
+          "category": "githubGPT",
+          "name": "ai-openshell/openshell",
+          "url": "https://github.com/NVIDIA/OpenShell"
+        },
+        {
+          "category": "githubGPT",
+          "name": "alesha-pro/llm.asm",
+          "url": "https://github.com/alesha-pro/llm.asm"
+        },
+        {
+          "category": "aiAgent",
+          "name": "google/skills",
+          "url": "https://github.com/google/skills"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "iflytek/astron-rpa",
+          "url": "https://github.com/iflytek/astron-rpa"
+        },
+        {
+          "category": "aiAgent",
+          "name": "mdiri-ai/SoduWork",
+          "url": "https://github.com/mdiri-ai/SoduWork"
+        },
+        {
+          "category": "aiAgent",
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "category": "aiAgent",
+          "name": "pierridotite/mobile-agent-testers",
+          "url": "https://github.com/pierridotite/mobile-agent-testers"
+        },
+        {
+          "category": "aiCode",
+          "name": "rohitg00/agentmemory",
+          "url": "https://github.com/rohitg00/agentmemory"
+        },
+        {
+          "category": "aiCode",
+          "name": "sous-labs/songe",
+          "url": "https://github.com/sous-labs/songe"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub stars < 200，需人工判断价值",
@@ -399,6 +1441,73 @@
       "checked": 15,
       "fail": 2,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "githubGPT",
+          "name": "Canner/WrenAI",
+          "url": "https://github.com/Canner/WrenAI"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "HKUDS/DeepTutor",
+          "url": "https://github.com/HKUDS/DeepTutor"
+        },
+        {
+          "category": "aiImage",
+          "name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "MODSetter/SurfSense",
+          "url": "https://github.com/MODSetter/SurfSense"
+        },
+        {
+          "category": "aiAgent",
+          "name": "OpenHands/OpenHands",
+          "url": "https://github.com/OpenHands/OpenHands"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "The-Vibe-Company/quivr",
+          "url": "https://github.com/QuivrHQ/quivr"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "VectifyAI/PageIndex",
+          "url": "https://github.com/VectifyAI/PageIndex"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "arc53/DocsGPT",
+          "url": "https://github.com/arc53/DocsGPT"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "assafelovic/gpt-researcher",
+          "url": "https://github.com/assafelovic/gpt-researcher"
+        },
+        {
+          "category": "studyGPT",
+          "name": "datawhalechina/hello-agents",
+          "url": "https://github.com/datawhalechina/hello-agents"
+        },
+        {
+          "category": "aiVideo",
+          "name": "hypit-ai/hypit",
+          "url": "https://github.com/hypit-ai/hypit"
+        },
+        {
+          "category": "aiAgent",
+          "name": "jakubkrehel/skills",
+          "url": "https://github.com/jakubkrehel/skills"
+        },
+        {
+          "category": "githubGPT",
+          "name": "miurla/morphic",
+          "url": "https://github.com/miurla/morphic"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -418,6 +1527,73 @@
       "checked": 15,
       "fail": 2,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "aiVideo",
+          "name": "0xShug0/audio.cpp",
+          "url": "https://github.com/0xShug0/audio.cpp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Cotal-AI/Cotal",
+          "url": "https://github.com/Cotal-AI/Cotal"
+        },
+        {
+          "category": "githubGPT",
+          "name": "amd/gaia",
+          "url": "https://github.com/amd/gaia"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "amitshekhariitbhu/ai-system-design",
+          "url": "https://github.com/amitshekhariitbhu/ai-system-design"
+        },
+        {
+          "category": "aiAgent",
+          "name": "avibe-bot/avibe",
+          "url": "https://github.com/avibe-bot/avibe"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "citizenhicks/mobius",
+          "url": "https://github.com/citizenhicks/mobius"
+        },
+        {
+          "category": "aiAgent",
+          "name": "letta-ai/letta-code",
+          "url": "https://github.com/letta-ai/letta-code"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "n8n-io/nod",
+          "url": "https://github.com/n8n-io/nod"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "neo4j/neo4j-graphrag-python",
+          "url": "https://github.com/neo4j/neo4j-graphrag-python"
+        },
+        {
+          "category": "githubGPT",
+          "name": "scanaislop/aislop",
+          "url": "https://github.com/scanaislop/aislop"
+        },
+        {
+          "category": "aiImage",
+          "name": "shootthesound/Fizgig",
+          "url": "https://github.com/shootthesound/Fizgig"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "southleft/figma-console-mcp",
+          "url": "https://github.com/southleft/figma-console-mcp"
+        },
+        {
+          "category": "aiCode",
+          "name": "zhnt/loushang",
+          "url": "https://github.com/zhnt/loushang"
+        }
+      ],
       "rejected": [
         {
           "reason": "站内已收录（去重命中）",
@@ -437,6 +1613,73 @@
       "checked": 15,
       "fail": 0,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "likeGPT",
+          "name": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "EvoMap/evolver",
+          "url": "https://github.com/EvoMap/evolver"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "INK-Q/agy-fast",
+          "url": "https://github.com/INK-Q/agy-fast"
+        },
+        {
+          "category": "aiImage",
+          "name": "Niko1221/Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "category": "aiAgent",
+          "name": "Tracer-Cloud/opensre",
+          "url": "https://github.com/Tracer-Cloud/opensre"
+        },
+        {
+          "category": "aiCode",
+          "name": "getpaseo/paseo",
+          "url": "https://github.com/getpaseo/paseo"
+        },
+        {
+          "category": "aiCode",
+          "name": "nexu-io/opengame",
+          "url": "https://github.com/nexu-io/opengame"
+        },
+        {
+          "category": "aiVideo",
+          "name": "nexu-io/openmotion",
+          "url": "https://github.com/nexu-io/openmotion"
+        },
+        {
+          "category": "aiAgent",
+          "name": "nightly-labs/openbot",
+          "url": "https://github.com/nightly-labs/openbot"
+        },
+        {
+          "category": "githubGPT",
+          "name": "opensetlabs/openset-llm",
+          "url": "https://github.com/opensetlabs/openset-llm"
+        },
+        {
+          "category": "aiAgent",
+          "name": "phone-harness/phone-harness",
+          "url": "https://github.com/phone-harness/phone-harness"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "qianyiai/KuroCat",
+          "url": "https://github.com/qianyiai/KuroCat"
+        },
+        {
+          "category": "aiAgent",
+          "name": "wangzan101/Mika",
+          "url": "https://github.com/wangzan101/Mika"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
@@ -456,6 +1699,73 @@
       "checked": 16,
       "fail": 3,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "aiAgent",
+          "name": "CraftOS-dev/CraftBot",
+          "url": "https://github.com/CraftOS-dev/CraftBot"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Ontos-AI/knowhere",
+          "url": "https://github.com/Ontos-AI/knowhere"
+        },
+        {
+          "category": "studyGPT",
+          "name": "Open-Less/openless",
+          "url": "https://github.com/Open-Less/openless"
+        },
+        {
+          "category": "aiVideo",
+          "name": "OpenMOSS/MOSS-TTS-Nano",
+          "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano"
+        },
+        {
+          "category": "aiCode",
+          "name": "Pinvou/pinvou-agent",
+          "url": "https://github.com/Pinvou/pinvou-agent"
+        },
+        {
+          "category": "aiImage",
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "UditAkhourii/adhd",
+          "url": "https://github.com/UditAkhourii/adhd"
+        },
+        {
+          "category": "githubGPT",
+          "name": "aldegad/sprite-gen",
+          "url": "https://github.com/aldegad/sprite-gen"
+        },
+        {
+          "category": "githubGPT",
+          "name": "crafter-station/petdex",
+          "url": "https://github.com/crafter-station/petdex"
+        },
+        {
+          "category": "aiAgent",
+          "name": "ifixai-ai/iFixAi",
+          "url": "https://github.com/ifixai-ai/iFixAi"
+        },
+        {
+          "category": "likeGPT",
+          "name": "joeseesun/subcast",
+          "url": "https://github.com/joeseesun/subcast"
+        },
+        {
+          "category": "githubGPT",
+          "name": "tashfeenahmed/freellmapi",
+          "url": "https://github.com/tashfeenahmed/freellmapi"
+        },
+        {
+          "category": "githubGPT",
+          "name": "thirdlayerinc/autoagent",
+          "url": "https://github.com/thirdlayerinc/autoagent"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -480,6 +1790,73 @@
       "checked": 15,
       "fail": 1,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "Ar9av/obsidian-wiki",
+          "url": "https://github.com/Ar9av/obsidian-wiki"
+        },
+        {
+          "category": "aiAgent",
+          "name": "HarnessMD/munder-difflin",
+          "url": "https://github.com/HarnessMD/munder-difflin"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Nimbleway/webrouter",
+          "url": "https://github.com/Nimbleway/webrouter"
+        },
+        {
+          "category": "aiImage",
+          "name": "Oldcircle/geo-sleuth",
+          "url": "https://github.com/Oldcircle/geo-sleuth"
+        },
+        {
+          "category": "aiVideo",
+          "name": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "agentscope-ai/QwenPaw",
+          "url": "https://github.com/agentscope-ai/QwenPaw"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "firecrawl/firecrawl-mcp-server",
+          "url": "https://github.com/firecrawl/firecrawl-mcp-server"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "kajisho5/ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill"
+        },
+        {
+          "category": "aiNav",
+          "name": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mttydev/miao",
+          "url": "https://github.com/mttydev/miao"
+        },
+        {
+          "category": "aiCode",
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "taylorwilsdon/google_workspace_mcp",
+          "url": "https://github.com/taylorwilsdon/google_workspace_mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "w01fb0ss/PiBot",
+          "url": "https://github.com/w01fb0ss/PiBot"
+        }
+      ],
       "rejected": [
         {
           "reason": "站内已收录（去重命中）",
@@ -499,6 +1876,73 @@
       "checked": 15,
       "fail": 2,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "githubGPT",
+          "name": "LearningCircuit/local-deep-research",
+          "url": "https://github.com/LearningCircuit/local-deep-research"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "LnYo-Cly/ai4j",
+          "url": "https://github.com/LnYo-Cly/ai4j"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Marker-Inc-Korea/AutoRAG",
+          "url": "https://github.com/Marker-Inc-Korea/AutoRAG"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "MinishLab/semble",
+          "url": "https://github.com/MinishLab/semble"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "StarTrail-org/PixelRAG",
+          "url": "https://github.com/StarTrail-org/PixelRAG"
+        },
+        {
+          "category": "aiCode",
+          "name": "OrchestratorInc/agent-orchestrator",
+          "url": "https://github.com/Untrivial-ai/agent-orchestrator"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "apify/apify-mcp-server",
+          "url": "https://github.com/apify/apify-mcp-server"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "pipeshub-ai/pipeshub-ai",
+          "url": "https://github.com/pipeshub-ai/pipeshub-ai"
+        },
+        {
+          "category": "aiImage",
+          "name": "timmyy123/LLM-Hub",
+          "url": "https://github.com/timmyy123/LLM-Hub"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "vstorm-co/agenticos",
+          "url": "https://github.com/vstorm-co/agenticos"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "winstonkoh87/Athena-Public",
+          "url": "https://github.com/winstonkoh87/Athena-Public"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "xiaofang142/hivemtk",
+          "url": "https://github.com/xiaofang142/hivemtk"
+        },
+        {
+          "category": "aiCode",
+          "name": "yonatangross/orchestkit",
+          "url": "https://github.com/yonatangross/orchestkit"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -518,6 +1962,63 @@
       "checked": 16,
       "fail": 4,
       "pass": 11,
+      "pass_candidates": [
+        {
+          "category": "aiImage",
+          "name": "OpenMOSS/MOSS-Image",
+          "url": "https://github.com/OpenMOSS/MOSS-Image"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Yzw202011/OmniSpace",
+          "url": "https://github.com/Yzw202011/OmniSpace"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Zleap-AI/SAG-Wiki",
+          "url": "https://github.com/Zleap-AI/SAG-Wiki"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "gufo-org/gufo",
+          "url": "https://github.com/gufo-org/gufo"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "jzjzzzzzzz/agent-me",
+          "url": "https://github.com/jzjzzzzzzz/agent-me"
+        },
+        {
+          "category": "studyGPT",
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "QwenLM/qwen-code",
+          "url": "https://github.com/qwenlm/qwen-code"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "scenario-labs/blender-plugin",
+          "url": "https://github.com/scenario-labs/blender-plugin"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "veyliss/ai-localbase",
+          "url": "https://github.com/veyliss/ai-localbase"
+        },
+        {
+          "category": "studyGPT",
+          "name": "youngyangyang04/llm-master",
+          "url": "https://github.com/youngyangyang04/llm-master"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "zj-unicom-ai/UniEmployee",
+          "url": "https://github.com/zj-unicom-ai/UniEmployee"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -552,6 +2053,73 @@
       "checked": 15,
       "fail": 2,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "hotTools",
+          "name": "Agentic AI Knowledge Base Platform",
+          "url": "https://docsie.io/"
+        },
+        {
+          "category": "aiOffice",
+          "name": "Edwardxlai/easyread",
+          "url": "https://github.com/Edwardxlai/easyread"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "RunanywhereAI/trnrt",
+          "url": "https://github.com/RunanywhereAI/trnrt"
+        },
+        {
+          "category": "githubGPT",
+          "name": "bilibili/Index-Translate",
+          "url": "https://github.com/bilibili/Index-Translate"
+        },
+        {
+          "category": "githubGPT",
+          "name": "chenxiachan/textfold",
+          "url": "https://github.com/chenxiachan/textfold"
+        },
+        {
+          "category": "githubGPT",
+          "name": "datalab-to/indra",
+          "url": "https://github.com/datalab-to/indra"
+        },
+        {
+          "category": "aiVideo",
+          "name": "haziqahmedqasmi/PeakCut",
+          "url": "https://github.com/haziqahmedqasmi/PeakCut"
+        },
+        {
+          "category": "aiAgent",
+          "name": "jtydhr88/screenwriting-skills",
+          "url": "https://github.com/jtydhr88/screenwriting-skills"
+        },
+        {
+          "category": "aiAgent",
+          "name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "category": "aiAgent",
+          "name": "strands-labs/strands-decider",
+          "url": "https://github.com/strands-labs/strands-decider"
+        },
+        {
+          "category": "aiImage",
+          "name": "thesysdev/open-intelligent-ui",
+          "url": "https://github.com/thesysdev/open-intelligent-ui"
+        },
+        {
+          "category": "aiAgent",
+          "name": "hindsightai/hindsight",
+          "url": "https://github.com/vectorize-io/hindsight"
+        },
+        {
+          "category": "aiVideo",
+          "name": "Leadde: AI Business Video Platform Trusted by Fortune 500 Companies",
+          "url": "https://leadde.ai/"
+        }
+      ],
       "rejected": [
         {
           "reason": "站点不可达：ConnectionError: HTTPSConnectionPool(host='baocut.com', port=443): Read timed out.；页面与仓库元数据中未检出 AI 相关性关键词",
@@ -571,6 +2139,83 @@
       "checked": 15,
       "fail": 0,
       "pass": 15,
+      "pass_candidates": [
+        {
+          "category": "ragKnowledge",
+          "name": "FengZhenfei/carrel",
+          "url": "https://github.com/FengZhenfei/carrel"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "FuRongJun-1999/dsh-memory",
+          "url": "https://github.com/FuRongJun-1999/dsh-memory"
+        },
+        {
+          "category": "aiAgent",
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        },
+        {
+          "category": "studyGPT",
+          "name": "calmrocks/ai-engineer-notebooks",
+          "url": "https://github.com/calmrocks/ai-engineer-notebooks"
+        },
+        {
+          "category": "aiOffice",
+          "name": "dmoshehun-prog/learn-from-materials",
+          "url": "https://github.com/dmoshehun-prog/learn-from-materials"
+        },
+        {
+          "category": "aiChat",
+          "name": "freestylefly/WeChatBridge",
+          "url": "https://github.com/freestylefly/WeChatBridge"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "himovo/movo",
+          "url": "https://github.com/himovo/movo"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "jaikydota/BullFlow",
+          "url": "https://github.com/jaikydota/BullFlow"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "nano-muse/nanoMuse",
+          "url": "https://github.com/nano-muse/nanoMuse"
+        },
+        {
+          "category": "aiAgent",
+          "name": "onehumanbeing/esp32-iphone-agent",
+          "url": "https://github.com/onehumanbeing/esp32-iphone-agent"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "openai/mcpfs",
+          "url": "https://github.com/openai/mcpfs"
+        },
+        {
+          "category": "aiAgent",
+          "name": "rociiu/talorys",
+          "url": "https://github.com/rociiu/talorys"
+        },
+        {
+          "category": "aiChat",
+          "name": "sqfcyily/deva",
+          "url": "https://github.com/sqfcyily/deva"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "xerj-org/xerj",
+          "url": "https://github.com/xerj-org/xerj"
+        }
+      ],
       "rejected": [],
       "review": 0
     },
@@ -579,6 +2224,68 @@
       "checked": 15,
       "fail": 1,
       "pass": 12,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "0xsline/OpenChatCut",
+          "url": "https://github.com/0xsline/OpenChatCut"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "EL4CTEO/rust-blender-mcp",
+          "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+        },
+        {
+          "category": "githubGPT",
+          "name": "HKUDS/Game-Anything",
+          "url": "https://github.com/HKUDS/Game-Anything"
+        },
+        {
+          "category": "aiVideo",
+          "name": "MartinDelophy/ai-video-editor",
+          "url": "https://github.com/MartinDelophy/ai-video-editor"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "WeftCut/WeftCut",
+          "url": "https://github.com/WeftCut/WeftCut"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "artokun/comfyui-mcp",
+          "url": "https://github.com/artokun/comfyui-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "ethanplusai/designtaste",
+          "url": "https://github.com/ethanplusai/designtaste"
+        },
+        {
+          "category": "aiVideo",
+          "name": "kurbaitaev/ghost-editor",
+          "url": "https://github.com/kurbaitaev/ghost-editor"
+        },
+        {
+          "category": "studyGPT",
+          "name": "l0K1ngg/how-to-train-your-gpt-zh",
+          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "the-open-agent/openagent",
+          "url": "https://github.com/the-open-agent/openagent"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "xerrors/Yuxi",
+          "url": "https://github.com/xerrors/Yuxi-Know"
+        },
+        {
+          "category": "aiAgent",
+          "name": "xuliang2024/wechat-notify-agent",
+          "url": "https://github.com/xuliang2024/wechat-notify-agent"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -603,6 +2310,58 @@
       "checked": 13,
       "fail": 2,
       "pass": 10,
+      "pass_candidates": [
+        {
+          "category": "githubGPT",
+          "name": "AmintaCCCP/GithubStarsManager",
+          "url": "https://github.com/AmintaCCCP/GithubStarsManager"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "farion1231/cc-switch",
+          "url": "https://github.com/farion1231/cc-switch"
+        },
+        {
+          "category": "studyGPT",
+          "name": "liyupi/ai-promo-video-maker",
+          "url": "https://github.com/liyupi/ai-promo-video-maker"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "lyonzin/knowledge-rag",
+          "url": "https://github.com/lyonzin/knowledge-rag"
+        },
+        {
+          "category": "githubGPT",
+          "name": "mromidev/claude-animated-shorts",
+          "url": "https://github.com/mromidev/claude-animated-shorts"
+        },
+        {
+          "category": "aiVideo",
+          "name": "nihui/h3-ncnn-vulkan",
+          "url": "https://github.com/nihui/h3-ncnn-vulkan"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "shinpr/mcp-local-rag",
+          "url": "https://github.com/shinpr/mcp-local-rag"
+        },
+        {
+          "category": "aiAgent",
+          "name": "thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "vitali87/code-graph-rag",
+          "url": "https://github.com/vitali87/code-graph-rag"
+        },
+        {
+          "category": "hotTools",
+          "name": "Qoder",
+          "url": "https://qoder.com/"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -627,6 +2386,38 @@
       "checked": 12,
       "fail": 6,
       "pass": 6,
+      "pass_candidates": [
+        {
+          "category": "likeGPT",
+          "name": "Southclaws/storyden",
+          "url": "https://github.com/Southclaws/storyden"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "erkamyaman/safe-anything",
+          "url": "https://github.com/erkamyaman/safe-anything"
+        },
+        {
+          "category": "githubGPT",
+          "name": "luka0x12/Lyra",
+          "url": "https://github.com/luka0x12/Lyra"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "microsoft/graphrag",
+          "url": "https://github.com/microsoft/graphrag"
+        },
+        {
+          "category": "githubGPT",
+          "name": "opendataloader-project/opendataloader-pdf",
+          "url": "https://github.com/opendataloader-project/opendataloader-pdf"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "zylon-ai/private-gpt",
+          "url": "https://github.com/zylon-ai/private-gpt"
+        }
+      ],
       "rejected": [
         {
           "reason": "站内已收录（去重命中）",
@@ -666,6 +2457,83 @@
       "checked": 17,
       "fail": 1,
       "pass": 15,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "54yyyu/zotero-mcp",
+          "url": "https://github.com/54yyyu/zotero-mcp"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Cinnamon/kotaemon",
+          "url": "https://github.com/Cinnamon/kotaemon"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Derrors/iphone-control",
+          "url": "https://github.com/Derrors/iphone-control"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "DeusData/codebase-memory-mcp",
+          "url": "https://github.com/DeusData/codebase-memory-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Get-Concord-AI/concord-mcp",
+          "url": "https://github.com/Get-Concord-AI/concord-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "SonicloudTech/mouse-mcp",
+          "url": "https://github.com/SonicloudTech/mouse-mcp"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "deepseek-ai/DeepInfer",
+          "url": "https://github.com/deepseek-ai/DeepInfer"
+        },
+        {
+          "category": "aiAgent",
+          "name": "katanemo/plano",
+          "url": "https://github.com/katanemo/archgw"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "memvid/memvid",
+          "url": "https://github.com/memvid/memvid"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mobile-next/mobile-mcp",
+          "url": "https://github.com/mobile-next/mobile-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mrexodia/ida-pro-mcp",
+          "url": "https://github.com/mrexodia/ida-pro-mcp"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "neuml/txtai",
+          "url": "https://github.com/neuml/txtai"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "qybaihe/bla",
+          "url": "https://github.com/qybaihe/bla"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "stickerdaniel/linkedin-mcp-server",
+          "url": "https://github.com/stickerdaniel/linkedin-mcp-server"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "w1ccc/sap-data-mcp",
+          "url": "https://github.com/w1ccc/sap-data-mcp"
+        }
+      ],
       "rejected": [
         {
           "reason": "站内已收录（去重命中）",
@@ -685,6 +2553,33 @@
       "checked": 15,
       "fail": 10,
       "pass": 5,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "HKUDS/nanobot",
+          "url": "https://github.com/HKUDS/nanobot"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Nasiko-Labs/nasiko",
+          "url": "https://github.com/Nasiko-Labs/nasiko"
+        },
+        {
+          "category": "aiImage",
+          "name": "invoke-ai/InvokeAI",
+          "url": "https://github.com/invoke-ai/InvokeAI"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "omnigent-ai/omnigent",
+          "url": "https://github.com/omnigent-ai/omnigent"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "rocketride-org/rocketride-server",
+          "url": "https://github.com/rocketride-org/rocketride-server"
+        }
+      ],
       "rejected": [
         {
           "reason": "站点不可达：ConnectTimeout: HTTPSConnectionPool(host='github.com', port=443): Max retries exceeded with url: /genspark-ai/genoffice (Caused by ConnectTimeoutError(<HTTPSConnection(host='github.com', port=443) at 0x107511e50>, 'Connection to github.com timed out. (connect timeout=14)'))",
@@ -744,6 +2639,68 @@
       "checked": 16,
       "fail": 3,
       "pass": 12,
+      "pass_candidates": [
+        {
+          "category": "ragKnowledge",
+          "name": "1Panel-dev/MaxKB",
+          "url": "https://github.com/1Panel-dev/MaxKB"
+        },
+        {
+          "category": "githubGPT",
+          "name": "AienTech/dossier",
+          "url": "https://github.com/AienTech/dossier"
+        },
+        {
+          "category": "aiImage",
+          "name": "PurpleDoubleD/locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "category": "githubGPT",
+          "name": "drumih/turbo-fieldfare",
+          "url": "https://github.com/drumih/turbo-fieldfare"
+        },
+        {
+          "category": "githubGPT",
+          "name": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "category": "aiCode",
+          "name": "nace-ai/kapitsa",
+          "url": "https://github.com/nace-ai/kapitsa"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "nageoffer/ragent",
+          "url": "https://github.com/nageoffer/ragent"
+        },
+        {
+          "category": "githubGPT",
+          "name": "sgaofen/humanizer-local-model",
+          "url": "https://github.com/sgaofen/humanizer-local-model"
+        },
+        {
+          "category": "githubGPT",
+          "name": "simplexai-labs/PolyStrata",
+          "url": "https://github.com/simplexai-labs/PolyStrata"
+        },
+        {
+          "category": "aiCode",
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "tetherto/qvac",
+          "url": "https://github.com/tetherto/qvac"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "zvec-ai/zvec-grep",
+          "url": "https://github.com/zvec-ai/zvec-grep"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub 网页经本机代理不可达；仓库真实性由 GitHub API 元数据核验；GitHub stars < 200，需人工判断价值",
@@ -773,6 +2730,83 @@
       "checked": 15,
       "fail": 0,
       "pass": 15,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "ArcadeAI/arcade-mcp",
+          "url": "https://github.com/ArcadeAI/arcade-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "CopilotKit/OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "HKUDS/LightRAG",
+          "url": "https://github.com/HKUDS/LightRAG"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "OpenBMB/UltraRAG",
+          "url": "https://github.com/OpenBMB/UltraRAG"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "agentscope-ai/agentscope",
+          "url": "https://github.com/agentscope-ai/agentscope"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "aoci-spec/aoci-code",
+          "url": "https://github.com/aoci-spec/aoci-code"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "hejingzhouai/geminidock",
+          "url": "https://github.com/hejingzhouai/geminidock"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "jonfairbanks/local-rag",
+          "url": "https://github.com/jonfairbanks/local-rag"
+        },
+        {
+          "category": "aiChat",
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot"
+        },
+        {
+          "category": "studyGPT",
+          "name": "microsoft/generative-ai-for-beginners",
+          "url": "https://github.com/microsoft/generative-ai-for-beginners"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "open-multi-agent/open-multi-agent",
+          "url": "https://github.com/open-multi-agent/open-multi-agent"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "yvgude/lean-ctx",
+          "url": "https://github.com/yvgude/lean-ctx"
+        },
+        {
+          "category": "aiAgent",
+          "name": "zeroclaw-labs/zeroclaw",
+          "url": "https://github.com/zeroclaw-labs/zeroclaw"
+        }
+      ],
       "rejected": [],
       "review": 0
     },
@@ -781,6 +2815,68 @@
       "checked": 15,
       "fail": 3,
       "pass": 12,
+      "pass_candidates": [
+        {
+          "category": "studyGPT",
+          "name": "Demoly: AI Agent for Product Demo Videos &amp; Interactive Demos",
+          "url": "https://demoly.ai/"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "DemonDamon/AgenticX",
+          "url": "https://github.com/DemonDamon/AgenticX"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/vibe-trading"
+        },
+        {
+          "category": "aiAgent",
+          "name": "Agent-Field/agentfield",
+          "url": "https://github.com/agent-field/agentfield"
+        },
+        {
+          "category": "aiAgent",
+          "name": "agno-agi/agno",
+          "url": "https://github.com/agno-agi/agno"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "DayuanJiang/next-ai-draw-io",
+          "url": "https://github.com/dayuanjiang/next-ai-draw-io"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "hyper-mcp-rs/hyper-mcp",
+          "url": "https://github.com/hyper-mcp-rs/hyper-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mingzi206-gh/GemBridge",
+          "url": "https://github.com/mingzi206-gh/GemBridge"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mnemox-ai/idea-reality-mcp",
+          "url": "https://github.com/mnemox-ai/idea-reality-mcp"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "open-multi-agent/open-multi-agent",
+          "url": "https://github.com/open-multi-agent/open-multi-agent"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "openai/openai-agents-python",
+          "url": "https://github.com/openai/openai-agents-python"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "sdi2200262/agentic-project-management",
+          "url": "https://github.com/sdi2200262/agentic-project-management"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -805,6 +2901,88 @@
       "checked": 16,
       "fail": 0,
       "pass": 16,
+      "pass_candidates": [
+        {
+          "category": "ragKnowledge",
+          "name": "KnockOutEZ/wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "bytebase/dbhub",
+          "url": "https://github.com/bytebase/dbhub"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "camel-ai/camel",
+          "url": "https://github.com/camel-ai/camel"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "cortexkit/aft",
+          "url": "https://github.com/cortexkit/aft"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "deepset-ai/haystack",
+          "url": "https://github.com/deepset-ai/haystack"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "dynamiq-ai/dynamiq",
+          "url": "https://github.com/dynamiq-ai/dynamiq"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "googleapis/mcp-toolbox",
+          "url": "https://github.com/googleapis/mcp-toolbox"
+        },
+        {
+          "category": "aiChat",
+          "name": "iblai/os",
+          "url": "https://github.com/iblai/os"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "labsai/EDDI",
+          "url": "https://github.com/labsai/EDDI"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "langroid/langroid",
+          "url": "https://github.com/langroid/langroid"
+        },
+        {
+          "category": "aiAgent",
+          "name": "looplj/axonhub",
+          "url": "https://github.com/looplj/axonhub"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mezmo/aura",
+          "url": "https://github.com/mezmo/aura"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Muvon/octocode",
+          "url": "https://github.com/muvon/octocode"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "rush-db/rushdb",
+          "url": "https://github.com/rush-db/rushdb"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "trustgraph-ai/trustgraph",
+          "url": "https://github.com/trustgraph-ai/trustgraph"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "zereight/gitlab-mcp",
+          "url": "https://github.com/zereight/gitlab-mcp"
+        }
+      ],
       "rejected": [],
       "review": 0
     },
@@ -813,6 +2991,88 @@
       "checked": 18,
       "fail": 2,
       "pass": 16,
+      "pass_candidates": [
+        {
+          "category": "ragKnowledge",
+          "name": "Agentset: Build AI Chat and Search",
+          "url": "https://agentset.ai"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "ACE-Music/ACE-Music-V1-Flash",
+          "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "Covex-Code/covex-neuron",
+          "url": "https://github.com/Covex-Code/covex-neuron"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Dongbumlee/ontosmith",
+          "url": "https://github.com/Dongbumlee/ontosmith"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "KKKKhazix/agent-autoloop",
+          "url": "https://github.com/KKKKhazix/agent-autoloop"
+        },
+        {
+          "category": "githubGPT",
+          "name": "MiniMax-AI/MFlashKV",
+          "url": "https://github.com/MiniMax-AI/MFlashKV"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "StanislavV01/pdfctx",
+          "url": "https://github.com/StanislavV01/pdfctx"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "YOLOW92/pagesift",
+          "url": "https://github.com/YOLOW92/pagesift"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "clipy-recorder/video-to-markdown",
+          "url": "https://github.com/clipy-recorder/video-to-markdown"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "gogoymh/ontology-anything",
+          "url": "https://github.com/gogoymh/ontology-anything"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "jgravelle/jdocmunch-mcp",
+          "url": "https://github.com/jgravelle/jdocmunch-mcp"
+        },
+        {
+          "category": "aiAgent",
+          "name": "mirabase/mirabase",
+          "url": "https://github.com/mirabase/mirabase"
+        },
+        {
+          "category": "githubGPT",
+          "name": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "superlinked/sie",
+          "url": "https://github.com/superlinked/sie"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "zzet/gortex",
+          "url": "https://github.com/zzet/gortex"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -832,6 +3092,88 @@
       "checked": 16,
       "fail": 0,
       "pass": 16,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "Q00/ouroboros",
+          "url": "https://github.com/Q00/ouroboros"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "TeleAI-UAGI/telemem",
+          "url": "https://github.com/TeleAI-UAGI/telemem"
+        },
+        {
+          "category": "aiVideo",
+          "name": "alchaincyf/huashu-motion",
+          "url": "https://github.com/alchaincyf/huashu-motion"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "backblaze-labs/genblaze",
+          "url": "https://github.com/backblaze-labs/genblaze"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "emanuele-em/kanzo",
+          "url": "https://github.com/emanuele-em/kanzo"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "ggozad/haiku.rag",
+          "url": "https://github.com/ggozad/haiku.rag"
+        },
+        {
+          "category": "aiVideo",
+          "name": "givemotion/givemotion",
+          "url": "https://github.com/givemotion/givemotion"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "kantord/SeaGOAT",
+          "url": "https://github.com/kantord/SeaGOAT"
+        },
+        {
+          "category": "aiCode",
+          "name": "kitfunso/hippo-memory",
+          "url": "https://github.com/kitfunso/hippo-memory"
+        },
+        {
+          "category": "aiChat",
+          "name": "metadist/synaplan",
+          "url": "https://github.com/metadist/synaplan"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "microsoft/ai-agents-for-beginners",
+          "url": "https://github.com/microsoft/ai-agents-for-beginners"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mrbizarro/Phosphene",
+          "url": "https://github.com/mrbizarro/phosphene"
+        },
+        {
+          "category": "githubGPT",
+          "name": "nobodywho-ooo/nobodywho",
+          "url": "https://github.com/nobodywho-ooo/nobodywho"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "pardnchiu/Agenvoy",
+          "url": "https://github.com/pardnchiu/Agenvoy"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "zilliztech/claude-context",
+          "url": "https://github.com/zilliztech/claude-context"
+        },
+        {
+          "category": "githubGPT",
+          "name": "zolotukhin/zinc",
+          "url": "https://github.com/zolotukhin/zinc"
+        }
+      ],
       "rejected": [],
       "review": 0
     },
@@ -840,6 +3182,68 @@
       "checked": 14,
       "fail": 2,
       "pass": 12,
+      "pass_candidates": [
+        {
+          "category": "aiCode",
+          "name": "777genius/agent-teams-ai",
+          "url": "https://github.com/777genius/agent-teams-ai"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "CronusL-1141/AI-company",
+          "url": "https://github.com/CronusL-1141/AI-company"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "HyunSeob/droidpod",
+          "url": "https://github.com/HyunSeob/droidpod"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "NVlabs/nanolize",
+          "url": "https://github.com/NVlabs/nanolize"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "evalstate/fast-agent",
+          "url": "https://github.com/evalstate/fast-agent"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "future-agi/omega",
+          "url": "https://github.com/future-agi/omega"
+        },
+        {
+          "category": "githubGPT",
+          "name": "huggingface/smolagents",
+          "url": "https://github.com/huggingface/smolagents"
+        },
+        {
+          "category": "aiCode",
+          "name": "inferstep/ATLAS",
+          "url": "https://github.com/inferstep/ATLAS"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "jonfairbanks/local-rag",
+          "url": "https://github.com/jonfairbanks/local-rag"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "lyonzin/knowledge-rag",
+          "url": "https://github.com/lyonzin/knowledge-rag"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mcp-use/mcp-use",
+          "url": "https://github.com/mcp-use/mcp-use"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mudler/LocalAI",
+          "url": "https://github.com/mudler/LocalAI"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -859,6 +3263,7 @@
       "checked": 2,
       "fail": 1,
       "pass": 0,
+      "pass_candidates": [],
       "rejected": [
         {
           "reason": "GitHub API 未返回有效信息（status=403），按页面结果判定",
@@ -878,6 +3283,93 @@
       "checked": 20,
       "fail": 1,
       "pass": 17,
+      "pass_candidates": [
+        {
+          "category": "aiAgent",
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "LeDat98/NexusRAG",
+          "url": "https://github.com/LeDat98/NexusRAG"
+        },
+        {
+          "category": "aiCode",
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "NirDiamant/Controllable-RAG-Agent",
+          "url": "https://github.com/NirDiamant/Controllable-RAG-Agent"
+        },
+        {
+          "category": "aiAgent",
+          "name": "RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "agents-flex/agents-flex",
+          "url": "https://github.com/agents-flex/agents-flex"
+        },
+        {
+          "category": "aiCode",
+          "name": "automagik-si/genie",
+          "url": "https://github.com/automagik-si/genie"
+        },
+        {
+          "category": "aiCode",
+          "name": "awslabs/cli-agent-orchestrator",
+          "url": "https://github.com/awslabs/cli-agent-orchestrator"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "cortexkit/aft",
+          "url": "https://github.com/cortexkit/aft"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "czlonkowski/n8n-mcp",
+          "url": "https://github.com/czlonkowski/n8n-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "googleanalytics/google-analytics-mcp",
+          "url": "https://github.com/googleanalytics/google-analytics-mcp"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mezmo/aura",
+          "url": "https://github.com/mezmo/aura"
+        },
+        {
+          "category": "githubGPT",
+          "name": "nobodywho-ooo/nobodywho",
+          "url": "https://github.com/nobodywho-ooo/nobodywho"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "oaslananka/kicad-mcp-pro",
+          "url": "https://github.com/oaslananka/kicad-mcp-pro"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "rinadelph/Agent-MCP",
+          "url": "https://github.com/rinadelph/Agent-MCP"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "sansan0/TrendRadar",
+          "url": "https://github.com/sansan0/TrendRadar"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "sirkirby/unifi-mcp",
+          "url": "https://github.com/sirkirby/unifi-mcp"
+        }
+      ],
       "rejected": [
         {
           "reason": "站点不可达：ReadTimeout: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=14)；GitHub 仓库不存在或已删除；页面与仓库元数据中未检出 AI 相关性关键词",
@@ -902,6 +3394,58 @@
       "checked": 17,
       "fail": 6,
       "pass": 10,
+      "pass_candidates": [
+        {
+          "category": "ragKnowledge",
+          "name": "CodeBendKit/codeseek",
+          "url": "https://github.com/CodeBendKit/codeseek"
+        },
+        {
+          "category": "githubGPT",
+          "name": "MiniMax-AI/MFlashKV",
+          "url": "https://github.com/MiniMax-AI/MFlashKV"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "boracomet/go-anything",
+          "url": "https://github.com/boracomet/go-anything"
+        },
+        {
+          "category": "githubGPT",
+          "name": "facebookresearch/universal-brain",
+          "url": "https://github.com/facebookresearch/universal-brain"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "hejingzhouai/geminidock",
+          "url": "https://github.com/hejingzhouai/geminidock"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "lymvista/DeskDive",
+          "url": "https://github.com/lymvista/DeskDive"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "okf-memory/okf-agent-memory",
+          "url": "https://github.com/okf-memory/okf-agent-memory"
+        },
+        {
+          "category": "githubGPT",
+          "name": "papapitufo/atlas",
+          "url": "https://github.com/papapitufo/atlas"
+        },
+        {
+          "category": "githubGPT",
+          "name": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword"
+        },
+        {
+          "category": "aiAgent",
+          "name": "truefoundry/trueforge",
+          "url": "https://github.com/truefoundry/trueforge"
+        }
+      ],
       "rejected": [
         {
           "reason": "站内已收录（去重命中）",
@@ -946,6 +3490,83 @@
       "checked": 18,
       "fail": 1,
       "pass": 15,
+      "pass_candidates": [
+        {
+          "category": "aiAgent",
+          "name": "AMD-AGI/Hyperloom",
+          "url": "https://github.com/AMD-AGI/Hyperloom"
+        },
+        {
+          "category": "techBlog",
+          "name": "Annyfee/agent-craft",
+          "url": "https://github.com/Annyfee/agent-craft"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Bessouat40/RAGLight",
+          "url": "https://github.com/Bessouat40/RAGLight"
+        },
+        {
+          "category": "studyGPT",
+          "name": "JJordan0C/owlr-ai",
+          "url": "https://github.com/JJordan0C/owlr-ai"
+        },
+        {
+          "category": "aiVideo",
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "ftooling/fcode",
+          "url": "https://github.com/ftooling/fcode"
+        },
+        {
+          "category": "aiAgent",
+          "name": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI"
+        },
+        {
+          "category": "githubGPT",
+          "name": "lightseekorg/tokenspeed",
+          "url": "https://github.com/lightseekorg/tokenspeed"
+        },
+        {
+          "category": "githubGPT",
+          "name": "manifold-security/chicane",
+          "url": "https://github.com/manifold-security/chicane"
+        },
+        {
+          "category": "aiFrameworks",
+          "name": "mit-han-lab/EvolvingInfra",
+          "url": "https://github.com/mit-han-lab/EvolvingInfra"
+        },
+        {
+          "category": "aiCode",
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "category": "githubGPT",
+          "name": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        },
+        {
+          "category": "studyGPT",
+          "name": "rohitg00/ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        },
+        {
+          "category": "aiCode",
+          "name": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub stars < 200，需人工判断价值",
@@ -970,6 +3591,78 @@
       "checked": 20,
       "fail": 1,
       "pass": 14,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "1jehuang/jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "category": "likeGPT",
+          "name": "HarnessRouter/harnessrouter",
+          "url": "https://github.com/HarnessRouter/harnessrouter"
+        },
+        {
+          "category": "aiAgent",
+          "name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA"
+        },
+        {
+          "category": "githubGPT",
+          "name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak"
+        },
+        {
+          "category": "githubGPT",
+          "name": "antirez/ds4",
+          "url": "https://github.com/antirez/ds4"
+        },
+        {
+          "category": "aiCode",
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog"
+        },
+        {
+          "category": "githubGPT",
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mirli-ai/soundbox",
+          "url": "https://github.com/mirli-ai/soundbox"
+        },
+        {
+          "category": "githubGPT",
+          "name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack"
+        },
+        {
+          "category": "aiNav",
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "StarTrail-org/LEANN",
+          "url": "https://github.com/startrail-org/leann"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "vshulcz/deja-vu",
+          "url": "https://github.com/vshulcz/deja-vu"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "walidboulanouar/freefall",
+          "url": "https://github.com/walidboulanouar/freefall"
+        }
+      ],
       "rejected": [
         {
           "reason": "GitHub stars < 200，需人工判断价值",
@@ -1009,6 +3702,63 @@
       "checked": 20,
       "fail": 5,
       "pass": 11,
+      "pass_candidates": [
+        {
+          "category": "likeGPT",
+          "name": "AI Agent技术社区",
+          "url": "https://agent.csdn.net/"
+        },
+        {
+          "category": "likeGPT",
+          "name": "讯飞AI社区",
+          "url": "https://bbs.xfyun.cn/"
+        },
+        {
+          "category": "aiAgent",
+          "name": "Jonnyhlkw/muse-xkit",
+          "url": "https://github.com/Jonnyhlkw/muse-xkit"
+        },
+        {
+          "category": "aiAgent",
+          "name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor"
+        },
+        {
+          "category": "aiAgent",
+          "name": "saadkamal/opensky",
+          "url": "https://github.com/saadkamal/opensky"
+        },
+        {
+          "category": "studyGPT",
+          "name": "weave-os/router",
+          "url": "https://github.com/weave-os/router"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "MaxKB",
+          "url": "https://maxkb.cn/"
+        },
+        {
+          "category": "likeGPT",
+          "name": "theowf",
+          "url": "https://theowf.org/"
+        },
+        {
+          "category": "hotTools",
+          "name": "VIBE DIVE — 봇이 주인을 까는 대나무숲 · 해외 AI 개발 요약 포럼",
+          "url": "https://vibedive.trappist.app/"
+        },
+        {
+          "category": "techBlog",
+          "name": "原创AI博客",
+          "url": "https://www.datalearner.com/blog_list"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -1063,6 +3813,78 @@
       "checked": 18,
       "fail": 2,
       "pass": 14,
+      "pass_candidates": [
+        {
+          "category": "likeGPT",
+          "name": "OpenAI Developer Community",
+          "url": "https://community.openai.com/"
+        },
+        {
+          "category": "likeGPT",
+          "name": "Google AI Developers Forum",
+          "url": "https://discuss.ai.google.dev/"
+        },
+        {
+          "category": "aiAgent",
+          "name": "0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "BerriAI/litellm",
+          "url": "https://github.com/BerriAI/litellm"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "category": "aiCode",
+          "name": "ccch1mneyyy/dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go"
+        },
+        {
+          "category": "aiCode",
+          "name": "ccch1mneyyy/dsh-TUI",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "codewhale-hq/Codewhale",
+          "url": "https://github.com/codewhale-hq/Codewhale"
+        },
+        {
+          "category": "githubGPT",
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab"
+        },
+        {
+          "category": "githubGPT",
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer"
+        },
+        {
+          "category": "githubGPT",
+          "name": "mlflow/mlflow",
+          "url": "https://github.com/mlflow/mlflow"
+        },
+        {
+          "category": "githubGPT",
+          "name": "pydantic/monty",
+          "url": "https://github.com/pydantic/monty"
+        },
+        {
+          "category": "aiCode",
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "category": "aiCode",
+          "name": "OpenCode",
+          "url": "https://opencode.ai/"
+        }
+      ],
       "rejected": [
         {
           "reason": "站点不可达：ConnectionError: HTTPSConnectionPool(host='models.dev', port=443): Read timed out.；页面与仓库元数据中未检出 AI 相关性关键词",
@@ -1092,6 +3914,63 @@
       "checked": 17,
       "fail": 2,
       "pass": 11,
+      "pass_candidates": [
+        {
+          "category": "agentFrameworks",
+          "name": "Basic Memory: Open Source AI Memory &amp; Knowledge Base (MCP)",
+          "url": "https://basicmemory.com/"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "FastGPT",
+          "url": "https://fastgpt.cn/"
+        },
+        {
+          "category": "githubGPT",
+          "name": "Arize-ai/phoenix",
+          "url": "https://github.com/Arize-ai/phoenix"
+        },
+        {
+          "category": "aiCode",
+          "name": "agegr/pi-web",
+          "url": "https://github.com/agegr/pi-web"
+        },
+        {
+          "category": "githubGPT",
+          "name": "anthropics/claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "basicmachines-co/basic-memory",
+          "url": "https://github.com/basicmachines-co/basic-memory"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "the-open-agent/openagent",
+          "url": "https://github.com/casibase/casibase"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU"
+        },
+        {
+          "category": "hotTools",
+          "name": "AI PDF Reader &amp; Local Markdown Editor â Read, Think, Write",
+          "url": "https://mindmax.me/"
+        },
+        {
+          "category": "hotTools",
+          "name": "Tavily",
+          "url": "https://tavily.com/"
+        },
+        {
+          "category": "aiCode",
+          "name": "RailWise AI · 本地优先的桌面 AI 工作台",
+          "url": "https://www.railwise.cn/products/desktop/"
+        }
+      ],
       "rejected": [
         {
           "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
@@ -1131,6 +4010,73 @@
       "checked": 18,
       "fail": 5,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "aiCode",
+          "name": "Google Antigravity — AI Agent Platform for Coding &amp; Work",
+          "url": "https://antigravity.google/"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "Chandlerçåå®¢",
+          "url": "https://chandlerblog.com/"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "EschatiaLabs/localdive",
+          "url": "https://github.com/EschatiaLabs/localdive"
+        },
+        {
+          "category": "aiVideo",
+          "name": "facebookresearch/actionmeshv2",
+          "url": "https://github.com/facebookresearch/ActionMeshV2"
+        },
+        {
+          "category": "aiVideo",
+          "name": "jamiepine/voicebox",
+          "url": "https://github.com/jamiepine/voicebox"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "nashsu/llm_wiki",
+          "url": "https://github.com/nashsu/llm_wiki"
+        },
+        {
+          "category": "githubGPT",
+          "name": "nomic-ai/gpt4all",
+          "url": "https://github.com/nomic-ai/gpt4all"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "rahilp/second-brain-cloudflare",
+          "url": "https://github.com/rahilp/second-brain-cloudflare"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "tinyhumansai/openhuman",
+          "url": "https://github.com/tinyhumansai/openhuman"
+        },
+        {
+          "category": "techBlog",
+          "name": "AI超元域的博客",
+          "url": "https://www.aivi.fyi/"
+        },
+        {
+          "category": "aiOffice",
+          "name": "Talljack — Independent Builder",
+          "url": "https://www.talljack.me/"
+        },
+        {
+          "category": "techBlog",
+          "name": "åå®¢",
+          "url": "https://www.xukangr.com/blog"
+        },
+        {
+          "category": "hotTools",
+          "name": "许江涛 · 实践与思考",
+          "url": "https://xujiangtao.com/"
+        }
+      ],
       "rejected": [
         {
           "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
@@ -1165,6 +4111,78 @@
       "checked": 20,
       "fail": 4,
       "pass": 14,
+      "pass_candidates": [
+        {
+          "category": "studyGPT",
+          "name": "龙虾开发者社区",
+          "url": "https://devpress.csdn.net/xclaw"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "AI 导航聚合站 · 8,381 款国内外主流 AI 工具每日同步",
+          "url": "https://dlzbkj-ai.pages.dev/"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Embiody Browserï¼ä¸ä¸º AI æºè½ä½æé",
+          "url": "https://embiody.com/zh-cn/"
+        },
+        {
+          "category": "aiNav",
+          "name": "FindAIForMe (findaiforme) · Discover free and freemium AI tools",
+          "url": "https://findaifor.me"
+        },
+        {
+          "category": "aiAgent",
+          "name": "MemTensor/memmy-agent",
+          "url": "https://github.com/MemTensor/memmy-agent"
+        },
+        {
+          "category": "studyGPT",
+          "name": "O2eg/prompt-and-agent-engineering",
+          "url": "https://github.com/O2eg/prompt-and-agent-engineering"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        },
+        {
+          "category": "aiVideo",
+          "name": "SandAI-org/MAGI-2",
+          "url": "https://github.com/SandAI-org/MAGI-2"
+        },
+        {
+          "category": "aiAgent",
+          "name": "lusor-ai/lusor",
+          "url": "https://github.com/lusor-ai/lusor"
+        },
+        {
+          "category": "githubGPT",
+          "name": "priyankavergadia/fde-cookbook",
+          "url": "https://github.com/priyankavergadia/fde-cookbook"
+        },
+        {
+          "category": "aiAgent",
+          "name": "thisnick/agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "yushui2022/Moltskin-Browser",
+          "url": "https://github.com/yushui2022/Moltskin-Browser"
+        },
+        {
+          "category": "studyGPT",
+          "name": "主页 / 大佬AI论坛",
+          "url": "https://www.dalao.cc/"
+        },
+        {
+          "category": "hotTools",
+          "name": "DoraAI 创作工具导航",
+          "url": "https://www.doraai.com"
+        }
+      ],
       "rejected": [
         {
           "reason": "站点不可达：ReadTimeout: HTTPSConnectionPool(host='aitool100.com', port=443): Read timed out. (read timeout=14)；页面与仓库元数据中未检出 AI 相关性关键词",
@@ -1204,6 +4222,73 @@
       "checked": 24,
       "fail": 4,
       "pass": 13,
+      "pass_candidates": [
+        {
+          "category": "aiAgent",
+          "name": "AliSharjeell/BUADive",
+          "url": "https://github.com/AliSharjeell/BUADive"
+        },
+        {
+          "category": "aiAgent",
+          "name": "BitterSecurity/Decepticon",
+          "url": "https://github.com/BitterSecurity/Decepticon"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "abedelez/assemblium",
+          "url": "https://github.com/abedelez/assemblium"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "andrew-babo/gflow4ai",
+          "url": "https://github.com/andrew-babo/gflow4ai"
+        },
+        {
+          "category": "aiVideo",
+          "name": "kevinzhow/mili-tts",
+          "url": "https://github.com/kevinzhow/mili-tts"
+        },
+        {
+          "category": "aiAgent",
+          "name": "liustack/modsearch",
+          "url": "https://github.com/liustack/modsearch"
+        },
+        {
+          "category": "aiCode",
+          "name": "manaflow-ai/cmux",
+          "url": "https://github.com/manaflow-ai/cmux"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "nassim-arifette/mobile-runner",
+          "url": "https://github.com/nassim-arifette/mobile-runner"
+        },
+        {
+          "category": "githubGPT",
+          "name": "oy-ai/konyok",
+          "url": "https://github.com/oy-ai/konyok"
+        },
+        {
+          "category": "aiAgent",
+          "name": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip"
+        },
+        {
+          "category": "aiVideo",
+          "name": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "category": "githubGPT",
+          "name": "voyager-so/physika",
+          "url": "https://github.com/voyager-so/physika"
+        },
+        {
+          "category": "aiAgent",
+          "name": "yetone/alma",
+          "url": "https://github.com/yetone/alma"
+        }
+      ],
       "rejected": [
         {
           "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",

@@ -437,6 +437,14 @@ body.night .dy-tagbtn.active{color:#0b1020}
 }
 .dy-reject-url:hover{color:var(--dy-accent);text-decoration:underline}
 .dy-reject-reason{color:var(--dy-muted)}
+/* 通过候选落选回放：核验通过但人工未收录的候选明细，紧邻反例审计 */
+.dy-pass-skipped{margin-top:7px}
+.dy-pass-skipped .dy-rejects-count{background:var(--dy-ok-bg);color:var(--dy-ok-text)}
+.dy-skip-cat,.dy-skip-tag{
+  flex:none;padding:1px 6px;border-radius:5px;font-size:10px;line-height:1.5;
+  background:var(--dy-ok-bg);color:var(--dy-ok-text);font-weight:650
+}
+.dy-skip-tag{background:var(--dy-chip);color:var(--dy-accent);font-weight:500}
 /* 站点健康度：卡片小圆点 + 页顶汇总条（低频复检，非每日收录） */
 .dy-health{
   display:inline-flex;align-items:center;gap:5px;
@@ -745,6 +753,10 @@ body.night .dy-reject-verdict.fail{background:rgba(255,46,166,.12);color:#ff2ea6
 body.night .dy-reject-url{color:#e6f5ff;font-size:10px}
 body.night .dy-reject-url:hover{color:#00e5ff;text-decoration:none}
 body.night .dy-reject-reason{color:#8aa0b0}
+body.night .dy-pass-skipped{margin-top:7px}
+body.night .dy-pass-skipped .dy-rejects-count{background:rgba(57,255,136,.12);color:#39ff88}
+body.night .dy-skip-cat{border-radius:0;background:rgba(57,255,136,.12);color:#39ff88}
+body.night .dy-skip-tag{border-radius:0;background:rgba(0,229,255,.10);color:#00e5ff}
 /* 每日收录一图流 / daily digest poster：构建期静态 SVG，双主题自适应 */
 .dy-poster{
   margin:12px 0;border:1px solid var(--dy-border-strong);border-radius:12px;
@@ -1828,7 +1840,70 @@ def poster_card_html(days) -> str:
     )
 
 
-def receipt_html(verify: dict, days) -> str:
+def skipped_pass_rows(verify: dict, entries: list[dict], latest: str) -> list[dict]:
+    """交叉算出当日 verify pass 但站内未收录的候选（通过候选落选回放）。
+
+    只搬运 verify.json.days[latest].pass_candidates 与 evidence 的既有字段；
+    方向标签用站内既有 TAG_RULES 推断，不臆造落选理由、零新增探测、幂等。
+    """
+    stat = (verify.get("days") or {}).get(latest) or {}
+    candidates = stat.get("pass_candidates") or []
+    if not isinstance(candidates, list) or not candidates:
+        return []
+    added = {norm_url(e.get("url") or "") for e in (entries or [])}
+    evidence = verify.get("evidence") or {}
+    rows, seen = [], set()
+    for rec in candidates:
+        if not isinstance(rec, dict):
+            continue
+        url = str(rec.get("url") or "").strip()
+        key = norm_url(url)
+        if not key or key in added or key in seen:
+            continue
+        ev = evidence.get(key) or {}
+        if ev.get("verdict") != "pass":
+            continue
+        seen.add(key)
+        name = str(rec.get("name") or url).strip()
+        short = url[len("https://github.com/"):] if url.startswith("https://github.com/") else url
+        cat_key = str(rec.get("category") or "").strip()
+        cat_label = (CATEGORY_LABELS.get(cat_key) or (cat_key or "未分类", ""))[0]
+        rows.append({
+            "key": key,
+            "name": name,
+            "short": short,
+            "url": url,
+            "cat_label": cat_label,
+            "tags": infer_tags(name, str(ev.get("title") or ""))[:2],
+        })
+    return sorted(rows, key=lambda r: r["key"])
+
+
+def pass_skipped_html(rows: list[dict]) -> str:
+    """在 dy-rejects 旁渲染「通过但未收录候选」折叠明细，双主题复用反例审计样式。"""
+    if not rows:
+        return ""
+    items = []
+    for row in rows:
+        tag_html = "".join(f'<span class="dy-skip-tag">{esc(t)}</span>' for t in row["tags"])
+        items.append(
+            '<li class="dy-reject-item">'
+            f'<span class="dy-skip-cat" title="建议分类">{esc(row["cat_label"])}</span>'
+            f'<a class="dy-reject-url" href="{esc(row["url"])}" target="_blank" '
+            f'rel="noopener noreferrer" title="{esc(row["name"])}">{esc(row["short"])}</a>'
+            f'{tag_html}'
+            '</li>'
+        )
+    return (
+        '<details class="dy-rejects dy-pass-skipped" id="dy-pass-skipped">'
+        '<summary>通过但未收录候选 / PASS ATTRITION REPLAY'
+        f'<span class="dy-rejects-count">{len(items)} 条</span>'
+        '（核验通过，因人工方向去重或单日 10 条安全阀上限未收录，不代表站点失效）</summary>'
+        '<ul class="dy-rejects-list">' + "".join(items) + '</ul></details>'
+    )
+
+
+def receipt_html(verify: dict, days, entries: list[dict] | None = None) -> str:
     """页顶「收录质量回执」：展示最新一日的候选→通过→收录漏斗与累计数据。"""
     vdays = verify.get("days") or {}
     if not vdays or not days:
@@ -1885,6 +1960,8 @@ def receipt_html(verify: dict, days) -> str:
                 '（当日核验复核 / 淘汰明细，不代表站点失效）</summary>'
                 '<ul class="dy-rejects-list">' + "".join(items) + '</ul></details>'
             )
+    # 通过候选落选回放：紧邻反例审计，解释「verify pass 却未收录」的人工取舍
+    skipped_html = pass_skipped_html(skipped_pass_rows(verify, entries, latest))
     return (
         '<section class="dy-receipt" aria-label="收录质量回执">'
         '<div class="dy-funnel dy-design-only">'
@@ -1907,6 +1984,7 @@ def receipt_html(verify: dict, days) -> str:
         '每张卡片的徽章可悬停查看单条明细。'
         "</div>"
         f"{rejects_html}"
+        f"{skipped_html}"
         "</section>"
     )
 
@@ -2019,7 +2097,7 @@ def build_html(entries: list[dict], days, undated, site_url: str, generated: dat
         "</div></section>",
         '<div class="dy-console">',
         poster_card_html(days),
-        receipt_html(verify, days),
+        receipt_html(verify, days, entries),
         healthbar_html(health),
         watchbar_html(updates),
         changes_html(updates),
@@ -2264,6 +2342,9 @@ def main() -> None:
         "rejection_audit": len(
             (((verify.get("days") or {}).get(days[0][0]) or {}).get("rejected") or [])
             if days else []
+        ),
+        "pass_attrition_replay": len(
+            skipped_pass_rows(verify, entries, days[0][0]) if days else []
         ),
         "digest_poster": bool(days),
         "health_checked": len(health_map),

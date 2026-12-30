@@ -155,6 +155,22 @@ def collect_reports(state_dir: Path) -> tuple[dict, dict, list[str]]:
             continue
 
         verdicts = Counter(r.get("verdict", "unknown") for r in results if isinstance(r, dict))
+        # 通过候选落选回放：仅搬运当日 verify 报告里 verdict=pass 的既有 suggested
+        # 字段（名称/URL/建议分类），供 build_daily 与 webstack.yml 交叉算出人工未收录项。
+        # 零新增探测、按 URL 稳定排序保证幂等，不臆造落选理由。
+        pass_candidates = []
+        for r in results:
+            if not isinstance(r, dict) or r.get("verdict") != "pass":
+                continue
+            sug = r.get("suggested") or {}
+            url = str(r.get("url") or sug.get("url") or "").strip()
+            if not url:
+                continue
+            pass_candidates.append({
+                "url": url,
+                "name": str(sug.get("name") or url).strip(),
+                "category": str(sug.get("category") or "").strip(),
+            })
         days[day] = {
             "checked": len(results),
             "pass": verdicts.get("pass", 0),
@@ -169,6 +185,7 @@ def collect_reports(state_dir: Path) -> tuple[dict, dict, list[str]]:
                 for r in results
                 if isinstance(r, dict) and r.get("verdict") != "pass"
             ],
+            "pass_candidates": sorted(pass_candidates, key=lambda c: c["url"]),
         }
 
         for r in results:
