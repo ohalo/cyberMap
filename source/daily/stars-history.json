@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:53:54+08:00",
+  "generated_at": "2026-12-30T09:06:49+08:00",
   "note": "只归档采集器真实观测到的 stars（changes 中的 star 点与最近一次探测值）；同一天去重取最后观测值；单点项目仅建基线不进涨星榜；不伪造任何历史。",
   "ranking": [
     "github.com/jesdga95/basalt",
@@ -108,15 +108,11 @@
     },
     "github.com/algorithmicsuperintelligence/optillm": {
       "category": "aiFrameworks",
-      "days": 5,
-      "delta": 4,
+      "days": 4,
+      "delta": 3,
       "latest": 4350,
       "name": "algorithmicsuperintelligence/optillm",
       "points": [
-        {
-          "date": "2026-11-29",
-          "stars": 4346
-        },
         {
           "date": "2026-11-30",
           "stars": 4347
@@ -135,7 +131,7 @@
         }
       ],
       "span": [
-        "2026-11-29",
+        "2026-11-30",
         "2026-12-10"
       ],
       "url": "https://github.com/algorithmicsuperintelligence/optillm"
@@ -186,9 +182,9 @@
     },
     "github.com/arize-ai/phoenix": {
       "category": "githubGPT",
-      "days": 2,
-      "delta": 24,
-      "latest": 12856,
+      "days": 3,
+      "delta": 42,
+      "latest": 12874,
       "name": "Arize-ai/phoenix",
       "points": [
         {
@@ -198,11 +194,15 @@
         {
           "date": "2026-12-29",
           "stars": 12856
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 12874
         }
       ],
       "span": [
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "url": "https://github.com/Arize-ai/phoenix"
     },
@@ -356,15 +356,11 @@
     },
     "github.com/edge0-ai/edge0": {
       "category": "aiFrameworks",
-      "days": 4,
-      "delta": 45,
+      "days": 3,
+      "delta": -1,
       "latest": 11018,
       "name": "Edge0-AI/Edge0",
       "points": [
-        {
-          "date": "2026-11-29",
-          "stars": 10973
-        },
         {
           "date": "2026-11-30",
           "stars": 11019
@@ -379,7 +375,7 @@
         }
       ],
       "span": [
-        "2026-11-29",
+        "2026-11-30",
         "2026-12-06"
       ],
       "url": "https://github.com/Edge0-AI/Edge0"
@@ -447,24 +443,6 @@
         "2026-12-29"
       ],
       "url": "https://github.com/firecrawl/firecrawl"
-    },
-    "github.com/flashml-org/freetoken": {
-      "category": "aiFrameworks",
-      "days": 1,
-      "delta": 0,
-      "latest": 17820,
-      "name": "flashml-org/FreeToken",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "stars": 17820
-        }
-      ],
-      "span": [
-        "2026-11-29",
-        "2026-11-29"
-      ],
-      "url": "https://github.com/flashml-org/FreeToken"
     },
     "github.com/github/spec-kit": {
       "category": "githubGPT",
@@ -686,24 +664,6 @@
       ],
       "url": "https://github.com/jesdga95/basalt"
     },
-    "github.com/jingyaogong/minimind": {
-      "category": "aiFrameworks",
-      "days": 1,
-      "delta": 0,
-      "latest": 72595,
-      "name": "jingyaogong/minimind",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "stars": 72595
-        }
-      ],
-      "span": [
-        "2026-11-29",
-        "2026-11-29"
-      ],
-      "url": "https://github.com/jingyaogong/minimind"
-    },
     "github.com/josssphzhou/poki": {
       "category": "githubGPT",
       "days": 4,
@@ -736,22 +696,18 @@
     },
     "github.com/jundot/omlx": {
       "category": "aiFrameworks",
-      "days": 2,
-      "delta": 75,
+      "days": 1,
+      "delta": 0,
       "latest": 24148,
       "name": "jundot/omlx",
       "points": [
-        {
-          "date": "2026-11-29",
-          "stars": 24073
-        },
         {
           "date": "2026-12-02",
           "stars": 24148
         }
       ],
       "span": [
-        "2026-11-29",
+        "2026-12-02",
         "2026-12-02"
       ],
       "url": "https://github.com/jundot/omlx"
@@ -925,14 +881,10 @@
     "github.com/koala73/worldmonitor": {
       "category": "githubGPT",
       "days": 3,
-      "delta": 118,
-      "latest": 96366,
+      "delta": 174,
+      "latest": 96460,
       "name": "koala73/worldmonitor",
       "points": [
-        {
-          "date": "2026-12-27",
-          "stars": 96248
-        },
         {
           "date": "2026-12-28",
           "stars": 96286
@@ -940,11 +892,15 @@
         {
           "date": "2026-12-29",
           "stars": 96366
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 96460
         }
       ],
       "span": [
-        "2026-12-27",
-        "2026-12-29"
+        "2026-12-28",
+        "2026-12-30"
       ],
       "url": "https://github.com/koala73/worldmonitor"
     },
@@ -1064,9 +1020,9 @@
     },
     "github.com/mlflow/mlflow": {
       "category": "githubGPT",
-      "days": 2,
-      "delta": 129,
-      "latest": 30767,
+      "days": 3,
+      "delta": 220,
+      "latest": 30858,
       "name": "mlflow/mlflow",
       "points": [
         {
@@ -1076,11 +1032,15 @@
         {
           "date": "2026-12-29",
           "stars": 30767
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 30858
         }
       ],
       "span": [
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "url": "https://github.com/mlflow/mlflow"
     },
@@ -1210,17 +1170,17 @@
       "category": "githubGPT",
       "days": 1,
       "delta": 0,
-      "latest": 77335,
+      "latest": 77334,
       "name": "nomic-ai/gpt4all",
       "points": [
         {
-          "date": "2026-12-29",
-          "stars": 77335
+          "date": "2026-12-30",
+          "stars": 77334
         }
       ],
       "span": [
-        "2026-12-29",
-        "2026-12-29"
+        "2026-12-30",
+        "2026-12-30"
       ],
       "url": "https://github.com/nomic-ai/gpt4all"
     },
@@ -1290,9 +1250,9 @@
     },
     "github.com/nvidia/garak": {
       "category": "githubGPT",
-      "days": 4,
-      "delta": 634,
-      "latest": 13653,
+      "days": 5,
+      "delta": 727,
+      "latest": 13746,
       "name": "NVIDIA/garak",
       "points": [
         {
@@ -1310,11 +1270,15 @@
         {
           "date": "2026-12-29",
           "stars": 13653
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 13746
         }
       ],
       "span": [
         "2026-12-25",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "url": "https://github.com/NVIDIA/garak"
     },
@@ -1433,24 +1397,6 @@
         "2026-12-29"
       ],
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
-    },
-    "github.com/raullenchai/rapid-mlx": {
-      "category": "aiFrameworks",
-      "days": 1,
-      "delta": 0,
-      "latest": 4192,
-      "name": "raullenchai/Rapid-MLX",
-      "points": [
-        {
-          "date": "2026-11-29",
-          "stars": 4192
-        }
-      ],
-      "span": [
-        "2026-11-29",
-        "2026-11-29"
-      ],
-      "url": "https://github.com/raullenchai/Rapid-MLX"
     },
     "github.com/runanywhereai/trnrt": {
       "category": "aiFrameworks",
@@ -1780,6 +1726,24 @@
       ],
       "url": "https://github.com/unslothai/unsloth"
     },
+    "github.com/voyager-so/physika": {
+      "category": "githubGPT",
+      "days": 1,
+      "delta": 0,
+      "latest": 926,
+      "name": "voyager-so/physika",
+      "points": [
+        {
+          "date": "2026-12-30",
+          "stars": 926
+        }
+      ],
+      "span": [
+        "2026-12-30",
+        "2026-12-30"
+      ],
+      "url": "https://github.com/voyager-so/physika"
+    },
     "github.com/weave-os/router": {
       "category": "aiFrameworks",
       "days": 1,
@@ -1855,12 +1819,12 @@
   "site": "https://cybermap.halo26812.eu.org",
   "source": "source/daily/updates.json :: repos[*].changes(kind=star) + last_checked/stars",
   "summary": {
-    "baseline_only": 16,
+    "baseline_only": 15,
     "observed_dates": 20,
-    "repos": 69,
-    "total_points": 217,
+    "repos": 67,
+    "total_points": 215,
     "window_days": 30,
-    "with_trend": 53
+    "with_trend": 51
   },
   "warnings": []
 }

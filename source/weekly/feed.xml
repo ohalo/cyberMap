@@ -8,11 +8,21 @@
     <generator>cybermap-daily/build_weekly.py</generator>
     <ttl>10080</ttl>
     <item>
-      <title>AI 收录周报 · 2026-12-28（20 个站点）</title>
+      <title>AI 收录周报 · 2026-12-28（30 个站点）</title>
       <link>https://cybermap.halo26812.eu.org/weekly/</link>
       <guid isPermaLink="false">cybermap-weekly-2026-12-28</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
-      <description>SandAI-org/MAGI-2［视频与音频］Sand.ai 开源音视频生成模型 MAGI-2 的推理代码，支持文生视频、首帧与参考生成。 — https://github.com/SandAI-org/MAGI-2
+      <description>shinyobjectz/raea［视频与音频］用 React/TypeScript 描述视频、动态图形与 3D 场景，由 AI 智能体驱动并在本机 GPU 渲染的开源引擎。 — https://github.com/shinyobjectz/raea
+kevinzhow/mili-tts［视频与音频］纯 Rust 与 GGUF 实现的轻量中文神经语音合成器，可将文本转为 24 kHz 音频并在端侧运行。 — https://github.com/kevinzhow/mili-tts
+manaflow-ai/cmux［编程与开发］基于 Ghostty 的开源 macOS 终端，以纵向标签页与通知管理多个 AI 编程智能体会话。 — https://github.com/manaflow-ai/cmux
+paperclipai/paperclip［智能体与自动化］用于在工作场景中统一管理与编排 AI 智能体的开源应用，支持多智能体任务分派与协同。 — https://github.com/paperclipai/paperclip
+AliSharjeell/BUADive［智能体与自动化］用 Rust 编写的桌面操作智能体，可边语音讲解边执行任务，并支持中途调整执行方向。 — https://github.com/AliSharjeell/BUADive
+voyager-so/physika［GitHub 项目］面向 AI 智能体的开源物理仿真引擎，从 Blender 起步，支持布料、刚体、流体与粒子等效果。 — https://github.com/voyager-so/physika
+oy-ai/konyok［推理与训练框架］面向 Apple Silicon Mac 的 Rust 本地 LLM 推理引擎，提供 OpenAI 兼容接口、GGUF 与连续批处理。 — https://github.com/oy-ai/konyok
+andrew-babo/gflow4ai［智能体框架］面向 Windows 的开源创作工作室，让 MCP/REST 智能体通过自有 Google Flow 账号生成图像与视频。 — https://github.com/andrew-babo/gflow4ai
+nassim-arifette/mobile-runner［智能体框架］在本机并行运行 Android 与 iPhone 环境，供开发者或 AI 智能体跨端测试移动应用。 — https://github.com/nassim-arifette/mobile-runner
+liustack/modsearch［智能体框架］为无原生联网能力的模型提供免费网页与 X 检索桥接的插件，返回结构化 JSON 证据。 — https://github.com/liustack/modsearch
+SandAI-org/MAGI-2［视频与音频］Sand.ai 开源音视频生成模型 MAGI-2 的推理代码，支持文生视频、首帧与参考生成。 — https://github.com/SandAI-org/MAGI-2
 Embiody［智能体与自动化］枫树浏览器创始人推出的智能体专用浏览器，支持人机共用标签与 MCP 工具接入。 — https://embiody.com/zh-cn/
 thisnick/agent-wechat［智能体与自动化］开源微信客户端替代实现，让桌面端、命令行、HTTP API 与 AI 智能体共享后端。 — https://github.com/thisnick/agent-wechat
 Panniantong/Agent-Reach［智能体框架］面向 AI 智能体的互联网读取 CLI，统一多个国内外平台与网页的检索和阅读。 — https://github.com/Panniantong/Agent-Reach

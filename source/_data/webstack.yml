@@ -405,6 +405,14 @@ aiImage:
     description: Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。
 
 aiVideo:
+  - name: shinyobjectz/raea
+    url: https://github.com/shinyobjectz/raea
+    img: https://github.com/favicon.ico
+    description: "用 React/TypeScript 描述视频、动态图形与 3D 场景，由 AI 智能体驱动并在本机 GPU 渲染的开源引擎。 · 2026-12-30 收录"
+  - name: kevinzhow/mili-tts
+    url: https://github.com/kevinzhow/mili-tts
+    img: https://github.com/favicon.ico
+    description: "纯 Rust 与 GGUF 实现的轻量中文神经语音合成器，可将文本转为 24 kHz 音频并在端侧运行。 · 2026-12-30 收录"
   - name: SandAI-org/MAGI-2
     url: https://github.com/SandAI-org/MAGI-2
     img: https://github.com/favicon.ico
@@ -555,6 +563,10 @@ aiVideo:
     description: 这是一个AI视频工具,可以自动生成和编辑视频片段。
 
 aiCode:
+  - name: manaflow-ai/cmux
+    url: https://github.com/manaflow-ai/cmux
+    img: https://github.com/favicon.ico
+    description: "基于 Ghostty 的开源 macOS 终端，以纵向标签页与通知管理多个 AI 编程智能体会话。 · 2026-12-30 收录"
   - name: "Google Antigravity"
     url: https://antigravity.google/
     img: https://antigravity.google/favicon.ico
@@ -855,6 +867,14 @@ aiOffice:
     description: 这是一个AI会议工具,可以自动记录、转录和总结会议
 
 aiAgent:
+  - name: paperclipai/paperclip
+    url: https://github.com/paperclipai/paperclip
+    img: https://github.com/favicon.ico
+    description: "用于在工作场景中统一管理与编排 AI 智能体的开源应用，支持多智能体任务分派与协同。 · 2026-12-30 收录"
+  - name: AliSharjeell/BUADive
+    url: https://github.com/AliSharjeell/BUADive
+    img: https://github.com/favicon.ico
+    description: "用 Rust 编写的桌面操作智能体，可边语音讲解边执行任务，并支持中途调整执行方向。 · 2026-12-30 收录"
   - name: Embiody
     url: https://embiody.com/zh-cn/
     img: https://cybermap.halo26812.eu.org/favicon.ico
@@ -1110,6 +1130,10 @@ GPTModels:
     description: Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。
 
 githubGPT:
+  - name: voyager-so/physika
+    url: https://github.com/voyager-so/physika
+    img: https://github.com/favicon.ico
+    description: "面向 AI 智能体的开源物理仿真引擎，从 Blender 起步，支持布料、刚体、流体与粒子等效果。 · 2026-12-30 收录"
   - name: nomic-ai/gpt4all
     url: https://github.com/nomic-ai/gpt4all
     img: https://github.com/favicon.ico
@@ -1256,6 +1280,10 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: oy-ai/konyok
+    url: https://github.com/oy-ai/konyok
+    img: https://github.com/favicon.ico
+    description: "面向 Apple Silicon Mac 的 Rust 本地 LLM 推理引擎，提供 OpenAI 兼容接口、GGUF 与连续批处理。 · 2026-12-30 收录"
   - name: weave-os/router
     url: https://github.com/weave-os/router
     img: https://github.com/favicon.ico
@@ -2045,6 +2073,18 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: andrew-babo/gflow4ai
+    url: https://github.com/andrew-babo/gflow4ai
+    img: https://github.com/favicon.ico
+    description: "面向 Windows 的开源创作工作室，让 MCP/REST 智能体通过自有 Google Flow 账号生成图像与视频。 · 2026-12-30 收录"
+  - name: nassim-arifette/mobile-runner
+    url: https://github.com/nassim-arifette/mobile-runner
+    img: https://github.com/favicon.ico
+    description: "在本机并行运行 Android 与 iPhone 环境，供开发者或 AI 智能体跨端测试移动应用。 · 2026-12-30 收录"
+  - name: liustack/modsearch
+    url: https://github.com/liustack/modsearch
+    img: https://github.com/favicon.ico
+    description: "为无原生联网能力的模型提供免费网页与 X 检索桥接的插件，返回结构化 JSON 证据。 · 2026-12-30 收录"
   - name: Panniantong/Agent-Reach
     url: https://github.com/Panniantong/Agent-Reach
     img: https://github.com/favicon.ico

@@ -1198,6 +1198,70 @@
         }
       ],
       "review": 2
+    },
+    "2026-12-30": {
+      "added": 10,
+      "checked": 24,
+      "fail": 4,
+      "pass": 13,
+      "rejected": [
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/cursor/plugins",
+          "verdict": "fail"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/dokimos-dev/dokimos",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/galfrevn/typ0",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/VisionAIx/agentrypoint",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/HFZL4444/agy-bili",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/andreaskruszakin/Bonker",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/r00tw00t/AnviLLM",
+          "verdict": "review"
+        },
+        {
+          "reason": "GitHub stars < 200，需人工判断价值",
+          "url": "https://github.com/lusor-ai/phone-cli",
+          "verdict": "review"
+        },
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/CopilotKit/OpenBot",
+          "verdict": "fail"
+        },
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/andrewyng/openworker",
+          "verdict": "fail"
+        },
+        {
+          "reason": "站点不可达：ReadTimeout: HTTPSConnectionPool(host='github.com', port=443): Read timed out. (read timeout=14)；GitHub 仓库不存在或已删除；页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://github.com/SimeronAI/Marlin-4B",
+          "verdict": "fail"
+        }
+      ],
+      "review": 7
     }
   },
   "evidence": {
@@ -2135,6 +2199,33 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/abedelez/assemblium": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:04:10+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-28T23:09:00Z",
+      "star_velocity": {
+        "age_days": 3,
+        "created_at": "2026-12-27",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 406,
+        "velocity": 135
+      },
+      "stars": 406,
+      "title": "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool ",
+      "verdict": "pass"
+    },
     "github.com/ace-music/ace-music-v1-flash": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -2621,6 +2712,33 @@
       "title": "GitHub - alibaba/zvec: A lightweight, lightning-fast, in-process vector database · GitHub",
       "verdict": "pass"
     },
+    "github.com/alisharjeell/buadive": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "gpt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:48+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-29T23:44:34Z",
+      "star_velocity": {
+        "age_days": 5,
+        "created_at": "2026-12-25",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 993,
+        "velocity": 199
+      },
+      "stars": 993,
+      "title": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "verdict": "pass"
+    },
     "github.com/all-hands-ai/openhands": {
       "ai_hits": 7,
       "ai_keywords": [
@@ -2757,6 +2875,35 @@
       },
       "stars": 1115,
       "title": "GitHub - amitshekhariitbhu/ai-system-design: AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/andrew-babo/gflow4ai": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "chatgpt",
+        "claude",
+        "gpt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:42+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-29T10:59:01Z",
+      "star_velocity": {
+        "age_days": 1,
+        "created_at": "2026-12-29",
+        "label": "星速异常",
+        "level": "spike",
+        "stars": 2069,
+        "velocity": 2069
+      },
+      "stars": 2069,
+      "title": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "verdict": "pass"
     },
     "github.com/annyfee/agent-craft": {
@@ -3511,20 +3658,20 @@
       "channel": "github-api",
       "channel_label": "API 元数据核验",
       "channel_mode": "fastlane",
-      "checked_at": "2026-12-21T11:29:33+08:00",
-      "date": "2026-12-21",
+      "checked_at": "2026-12-30T09:03:36+08:00",
+      "date": "2026-12-30",
       "http_status": 0,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T03:26:39Z",
+      "pushed_at": "2026-12-30T00:36:19Z",
       "star_velocity": {
-        "age_days": 563,
+        "age_days": 572,
         "created_at": "2025-06-06",
         "label": "正常",
         "level": "steady",
-        "stars": 21193,
-        "velocity": 38
+        "stars": 30412,
+        "velocity": 53
       },
-      "stars": 21193,
+      "stars": 30412,
       "title": "Autonomous Hacking Agent for Red Team",
       "verdict": "pass"
     },
@@ -7880,6 +8027,33 @@
       "title": "GitHub - kaushikb11/awesome-llm-agents: A curated list of awesome LLM agents frameworks. · GitHub",
       "verdict": "pass"
     },
+    "github.com/kevinzhow/mili-tts": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "llm",
+        "neural",
+        "text[- ]to[- ]"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:44+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-29T15:22:09Z",
+      "star_velocity": {
+        "age_days": 2,
+        "created_at": "2026-12-28",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 237,
+        "velocity": 118
+      },
+      "stars": 237,
+      "title": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
+      "verdict": "pass"
+    },
     "github.com/kitfunso/hippo-memory": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -8375,6 +8549,33 @@
       "title": "TokenSpeed is a speed-of-light LLM inference engine.",
       "verdict": "pass"
     },
+    "github.com/liustack/modsearch": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "claude",
+        "gpt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:53+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-28T18:23:04Z",
+      "star_velocity": {
+        "age_days": 311,
+        "created_at": "2026-02-22",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1130,
+        "velocity": 4
+      },
+      "stars": 1130,
+      "title": "🥇 The strongest free web search plugin for DeepSeek Harness, and the search bridge for every model without native web access. Free, no signup, no API key. Ask the web or X, get str",
+      "verdict": "pass"
+    },
     "github.com/liyupi/ai-promo-video-maker": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -8593,6 +8794,35 @@
       },
       "stars": 18424,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/manaflow-ai/cmux": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "gpt",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:51+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-30T01:03:25Z",
+      "star_velocity": {
+        "age_days": 336,
+        "created_at": "2026-01-28",
+        "label": "正常",
+        "level": "steady",
+        "stars": 29344,
+        "velocity": 87
+      },
+      "stars": 29344,
+      "title": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
       "verdict": "pass"
     },
     "github.com/manifold-security/chicane": {
@@ -10101,6 +10331,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/nassim-arifette/mobile-runner": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:49+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-29T22:48:20Z",
+      "star_velocity": {
+        "age_days": 12,
+        "created_at": "2026-12-18",
+        "label": "正常",
+        "level": "steady",
+        "stars": 810,
+        "velocity": 68
+      },
+      "stars": 810,
+      "title": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.",
+      "verdict": "pass"
+    },
     "github.com/neo4j/neo4j-graphrag-python": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -11441,6 +11697,34 @@
       "title": "GitHub - Orkas-AI/Orkas: Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents ",
       "verdict": "pass"
     },
+    "github.com/oy-ai/konyok": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "inference",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:45+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-30T00:51:04Z",
+      "star_velocity": {
+        "age_days": 8,
+        "created_at": "2026-12-22",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 803,
+        "velocity": 100
+      },
+      "stars": 803,
+      "title": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+      "verdict": "pass"
+    },
     "github.com/panniantong/agent-reach": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -11501,24 +11785,24 @@
         "agent",
         "claude"
       ],
-      "channel": "web+api",
-      "channel_label": "网页实探 + API 元数据",
-      "channel_mode": null,
-      "checked_at": "2026-11-14T15:20:09+08:00",
-      "date": "2026-11-14",
-      "http_status": 200,
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:52+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-11-14T07:11:37Z",
+      "pushed_at": "2026-12-30T01:03:50Z",
       "star_velocity": {
-        "age_days": 257,
+        "age_days": 303,
         "created_at": "2026-03-02",
         "label": "涨星偏快",
         "level": "rapid",
-        "stars": 113755,
-        "velocity": 443
+        "stars": 125292,
+        "velocity": 414
       },
-      "stars": 113755,
-      "title": "GitHub - paperclipai/paperclip: The open-source app everyone uses to manage agents at work · GitHub",
+      "stars": 125292,
+      "title": "The open-source app everyone uses to manage agents at work",
       "verdict": "pass"
     },
     "github.com/pardnchiu/agenvoy": {
@@ -12635,6 +12919,33 @@
       },
       "stars": 440,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/shinyobjectz/raea": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:35+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-30T01:01:28Z",
+      "star_velocity": {
+        "age_days": 73,
+        "created_at": "2026-10-18",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 7805,
+        "velocity": 107
+      },
+      "stars": 7805,
+      "title": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
       "verdict": "pass"
     },
     "github.com/shootthesound/fizgig": {
@@ -14329,6 +14640,32 @@
       "title": "GitHub - volcengine/OpenViking: Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. · GitHub",
       "verdict": "pass"
     },
+    "github.com/voyager-so/physika": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:50+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-28T18:57:06Z",
+      "star_velocity": {
+        "age_days": 14,
+        "created_at": "2026-12-16",
+        "label": "正常",
+        "level": "steady",
+        "stars": 926,
+        "velocity": 66
+      },
+      "stars": 926,
+      "title": "Open-source physics engine for AI agents, starting in Blender. Cloth, soft bodies, rigid bodies, fracture and destruction, smoke, fire, liquid, particles and hair (preview). Keep y",
+      "verdict": "pass"
+    },
     "github.com/vshulcz/deja-vu": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -14853,6 +15190,32 @@
       },
       "stars": 494,
       "title": "GitHub - xuliang2024/wechat-notify-agent: 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification &amp; push gate",
+      "verdict": "pass"
+    },
+    "github.com/yetone/alma": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-30T09:03:43+08:00",
+      "date": "2026-12-30",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-30T00:29:31Z",
+      "star_velocity": {
+        "age_days": 6,
+        "created_at": "2026-12-24",
+        "label": "星速异常",
+        "level": "spike",
+        "stars": 8043,
+        "velocity": 1340
+      },
+      "stars": 8043,
+      "title": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "verdict": "pass"
     },
     "github.com/yetone/magpie": {
@@ -16210,13 +16573,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 425,
-    "checked": 741,
-    "days": 47,
-    "fail": 98,
-    "pass": 585,
-    "review": 58,
-    "verified_sites": 556
+    "added": 435,
+    "checked": 765,
+    "days": 48,
+    "fail": 102,
+    "pass": 598,
+    "review": 65,
+    "verified_sites": 567
   },
   "warnings": []
 }

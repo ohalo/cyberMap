@@ -13,13 +13,13 @@
       "name": "图像与设计"
     },
     {
-      "count": 37,
+      "count": 39,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
     },
     {
-      "count": 48,
+      "count": 49,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 42,
+      "count": 44,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -43,13 +43,13 @@
       "name": "大语言模型"
     },
     {
-      "count": 36,
+      "count": 37,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
     },
     {
-      "count": 58,
+      "count": 59,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
@@ -61,7 +61,7 @@
       "name": "RAG 与知识库"
     },
     {
-      "count": 137,
+      "count": 140,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 554,
-    "sites": 584,
-    "verified": 418
+    "sites": 594,
+    "verified": 428
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 197,
+      "count": 202,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 315,
+      "count": 320,
       "name": "模型与开源"
     },
     {
@@ -1466,6 +1466,104 @@
       ],
       "url": "https://segment-anything.com/",
       "verified": null
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-30",
+      "description": "用 React/TypeScript 描述视频、动态图形与 3D 场景，由 AI 智能体驱动并在本机 GPU 渲染的开源引擎。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "shinyobjectz/raea",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/7d66dc43dc345a659aaf/",
+      "tags": [
+        "视频图像",
+        "前端 UI"
+      ],
+      "url": "https://github.com/shinyobjectz/raea",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-30T09:03:35+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:35+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-30T01:01:28Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 73,
+            "created_at": "2026-10-18",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 7805,
+            "velocity": 107
+          },
+          "stars": 7805,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 7805
+      }
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-30",
+      "description": "纯 Rust 与 GGUF 实现的轻量中文神经语音合成器，可将文本转为 24 kHz 音频并在端侧运行。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "kevinzhow/mili-tts",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/40e32a6de62fa1ac163d/",
+      "tags": [
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/kevinzhow/mili-tts",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-30T09:03:44+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "llm",
+            "neural",
+            "text[- ]to[- ]"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:44+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-29T15:22:09Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 2,
+            "created_at": "2026-12-28",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 237,
+            "velocity": 118
+          },
+          "stars": 237,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 237
+      }
     },
     {
       "category": "aiVideo",
@@ -2876,6 +2974,56 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-30",
+      "description": "基于 Ghostty 的开源 macOS 终端，以纵向标签页与通知管理多个 AI 编程智能体会话。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "manaflow-ai/cmux",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/a0c46937b4b557950546/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/manaflow-ai/cmux",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-30T09:03:51+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "gpt",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:51+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-30T01:03:25Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 336,
+            "created_at": "2026-01-28",
+            "label": "正常",
+            "level": "steady",
+            "stars": 29344,
+            "velocity": 87
+          },
+          "stars": 29344,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 29344
+      }
     },
     {
       "category": "aiCode",
@@ -5427,6 +5575,103 @@
     {
       "category": "aiAgent",
       "category_name": "智能体与自动化",
+      "date": "2026-12-30",
+      "description": "用于在工作场景中统一管理与编排 AI 智能体的开源应用，支持多智能体任务分派与协同。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "paperclipai/paperclip",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/7a8f4b0eb867488000d7/",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/paperclipai/paperclip",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-30T09:03:52+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:52+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-30T01:03:50Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 303,
+            "created_at": "2026-03-02",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 125292,
+            "velocity": 414
+          },
+          "stars": 125292,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 125292
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-30",
+      "description": "用 Rust 编写的桌面操作智能体，可边语音讲解边执行任务，并支持中途调整执行方向。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "AliSharjeell/BUADive",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/5158988a25bd71968b4c/",
+      "tags": [
+        "本地运行",
+        "语音"
+      ],
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-30T09:03:48+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "gpt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:48+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-29T23:44:34Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 5,
+            "created_at": "2026-12-25",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 993,
+            "velocity": 199
+          },
+          "stars": 993,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 993
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
       "date": "2026-12-29",
       "description": "枫树浏览器创始人推出的智能体专用浏览器，支持人机共用标签与 MCP 工具接入。",
       "group": "AI 工具箱",
@@ -7708,6 +7953,53 @@
     {
       "category": "githubGPT",
       "category_name": "GitHub 项目",
+      "date": "2026-12-30",
+      "description": "面向 AI 智能体的开源物理仿真引擎，从 Blender 起步，支持布料、刚体、流体与粒子等效果。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "voyager-so/physika",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/fa3af18ba122dafd9f1a/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/voyager-so/physika",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-30T09:03:50+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:50+08:00",
+          "http_status": 0,
+          "license": "NOASSERTION",
+          "pushed_at": "2026-12-28T18:57:06Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 14,
+            "created_at": "2026-12-16",
+            "label": "正常",
+            "level": "steady",
+            "stars": 926,
+            "velocity": 66
+          },
+          "stars": 926,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 926
+      }
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
       "date": "2026-12-28",
       "description": "开源本地大模型桌面运行工具，支持在普通设备上离线对话与推理，可商用。",
       "group": "模型与开源",
@@ -9255,6 +9547,56 @@
       ],
       "url": "https://github.com/yetone/openai-translator",
       "verified": null
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2026-12-30",
+      "description": "面向 Apple Silicon Mac 的 Rust 本地 LLM 推理引擎，提供 OpenAI 兼容接口、GGUF 与连续批处理。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "oy-ai/konyok",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/81e71028d806272ef0c4/",
+      "tags": [
+        "推理引擎",
+        "本地运行"
+      ],
+      "url": "https://github.com/oy-ai/konyok",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-30T09:03:45+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "inference",
+            "llm",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:45+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-30T00:51:04Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 8,
+            "created_at": "2026-12-22",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 803,
+            "velocity": 100
+          },
+          "stars": 803,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 803
+      }
     },
     {
       "category": "aiFrameworks",
@@ -14547,6 +14889,152 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-30",
+      "description": "面向 Windows 的开源创作工作室，让 MCP/REST 智能体通过自有 Google Flow 账号生成图像与视频。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "andrew-babo/gflow4ai",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/2101c306a657cbf50890/",
+      "tags": [
+        "视频图像",
+        "MCP"
+      ],
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "verified": {
+        "ai_hits": 5,
+        "checked_at": "2026-12-30T09:03:42+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 5,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "chatgpt",
+            "claude",
+            "gpt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:42+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-29T10:59:01Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1,
+            "created_at": "2026-12-29",
+            "label": "星速异常",
+            "level": "spike",
+            "stars": 2069,
+            "velocity": 2069
+          },
+          "stars": 2069,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 2069
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-30",
+      "description": "在本机并行运行 Android 与 iPhone 环境，供开发者或 AI 智能体跨端测试移动应用。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "nassim-arifette/mobile-runner",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/11e04d1095af4c417a18/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/nassim-arifette/mobile-runner",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-30T09:03:49+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:49+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-29T22:48:20Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 12,
+            "created_at": "2026-12-18",
+            "label": "正常",
+            "level": "steady",
+            "stars": 810,
+            "velocity": 68
+          },
+          "stars": 810,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 810
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-30",
+      "description": "为无原生联网能力的模型提供免费网页与 X 检索桥接的插件，返回结构化 JSON 证据。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "liustack/modsearch",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/ab9306218f708742c310/",
+      "tags": [
+        "RAG 检索"
+      ],
+      "url": "https://github.com/liustack/modsearch",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-30T09:03:53+08:00",
+        "date": "2026-12-30",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "agent",
+            "claude",
+            "gpt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-30T09:03:53+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-28T18:23:04Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 311,
+            "created_at": "2026-02-22",
+            "label": "正常",
+            "level": "steady",
+            "stars": 1130,
+            "velocity": 4
+          },
+          "stars": 1130,
+          "verdict": "pass",
+          "verified_date": "2026-12-30"
+        },
+        "stars": 1130
+      }
     },
     {
       "category": "agentFrameworks",

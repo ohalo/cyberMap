@@ -55,6 +55,8 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="shinyobjectz/raea" title="shinyobjectz/raea" url="https://github.com/shinyobjectz/raea" htmlUrl="https://github.com/shinyobjectz/raea" description="用 React/TypeScript 描述视频、动态图形与 3D 场景，由 AI 智能体驱动并在本机 GPU 渲染的开源引擎。" />
+        <outline type="link" text="kevinzhow/mili-tts" title="kevinzhow/mili-tts" url="https://github.com/kevinzhow/mili-tts" htmlUrl="https://github.com/kevinzhow/mili-tts" description="纯 Rust 与 GGUF 实现的轻量中文神经语音合成器，可将文本转为 24 kHz 音频并在端侧运行。" />
         <outline type="link" text="SandAI-org/MAGI-2" title="SandAI-org/MAGI-2" url="https://github.com/SandAI-org/MAGI-2" htmlUrl="https://github.com/SandAI-org/MAGI-2" description="Sand.ai 开源音视频生成模型 MAGI-2 的推理代码，支持文生视频、首帧与参考生成。" />
         <outline type="link" text="facebookresearch/ActionMeshV2" title="facebookresearch/ActionMeshV2" url="https://github.com/facebookresearch/ActionMeshV2" htmlUrl="https://github.com/facebookresearch/ActionMeshV2" description="Meta 开源的视频驱动 3D 动作生成模型，从参考视频输出带动画的网格或 3D Gaussian 资产。" />
         <outline type="link" text="jamiepine/voicebox" title="jamiepine/voicebox" url="https://github.com/jamiepine/voicebox" htmlUrl="https://github.com/jamiepine/voicebox" description="开源本地 AI 语音工作室，支持声音克隆、语音听写与配音创作，可在 Mac 本地运行。" />
@@ -94,6 +96,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="manaflow-ai/cmux" title="manaflow-ai/cmux" url="https://github.com/manaflow-ai/cmux" htmlUrl="https://github.com/manaflow-ai/cmux" description="基于 Ghostty 的开源 macOS 终端，以纵向标签页与通知管理多个 AI 编程智能体会话。" />
         <outline type="link" text="Google Antigravity" title="Google Antigravity" url="https://antigravity.google/" htmlUrl="https://antigravity.google/" description="谷歌 Gemini 驱动的 AI 智能体开发与运行平台，提供桌面端、IDE、CLI 与 Python SDK。" />
         <outline type="link" text="anthropics/claude-code-action" title="anthropics/claude-code-action" url="https://github.com/anthropics/claude-code-action" htmlUrl="https://github.com/anthropics/claude-code-action" description="Anthropic 官方 GitHub Action，在仓库工作流中调用 Claude 自动回答代码问题、审查 PR 并实施变更。" />
         <outline type="link" text="agegr/pi-web" title="agegr/pi-web" url="https://github.com/agegr/pi-web" htmlUrl="https://github.com/agegr/pi-web" description="为 pi 编码智能体提供的 Web 界面，可通过浏览器会话驱动编程任务并查看执行过程。" />
@@ -172,6 +175,8 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="paperclipai/paperclip" title="paperclipai/paperclip" url="https://github.com/paperclipai/paperclip" htmlUrl="https://github.com/paperclipai/paperclip" description="用于在工作场景中统一管理与编排 AI 智能体的开源应用，支持多智能体任务分派与协同。" />
+        <outline type="link" text="AliSharjeell/BUADive" title="AliSharjeell/BUADive" url="https://github.com/AliSharjeell/BUADive" htmlUrl="https://github.com/AliSharjeell/BUADive" description="用 Rust 编写的桌面操作智能体，可边语音讲解边执行任务，并支持中途调整执行方向。" />
         <outline type="link" text="Embiody" title="Embiody" url="https://embiody.com/zh-cn/" htmlUrl="https://embiody.com/zh-cn/" description="枫树浏览器创始人推出的智能体专用浏览器，支持人机共用标签与 MCP 工具接入。" />
         <outline type="link" text="thisnick/agent-wechat" title="thisnick/agent-wechat" url="https://github.com/thisnick/agent-wechat" htmlUrl="https://github.com/thisnick/agent-wechat" description="开源微信客户端替代实现，让桌面端、命令行、HTTP API 与 AI 智能体共享后端。" />
         <outline type="link" text="the-open-agent/openagent" title="the-open-agent/openagent" url="https://github.com/casibase/casibase" htmlUrl="https://github.com/casibase/casibase" description="基于 LLM、RAG 与智能体循环的个人 AI 助手（原 casibase/casibase），支持电脑操作、浏览器与编码任务。" />
@@ -241,6 +246,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="voyager-so/physika" title="voyager-so/physika" url="https://github.com/voyager-so/physika" htmlUrl="https://github.com/voyager-so/physika" description="面向 AI 智能体的开源物理仿真引擎，从 Blender 起步，支持布料、刚体、流体与粒子等效果。" />
         <outline type="link" text="nomic-ai/gpt4all" title="nomic-ai/gpt4all" url="https://github.com/nomic-ai/gpt4all" htmlUrl="https://github.com/nomic-ai/gpt4all" description="开源本地大模型桌面运行工具，支持在普通设备上离线对话与推理，可商用。" />
         <outline type="link" text="Arize-ai/phoenix" title="Arize-ai/phoenix" url="https://github.com/Arize-ai/phoenix" htmlUrl="https://github.com/Arize-ai/phoenix" description="开源 AI 可观测性与评估平台，追踪智能体运行链路、评分并管理数据集与实验，支持本地自托管。" />
         <outline type="link" text="mlflow/mlflow" title="mlflow/mlflow" url="https://github.com/mlflow/mlflow" htmlUrl="https://github.com/mlflow/mlflow" description="开源 AI 工程平台，为智能体与大模型应用提供追踪、评估、监控和提示词管理。" />
@@ -279,6 +285,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="oy-ai/konyok" title="oy-ai/konyok" url="https://github.com/oy-ai/konyok" htmlUrl="https://github.com/oy-ai/konyok" description="面向 Apple Silicon Mac 的 Rust 本地 LLM 推理引擎，提供 OpenAI 兼容接口、GGUF 与连续批处理。" />
         <outline type="link" text="weave-os/router" title="weave-os/router" url="https://github.com/weave-os/router" htmlUrl="https://github.com/weave-os/router" description="面向智能体系统的模型路由代理，按请求在 50ms 内选模型并通过改 endpoint 降本。" />
         <outline type="link" text="deepseek-ai/3FS" title="deepseek-ai/3FS" url="https://github.com/deepseek-ai/3FS" htmlUrl="https://github.com/deepseek-ai/3FS" description="面向 AI 训练与推理负载的高性能分布式文件系统，聚合 SSD 与网络带宽提供共享存储层。" />
         <outline type="link" text="antirez/ds4" title="antirez/ds4" url="https://github.com/antirez/ds4" htmlUrl="https://github.com/antirez/ds4" description="针对少数大型开源模型特化的本地推理引擎，支持 Metal、CUDA 与 ROCm 及 SSD 流式加载。" />
@@ -404,6 +411,9 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="andrew-babo/gflow4ai" title="andrew-babo/gflow4ai" url="https://github.com/andrew-babo/gflow4ai" htmlUrl="https://github.com/andrew-babo/gflow4ai" description="面向 Windows 的开源创作工作室，让 MCP/REST 智能体通过自有 Google Flow 账号生成图像与视频。" />
+        <outline type="link" text="nassim-arifette/mobile-runner" title="nassim-arifette/mobile-runner" url="https://github.com/nassim-arifette/mobile-runner" htmlUrl="https://github.com/nassim-arifette/mobile-runner" description="在本机并行运行 Android 与 iPhone 环境，供开发者或 AI 智能体跨端测试移动应用。" />
+        <outline type="link" text="liustack/modsearch" title="liustack/modsearch" url="https://github.com/liustack/modsearch" htmlUrl="https://github.com/liustack/modsearch" description="为无原生联网能力的模型提供免费网页与 X 检索桥接的插件，返回结构化 JSON 证据。" />
         <outline type="link" text="Panniantong/Agent-Reach" title="Panniantong/Agent-Reach" url="https://github.com/Panniantong/Agent-Reach" htmlUrl="https://github.com/Panniantong/Agent-Reach" description="面向 AI 智能体的互联网读取 CLI，统一多个国内外平台与网页的检索和阅读。" />
         <outline type="link" text="rahilp/second-brain-cloudflare" title="rahilp/second-brain-cloudflare" url="https://github.com/rahilp/second-brain-cloudflare" htmlUrl="https://github.com/rahilp/second-brain-cloudflare" description="基于 Cloudflare 自托管的共享 AI 记忆层，通过 MCP 供 Claude、Cursor 等客户端读写召回。" />
         <outline type="link" text="EschatiaLabs/localdive" title="EschatiaLabs/localdive" url="https://github.com/EschatiaLabs/localdive" htmlUrl="https://github.com/EschatiaLabs/localdive" description="全本地开源语音桌面智能体，用本地模型听懂指令并操作鼠标键盘，也可作为 MCP 工具。" />
