@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>27 个本地模型实测：最强量化版只差 API 1.6 分 · cyberMap 技术文章</title>
+<meta name="description" content="27 个本地与 API 模型在 DeepSWE 与 Terminal-Bench 上实测：1bit 量化 82.1 分逼近 API 83.7，附按内存选型表。">
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="/favicon.ico">
+<link rel="canonical" href="https://cybermap.halo26812.eu.org/posts/37-local-llm-leaderboard/">
+<style>@font-face{font-family:"CM Orbitron";src:url("/fonts/cm-orbitron-latin.woff2") format("woff2");font-weight:400 900;font-display:swap}@font-face{font-family:"CM Chakra";src:url("/fonts/cm-chakra-600-latin.woff2") format("woff2");font-weight:600;font-display:swap}@font-face{font-family:"CM Mono";src:url("/fonts/cm-jetbrains-latin.woff2") format("woff2");font-weight:400 700;font-display:swap}</style>
+<script>try{if(document.cookie.split('; ').indexOf('night=1')>=0)document.documentElement.classList.add('night')}catch(e){}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+ --bg:#f4f7fc;--surface:rgba(255,255,255,.86);--solid:#fff;
+ --border:rgba(15,23,42,.09);--border2:rgba(15,23,42,.15);
+ --text:#1b2436;--soft:#45526b;--muted:#6b7790;
+ --accent:#4f46e5;--accent2:#06b6d4;--chip:rgba(79,70,229,.09);
+ --mono:ui-monospace,"SFMono-Regular",monospace;
+ --glow-a:rgba(56,189,248,.20);--glow-b:rgba(167,139,250,.18);
+ --shadow:0 4px 18px rgba(19,32,62,.055);
+}
+body.night{
+ --bg:#05070b;--surface:rgba(11,18,27,.82);--solid:#0b121b;
+ --border:rgba(18,48,63,.9);--border2:#12303f;
+ --text:#e6f5ff;--soft:#b7c9df;--muted:#8ba0bd;
+ --accent:#00e5ff;--accent2:#ff2ea6;--chip:rgba(0,229,255,.12);
+ --mono:"CM Mono","JetBrains Mono",monospace;
+ --glow-a:rgba(0,229,255,.13);--glow-b:rgba(255,46,166,.11);
+ --shadow:0 8px 28px rgba(0,0,0,.45);
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+ color:var(--text);background:var(--bg);
+ background-image:radial-gradient(900px 600px at 8% -8%,var(--glow-a),transparent 62%),
+ radial-gradient(800px 560px at 96% 4%,var(--glow-b),transparent 60%);
+ background-attachment:fixed;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;
+ padding:12px clamp(16px,4vw,40px);background:var(--surface);
+ border-bottom:1px solid var(--border);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top .brand{font-weight:600;font-size:15px}
+.top .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:9px;
+ border:1px solid var(--border2);background:var(--solid);font-size:13px;color:var(--soft);cursor:pointer}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.hero{padding:56px 0 26px}
+.hero h1{margin:0 0 12px;font-size:30px;font-weight:600;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-size:15px;max-width:860px}
+.tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--chip);
+ color:var(--accent);font-size:12px;margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 30px}
+.stat{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:14px 16px}
+.stat b{display:block;font-size:23px;line-height:1.2;color:var(--accent)}
+.stat span{font-size:12px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.fchip{padding:6px 14px;border-radius:20px;border:1px solid var(--border2);background:var(--solid);
+ font-size:12px;color:var(--soft);cursor:pointer;transition:.15s}
+.fchip:hover,.fchip.on{color:var(--accent);border-color:var(--accent);background:var(--chip)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--border);border-radius:14px;background:var(--surface);box-shadow:var(--shadow);
+ padding:20px 22px;min-width:0;display:flex;flex-direction:column;transition:.18s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card .cat{font-family:var(--mono);font-size:10.5px;color:var(--accent2);letter-spacing:.08em}
+.card h2{font-size:17px;line-height:1.45;margin:8px 0 10px;font-weight:600}
+.card h2 a:hover{color:var(--accent)}
+.card .sum{font-size:13px;color:var(--soft);line-height:1.7;flex:1;
+ display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;
+ font-size:11px;color:var(--muted);font-family:var(--mono)}
+.card .tagx{padding:2px 8px;border:1px solid var(--border2);border-radius:10px}
+section.panel{border:1px solid var(--border);border-radius:14px;background:var(--surface);
+ box-shadow:var(--shadow);padding:22px 24px;margin:0 0 22px}
+.article{max-width:820px}
+.article h1{font-size:29px;line-height:1.35;margin:0 0 14px;font-weight:600;letter-spacing:-.02em}
+.article .lead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--muted);
+ font-size:12px;font-family:var(--mono);padding-bottom:18px;border-bottom:1px solid var(--border);margin-bottom:8px}
+.article .lead .tagx{padding:3px 10px;border:1px solid var(--border2);border-radius:12px}
+.article .body{font-size:15px;line-height:1.85;color:var(--soft)}
+.article .body h2{font-size:21px;color:var(--text);margin:34px 0 12px;font-weight:600;
+ padding-left:12px;border-left:3px solid var(--accent)}
+.article .body h3{font-size:17px;color:var(--text);margin:24px 0 10px;font-weight:600}
+.article .body p{margin:0 0 16px}
+.article .body strong{color:var(--text)}
+.article .body blockquote{margin:16px 0;padding:12px 18px;border-left:3px solid var(--accent2);
+ background:var(--chip);border-radius:0 8px 8px 0;font-size:13px;color:var(--soft)}
+.article .body code{font-family:var(--mono);font-size:12.5px;background:var(--chip);
+ padding:2px 6px;border-radius:4px;color:var(--accent)}
+.article .body pre{background:#070d16;border:1px solid var(--border2);border-radius:8px;
+ padding:16px;overflow:auto;margin:18px 0}
+.article .body pre code{background:none;padding:0;color:#b7c9df;line-height:1.6;font-size:12px}
+.article .body ul,.article .body ol{margin:0 0 16px;padding-left:24px}
+.article .body li{margin:6px 0}
+.article .body hr{border:0;border-top:1px solid var(--border);margin:28px 0}
+.article .body .tbl{overflow:auto;margin:18px 0}
+.article .body table{width:100%;border-collapse:collapse;font-size:13px;min-width:440px}
+.article .body th,.article .body td{padding:9px 12px;border:1px solid var(--border2);text-align:left}
+.article .body th{background:var(--chip);color:var(--accent);font-family:var(--mono);font-size:12px}
+.article .body a{color:var(--accent);text-decoration:underline;word-break:break-all}
+.crumb{font-size:12px;color:var(--muted);margin-bottom:18px;font-family:var(--mono)}
+.crumb a:hover{color:var(--accent)}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.pager a{flex:1;min-width:220px;padding:14px 18px;border:1px solid var(--border2);border-radius:10px;
+ background:var(--solid);font-size:13px;color:var(--soft)}
+.pager a:hover{border-color:var(--accent);color:var(--accent)}
+.pager .nx{text-align:right}
+.cta{margin-top:26px;padding:18px 20px;border:1px solid var(--border);border-radius:10px;
+ background:var(--chip);font-size:13px;color:var(--soft);line-height:1.8}
+.cta a{color:var(--accent);text-decoration:underline}
+.foot{color:var(--muted);font-size:12px;border-top:1px solid var(--border);margin-top:34px;padding:26px 0 50px}
+.empty{padding:22px;text-align:center;color:var(--muted);font-size:13px;border:1px dashed var(--border2);border-radius:10px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}
+ .article .body{font-size:14px}.pager a{min-width:100%}}
+/* ---- 设计稿 05 号板：技术文章赛博态（仅 body.night 生效，经典态零改动） ---- */
+.dy-ps-design-only{display:none!important}
+body.night .dy-ps-design-only{display:flex!important}
+body.night::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+ background:repeating-linear-gradient(0deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px);opacity:.42}
+body.night .top{top:28px;background:rgba(11,18,27,.9);border-bottom:1px solid #12303f}
+body.night .top .brand,body.night .top .spacer{display:none}
+body.night .top .brand.cm-u-brand{display:inline-flex!important}
+body.night .btn{border-radius:2px;border-color:#12303f;background:rgba(11,18,27,.86);
+ font-family:var(--mono);font-size:11px;letter-spacing:.05em}
+body.night .hero h1,.body.night .article h1{font-family:"CM Orbitron",sans-serif;font-weight:900;
+ font-size:clamp(28px,3.4vw,44px);letter-spacing:-.02em}
+body.night .stat,body.night section.panel,body.night .card{border-radius:3px;border-color:#12303f}
+body.night .stat b{font-family:"CM Orbitron",sans-serif;font-weight:900}
+body.night .card h2,body.night .article .body h2{font-family:"CM Chakra","Chakra Petch",sans-serif;font-weight:600}
+body.night .card .cat,body.night .card .meta,body.night .crumb,body.night .article .lead{font-family:"CM Mono",monospace}
+body.night .fchip{border-radius:2px;font-family:var(--mono)}
+body.night .article .body{border-left-color:#12303f}
+body.night .article .body th{font-family:"CM Mono",monospace}
+@media (prefers-reduced-motion:reduce){body.night::after{background:none}}
+</style><link rel="stylesheet" href="/css/cm-unified-header.css"><script src="/js/cm-unified-header.js"></script>
+</head>
+<body>
+<div class="cm-hudbar cm-design-only dy-ps-design-only cm-u-hud cm-u-only" id="dyPsHud"><span class="cm-hudbar-dot" aria-hidden="true"></span><span class="cm-hudbar-status">SYSTEM ONLINE</span><span class="cm-hudbar-version">CYBERMAP // NODE_CONSOLE v2.6.15</span><span class="cm-hudbar-metrics">SECTION 12 // ARTICLE · 量化对比 · 12 MIN · 2026-12-31</span><span class="cm-hudbar-clock">--:--:--</span><span class="cm-hudbar-tz">UTC+8</span></div>
+<header class="top navbar user-info-navbar cm-u-nav">
+<a class="brand cm-site-brand cm-design-only cm-u-brand cm-u-only" href="/" aria-label="cyberMap 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8 23 12v8l-7 4-7-4v-8z" fill="currentColor" opacity=".25"/></svg><b><i>cyber</i><em> MAP</em></b></a>
+<nav class="cm-site-links cm-design-only cm-u-links cm-u-only" aria-label="全站导航"><a href="/" class="">首页</a><a href="/daily/" class="">每日速递</a><a href="/weekly/" class="">周报</a><a href="/rank/" class="">插件榜</a><a href="/data/" class="">开放数据</a><a href="/recipes/" class="">配方库</a><a href="/compare/" class="">对比矩阵</a><a href="/picker/" class="">选型罗盘</a><a href="/timeline/" class="">采纳时间线</a><a href="/coverage/" class="">版图缺口雷达</a><a href="/constellation/" class="">AI 版图星图</a><a href="/uptime/" class="">可用性账本</a><a href="/posts/" class="is-active">技术文章</a><a href="/models/" class="">模型雷达</a><a href="/tools/" class="">自研工具</a><a href="/learn/" class="">学习中心</a><a href="/about/" class="">关于</a></nav>
+<div class="spacer"></div>
+<span class="cm-u-util">
+  <a class="btn" href="/posts/">全部文章</a>
+  <button class="btn" id="themeBtn" type="button">切换主题</button>
+</span>
+</header>
+<div class="wrap">
+<section class="article">
+<div class="crumb"><a href="/">首页</a> / <a href="/posts/">技术文章</a> / 量化对比 / 27 个本地模型实测：最强量化版只差 API 1.6 分</div>
+<h1>27 个本地模型实测：最强量化版只差 API 1.6 分</h1>
+<div class="lead"><span>2026-12-31</span><span>· 量化对比</span><span>· 12 min read</span><span class="tagx">本地大模型</span><span class="tagx">量化</span><span class="tagx">DeepSeek</span><span class="tagx">榜单实测</span><span class="tagx">HuggingFace</span></div>
+<div class="body">
+<p>（本文配图与图表见公众号原文；站内为纯文字版。）</p>
+<p>Hugging Face 上有个叫 <strong>Local LLM Leaderboard</strong> 的 Space（作者 OpenEvals），干了一件很「笨」也很稀缺的事：把同一模型的不同量化版本、不同推理引擎，连同 API 满血版，塞进同一套 agent 基准里真跑一遍，再按统一的「智能指数」排名。</p>
+<p>页面数据更新于 <strong>2026-12-31 09:04（GMT+8）</strong>。下面是我截的关键页面，以及把数据重新核对后的结论。</p>
+<h2>先说结论</h2>
+<ul><li><strong>第一是 API，本地量化版几乎打平。</strong> DeepSeek-V4.1-Flash FP8（API）83.7 分；本地 llama.cpp 跑的 UD-IQ1_S、UD-Q2_K_XL 都是 82.1 分。按作者的配对检验，前 3 名统计上<strong>打平</strong>（第 1 与第 2 的差值 95% 区间为 −2.76 ~ +6.03）。</li><li><strong>最划算的是 NemoChonk-Nano-95B-A7B UD-Q4_K_XL</strong>：77.3 分，统一内存 56.7GB，文件 53.4GB。</li><li><strong>内存效率冠军是 Muse Glimmer 1.5 30B</strong>：13.4GB 文件、15.8GB 统一内存拿到 73.3 分，比 36.6GB 文件的 Qwen4-35B-A3B（63.6）高近 10 分。</li><li><strong>量化方案比位宽更重要</strong>：同为约 232GB 的 1bit 级文件，UD-IQ1_S 82.1 分，GSQ-RCO IQ1_M 73.7 分，差 8.4 分。</li><li><strong>本地不等于便宜</strong>：按 H200 每小时 5 美元折算，DeepSeek 本地量化版每题 2.76 美元、耗时 66.7 分钟；API 版每题 0.94 美元、4.2 分钟。</li></ul>
+<h2>它测的是什么</h2>
+<p>一句话：<strong>你下载到的那份文件，才是它测的东西。</strong>（页面原话：The artifact you download is what we test.）</p>
+<ul><li><strong>两个基准各占 50%</strong>：DeepSWE（113 题，真实开源仓库里修 bug、实现功能，隐藏测试判分，agent 无网）+ Terminal-Bench 2.1（88 题，Linux 终端里的真实任务）。</li><li><strong>同一套 agent</strong>：Pi 1.10.0，262,144 token 上下文，任务时限放宽到 2.5 倍，采样按各模型卡的推荐。</li><li><strong>推理强度拉满</strong>：每个模型用官方支持的最高档（DeepSeek、NemoChonk 是 max；Qwen4、Muse、Qwen3.8 是 xhigh；Hy4.1 是 high）。</li><li><strong>每题 1~3 次尝试</strong>取平均；超时、超上下文、超输出都算失败（0 分）；基础设施故障重跑一次。</li><li><strong>只测 agent 能力</strong>：写代码、用终端干活；聊天、写作、多模态不在里面。</li></ul>
+<p>指数 = 0.5 × DeepSWE 通过率 + 0.5 × Terminal-Bench 2.1 得分。</p>
+<h2>前 10 名</h2>
+<div class="tbl"><table><thead><tr><th>排名</th><th>模型（量化）</th><th>文件</th><th>统一内存</th><th>指数</th></tr></thead><tbody><tr><td>1</td><td>DeepSeek-V4.1-Flash FP8（API）</td><td>—</td><td>—</td><td>83.7</td></tr><tr><td>2</td><td>DeepSeek-V4.1-Flash UD-IQ1_S</td><td>233.0GB</td><td>124.2GB</td><td>82.1</td></tr><tr><td>3</td><td>DeepSeek-V4.1-Flash UD-Q2_K_XL</td><td>334.8GB</td><td>201.3GB</td><td>82.1</td></tr><tr><td>4</td><td>Mistral 5 Flash Preview（API）</td><td>—</td><td>—</td><td>80.5</td></tr><tr><td>5</td><td>NemoChonk-95B-A7B UD-Q4_K_XL</td><td>53.4GB</td><td>56.7GB</td><td>77.3</td></tr><tr><td>6</td><td>NemoChonk-95B-A7B GSQ-RCO IQ2_XXS</td><td>28.1GB</td><td>30.7GB</td><td>74.5</td></tr><tr><td>7</td><td>DeepSeek-V4.1-Flash GSQ-RCO IQ1_M</td><td>231.6GB</td><td>123.0GB</td><td>73.7</td></tr><tr><td>8</td><td>Muse Glimmer 1.5 30B GSQ-RCO IQ3_S</td><td>13.4GB</td><td>15.8GB</td><td>73.3</td></tr><tr><td>9</td><td>Muse Glimmer 1.5 30B Ora 2.5bpw</td><td>8.9GB</td><td>13.5GB</td><td>73.1</td></tr><tr><td>10</td><td>Muse Glimmer 1.5 30B NVFP4（vLLM）</td><td>—</td><td>—</td><td>73.0</td></tr></tbody></table></div>
+<p>表中除标注 API / vLLM 的行外均为 llama.cpp；NemoChonk-Nano-95B-A7B、Muse-Glimmer-1.5-30B 的全名在表格里做了缩写。「统一内存」是运行所需的最低统一内存，口径为 <strong>262k 上下文、embedding 与 n-gram 表放 SSD</strong>；API 与 vLLM 行页面不给出该值，记为 —。文件是 GGUF 体积。注意页面上的 DeepSWE、Terminal-Bench 分数列只展示<strong>第一次尝试</strong>的结果，而指数取最多 3 次尝试的平均值，所以两列直接相加不一定等于指数。</p>
+<h2>三个值得记住的规律</h2>
+<h3>一、1bit 量化，摸到了 API 的天花板</h3>
+<p>DeepSeek-V4.1-Flash 的 UD-IQ1_S 是个 233GB 的 1bit 级量化文件，跑出 82.1 分，离 API 的 83.7 只差 1.6 分。页面用配对 bootstrap 检验两两差距，结论是 <strong>tied（打平）</strong>：差值 1.49，95% 区间 −2.76 ~ +6.03。第 1 名真正显著甩开的第一个对手其实是第 4 名 Mistral 5 Flash Preview（80.5）；第 2 名从第 5 名 NemoChonk（77.3）起才算真正领先。</p>
+<p>但也别只看分数：本地跑这份 1bit DeepSeek 用的是双 H200，35.7 token/s，每题 66.7 分钟；API 是 778.8 token/s，每题 4.2 分钟。</p>
+<h3>二、同一个体积，量化方案差 8 分</h3>
+<ul><li>DeepSeek UD-IQ1_S：233.0GB，82.1 分</li><li>DeepSeek GSQ-RCO IQ1_M：231.6GB，73.7 分</li></ul>
+<p>体积几乎一样，分差 8.4 分。<strong>谁做的量化、用什么方法，比「几 bit」这个数字更能决定结果。</strong></p>
+<p>再看向下压的代价（同模型内部对比）：</p>
+<div class="tbl"><table><thead><tr><th>模型</th><th>量化</th><th>文件</th><th>统一内存</th><th>指数</th></tr></thead><tbody><tr><td>NemoChonk-95B-A7B</td><td>Q4_K_XL</td><td>53.4GB</td><td>56.7GB</td><td>77.3</td></tr><tr><td>NemoChonk-95B-A7B</td><td>IQ2_XXS</td><td>28.1GB</td><td>30.7GB</td><td>74.5</td></tr><tr><td>Qwen4-35B-A3B</td><td>Q4_K_XL</td><td>36.6GB</td><td>32.9GB</td><td>63.6</td></tr><tr><td>Qwen4-35B-A3B</td><td>IQ3_S</td><td>29.9GB</td><td>26.3GB</td><td>61.8</td></tr><tr><td>Qwen4-35B-A3B</td><td>IQ2_XS</td><td>24.5GB</td><td>21.0GB</td><td>59.4</td></tr><tr><td>Muse Glimmer 1.5 30B</td><td>IQ3_S</td><td>13.4GB</td><td>15.8GB</td><td>73.3</td></tr><tr><td>Muse Glimmer 1.5 30B</td><td>Ora 2.5bpw</td><td>8.9GB</td><td>13.5GB</td><td>73.1</td></tr></tbody></table></div>
+<p>NemoChonk 体积砍掉 47%，只掉 2.8 分；Qwen4 体积砍掉三分之一，掉 4.2 分；Muse 从 13.4GB 压到 8.9GB（2.5bit），只掉 0.2 分。<strong>低比特量化的代价远比想象小，前提是选对量化方案。</strong></p>
+<h3>三、小模型赢了更大的模型</h3>
+<p>Muse Glimmer 1.5 30B（dense）用 15.8GB 统一内存拿 73.3 分；Qwen4-35B-A3B（MoE，激活 3B）要 32.9GB 才 63.6 分。参数多、激活少，不等于 agent 任务更强——<strong>架构、训练和量化的配合，比参数表上的数字更重要。</strong></p>
+<h2>按内存选：预算到分数的对照表</h2>
+<p>完整的两张散点图（指数 vs 显存、指数 vs 统一内存）见 Hugging Face 原页面与公众号原文。独显 PC 看显存，Mac 这类 CPU/GPU 共用内存池的机器看统一内存。</p>
+<p>把两张散点图翻译成一张可以直接照着买的表（口径同上：262k 上下文、表放 SSD、单请求）：</p>
+<div class="tbl"><table><thead><tr><th>统一内存下限</th><th>代表模型 · 量化</th><th>指数</th></tr></thead><tbody><tr><td>15.8GB</td><td>Muse Glimmer 1.5 30B · IQ3_S</td><td>73.3</td></tr><tr><td>30.7GB</td><td>NemoChonk-95B-A7B · IQ2_XXS</td><td>74.5</td></tr><tr><td>56.7GB</td><td>NemoChonk-95B-A7B · Q4_K_XL</td><td>77.3</td></tr><tr><td>124.2GB</td><td>DeepSeek-V4.1-Flash · IQ1_S</td><td>82.1</td></tr><tr><td>201.3GB</td><td>DeepSeek-V4.1-Flash · Q2_K_XL</td><td>82.1</td></tr></tbody></table></div>
+<p>几个实操提示：</p>
+<ul><li><strong>统一内存是模型和系统共用的</strong>，上表只是模型侧下限，选机器要再给系统和其他应用留余量。15.8GB 的模型建议 24GB 起步；56.7GB 建议 64GB 起步但会很紧，宽裕些选 96GB；124.2GB 的 IQ1_S 在 128GB 机器上装不下系统开销，直接看 192GB / 256GB。</li><li><strong>256GB 统一内存的 Mac Studio（M3 Ultra）刚好卡在甜点</strong>：UD-IQ1_S（124.2GB）和 UD-Q2_K_XL（201.3GB）都装得下，前者还剩约 130GB，后者剩约 50GB。</li><li><strong>「表放 SSD」是页面默认口径</strong>。如果表放内存，DeepSeek IQ1_S 的统一内存需求会从 124.2GB 涨到 235.4GB。上下文短于 262k 时，KV cache 也会小很多。</li><li>榜上的速度是在 H200 / RTX PRO 6000 上测的，<strong>不代表 Mac 的实际速度</strong>；而且「表放 SSD」这种省内存模式的运行速度，作者没有测。</li></ul>
+<h2>速度与成本：本地赢在哪、输在哪</h2>
+<ul><li><strong>API 快得多</strong>：DeepSeek API 778.8 tok/s，本地 UD-IQ1_S 35.7 tok/s（双 H200），差 20 倍以上；Qwen4 API 290.3 tok/s，本地 Q4_K_XL 72.5 tok/s。</li><li><strong>本地每题的 GPU 成本按 5 美元/小时折算</strong>：DeepSeek 本地 2.76 美元 vs API 0.94 美元；Qwen4 本地 0.63 美元 vs API 0.08 美元。最便宜的本地选手是 Muse Glimmer 1.5 IQ3_S（0.38 美元/题），其次是 Qwen4 NVFP4（0.39 美元/题）。</li><li>结论：<strong>纯看成本和速度，API 完胜</strong>。本地的理由是隐私、离线、可自由改、不被限流。值不值，取决于你的数据能不能出门。</li></ul>
+<h2>为什么这份榜值得信</h2>
+<ul><li><strong>数据可核对</strong>：index.json、results.json、speed.json、tb21.json、tb41.json、ple.json、ties.json 都能直接下载，图表背后的分数、区间和 run 列表全公开。</li><li><strong>失败不隐藏</strong>：超时、超上下文、超输出算 0 分；基础设施故障重跑一次并单独标注；还没跑完 Pi 复测的 run 标成 prov.（临时）。</li><li><strong>统计而不是拍脑袋</strong>：每个分数带 95% 区间，相邻名次用配对 bootstrap 判断「是否真的领先」；两个量化如果统计上打平，只展示更小的那个。</li><li><strong>明确写清不可比对象</strong>：官方 DeepSWE 榜用 mini-swe-agent，模型卡分数也不是这套 harness，不能直接对照。</li><li><strong>基础设施可复现</strong>：代码开源在 GitHub（harbor-hf-jobs），全部跑在 Hugging Face Jobs 上，评测在 Harbor 沙箱里执行。</li></ul>
+<h2>它测不到什么</h2>
+<ul><li>只有 agentic coding 与终端任务，<strong>不代表中文写作、聊天体验或多模态能力</strong>。</li><li>27 个 run、13 个基座模型（其中 5 行是 API 参考），是一份当前样本，不是全集；部分微调版（如 ThinkingCap、Swift）按规则被折叠隐藏。</li><li>推理强度按官方最高档，日常低 effort 的体感和成本会不一样。</li><li>速度取自数据中心 GPU（通常并发 4 个请求），不是你的机器。</li><li>v0.2 仍是 preview：权重、基准和尝试次数在 v1.0 前都可能调整。PLE、Terminal-Bench 4.1、AutomationBench 只是页面上的附加榜单，<strong>不计入指数</strong>。</li></ul>
+<h2>最后</h2>
+<p>这份榜最值钱的地方不是「第一名是谁」，而是它把<strong>量化掉多少分、省多少内存、慢多少、贵多少</strong>放进了同一张表。想上本地大模型，先确定内存预算，再看统一内存那张图，基本不会选错。</p>
+<p>原页面：huggingface.co/spaces/OpenEvals/local-llm-leaderboard</p>
+</div>
+<div class="pager"><a href="/posts/36-mps-video-pitfalls/">← 上一篇：Mac Studio 做 AI 视频：全程无报错，画面却是噪声</a><span></span></div>
+<div class="cta">这篇实测的完整数据与配置模板、以及每天新收录的 AI 项目与验证回执，都在 cyberMap：<a href="/daily/">每日速递</a> · <a href="/data/">开放数据</a> · <a href="/learn/">学习中心</a></div>
+</section>
+<section class="foot">技术文章为原创实测，结论与数据可复算；与每日速递的收录流水、开放数据的结构化目录彼此独立。</section>
+</div>
+<script>
+(function(){
+  function isNight(){return document.cookie.split('; ').indexOf('night=1')>=0}
+  function apply(){document.body.classList.toggle('night',isNight())}
+  apply();
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    document.cookie='night='+(isNight()?'0':'1')+';path=/;max-age=31536000';apply();
+  });
+})();
+</script>
+</body>
+</html>
