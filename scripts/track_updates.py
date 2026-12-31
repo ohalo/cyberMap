@@ -76,6 +76,55 @@ DEFAULT_RESERVE = 6         # X-RateLimit-Remaining 低于此值即停手
 RECENT_DAYS = 7             # 雷达展示最近 N 天的变更
 MAX_RECENT = 40             # 雷达最多展示的变更条数
 MAX_CHANGES_PER_REPO = 6    # 每仓库保留的最近变更条数
+QUOTA_STATE = Path.home() / ".workbuddy/skills/cybermap-daily/state/reports/api-quota.json"
+QUOTA_ANON = {"limit": 60, "discover": 4, "verify": 30, "reserve_for_updates": 20}
+QUOTA_AUTH = {"limit": 5000, "discover": 30, "verify": 600, "reserve_for_updates": 200}
+
+
+def gh_token() -> str:
+    """与 cybermap.py 同源：环境变量 CYBERMAP_GH_TOKEN 或 ~/.workbuddy/secrets/github.json。"""
+    tok = os.environ.get("CYBERMAP_GH_TOKEN") or ""
+    if not tok:
+        cred = Path.home() / ".workbuddy/secrets/github.json"
+        if cred.is_file():
+            try:
+                tok = str(json.loads(cred.read_text(encoding="utf-8")).get("token") or "")
+            except (OSError, json.JSONDecodeError):
+                tok = ""
+    return tok
+
+
+def load_quota() -> dict:
+    """读主 CLI 落盘的轻量配额状态；跨重置窗口或文件缺失时退回当前凭据档位。"""
+    cfg = QUOTA_AUTH if gh_token() else QUOTA_ANON
+    st = {"schema": 1, "mode": "token" if gh_token() else "anonymous",
+          "limit": cfg["limit"], "budget": {k: cfg[k] for k in ("discover", "verify", "reserve_for_updates")},
+          "remaining": None, "reset_at": None,
+          "usage": {"discover": 0, "verify": 0, "updates": 0}}
+    if not QUOTA_STATE.is_file():
+        return st
+    try:
+        raw = json.loads(QUOTA_STATE.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return st
+    if not isinstance(raw, dict) or raw.get("schema") != 1:
+        return st
+    st.update({k: raw[k] for k in ("remaining", "reset_at", "usage") if k in raw})
+    st["budget"] = {k: cfg[k] for k in ("discover", "verify", "reserve_for_updates")}
+    return st
+
+
+def save_quota(st: dict) -> None:
+    """把本次雷达实际观测到的剩余配额回写轻量状态（原子写入，不改产物）。"""
+    try:
+        QUOTA_STATE.parent.mkdir(parents=True, exist_ok=True)
+        st["updated_at"] = datetime.now(CST).isoformat(timespec="seconds")
+        tmp = QUOTA_STATE.with_name(QUOTA_STATE.name + ".tmp")
+        tmp.write_text(json.dumps(st, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+                       encoding="utf-8")
+        os.replace(tmp, QUOTA_STATE)
+    except OSError:
+        pass  # 状态落盘失败不阻断采集
 
 
 def github_slug(url: str) -> str | None:
@@ -151,7 +200,7 @@ def is_same_day(prev_payload: dict, now: datetime) -> bool:
 
 
 def probe_one(site: dict, prev: dict, state: dict, lock: threading.Lock,
-              max_fresh: int, reserve: int, timeout: int) -> tuple[str, dict | None, str]:
+              max_fresh: int, reserve: int, timeout: int, token: str = "") -> tuple[str, dict | None, str]:
     """采集单仓库。返回 (key, 新快照 or None, 结果标记)。"""
     slug = site["slug"]
     key = site["key"]
@@ -172,6 +221,8 @@ def probe_one(site: dict, prev: dict, state: dict, lock: threading.Lock,
     session.trust_env = False  # 绕开本机 7890 死代理，直连 api.github.com
     headers = {"Accept": "application/vnd.github+json", "User-Agent": UA,
                "X-GitHub-Api-Version": "2022-11-28"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
     if not is_fresh:
         headers["If-None-Match"] = prev_etag
 
@@ -182,6 +233,15 @@ def probe_one(site: dict, prev: dict, state: dict, lock: threading.Lock,
             if rem is not None and rem.isdigit():
                 state["remaining"] = (min(state["remaining"], int(rem))
                                       if state["remaining"] is not None else int(rem))
+            lim = r.headers.get("X-RateLimit-Limit")
+            if lim is not None and lim.isdigit():
+                state["limit"] = int(lim)
+            rst = r.headers.get("X-RateLimit-Reset")
+            if rst is not None and rst.isdigit():
+                state["reset_at"] = int(rst)
+            # 304 与 403/429 不计 primary 配额；200/404 计入本阶段开销。
+            if r.status_code not in (304, 403, 429):
+                state["used"] = state.get("used", 0) + 1
         today = datetime.now(CST).date().isoformat()
 
         if r.status_code == 304:
@@ -333,14 +393,23 @@ def main() -> int:
     if prev_payload.get("load_error"):
         warnings.append(f"旧快照读取失败，将重建基线：{prev_payload['load_error']}")
 
-    state = {"stop": False, "fresh_used": 0, "remaining": None}
+    quota = load_quota()
+    token = gh_token()
+    now_ts = int(datetime.now(timezone.utc).timestamp())
+    same_window = (isinstance(quota.get("reset_at"), int)
+                   and quota["reset_at"] > now_ts
+                   and quota.get("remaining") is not None)
+    init_remaining = quota["remaining"] if same_window else None
+    state = {"stop": False, "fresh_used": 0, "remaining": init_remaining,
+             "limit": quota["limit"], "reset_at": quota.get("reset_at") if same_window else None,
+             "used": 0}
     lock = threading.Lock()
     results: dict[str, dict] = {}
     counts: dict[str, int] = {}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(probe_one, s, prev_repos.get(s["key"]), state, lock,
-                               args.max_fresh, args.reserve, args.timeout): s for s in repos}
+                               args.max_fresh, args.reserve, args.timeout, token): s for s in repos}
         for fut in concurrent.futures.as_completed(futures):
             site = futures[fut]
             try:
@@ -367,6 +436,23 @@ def main() -> int:
 
     tracked = sum(1 for s in results.values() if s.get("etag"))
     changed = counts.get("changed", 0)
+    pending = counts.get("fresh_cap", 0) + counts.get("rate_low", 0) + counts.get("stopped", 0)
+    budget = quota["budget"]
+    daily_cap = max(1, budget["reserve_for_updates"] - args.reserve) if quota["mode"] == "anonymous" else args.max_fresh
+    quota_info = {
+        "mode": quota["mode"],
+        "limit": state.get("limit") or quota["limit"],
+        "budget": budget,
+        "remaining_before": init_remaining,
+        "remaining": state["remaining"],
+        "updates_used": state["used"],
+        "earlier_usage": quota.get("usage") or {},
+        "pending": pending,
+        "eta_days": (pending + daily_cap - 1) // daily_cap if pending and quota["mode"] == "anonymous" else None,
+        "note": ("匿名配额按阶段预算保护：发现≤{discover} · 验证≤{verify} · 为雷达保留≥{reserve_for_updates}"
+                 if quota["mode"] == "anonymous" else "已配置 GitHub Token，5000 次/小时").format(
+                     **{k: budget[k] for k in ("discover", "verify", "reserve_for_updates")}),
+    }
     summary = {
         "total_repos": len(repos),
         "tracked": tracked,
@@ -378,9 +464,19 @@ def main() -> int:
         "star_gains": sum(1 for s in results.values() for c in s.get("changes", [])
                           if c.get("kind") == "star" and c.get("date") == now.date().isoformat()),
         "baseline_added": counts.get("baseline", 0),
-        "pending": counts.get("fresh_cap", 0) + counts.get("rate_low", 0) + counts.get("stopped", 0),
+        "pending": pending,
         "rate_remaining": state["remaining"],
+        "quota": quota_info,
     }
+    # 回写轻量配额状态给下一次 discover/verify 的预算闸门使用
+    quota["usage"]["updates"] = state["used"]
+    if state["remaining"] is not None:
+        quota["remaining"] = state["remaining"]
+    if state.get("reset_at") is not None:
+        quota["reset_at"] = state["reset_at"]
+    if state.get("limit"):
+        quota["limit"] = state["limit"]
+    save_quota(quota)
     payload = {
         "schema": 1,
         "generated_at": now.isoformat(timespec="seconds"),

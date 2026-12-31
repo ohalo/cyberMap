@@ -554,6 +554,8 @@ body.night .dy-tagbtn.active{color:#0b1020}
   background:var(--dy-icon-bg);font-size:11.5px;color:var(--dy-muted);line-height:1.6
 }
 .dy-watch-note{margin-top:10px;font-size:11px;color:var(--dy-muted);line-height:1.6}
+.dy-quota-note{display:inline-block;margin:6px 8px 0 0;padding:3px 8px;
+  border:1px dashed var(--dy-border);border-radius:6px;font-size:10.5px;color:var(--dy-accent)}
 /* 项目动态速递：可排序的变更流（复用雷达 recent 数据） */
 .dy-changes{margin:14px 0 4px;padding:14px 18px;border-radius:14px;
   border:1px solid var(--dy-border);background:var(--dy-surface);
@@ -842,6 +844,7 @@ body.night .dy-witem{border-radius:2px;padding:7px 9px}
 body.night .dy-witem:nth-child(n+4){display:none}
 body.night .dy-witem-name{max-width:180px;font-family:"CM Mono",monospace;font-size:10.5px}
 body.night .dy-watch-note{font-family:"CM Mono",monospace;font-size:10px}
+body.night .dy-quota-note{border-radius:2px;border:1px dashed #12303f;color:#00e5ff;font-size:9.5px}
 body.night .dy-day-head h2{font-family:"CM Chakra",sans-serif;font-size:20px;font-weight:900}
 body.night .dy-card{border-radius:2px;padding:12px}
 body.night .dy-card-name{display:inline-block;font-family:"CM Chakra",sans-serif}
@@ -1484,6 +1487,18 @@ def healthbar_html(health: dict) -> str:
     )
 
 
+def load_quota_state() -> dict:
+    """可选读取 skill state 的轻量 API 配额状态（零新增探测，缺失优雅降级）。"""
+    p = Path.home() / ".workbuddy/skills/cybermap-daily/state/reports/api-quota.json"
+    if not p.is_file():
+        return {}
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+        return d if isinstance(d, dict) else {}
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
 def watchbar_html(updates: dict) -> str:
     """页顶「上游变更雷达」：展示最近 7 天已收录 GitHub 项目的提交/star 动态。
 
@@ -1534,6 +1549,39 @@ def watchbar_html(updates: dict) -> str:
     pending = summary.get("pending") or 0
     note = (f'另有 {pending} 个项目因 GitHub 匿名 API 配额分批建立基线，将在后续每日收录中自动补齐。'
             if pending else '')
+    # 2026-12-31 配额预算诚实展示：优先搬运 updates.json.summary.quota，
+    # 若当日 updates 在调度上线前已采过，则退回复用 api-quota.json 真实响应头状态。
+    # 两者都是既有证据搬运，零新增探测。
+    quota = summary.get("quota") or {}
+    if not quota:
+        qs = load_quota_state()
+        if qs.get("budget"):
+            b = qs["budget"]
+            cap = max(1, int(b.get("reserve_for_updates", 20)) - 6)
+            quota = {"mode": qs.get("mode"), "limit": qs.get("limit"),
+                     "budget": b, "remaining": qs.get("remaining"), "pending": pending,
+                     "eta_days": (pending + cap - 1) // cap if pending and qs.get("mode") != "token" else None}
+    quota_html = ""
+    if quota:
+        budget = quota.get("budget") or {}
+        mode_cn = ("已配置 Token · 5000 次/小时" if quota.get("mode") == "token"
+                   else f"匿名 {quota.get('limit', 60)} 次/小时")
+        parts = [
+            f"API 预算：{mode_cn} · 发现 ≤{budget.get('discover', 4)} · "
+            f"验证 ≤{budget.get('verify', 30)} · 为雷达保留 ≥{budget.get('reserve_for_updates', 20)}"
+        ]
+        if quota.get("remaining") is not None:
+            rem_label = "采后剩余" if summary.get("quota") else "当前剩余"
+            parts.append(f"{rem_label} {quota['remaining']} 次")
+        if pending:
+            eta = quota.get("eta_days")
+            parts.append(f"待采 {pending} 个" + (f"（按保留预算约 {eta} 天收敛）" if eta else ""))
+        quota_html = (
+            f'<span class="dy-quota-note" id="dy-quota" '
+            f'data-quota-mode="{esc(str(quota.get("mode") or ""))}" '
+            f'data-quota-remaining="{esc(str(quota.get("remaining") if quota.get("remaining") is not None else ""))}" '
+            f'data-quota-pending="{pending}">{esc(" · ".join(parts))}</span>'
+        )
     return (
         '<section class="dy-watch" aria-label="上游变更雷达">'
         '<div class="dy-watch-head">'
@@ -1544,6 +1592,7 @@ def watchbar_html(updates: dict) -> str:
         f"{listing}"
         f'<div class="dy-watch-note">每天对比已收录 GitHub 项目的 pushed_at 与 stars，'
         f'只报确有变化的项；未变更的走 ETag 条件请求（不耗 API 配额）。{note}'
+        f'{quota_html}'
         '完整数据：<a href="/daily/updates.json" style="color:var(--dy-accent);font-weight:650">/daily/updates.json</a></div>'
         "</section>"
     )
@@ -2353,6 +2402,8 @@ def main() -> None:
         "watch_tracked": (updates.get("summary") or {}).get("tracked", 0),
         "watch_recent": len(updates.get("recent") or []),
         "watch_bar": bool((updates.get("summary") or {}).get("total_repos")),
+        "quota_note": bool((updates.get("summary") or {}).get("quota") or
+                           (load_quota_state().get("budget") and (updates.get("summary") or {}).get("pending") is not None)),
         "changes_feed": bool(updates.get("recent")),
         "pulse_repos": len(pulse.get("repos") or {}),
         "pulse_ranking": len(pulse.get("ranking") or []),
@@ -2417,6 +2468,8 @@ def main() -> None:
     if (updates.get("summary") or {}).get("total_repos"):
         if 'class="dy-watch"' not in html_text:
             fail("index.html 缺少上游变更雷达区块，未写入")
+    if summary.get("quota_note") and 'id="dy-quota"' not in html_text:
+        fail("index.html 缺少 API 配额预算展示，未写入")
     # 有具体变更明细时，项目动态速递区块必须渲染（含排序按钮与动态 RSS 入口）
     if updates.get("recent"):
         if 'class="dy-changes"' not in html_text or 'class="dy-sort-btn' not in html_text:
