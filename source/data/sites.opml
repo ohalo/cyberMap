@@ -55,6 +55,7 @@
         <outline type="link" text="Segment Anything | Meta AI" title="Segment Anything | Meta AI" url="https://segment-anything.com/" htmlUrl="https://segment-anything.com/" description="Segment Anything是一个强大的实例分割模型,它可以根据输入提示(如点或框)生成高质量的对象遮罩,并可以用于生成图像中的所有对象的遮罩。它在1100万个遮罩和1100万张图像的大型数据集上进行了训练,在各种分割任务上的零样本性能非常强。" />
       </outline>
       <outline text="视频与音频" title="视频与音频">
+        <outline type="link" text="OpenBMB/VoxCPM" title="OpenBMB/VoxCPM" url="https://github.com/OpenBMB/VoxCPM" htmlUrl="https://github.com/OpenBMB/VoxCPM" description="OpenBMB 开源的无分词器语音合成项目，支持多语言语音生成、创意音色设计与声音克隆。" />
         <outline type="link" text="shinyobjectz/raea" title="shinyobjectz/raea" url="https://github.com/shinyobjectz/raea" htmlUrl="https://github.com/shinyobjectz/raea" description="用 React/TypeScript 描述视频、动态图形与 3D 场景，由 AI 智能体驱动并在本机 GPU 渲染的开源引擎。" />
         <outline type="link" text="kevinzhow/mili-tts" title="kevinzhow/mili-tts" url="https://github.com/kevinzhow/mili-tts" htmlUrl="https://github.com/kevinzhow/mili-tts" description="纯 Rust 与 GGUF 实现的轻量中文神经语音合成器，可将文本转为 24 kHz 音频并在端侧运行。" />
         <outline type="link" text="SandAI-org/MAGI-2" title="SandAI-org/MAGI-2" url="https://github.com/SandAI-org/MAGI-2" htmlUrl="https://github.com/SandAI-org/MAGI-2" description="Sand.ai 开源音视频生成模型 MAGI-2 的推理代码，支持文生视频、首帧与参考生成。" />
@@ -96,6 +97,9 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="openvetta/open-vetta" title="openvetta/open-vetta" url="https://github.com/openvetta/open-vetta" htmlUrl="https://github.com/openvetta/open-vetta" description="本地优先、自带模型密钥的开源 AI 智能体，面向日常实际工作与编码任务。" />
+        <outline type="link" text="haydenschmitty/floorplan" title="haydenschmitty/floorplan" url="https://github.com/haydenschmitty/floorplan" htmlUrl="https://github.com/haydenschmitty/floorplan" description="由 Claude 或 Codex 绘制代码库交互式平面图的工具，用通俗语言呈现应用结构关系。" />
+        <outline type="link" text="EL4CTEO/fast-anything" title="EL4CTEO/fast-anything" url="https://github.com/EL4CTEO/fast-anything" htmlUrl="https://github.com/EL4CTEO/fast-anything" description="配合编码智能体剖析性能瓶颈、在隔离副本中验证优化并佐证提速效果的开源技能。" />
         <outline type="link" text="manaflow-ai/cmux" title="manaflow-ai/cmux" url="https://github.com/manaflow-ai/cmux" htmlUrl="https://github.com/manaflow-ai/cmux" description="基于 Ghostty 的开源 macOS 终端，以纵向标签页与通知管理多个 AI 编程智能体会话。" />
         <outline type="link" text="Google Antigravity" title="Google Antigravity" url="https://antigravity.google/" htmlUrl="https://antigravity.google/" description="谷歌 Gemini 驱动的 AI 智能体开发与运行平台，提供桌面端、IDE、CLI 与 Python SDK。" />
         <outline type="link" text="anthropics/claude-code-action" title="anthropics/claude-code-action" url="https://github.com/anthropics/claude-code-action" htmlUrl="https://github.com/anthropics/claude-code-action" description="Anthropic 官方 GitHub Action，在仓库工作流中调用 Claude 自动回答代码问题、审查 PR 并实施变更。" />
@@ -175,6 +179,8 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="DeadInternetStudios/100x-engineer-skill" title="DeadInternetStudios/100x-engineer-skill" url="https://github.com/DeadInternetStudios/100x-engineer-skill" htmlUrl="https://github.com/DeadInternetStudios/100x-engineer-skill" description="面向编码智能体的工程技能，把自然语言提示词转化为经形式化验证的生产级代码。" />
+        <outline type="link" text="phone-harness/phone-harness" title="phone-harness/phone-harness" url="https://github.com/phone-harness/phone-harness" htmlUrl="https://github.com/phone-harness/phone-harness" description="让 AI 智能体控制手机操作的开源工具，支持通过智能体执行移动端自动化任务。" />
         <outline type="link" text="paperclipai/paperclip" title="paperclipai/paperclip" url="https://github.com/paperclipai/paperclip" htmlUrl="https://github.com/paperclipai/paperclip" description="用于在工作场景中统一管理与编排 AI 智能体的开源应用，支持多智能体任务分派与协同。" />
         <outline type="link" text="AliSharjeell/BUADive" title="AliSharjeell/BUADive" url="https://github.com/AliSharjeell/BUADive" htmlUrl="https://github.com/AliSharjeell/BUADive" description="用 Rust 编写的桌面操作智能体，可边语音讲解边执行任务，并支持中途调整执行方向。" />
         <outline type="link" text="Embiody" title="Embiody" url="https://embiody.com/zh-cn/" htmlUrl="https://embiody.com/zh-cn/" description="枫树浏览器创始人推出的智能体专用浏览器，支持人机共用标签与 MCP 工具接入。" />
@@ -411,6 +417,10 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="goodnight000/api-anything" title="goodnight000/api-anything" url="https://github.com/goodnight000/api-anything" htmlUrl="https://github.com/goodnight000/api-anything" description="把任意网站转换为智能体可调用 API 的开源工具，可从站点前端学习并在页面变化时自愈。" />
+        <outline type="link" text="redhat-et/ripwire" title="redhat-et/ripwire" url="https://github.com/redhat-et/ripwire" htmlUrl="https://github.com/redhat-et/ripwire" description="面向编码智能体的零依赖 C++23 命令行与 MCP 服务，用低 token 成本检索大型代码库上下文。" />
+        <outline type="link" text="can1357/oh-my-pi" title="can1357/oh-my-pi" url="https://github.com/can1357/oh-my-pi" htmlUrl="https://github.com/can1357/oh-my-pi" description="Stencil Labs 开源的深度集成 IDE 编码智能体，围绕编辑器工作流组织代码协作。" />
+        <outline type="link" text="instruktlabs/kiln" title="instruktlabs/kiln" url="https://github.com/instruktlabs/kiln" htmlUrl="https://github.com/instruktlabs/kiln" description="本地 MCP 服务、命令行与 TypeScript 引擎，配合编码智能体生成和修改程序化 3D 素材。" />
         <outline type="link" text="andrew-babo/gflow4ai" title="andrew-babo/gflow4ai" url="https://github.com/andrew-babo/gflow4ai" htmlUrl="https://github.com/andrew-babo/gflow4ai" description="面向 Windows 的开源创作工作室，让 MCP/REST 智能体通过自有 Google Flow 账号生成图像与视频。" />
         <outline type="link" text="nassim-arifette/mobile-runner" title="nassim-arifette/mobile-runner" url="https://github.com/nassim-arifette/mobile-runner" htmlUrl="https://github.com/nassim-arifette/mobile-runner" description="在本机并行运行 Android 与 iPhone 环境，供开发者或 AI 智能体跨端测试移动应用。" />
         <outline type="link" text="liustack/modsearch" title="liustack/modsearch" url="https://github.com/liustack/modsearch" htmlUrl="https://github.com/liustack/modsearch" description="为无原生联网能力的模型提供免费网页与 X 检索桥接的插件，返回结构化 JSON 证据。" />

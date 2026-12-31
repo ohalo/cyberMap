@@ -1,15 +1,155 @@
 {
-  "generated_at": "2026-12-30T09:06:49+08:00",
+  "generated_at": "2026-12-31T10:06:22+08:00",
   "note": "每天采集 pushed_at/stars 并与上次快照对比；304 条件请求不计配额；首次采集仅建立基线不报变更；配额不足的仓库留待次日。",
   "recent": [
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "cloudflare/kitesurf",
+      "pushed_at": "2026-12-30T18:47:52Z",
+      "star_delta": 295,
+      "stars": 3300,
+      "url": "https://github.com/cloudflare/kitesurf"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": false,
+      "name": "K-Dense-AI/scientific-agent-skills",
+      "pushed_at": "2026-12-28T09:16:40Z",
+      "star_delta": 200,
+      "stars": 62245,
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "PurpleDoubleD/locally-uncensored",
+      "pushed_at": "2026-12-31T00:47:37Z",
+      "star_delta": 136,
+      "stars": 10757,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "koala73/worldmonitor",
+      "pushed_at": "2026-12-30T20:04:26Z",
+      "star_delta": 124,
+      "stars": 96584,
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "google/skills",
+      "pushed_at": "2026-12-31T00:07:53Z",
+      "star_delta": 103,
+      "stars": 28014,
+      "url": "https://github.com/google/skills"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "mlflow/mlflow",
+      "pushed_at": "2026-12-31T01:34:45Z",
+      "star_delta": 55,
+      "stars": 30913,
+      "url": "https://github.com/mlflow/mlflow"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "NVIDIA/garak",
+      "pushed_at": "2026-12-30T22:33:17Z",
+      "star_delta": 49,
+      "stars": 13795,
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "voyager-so/physika",
+      "pushed_at": "2026-12-30T03:36:19Z",
+      "star_delta": 44,
+      "stars": 970,
+      "url": "https://github.com/voyager-so/physika"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "Arize-ai/phoenix",
+      "pushed_at": "2026-12-31T01:48:00Z",
+      "star_delta": 21,
+      "stars": 12895,
+      "url": "https://github.com/Arize-ai/phoenix"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "AienTech/dossier",
+      "pushed_at": "2026-12-29T16:28:25Z",
+      "star_delta": 20,
+      "stars": 6405,
+      "url": "https://github.com/AienTech/dossier"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "AmintaCCCP/GithubStarsManager",
+      "pushed_at": "2026-12-31T02:00:06Z",
+      "star_delta": 12,
+      "stars": 4128,
+      "url": "https://github.com/AmintaCCCP/GithubStarsManager"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": false,
+      "name": "luka0x12/Lyra",
+      "pushed_at": "2026-12-26T21:42:42Z",
+      "star_delta": 11,
+      "stars": 2105,
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": false,
+      "name": "sgaofen/humanizer-local-model",
+      "pushed_at": "2026-10-19T04:57:12Z",
+      "star_delta": 7,
+      "stars": 1390,
+      "url": "https://github.com/sgaofen/humanizer-local-model"
+    },
+    {
+      "category": "githubGPT",
+      "date": "2026-12-31",
+      "has_push": true,
+      "name": "open-compass/opencompass",
+      "pushed_at": "2026-12-30T11:22:24Z",
+      "star_delta": 6,
+      "stars": 7734,
+      "url": "https://github.com/open-compass/opencompass"
+    },
     {
       "category": "githubGPT",
       "date": "2026-12-30",
       "has_push": true,
       "name": "koala73/worldmonitor",
-      "pushed_at": "2026-12-29T18:03:24Z",
+      "pushed_at": "2026-12-30T20:04:26Z",
       "star_delta": 94,
-      "stars": 96460,
+      "stars": 96584,
       "url": "https://github.com/koala73/worldmonitor"
     },
     {
@@ -17,9 +157,9 @@
       "date": "2026-12-30",
       "has_push": true,
       "name": "NVIDIA/garak",
-      "pushed_at": "2026-12-29T21:33:18Z",
+      "pushed_at": "2026-12-30T22:33:17Z",
       "star_delta": 93,
-      "stars": 13746,
+      "stars": 13795,
       "url": "https://github.com/NVIDIA/garak"
     },
     {
@@ -27,9 +167,9 @@
       "date": "2026-12-30",
       "has_push": true,
       "name": "mlflow/mlflow",
-      "pushed_at": "2026-12-30T00:40:14Z",
+      "pushed_at": "2026-12-31T01:34:45Z",
       "star_delta": 91,
-      "stars": 30858,
+      "stars": 30913,
       "url": "https://github.com/mlflow/mlflow"
     },
     {
@@ -37,9 +177,9 @@
       "date": "2026-12-30",
       "has_push": true,
       "name": "Arize-ai/phoenix",
-      "pushed_at": "2026-12-30T00:50:25Z",
+      "pushed_at": "2026-12-31T01:48:00Z",
       "star_delta": 18,
-      "stars": 12874,
+      "stars": 12895,
       "url": "https://github.com/Arize-ai/phoenix"
     },
     {
@@ -57,9 +197,9 @@
       "date": "2026-12-29",
       "has_push": false,
       "name": "NVIDIA/garak",
-      "pushed_at": "2026-12-29T21:33:18Z",
+      "pushed_at": "2026-12-30T22:33:17Z",
       "star_delta": 156,
-      "stars": 13746,
+      "stars": 13795,
       "url": "https://github.com/NVIDIA/garak"
     },
     {
@@ -87,9 +227,9 @@
       "date": "2026-12-29",
       "has_push": true,
       "name": "mlflow/mlflow",
-      "pushed_at": "2026-12-30T00:40:14Z",
+      "pushed_at": "2026-12-31T01:34:45Z",
       "star_delta": 129,
-      "stars": 30858,
+      "stars": 30913,
       "url": "https://github.com/mlflow/mlflow"
     },
     {
@@ -99,7 +239,7 @@
       "name": "K-Dense-AI/scientific-agent-skills",
       "pushed_at": "2026-12-28T09:16:40Z",
       "star_delta": 119,
-      "stars": 62045,
+      "stars": 62245,
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
     },
     {
@@ -127,9 +267,9 @@
       "date": "2026-12-29",
       "has_push": true,
       "name": "google/skills",
-      "pushed_at": "2026-12-28T21:49:08Z",
+      "pushed_at": "2026-12-31T00:07:53Z",
       "star_delta": 95,
-      "stars": 27911,
+      "stars": 28014,
       "url": "https://github.com/google/skills"
     },
     {
@@ -147,9 +287,9 @@
       "date": "2026-12-29",
       "has_push": true,
       "name": "koala73/worldmonitor",
-      "pushed_at": "2026-12-29T18:03:24Z",
+      "pushed_at": "2026-12-30T20:04:26Z",
       "star_delta": 80,
-      "stars": 96460,
+      "stars": 96584,
       "url": "https://github.com/koala73/worldmonitor"
     },
     {
@@ -157,9 +297,9 @@
       "date": "2026-12-29",
       "has_push": true,
       "name": "PurpleDoubleD/locally-uncensored",
-      "pushed_at": "2026-12-28T19:30:45Z",
+      "pushed_at": "2026-12-31T00:47:37Z",
       "star_delta": 63,
-      "stars": 10621,
+      "stars": 10757,
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
     },
     {
@@ -217,9 +357,9 @@
       "date": "2026-12-29",
       "has_push": true,
       "name": "Arize-ai/phoenix",
-      "pushed_at": "2026-12-30T00:50:25Z",
+      "pushed_at": "2026-12-31T01:48:00Z",
       "star_delta": 24,
-      "stars": 12874,
+      "stars": 12895,
       "url": "https://github.com/Arize-ai/phoenix"
     },
     {
@@ -237,9 +377,9 @@
       "date": "2026-12-29",
       "has_push": false,
       "name": "AienTech/dossier",
-      "pushed_at": "2026-12-13T22:17:12Z",
+      "pushed_at": "2026-12-29T16:28:25Z",
       "star_delta": 14,
-      "stars": 6385,
+      "stars": 6405,
       "url": "https://github.com/AienTech/dossier"
     },
     {
@@ -255,152 +395,12 @@
     {
       "category": "githubGPT",
       "date": "2026-12-29",
-      "has_push": true,
-      "name": "cloudflare/kitesurf",
-      "pushed_at": "2026-12-29T01:08:40Z",
-      "star_delta": 8,
-      "stars": 3005,
-      "url": "https://github.com/cloudflare/kitesurf"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
-      "has_push": true,
-      "name": "gradio-app/gradio",
-      "pushed_at": "2026-12-28T13:35:53Z",
-      "star_delta": 8,
-      "stars": 44443,
-      "url": "https://github.com/gradio-app/gradio"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
-      "has_push": false,
-      "name": "JosssphZhou/poki",
-      "pushed_at": "2026-12-28T00:49:35Z",
-      "star_delta": 8,
-      "stars": 2960,
-      "url": "https://github.com/JosssphZhou/poki"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
       "has_push": false,
       "name": "luka0x12/Lyra",
       "pushed_at": "2026-12-26T21:42:42Z",
       "star_delta": 8,
-      "stars": 2094,
+      "stars": 2105,
       "url": "https://github.com/luka0x12/Lyra"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
-      "has_push": true,
-      "name": "AmintaCCCP/GithubStarsManager",
-      "pushed_at": "2026-12-29T01:51:58Z",
-      "star_delta": 6,
-      "stars": 4116,
-      "url": "https://github.com/AmintaCCCP/GithubStarsManager"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
-      "has_push": true,
-      "name": "open-compass/opencompass",
-      "pushed_at": "2026-12-28T09:16:41Z",
-      "star_delta": 4,
-      "stars": 7728,
-      "url": "https://github.com/open-compass/opencompass"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
-      "has_push": false,
-      "name": "nv-tlabs/lyra",
-      "pushed_at": "2026-07-20T17:07:42Z",
-      "star_delta": 3,
-      "stars": 3044,
-      "url": "https://github.com/nv-tlabs/Lyra"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
-      "has_push": false,
-      "name": "skyzh/tiny-llm",
-      "pushed_at": "2026-12-05T05:32:04Z",
-      "star_delta": 3,
-      "stars": 5885,
-      "url": "https://github.com/skyzh/tiny-llm"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-29",
-      "has_push": false,
-      "name": "modelflare-ai/AnyModelBot",
-      "pushed_at": "2026-12-20T07:35:46Z",
-      "star_delta": 2,
-      "stars": 5414,
-      "url": "https://github.com/modelflare-ai/AnyModelBot"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-28",
-      "has_push": true,
-      "name": "firecrawl/firecrawl",
-      "pushed_at": "2026-12-28T21:09:56Z",
-      "star_delta": 876,
-      "stars": 225051,
-      "url": "https://github.com/firecrawl/firecrawl"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-28",
-      "has_push": false,
-      "name": "github/spec-kit",
-      "pushed_at": "2026-12-24T21:53:14Z",
-      "star_delta": 452,
-      "stars": 157412,
-      "url": "https://github.com/github/spec-kit"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-28",
-      "has_push": true,
-      "name": "THU-MAIC/OpenMAIC",
-      "pushed_at": "2026-12-28T20:03:05Z",
-      "star_delta": 395,
-      "stars": 49596,
-      "url": "https://github.com/THU-MAIC/OpenMAIC"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-28",
-      "has_push": false,
-      "name": "TauricResearch/TradingAgents",
-      "pushed_at": "2026-12-23T21:09:35Z",
-      "star_delta": 316,
-      "stars": 127691,
-      "url": "https://github.com/TauricResearch/TradingAgents"
-    },
-    {
-      "category": "githubGPT",
-      "date": "2026-12-28",
-      "has_push": true,
-      "name": "open-webui/open-webui",
-      "pushed_at": "2026-12-29T01:35:08Z",
-      "star_delta": 281,
-      "stars": 162378,
-      "url": "https://github.com/open-webui/open-webui"
-    },
-    {
-      "category": "aiFrameworks",
-      "date": "2026-12-28",
-      "has_push": true,
-      "name": "deepseek-ai/3FS",
-      "pushed_at": "2026-12-25T06:24:54Z",
-      "star_delta": 268,
-      "stars": 12968,
-      "url": "https://github.com/deepseek-ai/3FS"
     }
   ],
   "repos": {
@@ -631,20 +631,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-23",
-          "delta": 32,
-          "from": 6270,
-          "kind": "star",
-          "to": 6302
-        },
-        {
-          "date": "2026-12-24",
-          "delta": 16,
-          "from": 6302,
-          "kind": "star",
-          "to": 6318
-        },
-        {
           "date": "2026-12-25",
           "delta": 20,
           "from": 6318,
@@ -671,14 +657,27 @@
           "from": 6371,
           "kind": "star",
           "to": 6385
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-13T22:17:12Z",
+          "kind": "push",
+          "to": "2026-12-29T16:28:25Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 20,
+          "from": 6385,
+          "kind": "star",
+          "to": 6405
         }
       ],
-      "etag": "W/\"e93446662924ecc2c658490270e211376712abdf0af534629dcd38b946a207f5\"",
+      "etag": "W/\"24639e4a297daec4d9263ad2fcb899535d759c425d69ecee6875d0815ee9abea\"",
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-29T09:53:56+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "AienTech/dossier",
-      "pushed_at": "2026-12-13T22:17:12Z",
-      "stars": 6385,
+      "pushed_at": "2026-12-29T16:28:25Z",
+      "stars": 6405,
       "url": "https://github.com/AienTech/dossier"
     },
     "github.com/alesha-pro/llm.asm": {
@@ -884,19 +883,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-27",
-          "from": "2026-12-24T17:47:24Z",
-          "kind": "push",
-          "to": "2026-12-26T13:53:50Z"
-        },
-        {
-          "date": "2026-12-27",
-          "delta": 5,
-          "from": 4095,
-          "kind": "star",
-          "to": 4100
-        },
-        {
           "date": "2026-12-28",
           "from": "2026-12-26T13:53:50Z",
           "kind": "push",
@@ -921,14 +907,27 @@
           "from": 4110,
           "kind": "star",
           "to": 4116
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-29T01:51:58Z",
+          "kind": "push",
+          "to": "2026-12-31T02:00:06Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 12,
+          "from": 4116,
+          "kind": "star",
+          "to": 4128
         }
       ],
-      "etag": "W/\"09b4dd49d4ca38a8092823707f8c96fd3545d1f9d6e5b9f3ca7a3e90c643aa7c\"",
+      "etag": "W/\"b56c12f4ac4cb571d3b3848b8d5645938214ee490a2ff85d5ba0fa8d6acc3257\"",
       "first_seen": "2026-12-09",
-      "last_checked": "2026-12-29T09:53:57+08:00",
+      "last_checked": "2026-12-31T10:06:24+08:00",
       "name": "AmintaCCCP/GithubStarsManager",
-      "pushed_at": "2026-12-29T01:51:58Z",
-      "stars": 4116,
+      "pushed_at": "2026-12-31T02:00:06Z",
+      "stars": 4128,
       "url": "https://github.com/AmintaCCCP/GithubStarsManager"
     },
     "github.com/antirez/ds4": {
@@ -960,19 +959,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-28",
-          "from": "2026-12-26T13:17:07Z",
-          "kind": "push",
-          "to": "2026-12-28T00:35:12Z"
-        },
-        {
-          "date": "2026-12-28",
-          "delta": 10,
-          "from": 12822,
-          "kind": "star",
-          "to": 12832
-        },
-        {
           "date": "2026-12-29",
           "from": "2026-12-28T00:35:12Z",
           "kind": "push",
@@ -997,14 +983,27 @@
           "from": 12856,
           "kind": "star",
           "to": 12874
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-30T00:50:25Z",
+          "kind": "push",
+          "to": "2026-12-31T01:48:00Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 21,
+          "from": 12874,
+          "kind": "star",
+          "to": 12895
         }
       ],
-      "etag": "W/\"51f899ba394fecd7a4a77675d8d7911859c81ab4afae51b30c8aa275edcdbf32\"",
+      "etag": "W/\"b9136b658493dbceaae04768ce27b6d620b056feb7268bbaae8f0afc85937554\"",
       "first_seen": "2026-12-27",
-      "last_checked": "2026-12-30T09:06:50+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "Arize-ai/phoenix",
-      "pushed_at": "2026-12-30T00:50:25Z",
-      "stars": 12874,
+      "pushed_at": "2026-12-31T01:48:00Z",
+      "stars": 12895,
       "url": "https://github.com/Arize-ai/phoenix"
     },
     "github.com/beenuar/aisoc": {
@@ -1331,19 +1330,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-27",
-          "from": "2026-12-25T01:04:34Z",
-          "kind": "push",
-          "to": "2026-12-27T04:45:04Z"
-        },
-        {
-          "date": "2026-12-27",
-          "delta": 33,
-          "from": 2959,
-          "kind": "star",
-          "to": 2992
-        },
-        {
           "date": "2026-12-28",
           "from": "2026-12-27T04:45:04Z",
           "kind": "push",
@@ -1368,14 +1354,27 @@
           "from": 2997,
           "kind": "star",
           "to": 3005
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-29T01:08:40Z",
+          "kind": "push",
+          "to": "2026-12-30T18:47:52Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 295,
+          "from": 3005,
+          "kind": "star",
+          "to": 3300
         }
       ],
-      "etag": "W/\"e34539f5712caabb1137e93f1755d17100ed435a0b21584ef24162319bc566bc\"",
+      "etag": "W/\"e778376db91d6a02fc4868947f494c58133ccb43d3974a3345f3b35f0d57811d\"",
       "first_seen": "2026-11-27",
-      "last_checked": "2026-12-29T09:53:56+08:00",
+      "last_checked": "2026-12-31T10:06:24+08:00",
       "name": "cloudflare/kitesurf",
-      "pushed_at": "2026-12-29T01:08:40Z",
-      "stars": 3005,
+      "pushed_at": "2026-12-30T18:47:52Z",
+      "stars": 3300,
       "url": "https://github.com/cloudflare/kitesurf"
     },
     "github.com/cloudflare/security-audit-skill": {
@@ -2028,19 +2027,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-27",
-          "from": "2026-12-24T13:30:15Z",
-          "kind": "push",
-          "to": "2026-12-26T20:06:39Z"
-        },
-        {
-          "date": "2026-12-27",
-          "delta": 290,
-          "from": 27454,
-          "kind": "star",
-          "to": 27744
-        },
-        {
           "date": "2026-12-28",
           "from": "2026-12-26T20:06:39Z",
           "kind": "push",
@@ -2065,14 +2051,27 @@
           "from": 27816,
           "kind": "star",
           "to": 27911
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-28T21:49:08Z",
+          "kind": "push",
+          "to": "2026-12-31T00:07:53Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 103,
+          "from": 27911,
+          "kind": "star",
+          "to": 28014
         }
       ],
-      "etag": "W/\"4237a470eb8489d7d552d5b00aff959099a100679a1cc4e38ba28f6d43dd1637\"",
+      "etag": "W/\"919e5e76be0866bb77a6821c1d80afef2f02d74b3f3d593a2db752cbabef4638\"",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-29T09:53:56+08:00",
+      "last_checked": "2026-12-31T10:06:24+08:00",
       "name": "google/skills",
-      "pushed_at": "2026-12-28T21:49:08Z",
-      "stars": 27911,
+      "pushed_at": "2026-12-31T00:07:53Z",
+      "stars": 28014,
       "url": "https://github.com/google/skills"
     },
     "github.com/gradio-app/gradio": {
@@ -2780,13 +2779,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-24",
-          "delta": 132,
-          "from": 61396,
-          "kind": "star",
-          "to": 61528
-        },
-        {
           "date": "2026-12-25",
           "delta": 123,
           "from": 61528,
@@ -2819,14 +2811,21 @@
           "from": 61926,
           "kind": "star",
           "to": 62045
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 200,
+          "from": 62045,
+          "kind": "star",
+          "to": 62245
         }
       ],
-      "etag": "W/\"e5921f0633591cf84ba85682d9419fcc11d6c44961c1e41eb4b66e2ec7335dd0\"",
+      "etag": "W/\"6cc1e0f440cb5b71858ec1a8e3c55436843d51d51c5bdb252ed350e1b0dc8298\"",
       "first_seen": "2026-11-28",
-      "last_checked": "2026-12-29T09:53:57+08:00",
+      "last_checked": "2026-12-31T10:06:24+08:00",
       "name": "K-Dense-AI/scientific-agent-skills",
       "pushed_at": "2026-12-28T09:16:40Z",
-      "stars": 62045,
+      "stars": 62245,
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
     },
     "github.com/karakeep-app/karakeep": {
@@ -2938,19 +2937,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-28",
-          "from": "2026-12-27T04:39:29Z",
-          "kind": "push",
-          "to": "2026-12-27T23:49:10Z"
-        },
-        {
-          "date": "2026-12-28",
-          "delta": 38,
-          "from": 96248,
-          "kind": "star",
-          "to": 96286
-        },
-        {
           "date": "2026-12-29",
           "from": "2026-12-27T23:49:10Z",
           "kind": "push",
@@ -2975,14 +2961,27 @@
           "from": 96366,
           "kind": "star",
           "to": 96460
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-29T18:03:24Z",
+          "kind": "push",
+          "to": "2026-12-30T20:04:26Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 124,
+          "from": 96460,
+          "kind": "star",
+          "to": 96584
         }
       ],
-      "etag": "W/\"51abdd68340db8c2def1da11b47a36f5739ad072d4685649364ea0557268335d\"",
+      "etag": "W/\"a7d65ac0197b83dd958c83c8acf0797f197df643fa94185cf08135eda402edb8\"",
       "first_seen": "2026-12-25",
-      "last_checked": "2026-12-30T09:06:50+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "koala73/worldmonitor",
-      "pushed_at": "2026-12-29T18:03:24Z",
-      "stars": 96460,
+      "pushed_at": "2026-12-30T20:04:26Z",
+      "stars": 96584,
       "url": "https://github.com/koala73/worldmonitor"
     },
     "github.com/langflow-ai/langflow": {
@@ -3010,13 +3009,6 @@
     "github.com/luka0x12/lyra": {
       "category": "githubGPT",
       "changes": [
-        {
-          "date": "2026-12-24",
-          "delta": 8,
-          "from": 2062,
-          "kind": "star",
-          "to": 2070
-        },
         {
           "date": "2026-12-25",
           "delta": 5,
@@ -3050,14 +3042,21 @@
           "from": 2086,
           "kind": "star",
           "to": 2094
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 11,
+          "from": 2094,
+          "kind": "star",
+          "to": 2105
         }
       ],
-      "etag": "W/\"4935bcaf8e6ee1bab69df30baa69d13684f0542abc24d91ff1f11befba3ea35f\"",
+      "etag": "W/\"ef46b888bd3be3ac81d581c320d2b6b2d4627f32dbf6516dc56e85b7e5222774\"",
       "first_seen": "2026-12-10",
-      "last_checked": "2026-12-29T09:53:56+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "luka0x12/Lyra",
       "pushed_at": "2026-12-26T21:42:42Z",
-      "stars": 2094,
+      "stars": 2105,
       "url": "https://github.com/luka0x12/Lyra"
     },
     "github.com/magnitudedev/magnitude": {
@@ -3200,19 +3199,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-28",
-          "from": "2026-12-27T03:18:22Z",
-          "kind": "push",
-          "to": "2026-12-28T00:48:33Z"
-        },
-        {
-          "date": "2026-12-28",
-          "delta": 89,
-          "from": 30549,
-          "kind": "star",
-          "to": 30638
-        },
-        {
           "date": "2026-12-29",
           "from": "2026-12-28T00:48:33Z",
           "kind": "push",
@@ -3237,14 +3223,27 @@
           "from": 30767,
           "kind": "star",
           "to": 30858
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-30T00:40:14Z",
+          "kind": "push",
+          "to": "2026-12-31T01:34:45Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 55,
+          "from": 30858,
+          "kind": "star",
+          "to": 30913
         }
       ],
-      "etag": "W/\"190b09614ee3c6d19d397eda2b8c3407c71eef157547c90d4bc41c9daf5ab316\"",
+      "etag": "W/\"b4197f7258c56f1e63cccd8483b9e0cea4bb721e7c776fbd1c60ca33e89df97c\"",
       "first_seen": "2026-12-27",
-      "last_checked": "2026-12-30T09:06:50+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "mlflow/mlflow",
-      "pushed_at": "2026-12-30T00:40:14Z",
-      "stars": 30858,
+      "pushed_at": "2026-12-31T01:34:45Z",
+      "stars": 30913,
       "url": "https://github.com/mlflow/mlflow"
     },
     "github.com/modelflare-ai/anymodelbot": {
@@ -3452,12 +3451,12 @@
     "github.com/nomic-ai/gpt4all": {
       "category": "githubGPT",
       "changes": [],
-      "etag": "W/\"ad087e2a27800e215b71823df7ea1e12d457794f7cf7927cc5daa14fd6dc5e99\"",
+      "etag": "W/\"046c0b6231e0d22d7f5725b98b926d835bbb20e4d503c0461bc1461d3282c41c\"",
       "first_seen": "2026-12-28",
-      "last_checked": "2026-12-30T09:06:51+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "nomic-ai/gpt4all",
       "pushed_at": "2025-05-27T20:05:19Z",
-      "stars": 77334,
+      "stars": 77333,
       "url": "https://github.com/nomic-ai/gpt4all"
     },
     "github.com/nv-tlabs/lyra": {
@@ -3620,20 +3619,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-25",
-          "delta": 104,
-          "from": 12915,
-          "kind": "star",
-          "to": 13019
-        },
-        {
-          "date": "2026-12-27",
-          "delta": 367,
-          "from": 13019,
-          "kind": "star",
-          "to": 13386
-        },
-        {
           "date": "2026-12-28",
           "delta": 111,
           "from": 13386,
@@ -3659,14 +3644,27 @@
           "from": 13653,
           "kind": "star",
           "to": 13746
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-29T21:33:18Z",
+          "kind": "push",
+          "to": "2026-12-30T22:33:17Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 49,
+          "from": 13746,
+          "kind": "star",
+          "to": 13795
         }
       ],
-      "etag": "W/\"4d627f0fe171d6bc6465a5d2be83a752b584709312e56c7abfa42502e1cdeb22\"",
+      "etag": "W/\"41bcdcc6a602dc0b4987f3e02a8337d697fb8e9128f3168bcd49da106336b903\"",
       "first_seen": "2026-12-24",
-      "last_checked": "2026-12-30T09:06:51+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "NVIDIA/garak",
-      "pushed_at": "2026-12-29T21:33:18Z",
-      "stars": 13746,
+      "pushed_at": "2026-12-30T22:33:17Z",
+      "stars": 13795,
       "url": "https://github.com/NVIDIA/garak"
     },
     "github.com/nvidia/skillevaluator": {
@@ -3800,19 +3798,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-25",
-          "delta": 5,
-          "from": 7713,
-          "kind": "star",
-          "to": 7718
-        },
-        {
-          "date": "2026-12-27",
-          "from": "2026-12-23T06:39:40Z",
-          "kind": "push",
-          "to": "2026-12-25T09:43:24Z"
-        },
-        {
           "date": "2026-12-27",
           "delta": 4,
           "from": 7718,
@@ -3838,14 +3823,27 @@
           "from": 7724,
           "kind": "star",
           "to": 7728
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-28T09:16:41Z",
+          "kind": "push",
+          "to": "2026-12-30T11:22:24Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 6,
+          "from": 7728,
+          "kind": "star",
+          "to": 7734
         }
       ],
-      "etag": "W/\"64138349ab7ff4fcb9b7a5e39eaf2e86ec1ffbe555f54b7d704435125fb2b20e\"",
+      "etag": "W/\"8aa72790645fd18f4c082c499b1c75aa2989f3bf22971be3a8ffa3f162672772\"",
       "first_seen": "2026-11-26",
-      "last_checked": "2026-12-29T09:53:56+08:00",
+      "last_checked": "2026-12-31T10:06:24+08:00",
       "name": "open-compass/opencompass",
-      "pushed_at": "2026-12-28T09:16:41Z",
-      "stars": 7728,
+      "pushed_at": "2026-12-30T11:22:24Z",
+      "stars": 7734,
       "url": "https://github.com/open-compass/opencompass"
     },
     "github.com/open-webui/open-webui": {
@@ -3994,19 +3992,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-27",
-          "from": "2026-12-23T13:06:29Z",
-          "kind": "push",
-          "to": "2026-12-26T20:18:04Z"
-        },
-        {
-          "date": "2026-12-27",
-          "delta": 197,
-          "from": 10284,
-          "kind": "star",
-          "to": 10481
-        },
-        {
           "date": "2026-12-28",
           "from": "2026-12-26T20:18:04Z",
           "kind": "push",
@@ -4031,14 +4016,27 @@
           "from": 10558,
           "kind": "star",
           "to": 10621
+        },
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-28T19:30:45Z",
+          "kind": "push",
+          "to": "2026-12-31T00:47:37Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 136,
+          "from": 10621,
+          "kind": "star",
+          "to": 10757
         }
       ],
-      "etag": "W/\"a8331822289bf515c64b32ba0264adc06572281a25801434fd25910b3b3819b3\"",
+      "etag": "W/\"a85802b388e377de5f1db8f7e5b616d8ea55115bff31db0dfa394b87122ed90c\"",
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-29T09:53:56+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "PurpleDoubleD/locally-uncensored",
-      "pushed_at": "2026-12-28T19:30:45Z",
-      "stars": 10621,
+      "pushed_at": "2026-12-31T00:47:37Z",
+      "stars": 10757,
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
     },
     "github.com/pydantic/pydantic-ai": {
@@ -4133,13 +4131,6 @@
       "category": "githubGPT",
       "changes": [
         {
-          "date": "2026-12-21",
-          "delta": 2,
-          "from": 1372,
-          "kind": "star",
-          "to": 1374
-        },
-        {
           "date": "2026-12-22",
           "delta": 3,
           "from": 1374,
@@ -4173,14 +4164,21 @@
           "from": 1382,
           "kind": "star",
           "to": 1383
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 7,
+          "from": 1383,
+          "kind": "star",
+          "to": 1390
         }
       ],
-      "etag": "W/\"fc2552f2194e78ad41674a275b3078dc24ac5b3364696a2833b701e4c52c2de8\"",
+      "etag": "W/\"1511bdf49b8f2c0f70bae8c102628e73c96e84ff9b156318a4316a8414436066\"",
       "first_seen": "2026-12-13",
-      "last_checked": "2026-12-29T09:53:56+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "sgaofen/humanizer-local-model",
       "pushed_at": "2026-10-19T04:57:12Z",
-      "stars": 1383,
+      "stars": 1390,
       "url": "https://github.com/sgaofen/humanizer-local-model"
     },
     "github.com/sgl-project/sglang": {
@@ -4860,13 +4858,27 @@
     },
     "github.com/voyager-so/physika": {
       "category": "githubGPT",
-      "changes": [],
-      "etag": "W/\"4b55331b1ea1c34b7df2ab06f7fc28ce3d9f91bd05d271094e8d6624e9164c27\"",
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "from": "2026-12-28T18:57:06Z",
+          "kind": "push",
+          "to": "2026-12-30T03:36:19Z"
+        },
+        {
+          "date": "2026-12-31",
+          "delta": 44,
+          "from": 926,
+          "kind": "star",
+          "to": 970
+        }
+      ],
+      "etag": "W/\"c8dd541aeb01d77988287256cc56951d2ac80105aea307f24c687af2eb4286cb\"",
       "first_seen": "2026-12-30",
-      "last_checked": "2026-12-30T09:06:50+08:00",
+      "last_checked": "2026-12-31T10:06:23+08:00",
       "name": "voyager-so/physika",
-      "pushed_at": "2026-12-28T18:57:06Z",
-      "stars": 926,
+      "pushed_at": "2026-12-30T03:36:19Z",
+      "stars": 970,
       "url": "https://github.com/voyager-so/physika"
     },
     "github.com/weave-os/router": {
@@ -5056,27 +5068,18 @@
   "schema": 1,
   "source": "source/_data/webstack.yml :: 全部分类 GitHub repos",
   "summary": {
-    "baseline_added": 1,
-    "changed": 4,
-    "checked_today": 6,
-    "new_pushes": 4,
+    "baseline_added": 0,
+    "changed": 14,
+    "checked_today": 15,
+    "new_pushes": 11,
     "not_modified": 0,
-    "pending": 417,
-    "rate_remaining": 5,
-    "star_gains": 4,
-    "total_repos": 423,
+    "pending": 418,
+    "rate_remaining": 2,
+    "star_gains": 14,
+    "total_repos": 433,
     "tracked": 126
   },
   "warnings": [
-    "PurpleDoubleD/locally-uncensored 因 API 配额未采集，留待明日",
-    "sgaofen/humanizer-local-model 因 API 配额未采集，留待明日",
-    "AienTech/dossier 因 API 配额未采集，留待明日",
-    "luka0x12/Lyra 因 API 配额未采集，留待明日",
-    "AmintaCCCP/GithubStarsManager 因 API 配额未采集，留待明日",
-    "K-Dense-AI/scientific-agent-skills 因 API 配额未采集，留待明日",
-    "google/skills 因 API 配额未采集，留待明日",
-    "cloudflare/kitesurf 因 API 配额未采集，留待明日",
-    "open-compass/opencompass 因 API 配额未采集，留待明日",
     "nv-tlabs/lyra 因 API 配额未采集，留待明日",
     "Juneo-Lab/decision-forge 因 API 配额未采集，留待明日",
     "modelflare-ai/AnyModelBot 因 API 配额未采集，留待明日",
@@ -5216,6 +5219,10 @@
     "facebookresearch/faiss 因 API 配额未采集，留待明日",
     "Mintplex-Labs/anything-llm 因 API 配额未采集，留待明日",
     "集成GPT,开始跟PDF文档聊天 因 API 配额未采集，留待明日",
+    "goodnight000/api-anything 因 API 配额未采集，留待明日",
+    "redhat-et/ripwire 因 API 配额未采集，留待明日",
+    "can1357/oh-my-pi 因 API 配额未采集，留待明日",
+    "instruktlabs/kiln 因 API 配额未采集，留待明日",
     "andrew-babo/gflow4ai 因 API 配额未采集，留待明日",
     "nassim-arifette/mobile-runner 因 API 配额未采集，留待明日",
     "liustack/modsearch 因 API 配额未采集，留待明日",
@@ -5378,6 +5385,7 @@
     "scenario-labs/blender-plugin 因 API 配额未采集，留待明日",
     "Oldcircle/geo-sleuth 因 API 配额未采集，留待明日",
     "aldegad/sprite-gen 因 API 配额未采集，留待明日",
+    "OpenBMB/VoxCPM 因 API 配额未采集，留待明日",
     "shinyobjectz/raea 因 API 配额未采集，留待明日",
     "kevinzhow/mili-tts 因 API 配额未采集，留待明日",
     "SandAI-org/MAGI-2 因 API 配额未采集，留待明日",
@@ -5402,6 +5410,9 @@
     "duixcom/Duix-Avatar 因 API 配额未采集，留待明日",
     "heygen-com/hyperframes 因 API 配额未采集，留待明日",
     "harry0703/MoneyPrinterTurbo 因 API 配额未采集，留待明日",
+    "openvetta/open-vetta 因 API 配额未采集，留待明日",
+    "haydenschmitty/floorplan 因 API 配额未采集，留待明日",
+    "EL4CTEO/fast-anything 因 API 配额未采集，留待明日",
     "manaflow-ai/cmux 因 API 配额未采集，留待明日",
     "anthropics/claude-code-action 因 API 配额未采集，留待明日",
     "agegr/pi-web 因 API 配额未采集，留待明日",
@@ -5439,6 +5450,8 @@
     "Canner/WrenAI 因 API 配额未采集，留待明日",
     "dream-num/univer 因 API 配额未采集，留待明日",
     "hugohe3/ppt-master 因 API 配额未采集，留待明日",
+    "DeadInternetStudios/100x-engineer-skill 因 API 配额未采集，留待明日",
+    "phone-harness/phone-harness 因 API 配额未采集，留待明日",
     "paperclipai/paperclip 因 API 配额未采集，留待明日",
     "AliSharjeell/BUADive 因 API 配额未采集，留待明日",
     "thisnick/agent-wechat 因 API 配额未采集，留待明日",

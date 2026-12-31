@@ -13,13 +13,13 @@
       "name": "图像与设计"
     },
     {
-      "count": 39,
+      "count": 40,
       "group": "AI 工具箱",
       "key": "aiVideo",
       "name": "视频与音频"
     },
     {
-      "count": 49,
+      "count": 52,
       "group": "AI 工具箱",
       "key": "aiCode",
       "name": "编程与开发"
@@ -31,7 +31,7 @@
       "name": "办公与效率"
     },
     {
-      "count": 44,
+      "count": 46,
       "group": "AI 工具箱",
       "key": "aiAgent",
       "name": "智能体与自动化"
@@ -61,7 +61,7 @@
       "name": "RAG 与知识库"
     },
     {
-      "count": 140,
+      "count": 144,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 554,
-    "sites": 594,
-    "verified": 428
+    "sites": 604,
+    "verified": 438
   },
   "group_index": [
     {
@@ -120,7 +120,7 @@
         "aiOffice",
         "aiAgent"
       ],
-      "count": 202,
+      "count": 208,
       "name": "AI 工具箱"
     },
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 320,
+      "count": 324,
       "name": "模型与开源"
     },
     {
@@ -1466,6 +1466,54 @@
       ],
       "url": "https://segment-anything.com/",
       "verified": null
+    },
+    {
+      "category": "aiVideo",
+      "category_name": "视频与音频",
+      "date": "2026-12-31",
+      "description": "OpenBMB 开源的无分词器语音合成项目，支持多语言语音生成、创意音色设计与声音克隆。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "OpenBMB/VoxCPM",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/01d06cd6ffa01d2ac06c/",
+      "tags": [
+        "视频图像",
+        "语音"
+      ],
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-31T10:05:34+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "llm",
+            "text[- ]to[- ]"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:34+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-11-09T07:36:59Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 471,
+            "created_at": "2025-09-16",
+            "label": "正常",
+            "level": "steady",
+            "stars": 46760,
+            "velocity": 99
+          },
+          "stars": 46760,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 46760
+      }
     },
     {
       "category": "aiVideo",
@@ -2974,6 +3022,151 @@
       ],
       "url": "http://Elai.io",
       "verified": null
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-31",
+      "description": "本地优先、自带模型密钥的开源 AI 智能体，面向日常实际工作与编码任务。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "openvetta/open-vetta",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9fc721c5dd75c162393f/",
+      "tags": [
+        "本地运行"
+      ],
+      "url": "https://github.com/openvetta/open-vetta",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-31T10:05:36+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:36+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-31T02:04:37Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 150,
+            "created_at": "2026-08-03",
+            "label": "正常",
+            "level": "steady",
+            "stars": 989,
+            "velocity": 7
+          },
+          "stars": 989,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 989
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-31",
+      "description": "由 Claude 或 Codex 绘制代码库交互式平面图的工具，用通俗语言呈现应用结构关系。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "haydenschmitty/floorplan",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/afdac2ce83791243d5dc/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/haydenschmitty/floorplan",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-31T10:05:40+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "claude",
+            "llm",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:40+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-11-16T16:57:59Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 65,
+            "created_at": "2026-10-27",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 8781,
+            "velocity": 135
+          },
+          "stars": 8781,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 8781
+      }
+    },
+    {
+      "category": "aiCode",
+      "category_name": "编程与开发",
+      "date": "2026-12-31",
+      "description": "配合编码智能体剖析性能瓶颈、在隔离副本中验证优化并佐证提速效果的开源技能。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "EL4CTEO/fast-anything",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/71cbd03807750c9764e5/",
+      "tags": [
+        "技能生态"
+      ],
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-31T10:05:40+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:40+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-30T21:03:41Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 40,
+            "created_at": "2026-11-21",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 8706,
+            "velocity": 218
+          },
+          "stars": 8706,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 8706
+      }
     },
     {
       "category": "aiCode",
@@ -5571,6 +5764,103 @@
       ],
       "url": "http://Otter.ai",
       "verified": null
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-31",
+      "description": "面向编码智能体的工程技能，把自然语言提示词转化为经形式化验证的生产级代码。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/9c3be8b40052f3af69fd/",
+      "tags": [
+        "技能生态",
+        "代码开发"
+      ],
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2026-12-31T10:05:41+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "prompt"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:41+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-30T09:47:04Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 38,
+            "created_at": "2026-11-23",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 12585,
+            "velocity": 331
+          },
+          "stars": 12585,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 12585
+      }
+    },
+    {
+      "category": "aiAgent",
+      "category_name": "智能体与自动化",
+      "date": "2026-12-31",
+      "description": "让 AI 智能体控制手机操作的开源工具，支持通过智能体执行移动端自动化任务。",
+      "group": "AI 工具箱",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "phone-harness/phone-harness",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/6941e2b2ec639d77049e/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/phone-harness/phone-harness",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-31T10:05:47+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:47+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-30T21:55:24Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 146,
+            "created_at": "2026-08-07",
+            "label": "正常",
+            "level": "steady",
+            "stars": 7989,
+            "velocity": 55
+          },
+          "stars": 7989,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 7989
+      }
     },
     {
       "category": "aiAgent",
@@ -14889,6 +15179,204 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-31",
+      "description": "把任意网站转换为智能体可调用 API 的开源工具，可从站点前端学习并在页面变化时自愈。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "goodnight000/api-anything",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/a0648dc0207c251a1d07/",
+      "tags": [
+        "教育课堂",
+        "前端 UI"
+      ],
+      "url": "https://github.com/goodnight000/api-anything",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2026-12-31T10:05:35+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:35+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-30T16:04:05Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 95,
+            "created_at": "2026-09-27",
+            "label": "正常",
+            "level": "steady",
+            "stars": 4807,
+            "velocity": 51
+          },
+          "stars": 4807,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 4807
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-31",
+      "description": "面向编码智能体的零依赖 C++23 命令行与 MCP 服务，用低 token 成本检索大型代码库上下文。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "redhat-et/ripwire",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/17bb0ae6c665b739cc5c/",
+      "tags": [
+        "RAG 检索",
+        "MCP",
+        "代码开发"
+      ],
+      "url": "https://github.com/redhat-et/ripwire",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-31T10:05:38+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:38+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-31T01:58:29Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 155,
+            "created_at": "2026-07-29",
+            "label": "正常",
+            "level": "steady",
+            "stars": 2662,
+            "velocity": 17
+          },
+          "stars": 2662,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 2662
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-31",
+      "description": "Stencil Labs 开源的深度集成 IDE 编码智能体，围绕编辑器工作流组织代码协作。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "can1357/oh-my-pi",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/f6938d534ce54e52a5be/",
+      "tags": [
+        "代码开发"
+      ],
+      "url": "https://github.com/can1357/oh-my-pi",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2026-12-31T10:05:44+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "anthropic",
+            "claude",
+            "llm",
+            "openai"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:44+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-30T23:32:19Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 365,
+            "created_at": "2025-12-31",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 42264,
+            "velocity": 116
+          },
+          "stars": 42264,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 42264
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2026-12-31",
+      "description": "本地 MCP 服务、命令行与 TypeScript 引擎，配合编码智能体生成和修改程序化 3D 素材。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "instruktlabs/kiln",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/d6d4f4aca3d2086122a9/",
+      "tags": [
+        "视频图像",
+        "MCP",
+        "本地运行"
+      ],
+      "url": "https://github.com/instruktlabs/kiln",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2026-12-31T10:05:37+08:00",
+        "date": "2026-12-31",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2026-12-31T10:05:37+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-21T19:54:37Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 191,
+            "created_at": "2026-06-23",
+            "label": "正常",
+            "level": "steady",
+            "stars": 385,
+            "velocity": 2
+          },
+          "stars": 385,
+          "verdict": "pass",
+          "verified_date": "2026-12-31"
+        },
+        "stars": 385
+      }
     },
     {
       "category": "agentFrameworks",

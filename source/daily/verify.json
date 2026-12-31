@@ -4347,6 +4347,117 @@
         }
       ],
       "review": 7
+    },
+    "2026-12-31": {
+      "added": 10,
+      "checked": 20,
+      "fail": 2,
+      "pass": 18,
+      "pass_candidates": [
+        {
+          "category": "aiAgent",
+          "name": "ARPAHLS/skillware",
+          "url": "https://github.com/ARPAHLS/skillware"
+        },
+        {
+          "category": "aiAgent",
+          "name": "DeadInternetStudios/100x-engineer-skill",
+          "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "KyaniteLabs/kinocut",
+          "url": "https://github.com/KyaniteLabs/kinocut"
+        },
+        {
+          "category": "aiVideo",
+          "name": "OpenBMB/VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM"
+        },
+        {
+          "category": "aiNav",
+          "name": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "can1357/oh-my-pi",
+          "url": "https://github.com/can1357/oh-my-pi"
+        },
+        {
+          "category": "studyGPT",
+          "name": "code-yeongyu/oh-my-openagent",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent"
+        },
+        {
+          "category": "aiCode",
+          "name": "flymysql/dsh-remote",
+          "url": "https://github.com/flymysql/dsh-remote"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "goodnight000/api-anything",
+          "url": "https://github.com/goodnight000/api-anything"
+        },
+        {
+          "category": "aiCode",
+          "name": "haydenschmitty/floorplan",
+          "url": "https://github.com/haydenschmitty/floorplan"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "instruktlabs/kiln",
+          "url": "https://github.com/instruktlabs/kiln"
+        },
+        {
+          "category": "aiCode",
+          "name": "openvetta/open-vetta",
+          "url": "https://github.com/openvetta/open-vetta"
+        },
+        {
+          "category": "aiAgent",
+          "name": "phone-harness/phone-harness",
+          "url": "https://github.com/phone-harness/phone-harness"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "redhat-et/ripwire",
+          "url": "https://github.com/redhat-et/ripwire"
+        },
+        {
+          "category": "aiNav",
+          "name": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills"
+        },
+        {
+          "category": "aiCode",
+          "name": "soumatheusgomes/vibe-coding-toolkit",
+          "url": "https://github.com/soumatheusgomes/vibe-coding-toolkit"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "wzyn20051216/solidworks-automation-skill",
+          "url": "https://github.com/wzyn20051216/solidworks-automation-skill"
+        }
+      ],
+      "rejected": [
+        {
+          "reason": "站内已收录（去重命中）",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "verdict": "fail"
+        },
+        {
+          "reason": "仓库元数据与 README 首屏中未检出 AI 相关性关键词",
+          "url": "https://github.com/sngyai/Sequoia-X",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -6315,6 +6426,33 @@
       "title": "AI Observability & Evaluation",
       "verdict": "pass"
     },
+    "github.com/arpahls/skillware": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:43+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-30T11:07:07Z",
+      "star_velocity": {
+        "age_days": 345,
+        "created_at": "2026-01-20",
+        "label": "正常",
+        "level": "steady",
+        "stars": 205,
+        "velocity": 1
+      },
+      "stars": 205,
+      "title": "Tested Python tool bundles for LLM agents. One skill for any model, executable code instead of markdown.",
+      "verdict": "pass"
+    },
     "github.com/artokun/comfyui-mcp": {
       "ai_hits": 7,
       "ai_keywords": [
@@ -7035,6 +7173,36 @@
       "title": "GitHub - camel-ai/camel: 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org · GitHub",
       "verdict": "pass"
     },
+    "github.com/can1357/oh-my-pi": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:44+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-30T23:32:19Z",
+      "star_velocity": {
+        "age_days": 365,
+        "created_at": "2025-12-31",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 42264,
+        "velocity": 116
+      },
+      "stars": 42264,
+      "title": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "verdict": "pass"
+    },
     "github.com/canner/wrenai": {
       "ai_hits": 5,
       "ai_keywords": [
@@ -7360,6 +7528,38 @@
       },
       "stars": 74846,
       "title": "GitHub - cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/code-yeongyu/oh-my-openagent": {
+      "ai_hits": 8,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "gpt",
+        "openai",
+        "prompt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:45+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-31T02:02:05Z",
+      "star_velocity": {
+        "age_days": 393,
+        "created_at": "2025-12-03",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 71676,
+        "velocity": 182
+      },
+      "stars": 71676,
+      "title": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
       "verdict": "pass"
     },
     "github.com/codebendkit/codeseek": {
@@ -7820,6 +8020,34 @@
       },
       "stars": 37564,
       "title": "GitHub - DayuanJiang/next-ai-draw-io: Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. · G",
+      "verdict": "pass"
+    },
+    "github.com/deadinternetstudios/100x-engineer-skill": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "prompt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:41+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-30T09:47:04Z",
+      "star_velocity": {
+        "age_days": 38,
+        "created_at": "2026-11-23",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 12585,
+        "velocity": 331
+      },
+      "stars": 12585,
+      "title": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
       "verdict": "pass"
     },
     "github.com/debpalash/voicestudio": {
@@ -8411,6 +8639,33 @@
       "title": "GitHub - Edwardxlai/easyread: 把英文论文读成舒服的中文：本地 PDF 论文翻译、原文对照、边读边问 AI、文献管理。Read English papers in comfortable Chinese. · GitHub",
       "verdict": "pass"
     },
+    "github.com/el4cteo/fast-anything": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:40+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-30T21:03:41Z",
+      "star_velocity": {
+        "age_days": 40,
+        "created_at": "2026-11-21",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 8706,
+        "velocity": 218
+      },
+      "stars": 8706,
+      "title": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "verdict": "pass"
+    },
     "github.com/el4cteo/rust-blender-mcp": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -8865,6 +9120,32 @@
       "title": "GitHub - FlashML-org/FreeToken: FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. · GitHub",
       "verdict": "pass"
     },
+    "github.com/flymysql/dsh-remote": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:50+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-31T01:34:53Z",
+      "star_velocity": {
+        "age_days": 139,
+        "created_at": "2026-08-14",
+        "label": "正常",
+        "level": "steady",
+        "stars": 510,
+        "velocity": 4
+      },
+      "stars": 510,
+      "title": "SSH remote workspaces for DeepSeek Harness: parallel projects across hosts, remote file browsing and editing, recursive search, terminals, Git diffs, and workspace-bound Agent tool",
+      "verdict": "pass"
+    },
     "github.com/forcedotcom/sf-skills": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -9238,6 +9519,33 @@
       },
       "stars": 1088,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/goodnight000/api-anything": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:35+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-30T16:04:05Z",
+      "star_velocity": {
+        "age_days": 95,
+        "created_at": "2026-09-27",
+        "label": "正常",
+        "level": "steady",
+        "stars": 4807,
+        "velocity": 51
+      },
+      "stars": 4807,
+      "title": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
       "verdict": "pass"
     },
     "github.com/google-gemini/demolab": {
@@ -9640,6 +9948,34 @@
       },
       "stars": 143590,
       "title": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/haydenschmitty/floorplan": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "claude",
+        "llm",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:40+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-16T16:57:59Z",
+      "star_velocity": {
+        "age_days": 65,
+        "created_at": "2026-10-27",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 8781,
+        "velocity": 135
+      },
+      "stars": 8781,
+      "title": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
       "verdict": "pass"
     },
     "github.com/haziqahmedqasmi/peakcut": {
@@ -10390,6 +10726,32 @@
       },
       "stars": 2922,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/instruktlabs/kiln": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:37+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-21T19:54:37Z",
+      "star_velocity": {
+        "age_days": 191,
+        "created_at": "2026-06-23",
+        "label": "正常",
+        "level": "steady",
+        "stars": 385,
+        "velocity": 2
+      },
+      "stars": 385,
+      "title": "Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.",
       "verdict": "pass"
     },
     "github.com/interactive-active-ai/nexttransformer": {
@@ -11325,6 +11687,33 @@
       },
       "stars": 3785,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/kyanitelabs/kinocut": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:39+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-30T18:23:09Z",
+      "star_velocity": {
+        "age_days": 285,
+        "created_at": "2026-03-21",
+        "label": "正常",
+        "level": "steady",
+        "stars": 338,
+        "velocity": 1
+      },
+      "stars": 338,
+      "title": "Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.",
       "verdict": "pass"
     },
     "github.com/l0k1ngg/how-to-train-your-gpt-zh": {
@@ -14540,6 +14929,32 @@
       "title": "GitHub - OpenBMB/UltraRAG: A Low-Code MCP Framework for Building Complex and Innovative RAG Pipelines · GitHub",
       "verdict": "pass"
     },
+    "github.com/openbmb/voxcpm": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "llm",
+        "text[- ]to[- ]"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:34+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-09T07:36:59Z",
+      "star_velocity": {
+        "age_days": 471,
+        "created_at": "2025-09-16",
+        "label": "正常",
+        "level": "steady",
+        "stars": 46760,
+        "velocity": 99
+      },
+      "stars": 46760,
+      "title": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "verdict": "pass"
+    },
     "github.com/opendatalab/mineru": {
       "ai_hits": 3,
       "ai_keywords": [
@@ -14753,6 +15168,33 @@
       },
       "stars": 2912,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/openvetta/open-vetta": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:36+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-31T02:04:37Z",
+      "star_velocity": {
+        "age_days": 150,
+        "created_at": "2026-08-03",
+        "label": "正常",
+        "level": "steady",
+        "stars": 989,
+        "velocity": 7
+      },
+      "stars": 989,
+      "title": "Open-source, local-first AI agent for real work.",
       "verdict": "pass"
     },
     "github.com/orkas-ai/orkas": {
@@ -14979,22 +15421,22 @@
       ],
       "channel": "github-api",
       "channel_label": "API 元数据核验",
-      "channel_mode": null,
-      "checked_at": "2026-12-01T10:16:44+08:00",
-      "date": "2026-12-01",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:47+08:00",
+      "date": "2026-12-31",
       "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-11-28T23:56:51Z",
+      "pushed_at": "2026-12-30T21:55:24Z",
       "star_velocity": {
-        "age_days": 116,
+        "age_days": 146,
         "created_at": "2026-08-07",
         "label": "正常",
         "level": "steady",
-        "stars": 6524,
-        "velocity": 56
+        "stars": 7989,
+        "velocity": 55
       },
-      "stars": 6524,
-      "title": "",
+      "stars": 7989,
+      "title": "let your agent control your phone",
       "verdict": "pass"
     },
     "github.com/pierridotite/mobile-agent-testers": {
@@ -15469,6 +15911,32 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/redhat-et/ripwire": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:38+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-31T01:58:29Z",
+      "star_velocity": {
+        "age_days": 155,
+        "created_at": "2026-07-29",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2662,
+        "velocity": 17
+      },
+      "stars": 2662,
+      "title": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off",
+      "verdict": "pass"
+    },
     "github.com/rinadelph/agent-mcp": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -15925,6 +16393,35 @@
       "title": "GitHub - sdi2200262/agentic-project-management: A Spec-Driven Multi-Agent Framework for AI-Assisted Software Engineering · GitHub",
       "verdict": "pass"
     },
+    "github.com/sergebulaev/linkedin-skills": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:48+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-29T11:04:26Z",
+      "star_velocity": {
+        "age_days": 261,
+        "created_at": "2026-04-14",
+        "label": "正常",
+        "level": "steady",
+        "stars": 9626,
+        "velocity": 37
+      },
+      "stars": 9626,
+      "title": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cad",
+      "verdict": "pass"
+    },
     "github.com/sgaofen/humanizer-local-model": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -16277,6 +16774,35 @@
       },
       "stars": 1080,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/soumatheusgomes/vibe-coding-toolkit": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm",
+        "prompt"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:48+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-11-08T17:34:10Z",
+      "star_velocity": {
+        "age_days": 139,
+        "created_at": "2026-08-14",
+        "label": "正常",
+        "level": "steady",
+        "stars": 2714,
+        "velocity": 20
+      },
+      "stars": 2714,
+      "title": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
       "verdict": "pass"
     },
     "github.com/sous-labs/songe": {
@@ -17725,6 +18251,31 @@
       "title": "GitHub - volcengine/OpenViking: Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. · GitHub",
       "verdict": "pass"
     },
+    "github.com/voltagent/awesome-design-md": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:46+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-21T15:13:32Z",
+      "star_velocity": {
+        "age_days": 275,
+        "created_at": "2026-03-31",
+        "label": "星速异常",
+        "level": "spike",
+        "stars": 149401,
+        "velocity": 543
+      },
+      "stars": 149401,
+      "title": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "verdict": "pass"
+    },
     "github.com/voyager-so/physika": {
       "ai_hits": 2,
       "ai_keywords": [
@@ -18163,6 +18714,34 @@
       },
       "stars": 29969,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/wzyn20051216/solidworks-automation-skill": {
+      "ai_hits": 4,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2026-12-31T10:05:42+08:00",
+      "date": "2026-12-31",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-29T14:49:12Z",
+      "star_velocity": {
+        "age_days": 289,
+        "created_at": "2026-03-17",
+        "label": "正常",
+        "level": "steady",
+        "stars": 3753,
+        "velocity": 13
+      },
+      "stars": 3753,
+      "title": "Reliable AI Skill + MCP toolkit for agent-driven desktop CAD automation.",
       "verdict": "pass"
     },
     "github.com/xerj-org/xerj": {
@@ -19658,13 +20237,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 435,
-    "checked": 765,
-    "days": 48,
-    "fail": 102,
-    "pass": 598,
+    "added": 445,
+    "checked": 785,
+    "days": 49,
+    "fail": 104,
+    "pass": 616,
     "review": 65,
-    "verified_sites": 567
+    "verified_sites": 584
   },
   "warnings": []
 }
