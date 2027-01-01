@@ -37,37 +37,37 @@
       "name": "智能体与自动化"
     },
     {
-      "count": 21,
+      "count": 22,
       "group": "模型与开源",
       "key": "GPTModels",
       "name": "大语言模型"
     },
     {
-      "count": 37,
+      "count": 38,
       "group": "模型与开源",
       "key": "githubGPT",
       "name": "GitHub 项目"
     },
     {
-      "count": 59,
+      "count": 60,
       "group": "模型与开源",
       "key": "aiFrameworks",
       "name": "推理与训练框架"
     },
     {
-      "count": 63,
+      "count": 65,
       "group": "模型与开源",
       "key": "ragKnowledge",
       "name": "RAG 与知识库"
     },
     {
-      "count": 144,
+      "count": 148,
       "group": "模型与开源",
       "key": "agentFrameworks",
       "name": "智能体框架"
     },
     {
-      "count": 28,
+      "count": 29,
       "group": "学习与资源",
       "key": "studyGPT",
       "name": "提示词与教程"
@@ -107,8 +107,8 @@
     "categories": 17,
     "groups": 4,
     "health_checked": 554,
-    "sites": 604,
-    "verified": 438
+    "sites": 614,
+    "verified": 448
   },
   "group_index": [
     {
@@ -131,7 +131,7 @@
         "ragKnowledge",
         "agentFrameworks"
       ],
-      "count": 324,
+      "count": 333,
       "name": "模型与开源"
     },
     {
@@ -141,7 +141,7 @@
         "aiNav",
         "likeGPT"
       ],
-      "count": 64,
+      "count": 65,
       "name": "学习与资源"
     },
     {
@@ -7744,6 +7744,54 @@
     {
       "category": "GPTModels",
       "category_name": "大语言模型",
+      "date": "2027-01-01",
+      "description": "自称开源企业世界模型的项目，以 Apache-2.0 许可发布，具体能力以仓库说明为准。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "deeplethe/utopia",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/3bca3fa487474f56f0e9/",
+      "tags": [
+        "视频图像"
+      ],
+      "url": "https://github.com/deeplethe/utopia",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2027-01-01T10:14:34+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "agent",
+            "llm",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:34+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-31T05:03:25Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 147,
+            "created_at": "2026-08-07",
+            "label": "正常",
+            "level": "steady",
+            "stars": 8361,
+            "velocity": 57
+          },
+          "stars": 8361,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 8361
+      }
+    },
+    {
+      "category": "GPTModels",
+      "category_name": "大语言模型",
       "date": "2026-12-17",
       "description": "本地流式生成整首歌曲的开源音乐模型，结合循环 Transformer 与音频解码器，支持 MLX 等后端。",
       "group": "模型与开源",
@@ -8239,6 +8287,53 @@
       ],
       "url": "https://github.com/CVI-SZU/Linly",
       "verified": null
+    },
+    {
+      "category": "githubGPT",
+      "category_name": "GitHub 项目",
+      "date": "2027-01-01",
+      "description": "面向 Web 应用与 API 的 AI 渗透测试代理，结合源码分析和浏览器自动化，仅在漏洞验证成功后输出 PoC 报告。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "KeygraphHQ/shannon",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/13c0d56c4b8f503ec3f9/",
+      "tags": [
+        "安全审计",
+        "浏览器自动化"
+      ],
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2027-01-01T10:14:28+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:28+08:00",
+          "http_status": 0,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-30T20:22:47Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 461,
+            "created_at": "2025-09-27",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 56024,
+            "velocity": 122
+          },
+          "stars": 56024,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 56024
+      }
     },
     {
       "category": "githubGPT",
@@ -9837,6 +9932,52 @@
       ],
       "url": "https://github.com/yetone/openai-translator",
       "verified": null
+    },
+    {
+      "category": "aiFrameworks",
+      "category_name": "推理与训练框架",
+      "date": "2027-01-01",
+      "description": "长上下文注意力架构与推理实现，仅保留最后一层 KV 作为共享历史，并附 vLLM V1 推理补丁和开源权重。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "Zefan-Cai/LastKV",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/13498b7dd6b2dbb35163/",
+      "tags": [
+        "推理引擎"
+      ],
+      "url": "https://github.com/Zefan-Cai/LastKV",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2027-01-01T10:14:32+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:32+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-30T06:27:55Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 2,
+            "created_at": "2026-12-30",
+            "label": "涨星偏快",
+            "level": "rapid",
+            "stars": 757,
+            "velocity": 378
+          },
+          "stars": 757,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 757
+      }
     },
     {
       "category": "aiFrameworks",
@@ -12306,6 +12447,107 @@
       ],
       "url": "https://github.com/pytorch/pytorch",
       "verified": null
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2027-01-01",
+      "description": "来源优先的抽取式 RAG 工具，用本地 ModernBERT 或可选 LLM 抽取并返回带引用的逐字原文片段。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "KRLabsOrg/verbatim-rag",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/b81a286ad0dc1290d705/",
+      "tags": [
+        "RAG 检索",
+        "本地运行"
+      ],
+      "url": "https://github.com/KRLabsOrg/verbatim-rag",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2027-01-01T10:14:29+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "llm",
+            "openai",
+            "rag\\b"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:29+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-03T11:27:28Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 700,
+            "created_at": "2025-01-31",
+            "label": "正常",
+            "level": "steady",
+            "stars": 211,
+            "velocity": 0
+          },
+          "stars": 211,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 211
+      }
+    },
+    {
+      "category": "ragKnowledge",
+      "category_name": "RAG 与知识库",
+      "date": "2027-01-01",
+      "description": "面向 LLM 应用的本地持久化记忆存储，可接入 Claude Desktop、GitHub Copilot 与 Codex 等客户端。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "CaviraOSS/LongMemory",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/3797a32288015f6a974d/",
+      "tags": [
+        "记忆",
+        "本地运行"
+      ],
+      "url": "https://github.com/CaviraOSS/LongMemory",
+      "verified": {
+        "ai_hits": 6,
+        "checked_at": "2027-01-01T10:14:30+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 6,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude",
+            "copilot",
+            "embedding",
+            "llm"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:30+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-31T07:28:08Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 439,
+            "created_at": "2025-10-19",
+            "label": "正常",
+            "level": "steady",
+            "stars": 4665,
+            "velocity": 11
+          },
+          "stars": 4665,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 4665
+      }
     },
     {
       "category": "ragKnowledge",
@@ -15179,6 +15421,197 @@
       ],
       "url": "https://github.com/bhaskatripathi/pdfGPT",
       "verified": null
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2027-01-01",
+      "description": "面向后台任务、AI 智能体与持久工作流的编排引擎，支持任务状态管理与可靠执行。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "hatchet-dev/hatchet",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/3d39d825cf27604515a2/",
+      "tags": [
+        "多智能体"
+      ],
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2027-01-01T10:14:26+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:26+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2026-12-31T23:09:59Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 1113,
+            "created_at": "2023-12-15",
+            "label": "正常",
+            "level": "steady",
+            "stars": 8785,
+            "velocity": 8
+          },
+          "stars": 8785,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 8785
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2027-01-01",
+      "description": "面向 7×24 常驻智能体的控制平面，跨 Codex、Claude Code 等运行时统一跟踪目标与执行结果。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "loopx-project/loopx",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/f67df37d6574579fd81f/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/loopx-project/loopx",
+      "verified": {
+        "ai_hits": 3,
+        "checked_at": "2027-01-01T10:14:25+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 3,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "claude"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:25+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2027-01-01T02:07:06Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 215,
+            "created_at": "2026-05-31",
+            "label": "正常",
+            "level": "steady",
+            "stars": 6920,
+            "velocity": 32
+          },
+          "stars": 6920,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 6920
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2027-01-01",
+      "description": "面向 AI 智能体的隐身无头浏览器，用于应对反爬检测，可直接替换 Puppeteer 与 Playwright。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "jo-inc/camofox-browser",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/544498d7b595673a1ec7/",
+      "tags": [
+        "浏览器自动化"
+      ],
+      "url": "https://github.com/jo-inc/camofox-browser",
+      "verified": {
+        "ai_hits": 2,
+        "checked_at": "2027-01-01T10:14:35+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 2,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:35+08:00",
+          "http_status": 0,
+          "license": "MIT",
+          "pushed_at": "2027-01-01T00:53:11Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 340,
+            "created_at": "2026-01-26",
+            "label": "正常",
+            "level": "steady",
+            "stars": 12916,
+            "velocity": 38
+          },
+          "stars": 12916,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 12916
+      }
+    },
+    {
+      "category": "agentFrameworks",
+      "category_name": "智能体框架",
+      "date": "2027-01-01",
+      "description": "生产可用的 SRE 智能体平台，内置护栏、API、状态管理与流式处理，便于将 AI 接入基础设施运维。",
+      "group": "模型与开源",
+      "health": null,
+      "img": "https://github.com/favicon.ico",
+      "name": "mezmo/aura",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/fd2be60969571df48f6b/",
+      "tags": [
+        "AI 应用"
+      ],
+      "url": "https://github.com/mezmo/aura",
+      "verified": {
+        "ai_hits": 4,
+        "checked_at": "2027-01-01T10:14:33+08:00",
+        "date": "2027-01-01",
+        "http_status": 0,
+        "provenance": {
+          "ai_hits": 4,
+          "ai_keywords": [
+            "\\bai\\b",
+            "agent",
+            "llm",
+            "ollama"
+          ],
+          "channel": "github-api",
+          "channel_label": "API 元数据核验",
+          "checked_at": "2027-01-01T10:14:33+08:00",
+          "http_status": 0,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-18T14:39:26Z",
+          "source": "verify-report",
+          "star_velocity": {
+            "age_days": 305,
+            "created_at": "2026-03-02",
+            "label": "正常",
+            "level": "steady",
+            "stars": 422,
+            "velocity": 1
+          },
+          "stars": 422,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": 422
+      }
     },
     {
       "category": "agentFrameworks",
@@ -22013,6 +22446,51 @@
       ],
       "url": "https://github.com/langgenius/dify",
       "verified": null
+    },
+    {
+      "category": "studyGPT",
+      "category_name": "提示词与教程",
+      "date": "2027-01-01",
+      "description": "中文 AI 学习笔记站，按基础、读书笔记、课程、框架与工程实践组织内容，提供栏目导航与站内搜索。",
+      "group": "学习与资源",
+      "health": null,
+      "img": "https://share4ai.cn/favicon.ico",
+      "name": "AI知识分享",
+      "passport_url": "https://cybermap.halo26812.eu.org/data/p/fd662fecec566c2967b9/",
+      "tags": [
+        "教育课堂"
+      ],
+      "url": "https://share4ai.cn/",
+      "verified": {
+        "ai_hits": 1,
+        "checked_at": "2027-01-01T10:14:41+08:00",
+        "date": "2027-01-01",
+        "http_status": 200,
+        "provenance": {
+          "ai_hits": 1,
+          "ai_keywords": [
+            "\\bai\\b"
+          ],
+          "channel": "web",
+          "channel_label": "网页实探",
+          "checked_at": "2027-01-01T10:14:41+08:00",
+          "http_status": 200,
+          "license": null,
+          "pushed_at": null,
+          "source": "verify-report",
+          "star_velocity": {
+            "created_at": null,
+            "label": "数据不足",
+            "level": "unknown",
+            "stars": null,
+            "velocity": null
+          },
+          "stars": null,
+          "verdict": "pass",
+          "verified_date": "2027-01-01"
+        },
+        "stars": null
+      }
     },
     {
       "category": "studyGPT",

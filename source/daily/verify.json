@@ -4458,6 +4458,92 @@
         }
       ],
       "review": 0
+    },
+    "2027-01-01": {
+      "added": 10,
+      "checked": 15,
+      "fail": 1,
+      "pass": 14,
+      "pass_candidates": [
+        {
+          "category": "ragKnowledge",
+          "name": "CaviraOSS/LongMemory",
+          "url": "https://github.com/CaviraOSS/LongMemory"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "KRLabsOrg/verbatim-rag",
+          "url": "https://github.com/KRLabsOrg/verbatim-rag"
+        },
+        {
+          "category": "githubGPT",
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        },
+        {
+          "category": "githubGPT",
+          "name": "Zefan-Cai/LastKV",
+          "url": "https://github.com/Zefan-Cai/LastKV"
+        },
+        {
+          "category": "aiCode",
+          "name": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute"
+        },
+        {
+          "category": "ragKnowledge",
+          "name": "deeplethe/utopia",
+          "url": "https://github.com/deeplethe/utopia"
+        },
+        {
+          "category": "aiAgent",
+          "name": "hatchet-dev/hatchet",
+          "url": "https://github.com/hatchet-dev/hatchet"
+        },
+        {
+          "category": "aiAgent",
+          "name": "jo-inc/camofox-browser",
+          "url": "https://github.com/jo-inc/camofox-browser"
+        },
+        {
+          "category": "aiAgent",
+          "name": "loopx-project/loopx",
+          "url": "https://github.com/loopx-project/loopx"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "mezmo/aura",
+          "url": "https://github.com/mezmo/aura"
+        },
+        {
+          "category": "agentFrameworks",
+          "name": "thClaws/thClaws",
+          "url": "https://github.com/thClaws/thClaws"
+        },
+        {
+          "category": "aiCode",
+          "name": "yetone/magpie",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "category": "studyGPT",
+          "name": "zaydmulani09/mnemo",
+          "url": "https://github.com/zaydmulani09/mnemo"
+        },
+        {
+          "category": "hotTools",
+          "name": "é¦é¡µ",
+          "url": "https://share4ai.cn/"
+        }
+      ],
+      "rejected": [
+        {
+          "reason": "页面与仓库元数据中未检出 AI 相关性关键词",
+          "url": "https://involutionhell.com/",
+          "verdict": "fail"
+        }
+      ],
+      "review": 0
     }
   },
   "evidence": {
@@ -7262,6 +7348,36 @@
       "title": "⚡️next-generation personal AI assistant powered by LLM, RAG and agent loops, supporting computer-use, browser-use and coding agent, demo: https://demo.openagentai.org",
       "verdict": "pass"
     },
+    "github.com/caviraoss/longmemory": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude",
+        "copilot",
+        "embedding",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:30+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-31T07:28:08Z",
+      "star_velocity": {
+        "age_days": 439,
+        "created_at": "2025-10-19",
+        "label": "正常",
+        "level": "steady",
+        "stars": 4665,
+        "velocity": 11
+      },
+      "stars": 4665,
+      "title": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+      "verdict": "pass"
+    },
     "github.com/ccch1mneyyy/dsh-go": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -7315,6 +7431,37 @@
       },
       "stars": 9668,
       "title": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像",
+      "verdict": "pass"
+    },
+    "github.com/cheaper-inference/omniroute": {
+      "ai_hits": 7,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "copilot",
+        "inference",
+        "openai"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:27+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2027-01-01T02:14:24Z",
+      "star_velocity": {
+        "age_days": 322,
+        "created_at": "2026-02-13",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 98450,
+        "velocity": 306
+      },
+      "stars": 98450,
+      "title": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, en",
       "verdict": "pass"
     },
     "github.com/chenxiachan/textfold": {
@@ -8075,6 +8222,33 @@
       },
       "stars": 118422,
       "title": "",
+      "verdict": "pass"
+    },
+    "github.com/deeplethe/utopia": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "agent",
+        "llm",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:34+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-31T05:03:25Z",
+      "star_velocity": {
+        "age_days": 147,
+        "created_at": "2026-08-07",
+        "label": "正常",
+        "level": "steady",
+        "stars": 8361,
+        "velocity": 57
+      },
+      "stars": 8361,
+      "title": "World's first open-source enterprise world model.",
       "verdict": "pass"
     },
     "github.com/deepseek-ai/3fs": {
@@ -9950,6 +10124,32 @@
       "title": "GitHub - harry0703/MoneyPrinterTurbo: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · GitHub",
       "verdict": "pass"
     },
+    "github.com/hatchet-dev/hatchet": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:26+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-31T23:09:59Z",
+      "star_velocity": {
+        "age_days": 1113,
+        "created_at": "2023-12-15",
+        "label": "正常",
+        "level": "steady",
+        "stars": 8785,
+        "velocity": 8
+      },
+      "stars": 8785,
+      "title": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "verdict": "pass"
+    },
     "github.com/haydenschmitty/floorplan": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -11020,6 +11220,32 @@
       "title": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
       "verdict": "pass"
     },
+    "github.com/jo-inc/camofox-browser": {
+      "ai_hits": 2,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:35+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2027-01-01T00:53:11Z",
+      "star_velocity": {
+        "age_days": 340,
+        "created_at": "2026-01-26",
+        "label": "正常",
+        "level": "steady",
+        "stars": 12916,
+        "velocity": 38
+      },
+      "stars": 12916,
+      "title": "Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
+      "verdict": "pass"
+    },
     "github.com/joeseesun/subcast": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -11501,6 +11727,31 @@
       "title": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
       "verdict": "pass"
     },
+    "github.com/keygraphhq/shannon": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:28+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "AGPL-3.0",
+      "pushed_at": "2026-12-30T20:22:47Z",
+      "star_velocity": {
+        "age_days": 461,
+        "created_at": "2025-09-27",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 56024,
+        "velocity": 122
+      },
+      "stars": 56024,
+      "title": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they r",
+      "verdict": "pass"
+    },
     "github.com/kitfunso/hippo-memory": {
       "ai_hits": 4,
       "ai_keywords": [
@@ -11634,6 +11885,33 @@
       },
       "stars": 96152,
       "title": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "verdict": "pass"
+    },
+    "github.com/krlabsorg/verbatim-rag": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "llm",
+        "openai",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:29+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-03T11:27:28Z",
+      "star_velocity": {
+        "age_days": 700,
+        "created_at": "2025-01-31",
+        "label": "正常",
+        "level": "steady",
+        "stars": 211,
+        "velocity": 0
+      },
+      "stars": 211,
+      "title": "Provenance-first extractive RAG: return verbatim source spans with citations using local ModernBERT or optional LLM-assisted extraction.",
       "verdict": "pass"
     },
     "github.com/kurbaitaev/ghost-editor": {
@@ -12137,6 +12415,33 @@
       },
       "stars": 5552,
       "title": "GitHub - looplj/axonhub: ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control &amp; end-to-end tracing. · GitHub",
+      "verdict": "pass"
+    },
+    "github.com/loopx-project/loopx": {
+      "ai_hits": 3,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "claude"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:25+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2027-01-01T02:07:06Z",
+      "star_velocity": {
+        "age_days": 215,
+        "created_at": "2026-05-31",
+        "label": "正常",
+        "level": "steady",
+        "stars": 6920,
+        "velocity": 32
+      },
+      "stars": 6920,
+      "title": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
       "verdict": "pass"
     },
     "github.com/luka0x12/lyra": {
@@ -12698,20 +13003,20 @@
       "channel": "github-api",
       "channel_label": "API 元数据核验",
       "channel_mode": "fastlane",
-      "checked_at": "2026-12-21T11:29:40+08:00",
-      "date": "2026-12-21",
+      "checked_at": "2027-01-01T10:14:33+08:00",
+      "date": "2027-01-01",
       "http_status": 0,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-18T14:39:26Z",
       "star_velocity": {
-        "age_days": 294,
+        "age_days": 305,
         "created_at": "2026-03-02",
         "label": "正常",
         "level": "steady",
-        "stars": 418,
+        "stars": 422,
         "velocity": 1
       },
-      "stars": 418,
+      "stars": 422,
       "title": "AURA is a production-tested SRE agent platform you can deploy in minutes.  AURA handles the guardrails, APIs, state management, streaming, and failure handling required to put AI t",
       "verdict": "pass"
     },
@@ -17354,6 +17659,35 @@
       "title": "",
       "verdict": "pass"
     },
+    "github.com/thclaws/thclaws": {
+      "ai_hits": 5,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "anthropic",
+        "claude",
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:34+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-29T16:48:41Z",
+      "star_velocity": {
+        "age_days": 256,
+        "created_at": "2026-04-20",
+        "label": "正常",
+        "level": "steady",
+        "stars": 1295,
+        "velocity": 5
+      },
+      "stars": 1295,
+      "title": "Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skills, plugins, agent teams.",
+      "verdict": "pass"
+    },
     "github.com/the-open-agent/openagent": {
       "ai_hits": 6,
       "ai_keywords": [
@@ -18883,30 +19217,34 @@
       "verdict": "pass"
     },
     "github.com/yetone/magpie": {
-      "ai_hits": 3,
+      "ai_hits": 7,
       "ai_keywords": [
+        "\\bai\\b",
         "agent",
+        "chatgpt",
         "claude",
+        "copilot",
+        "gpt",
         "llm"
       ],
-      "channel": "web+api",
-      "channel_label": "网页实探 + API 元数据",
-      "channel_mode": null,
-      "checked_at": "2026-11-15T09:15:45+08:00",
-      "date": "2026-11-15",
-      "http_status": 200,
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:24+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
       "license": "MIT",
-      "pushed_at": "2026-11-15T01:02:57Z",
+      "pushed_at": "2027-01-01T01:34:15Z",
       "star_velocity": {
-        "age_days": 53,
+        "age_days": 100,
         "created_at": "2026-09-23",
         "label": "星速异常",
         "level": "spike",
-        "stars": 36551,
-        "velocity": 690
+        "stars": 54046,
+        "velocity": 540
       },
-      "stars": 36551,
-      "title": "GitHub - yetone/magpie: Every agent&#39;s model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar. · GitHub",
+      "stars": 54046,
+      "title": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the ",
       "verdict": "pass"
     },
     "github.com/yils-lin/short-video-factory": {
@@ -19130,6 +19468,61 @@
         "velocity": 5
       },
       "stars": 538,
+      "title": "",
+      "verdict": "pass"
+    },
+    "github.com/zaydmulani09/mnemo": {
+      "ai_hits": 6,
+      "ai_keywords": [
+        "\\bai\\b",
+        "agent",
+        "llm",
+        "ollama",
+        "prompt",
+        "rag\\b"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:31+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-06T23:12:52Z",
+      "star_velocity": {
+        "age_days": 213,
+        "created_at": "2026-06-02",
+        "label": "正常",
+        "level": "steady",
+        "stars": 241,
+        "velocity": 1
+      },
+      "stars": 241,
+      "title": "Local memory server for LLM apps: extracts entities with your own LLM, keeps a knowledge graph in SQLite, returns ranked context for the next prompt. Rust, works with Ollama.",
+      "verdict": "pass"
+    },
+    "github.com/zefan-cai/lastkv": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "llm"
+      ],
+      "channel": "github-api",
+      "channel_label": "API 元数据核验",
+      "channel_mode": "fastlane",
+      "checked_at": "2027-01-01T10:14:32+08:00",
+      "date": "2027-01-01",
+      "http_status": 0,
+      "license": "MIT",
+      "pushed_at": "2026-12-30T06:27:55Z",
+      "star_velocity": {
+        "age_days": 2,
+        "created_at": "2026-12-30",
+        "label": "涨星偏快",
+        "level": "rapid",
+        "stars": 757,
+        "velocity": 378
+      },
+      "stars": 757,
       "title": "",
       "verdict": "pass"
     },
@@ -19886,6 +20279,30 @@
       "title": "Scenetra - Cheapest AI Image &amp; Video Generation, Best Price",
       "verdict": "pass"
     },
+    "share4ai.cn/": {
+      "ai_hits": 1,
+      "ai_keywords": [
+        "\\bai\\b"
+      ],
+      "channel": "web",
+      "channel_label": "网页实探",
+      "channel_mode": "fallback",
+      "checked_at": "2027-01-01T10:14:41+08:00",
+      "date": "2027-01-01",
+      "http_status": 200,
+      "license": null,
+      "pushed_at": null,
+      "star_velocity": {
+        "created_at": null,
+        "label": "数据不足",
+        "level": "unknown",
+        "stars": null,
+        "velocity": null
+      },
+      "stars": null,
+      "title": "é¦é¡µ | AIç¥è¯åäº«",
+      "verdict": "pass"
+    },
     "softsync.ai/": {
       "ai_hits": 1,
       "ai_keywords": [
@@ -20237,13 +20654,13 @@
   "schema": 1,
   "source": "cybermap-daily/state/reports/verify-YYYY-MM-DD.json",
   "totals": {
-    "added": 445,
-    "checked": 785,
-    "days": 49,
-    "fail": 104,
-    "pass": 616,
+    "added": 455,
+    "checked": 800,
+    "days": 50,
+    "fail": 105,
+    "pass": 630,
     "review": 65,
-    "verified_sites": 584
+    "verified_sites": 596
   },
   "warnings": []
 }

@@ -229,6 +229,7 @@
     </outline>
     <outline text="模型与开源">
       <outline text="大语言模型" title="大语言模型">
+        <outline type="link" text="deeplethe/utopia" title="deeplethe/utopia" url="https://github.com/deeplethe/utopia" htmlUrl="https://github.com/deeplethe/utopia" description="自称开源企业世界模型的项目，以 Apache-2.0 许可发布，具体能力以仓库说明为准。" />
         <outline type="link" text="ACE-Music/ACE-Music-V1-Flash" title="ACE-Music/ACE-Music-V1-Flash" url="https://github.com/ACE-Music/ACE-Music-V1-Flash" htmlUrl="https://github.com/ACE-Music/ACE-Music-V1-Flash" description="本地流式生成整首歌曲的开源音乐模型，结合循环 Transformer 与音频解码器，支持 MLX 等后端。" />
         <outline type="link" text="bilibili/Index-Translate" title="bilibili/Index-Translate" url="https://github.com/bilibili/Index-Translate" htmlUrl="https://github.com/bilibili/Index-Translate" description="哔哩哔哩开源的多语言多模态翻译模型家族，面向文本与图像提供神经机器翻译能力。" />
         <outline type="link" text="Kimi API 开放平台" title="Kimi API 开放平台" url="https://platform.kimi.com" htmlUrl="https://platform.kimi.com" description="月之暗面 Kimi 大模型开放平台，提供长上下文、多模态与工具调用的 API，供开发者构建智能对话、代码生成与视觉推理应用。" />
@@ -252,6 +253,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="KeygraphHQ/shannon" title="KeygraphHQ/shannon" url="https://github.com/KeygraphHQ/shannon" htmlUrl="https://github.com/KeygraphHQ/shannon" description="面向 Web 应用与 API 的 AI 渗透测试代理，结合源码分析和浏览器自动化，仅在漏洞验证成功后输出 PoC 报告。" />
         <outline type="link" text="voyager-so/physika" title="voyager-so/physika" url="https://github.com/voyager-so/physika" htmlUrl="https://github.com/voyager-so/physika" description="面向 AI 智能体的开源物理仿真引擎，从 Blender 起步，支持布料、刚体、流体与粒子等效果。" />
         <outline type="link" text="nomic-ai/gpt4all" title="nomic-ai/gpt4all" url="https://github.com/nomic-ai/gpt4all" htmlUrl="https://github.com/nomic-ai/gpt4all" description="开源本地大模型桌面运行工具，支持在普通设备上离线对话与推理，可商用。" />
         <outline type="link" text="Arize-ai/phoenix" title="Arize-ai/phoenix" url="https://github.com/Arize-ai/phoenix" htmlUrl="https://github.com/Arize-ai/phoenix" description="开源 AI 可观测性与评估平台，追踪智能体运行链路、评分并管理数据集与实验，支持本地自托管。" />
@@ -291,6 +293,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="Zefan-Cai/LastKV" title="Zefan-Cai/LastKV" url="https://github.com/Zefan-Cai/LastKV" htmlUrl="https://github.com/Zefan-Cai/LastKV" description="长上下文注意力架构与推理实现，仅保留最后一层 KV 作为共享历史，并附 vLLM V1 推理补丁和开源权重。" />
         <outline type="link" text="oy-ai/konyok" title="oy-ai/konyok" url="https://github.com/oy-ai/konyok" htmlUrl="https://github.com/oy-ai/konyok" description="面向 Apple Silicon Mac 的 Rust 本地 LLM 推理引擎，提供 OpenAI 兼容接口、GGUF 与连续批处理。" />
         <outline type="link" text="weave-os/router" title="weave-os/router" url="https://github.com/weave-os/router" htmlUrl="https://github.com/weave-os/router" description="面向智能体系统的模型路由代理，按请求在 50ms 内选模型并通过改 endpoint 降本。" />
         <outline type="link" text="deepseek-ai/3FS" title="deepseek-ai/3FS" url="https://github.com/deepseek-ai/3FS" htmlUrl="https://github.com/deepseek-ai/3FS" description="面向 AI 训练与推理负载的高性能分布式文件系统，聚合 SSD 与网络带宽提供共享存储层。" />
@@ -352,6 +355,8 @@
         <outline type="link" text="pytorch/pytorch" title="pytorch/pytorch" url="https://github.com/pytorch/pytorch" htmlUrl="https://github.com/pytorch/pytorch" description="主流深度学习框架，提供张量计算与自动微分能力。" />
       </outline>
       <outline text="RAG 与知识库" title="RAG 与知识库">
+        <outline type="link" text="KRLabsOrg/verbatim-rag" title="KRLabsOrg/verbatim-rag" url="https://github.com/KRLabsOrg/verbatim-rag" htmlUrl="https://github.com/KRLabsOrg/verbatim-rag" description="来源优先的抽取式 RAG 工具，用本地 ModernBERT 或可选 LLM 抽取并返回带引用的逐字原文片段。" />
+        <outline type="link" text="CaviraOSS/LongMemory" title="CaviraOSS/LongMemory" url="https://github.com/CaviraOSS/LongMemory" htmlUrl="https://github.com/CaviraOSS/LongMemory" description="面向 LLM 应用的本地持久化记忆存储，可接入 Claude Desktop、GitHub Copilot 与 Codex 等客户端。" />
         <outline type="link" text="nashsu/llm_wiki" title="nashsu/llm_wiki" url="https://github.com/nashsu/llm_wiki" htmlUrl="https://github.com/nashsu/llm_wiki" description="跨平台桌面应用，用大模型把文档增量整理成互链持久知识库，而非每次重新检索回答。" />
         <outline type="link" text="FastGPT" title="FastGPT" url="https://fastgpt.cn/" htmlUrl="https://fastgpt.cn/" description="开源的企业级 AI 智能体构建平台，提供可视化工作流、多格式知识库导入、RAG 混合检索与私有化部署。" />
         <outline type="link" text="opendatalab/MinerU" title="opendatalab/MinerU" url="https://github.com/opendatalab/MinerU" htmlUrl="https://github.com/opendatalab/MinerU" description="将 PDF 与 Office 等复杂文档解析为适合大模型读取的 Markdown/JSON，服务 RAG 与智能体数据链路。" />
@@ -417,6 +422,10 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="hatchet-dev/hatchet" title="hatchet-dev/hatchet" url="https://github.com/hatchet-dev/hatchet" htmlUrl="https://github.com/hatchet-dev/hatchet" description="面向后台任务、AI 智能体与持久工作流的编排引擎，支持任务状态管理与可靠执行。" />
+        <outline type="link" text="loopx-project/loopx" title="loopx-project/loopx" url="https://github.com/loopx-project/loopx" htmlUrl="https://github.com/loopx-project/loopx" description="面向 7×24 常驻智能体的控制平面，跨 Codex、Claude Code 等运行时统一跟踪目标与执行结果。" />
+        <outline type="link" text="jo-inc/camofox-browser" title="jo-inc/camofox-browser" url="https://github.com/jo-inc/camofox-browser" htmlUrl="https://github.com/jo-inc/camofox-browser" description="面向 AI 智能体的隐身无头浏览器，用于应对反爬检测，可直接替换 Puppeteer 与 Playwright。" />
+        <outline type="link" text="mezmo/aura" title="mezmo/aura" url="https://github.com/mezmo/aura" htmlUrl="https://github.com/mezmo/aura" description="生产可用的 SRE 智能体平台，内置护栏、API、状态管理与流式处理，便于将 AI 接入基础设施运维。" />
         <outline type="link" text="goodnight000/api-anything" title="goodnight000/api-anything" url="https://github.com/goodnight000/api-anything" htmlUrl="https://github.com/goodnight000/api-anything" description="把任意网站转换为智能体可调用 API 的开源工具，可从站点前端学习并在页面变化时自愈。" />
         <outline type="link" text="redhat-et/ripwire" title="redhat-et/ripwire" url="https://github.com/redhat-et/ripwire" htmlUrl="https://github.com/redhat-et/ripwire" description="面向编码智能体的零依赖 C++23 命令行与 MCP 服务，用低 token 成本检索大型代码库上下文。" />
         <outline type="link" text="can1357/oh-my-pi" title="can1357/oh-my-pi" url="https://github.com/can1357/oh-my-pi" htmlUrl="https://github.com/can1357/oh-my-pi" description="Stencil Labs 开源的深度集成 IDE 编码智能体，围绕编辑器工作流组织代码协作。" />
@@ -565,6 +574,7 @@
     </outline>
     <outline text="学习与资源">
       <outline text="提示词与教程" title="提示词与教程">
+        <outline type="link" text="AI知识分享" title="AI知识分享" url="https://share4ai.cn/" htmlUrl="https://share4ai.cn/" description="中文 AI 学习笔记站，按基础、读书笔记、课程、框架与工程实践组织内容，提供栏目导航与站内搜索。" />
         <outline type="link" text="O2eg/prompt-and-agent-engineering" title="O2eg/prompt-and-agent-engineering" url="https://github.com/O2eg/prompt-and-agent-engineering" htmlUrl="https://github.com/O2eg/prompt-and-agent-engineering" description="提示词工程与智能体软件开发实践指南，覆盖提示词评估、规格说明与代码审查。" />
         <outline type="link" text="google-gemini/demolab" title="google-gemini/demolab" url="https://github.com/google-gemini/demolab" htmlUrl="https://github.com/google-gemini/demolab" description="Google Gemini 团队公开的技能、提示词与脚本集合，用于构建和复现 Gemini 模型演示。" />
         <outline type="link" text="rohitg00/ai-engineering-from-scratch" title="rohitg00/ai-engineering-from-scratch" url="https://github.com/rohitg00/ai-engineering-from-scratch" htmlUrl="https://github.com/rohitg00/ai-engineering-from-scratch" description="开源 AI 工程实战学习库，覆盖模型、检索管线与智能体运行时，提供多语言从零实现课程。" />

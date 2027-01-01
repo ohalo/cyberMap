@@ -1068,6 +1068,10 @@ aiAgent:
     img: https://cybermap.halo26812.eu.org/favicon.ico
     description: "开源 LLM 应用开发平台，可视化编排智能体与知识库。"
 GPTModels:
+  - name: deeplethe/utopia
+    url: https://github.com/deeplethe/utopia
+    img: https://github.com/favicon.ico
+    description: "自称开源企业世界模型的项目，以 Apache-2.0 许可发布，具体能力以仓库说明为准。 · 2027-01-01 收录"
   - name: ACE-Music/ACE-Music-V1-Flash
     url: https://github.com/ACE-Music/ACE-Music-V1-Flash
     img: https://github.com/favicon.ico
@@ -1154,6 +1158,10 @@ GPTModels:
     description: Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。
 
 githubGPT:
+  - name: KeygraphHQ/shannon
+    url: https://github.com/KeygraphHQ/shannon
+    img: https://github.com/favicon.ico
+    description: "面向 Web 应用与 API 的 AI 渗透测试代理，结合源码分析和浏览器自动化，仅在漏洞验证成功后输出 PoC 报告。 · 2027-01-01 收录"
   - name: voyager-so/physika
     url: https://github.com/voyager-so/physika
     img: https://github.com/favicon.ico
@@ -1304,6 +1312,10 @@ githubGPT:
     img: https://github.com/favicon.ico
     description: 基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用
 aiFrameworks:
+  - name: Zefan-Cai/LastKV
+    url: https://github.com/Zefan-Cai/LastKV
+    img: https://github.com/favicon.ico
+    description: "长上下文注意力架构与推理实现，仅保留最后一层 KV 作为共享历史，并附 vLLM V1 推理补丁和开源权重。 · 2027-01-01 收录"
   - name: oy-ai/konyok
     url: https://github.com/oy-ai/konyok
     img: https://github.com/favicon.ico
@@ -1543,6 +1555,10 @@ aiFrameworks:
     description: "主流深度学习框架，提供张量计算与自动微分能力。"
 
 studyGPT:
+  - name: "AI知识分享"
+    url: https://share4ai.cn/
+    img: https://share4ai.cn/favicon.ico
+    description: "中文 AI 学习笔记站，按基础、读书笔记、课程、框架与工程实践组织内容，提供栏目导航与站内搜索。 · 2027-01-01 收录"
   - name: O2eg/prompt-and-agent-engineering
     url: https://github.com/O2eg/prompt-and-agent-engineering
     img: https://github.com/favicon.ico
@@ -1843,6 +1859,14 @@ myBlog:
     description: 寻找方向
 
 ragKnowledge:
+  - name: KRLabsOrg/verbatim-rag
+    url: https://github.com/KRLabsOrg/verbatim-rag
+    img: https://github.com/favicon.ico
+    description: "来源优先的抽取式 RAG 工具，用本地 ModernBERT 或可选 LLM 抽取并返回带引用的逐字原文片段。 · 2027-01-01 收录"
+  - name: CaviraOSS/LongMemory
+    url: https://github.com/CaviraOSS/LongMemory
+    img: https://github.com/favicon.ico
+    description: "面向 LLM 应用的本地持久化记忆存储，可接入 Claude Desktop、GitHub Copilot 与 Codex 等客户端。 · 2027-01-01 收录"
   - name: nashsu/llm_wiki
     url: https://github.com/nashsu/llm_wiki
     img: https://github.com/favicon.ico
@@ -2097,6 +2121,22 @@ ragKnowledge:
     description: 跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。
 
 agentFrameworks:
+  - name: hatchet-dev/hatchet
+    url: https://github.com/hatchet-dev/hatchet
+    img: https://github.com/favicon.ico
+    description: "面向后台任务、AI 智能体与持久工作流的编排引擎，支持任务状态管理与可靠执行。 · 2027-01-01 收录"
+  - name: loopx-project/loopx
+    url: https://github.com/loopx-project/loopx
+    img: https://github.com/favicon.ico
+    description: "面向 7×24 常驻智能体的控制平面，跨 Codex、Claude Code 等运行时统一跟踪目标与执行结果。 · 2027-01-01 收录"
+  - name: jo-inc/camofox-browser
+    url: https://github.com/jo-inc/camofox-browser
+    img: https://github.com/favicon.ico
+    description: "面向 AI 智能体的隐身无头浏览器，用于应对反爬检测，可直接替换 Puppeteer 与 Playwright。 · 2027-01-01 收录"
+  - name: mezmo/aura
+    url: https://github.com/mezmo/aura
+    img: https://github.com/favicon.ico
+    description: "生产可用的 SRE 智能体平台，内置护栏、API、状态管理与流式处理，便于将 AI 接入基础设施运维。 · 2027-01-01 收录"
   - name: goodnight000/api-anything
     url: https://github.com/goodnight000/api-anything
     img: https://github.com/favicon.ico
