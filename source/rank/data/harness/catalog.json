@@ -8,10 +8,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 299863,
-      "forks": 37794,
+      "stars": 303412,
+      "forks": 38252,
       "open_issues": 0,
-      "pushed_at": "2026-12-23T13:48:56Z",
+      "pushed_at": "2026-12-29T13:05:22Z",
       "created_at": "2026-08-13T11:56:32Z",
       "license": "MIT",
       "topics": [
@@ -34,13 +34,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 84.94,
+    "score": 90.73,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -49,8 +49,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9343,
-        "contribution": 23.36
+        "normalized": 0.9721,
+        "contribution": 24.3
       },
       "maturity": {
         "weight": 0.2,
@@ -59,17 +59,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4767,
-        "contribution": 7.15
+        "normalized": 0.4773,
+        "contribution": 7.16
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9836,
+        "contribution": 9.84
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 3549,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -87,10 +87,10 @@
     "confidence": "high",
     "npm": "@anthropic-ai/claude-code",
     "metrics": {
-      "stars": 160349,
-      "forks": 24849,
-      "open_issues": 12807,
-      "pushed_at": "2026-12-24T23:54:51Z",
+      "stars": 161136,
+      "forks": 24945,
+      "open_issues": 12859,
+      "pushed_at": "2026-12-31T21:25:19Z",
       "created_at": "2025-02-22T17:41:21Z",
       "license": null,
       "topics": [],
@@ -108,13 +108,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-26T01:49:17+00:00"
     },
-    "score": 71.07,
+    "score": 76.62,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -123,8 +123,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6771,
-        "contribution": 16.93
+        "normalized": 0.7218,
+        "contribution": 18.04
       },
       "maturity": {
         "weight": 0.2,
@@ -133,24 +133,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.771,
-        "contribution": 11.56
+        "normalized": 0.7715,
+        "contribution": 11.57
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9426,
+        "contribution": 9.43
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 787,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 38
+    "rank": 29
   },
   {
     "id": "codex",
@@ -161,10 +161,10 @@
     "confidence": "high",
     "npm": "@openai/codex",
     "metrics": {
-      "stars": 139935,
-      "forks": 22171,
-      "open_issues": 30874,
-      "pushed_at": "2026-12-25T01:38:33Z",
+      "stars": 140877,
+      "forks": 22331,
+      "open_issues": 31913,
+      "pushed_at": "2026-12-28T18:09:12Z",
       "created_at": "2025-04-13T05:37:54Z",
       "license": "Apache-2.0",
       "topics": [],
@@ -182,13 +182,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-26T01:49:18+00:00"
     },
-    "score": 70.69,
+    "score": 75.57,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -197,8 +197,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6598,
-        "contribution": 16.49
+        "normalized": 0.6745,
+        "contribution": 16.86
       },
       "maturity": {
         "weight": 0.2,
@@ -207,24 +207,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7436,
-        "contribution": 11.15
+        "normalized": 0.7441,
+        "contribution": 11.16
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9508,
+        "contribution": 9.51
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 942,
     "maturity_detail": {
       "license": true,
       "docs": false,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 39
+    "rank": 33
   },
   {
     "id": "gemini-cli",
@@ -235,10 +235,10 @@
     "confidence": "high",
     "npm": "@google/gemini-cli",
     "metrics": {
-      "stars": 110237,
-      "forks": 15209,
-      "open_issues": 915,
-      "pushed_at": "2026-12-24T01:27:37Z",
+      "stars": 110494,
+      "forks": 15286,
+      "open_issues": 949,
+      "pushed_at": "2027-01-01T01:59:53Z",
       "created_at": "2025-04-17T17:04:31Z",
       "license": "Apache-2.0",
       "topics": [
@@ -264,13 +264,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:35+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-26T01:49:18+00:00"
     },
-    "score": 77.82,
+    "score": 82.76,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -279,8 +279,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.832,
-        "contribution": 20.8
+        "normalized": 0.882,
+        "contribution": 22.05
       },
       "maturity": {
         "weight": 0.2,
@@ -289,24 +289,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7414,
-        "contribution": 11.12
+        "normalized": 0.7419,
+        "contribution": 11.13
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8689,
+        "contribution": 8.69
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 257,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 7,
       "org_backed": true
     },
-    "rank": 17
+    "rank": 13
   },
   {
     "id": "opencode",
@@ -317,10 +317,10 @@
     "confidence": "high",
     "npm": "@opencode-ai/cli",
     "metrics": {
-      "stars": 236020,
-      "forks": 32607,
-      "open_issues": 4002,
-      "pushed_at": "2026-12-25T01:39:52Z",
+      "stars": 238368,
+      "forks": 33099,
+      "open_issues": 3831,
+      "pushed_at": "2027-01-01T02:14:23Z",
       "created_at": "2025-04-30T20:08:00Z",
       "license": "MIT",
       "topics": [],
@@ -338,13 +338,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-26T01:49:18+00:00"
     },
-    "score": 68.5,
+    "score": 74.56,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -353,8 +353,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7852,
-        "contribution": 19.63
+        "normalized": 0.8402,
+        "contribution": 21.0
       },
       "maturity": {
         "weight": 0.2,
@@ -363,24 +363,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7342,
-        "contribution": 11.01
+        "normalized": 0.7348,
+        "contribution": 11.02
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9672,
+        "contribution": 9.67
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2348,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 48
+    "rank": 34
   },
   {
     "id": "aider",
@@ -391,9 +391,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 50599,
-      "forks": 5202,
-      "open_issues": 2082,
+      "stars": 50667,
+      "forks": 5229,
+      "open_issues": 2095,
       "pushed_at": "2026-05-22T14:02:20Z",
       "created_at": "2023-05-09T18:57:49Z",
       "license": "Apache-2.0",
@@ -426,13 +426,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 67.87,
+    "score": 69.65,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -441,8 +441,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.1128,
-        "contribution": 2.82
+        "normalized": 0.1122,
+        "contribution": 2.8
       },
       "maturity": {
         "weight": 0.2,
@@ -456,19 +456,19 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6803,
+        "contribution": 6.8
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 68,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 13,
       "org_backed": true
     },
-    "rank": 51
+    "rank": 46
   },
   {
     "id": "qwen-code",
@@ -479,10 +479,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 31566,
-      "forks": 3661,
-      "open_issues": 2602,
-      "pushed_at": "2026-12-25T01:38:06Z",
+      "stars": 31740,
+      "forks": 3703,
+      "open_issues": 2658,
+      "pushed_at": "2027-01-01T02:17:02Z",
       "created_at": "2025-06-26T01:37:46Z",
       "license": "Apache-2.0",
       "topics": [
@@ -513,23 +513,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.31,
+    "score": 79.72,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7573,
-        "contribution": 22.72
+        "normalized": 0.7598,
+        "contribution": 22.79
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6819,
-        "contribution": 17.05
+        "normalized": 0.727,
+        "contribution": 18.18
       },
       "maturity": {
         "weight": 0.2,
@@ -538,24 +538,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.703,
+        "normalized": 0.7036,
         "contribution": 10.55
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8197,
+        "contribution": 8.2
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 174,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 12,
       "org_backed": true
     },
-    "rank": 27
+    "rank": 18
   },
   {
     "id": "kimi-code",
@@ -566,10 +566,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 8486,
-      "forks": 1468,
-      "open_issues": 2054,
-      "pushed_at": "2026-12-25T01:51:37Z",
+      "stars": 8536,
+      "forks": 1477,
+      "open_issues": 2048,
+      "pushed_at": "2027-01-01T01:16:16Z",
       "created_at": "2026-05-22T08:02:03Z",
       "license": "MIT",
       "topics": [],
@@ -587,13 +587,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 61.1,
+    "score": 63.47,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -602,8 +602,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6622,
-        "contribution": 16.56
+        "normalized": 0.7074,
+        "contribution": 17.68
       },
       "maturity": {
         "weight": 0.2,
@@ -612,24 +612,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5222,
-        "contribution": 7.83
+        "normalized": 0.5227,
+        "contribution": 7.84
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.623,
+        "contribution": 6.23
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 50,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 76
+    "rank": 69
   },
   {
     "id": "grok-build",
@@ -640,8 +640,8 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 28394,
-      "forks": 5318,
+      "stars": 28495,
+      "forks": 5335,
       "open_issues": 0,
       "pushed_at": "2026-09-29T16:57:13Z",
       "created_at": "2026-07-14T20:04:23Z",
@@ -661,23 +661,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 60.61,
+    "score": 63.14,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7547,
-        "contribution": 22.64
+        "normalized": 0.7579,
+        "contribution": 22.74
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5429,
-        "contribution": 13.57
+        "normalized": 0.5414,
+        "contribution": 13.54
       },
       "maturity": {
         "weight": 0.2,
@@ -686,24 +686,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4932,
-        "contribution": 7.4
+        "normalized": 0.4937,
+        "contribution": 7.41
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7459,
+        "contribution": 7.46
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 101,
     "maturity_detail": {
       "license": true,
       "docs": false,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 78
+    "rank": 70
   },
   {
     "id": "copilot-cli",
@@ -714,10 +714,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 11612,
-      "forks": 1984,
-      "open_issues": 2263,
-      "pushed_at": "2026-12-25T01:33:26Z",
+      "stars": 11623,
+      "forks": 1986,
+      "open_issues": 2287,
+      "pushed_at": "2027-01-01T01:02:29Z",
       "created_at": "2023-01-06T09:22:30Z",
       "license": "NOASSERTION",
       "topics": [],
@@ -735,13 +735,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:35+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.55,
+    "score": 65.68,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -750,8 +750,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6671,
-        "contribution": 16.68
+        "normalized": 0.7123,
+        "contribution": 17.81
       },
       "maturity": {
         "weight": 0.2,
@@ -770,14 +770,14 @@
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 11,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 58
+    "rank": 64
   },
   {
     "id": "hermes-agent",
@@ -788,10 +788,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 275995,
-      "forks": 63302,
-      "open_issues": 58923,
-      "pushed_at": "2026-12-25T01:51:48Z",
+      "stars": 278584,
+      "forks": 64045,
+      "open_issues": 56717,
+      "pushed_at": "2027-01-01T02:15:39Z",
       "created_at": "2025-07-22T22:22:28Z",
       "license": "NOASSERTION",
       "topics": [
@@ -823,13 +823,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 72.36,
+    "score": 78.25,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -838,8 +838,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6647,
-        "contribution": 16.62
+        "normalized": 0.7098,
+        "contribution": 17.75
       },
       "maturity": {
         "weight": 0.2,
@@ -848,24 +848,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6888,
-        "contribution": 10.33
+        "normalized": 0.6893,
+        "contribution": 10.34
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9754,
+        "contribution": 9.75
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2589,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 13,
       "org_backed": true
     },
-    "rank": 33
+    "rank": 23
   },
   {
     "id": "openclaw",
@@ -876,10 +876,10 @@
     "confidence": "high",
     "npm": "openclaw",
     "metrics": {
-      "stars": 396748,
-      "forks": 83294,
-      "open_issues": 10062,
-      "pushed_at": "2026-12-25T01:52:14Z",
+      "stars": 397216,
+      "forks": 83348,
+      "open_issues": 10237,
+      "pushed_at": "2027-01-01T02:17:19Z",
       "created_at": "2025-11-24T10:16:47Z",
       "license": "MIT",
       "topics": [
@@ -905,13 +905,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": "2026-12-26T01:49:18+00:00"
     },
-    "score": 77.82,
+    "score": 83.1,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -920,8 +920,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7508,
-        "contribution": 18.77
+        "normalized": 0.8008,
+        "contribution": 20.02
       },
       "maturity": {
         "weight": 0.2,
@@ -930,24 +930,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6203,
-        "contribution": 9.3
+        "normalized": 0.6208,
+        "contribution": 9.31
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9016,
+        "contribution": 9.02
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 468,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 7,
       "org_backed": true
     },
-    "rank": 18
+    "rank": 12
   },
   {
     "id": "openharness",
@@ -958,9 +958,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 16349,
+      "stars": 16407,
       "forks": 2624,
-      "open_issues": 101,
+      "open_issues": 100,
       "pushed_at": "2026-11-23T04:28:10Z",
       "created_at": "2026-04-01T15:37:13Z",
       "license": "MIT",
@@ -979,13 +979,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 65.65,
+    "score": 67.19,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -994,8 +994,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.663,
-        "contribution": 16.58
+        "normalized": 0.6653,
+        "contribution": 16.63
       },
       "maturity": {
         "weight": 0.2,
@@ -1004,24 +1004,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5501,
-        "contribution": 8.25
+        "normalized": 0.5507,
+        "contribution": 8.26
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6475,
+        "contribution": 6.48
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 58,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 55
+    "rank": 52
   },
   {
     "id": "deepcode",
@@ -1032,10 +1032,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 16951,
-      "forks": 2217,
-      "open_issues": 111,
-      "pushed_at": "2026-12-24T14:16:20Z",
+      "stars": 16964,
+      "forks": 2226,
+      "open_issues": 118,
+      "pushed_at": "2026-12-31T13:02:37Z",
       "created_at": "2025-05-14T05:23:02Z",
       "license": "MIT",
       "topics": [
@@ -1057,13 +1057,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.93,
+    "score": 77.34,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1072,8 +1072,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8468,
-        "contribution": 21.17
+        "normalized": 0.8964,
+        "contribution": 22.41
       },
       "maturity": {
         "weight": 0.2,
@@ -1082,24 +1082,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7266,
-        "contribution": 10.9
+        "normalized": 0.7271,
+        "contribution": 10.91
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5164,
+        "contribution": 5.16
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 13,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 3,
       "org_backed": true
     },
-    "rank": 21
+    "rank": 28
   },
   {
     "id": "codewhale",
@@ -1110,10 +1110,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 41319,
-      "forks": 3611,
-      "open_issues": 126,
-      "pushed_at": "2026-12-24T22:45:21Z",
+      "stars": 41318,
+      "forks": 3628,
+      "open_issues": 156,
+      "pushed_at": "2027-01-01T01:51:19Z",
       "created_at": "2026-01-19T18:21:01Z",
       "license": "MIT",
       "topics": [
@@ -1150,13 +1150,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 79.4,
+    "score": 76.25,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1165,8 +1165,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8689,
-        "contribution": 21.72
+        "normalized": 0.9213,
+        "contribution": 23.03
       },
       "maturity": {
         "weight": 0.2,
@@ -1175,24 +1175,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5896,
-        "contribution": 8.84
+        "normalized": 0.5901,
+        "contribution": 8.85
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.0533,
+        "contribution": 0.53
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": -1,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 18,
       "org_backed": true
     },
-    "rank": 15
+    "rank": 31
   },
   {
     "id": "jcode",
@@ -1203,10 +1203,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 24010,
-      "forks": 2799,
-      "open_issues": 1265,
-      "pushed_at": "2026-12-25T01:30:57Z",
+      "stars": 24321,
+      "forks": 2854,
+      "open_issues": 1661,
+      "pushed_at": "2027-01-01T00:20:52Z",
       "created_at": "2026-01-05T09:43:36Z",
       "license": "MIT",
       "topics": [
@@ -1237,23 +1237,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 68.99,
+    "score": 74.2,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6892,
-        "contribution": 20.67
+        "normalized": 0.7005,
+        "contribution": 21.02
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6942,
-        "contribution": 17.35
+        "normalized": 0.7344,
+        "contribution": 18.36
       },
       "maturity": {
         "weight": 0.2,
@@ -1262,24 +1262,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5973,
-        "contribution": 8.96
+        "normalized": 0.5978,
+        "contribution": 8.97
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8852,
+        "contribution": 8.85
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 311,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 12,
       "org_backed": false
     },
-    "rank": 47
+    "rank": 36
   },
   {
     "id": "ruflo",
@@ -1290,10 +1290,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 85142,
-      "forks": 9999,
-      "open_issues": 692,
-      "pushed_at": "2026-12-24T07:24:19Z",
+      "stars": 85866,
+      "forks": 10090,
+      "open_issues": 668,
+      "pushed_at": "2027-01-01T02:05:19Z",
       "created_at": "2025-06-02T21:24:20Z",
       "license": "MIT",
       "topics": [
@@ -1332,23 +1332,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 80.67,
+    "score": 86.41,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.9023,
-        "contribution": 27.07
+        "normalized": 0.8966,
+        "contribution": 26.9
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8345,
-        "contribution": 20.86
+        "normalized": 0.8967,
+        "contribution": 22.42
       },
       "maturity": {
         "weight": 0.2,
@@ -1357,17 +1357,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7162,
-        "contribution": 10.74
+        "normalized": 0.7167,
+        "contribution": 10.75
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9344,
+        "contribution": 9.34
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 724,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -1385,10 +1385,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 328175,
-      "forks": 47844,
-      "open_issues": 256,
-      "pushed_at": "2026-12-23T12:51:01Z",
+      "stars": 332734,
+      "forks": 48399,
+      "open_issues": 339,
+      "pushed_at": "2026-12-31T08:57:08Z",
       "created_at": "2026-01-18T00:51:51Z",
       "license": "MIT",
       "topics": [
@@ -1415,13 +1415,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 83.37,
+    "score": 89.26,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1430,8 +1430,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9134,
-        "contribution": 22.84
+        "normalized": 0.9505,
+        "contribution": 23.76
       },
       "maturity": {
         "weight": 0.2,
@@ -1440,24 +1440,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5901,
-        "contribution": 8.85
+        "normalized": 0.5907,
+        "contribution": 8.86
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9959,
+        "contribution": 9.96
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 4559,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 8,
       "org_backed": false
     },
-    "rank": 7
+    "rank": 4
   },
   {
     "id": "openhuman",
@@ -1468,9 +1468,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 43316,
-      "forks": 4251,
-      "open_issues": 327,
+      "stars": 43403,
+      "forks": 4252,
+      "open_issues": 329,
       "pushed_at": "2026-12-15T11:30:52Z",
       "created_at": "2026-02-18T20:01:27Z",
       "license": "GPL-3.0",
@@ -1502,13 +1502,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 77.33,
+    "score": 79.68,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1517,8 +1517,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7803,
-        "contribution": 19.51
+        "normalized": 0.7787,
+        "contribution": 19.47
       },
       "maturity": {
         "weight": 0.2,
@@ -1527,17 +1527,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5732,
-        "contribution": 8.6
+        "normalized": 0.5737,
+        "contribution": 8.61
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7377,
+        "contribution": 7.38
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 87,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -1555,8 +1555,8 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 35867,
-      "forks": 2643,
+      "stars": 35803,
+      "forks": 2645,
       "open_issues": 738,
       "pushed_at": "2026-11-12T08:30:31Z",
       "created_at": "2026-04-21T08:27:02Z",
@@ -1595,13 +1595,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.53,
+    "score": 45.5,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1610,8 +1610,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5241,
-        "contribution": 13.1
+        "normalized": 0.5221,
+        "contribution": 13.05
       },
       "maturity": {
         "weight": 0.2,
@@ -1620,19 +1620,19 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.2892,
-        "contribution": 4.34
+        "normalized": 0.2897,
+        "contribution": 4.35
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.0,
+        "contribution": 0.0
       }
     },
     "penalties": [
       "已归档仓库 ×0.80"
     ],
-    "star_delta": 0,
+    "star_delta": -64,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -1653,7 +1653,7 @@
       "stars": 105,
       "forks": 9,
       "open_issues": 0,
-      "pushed_at": "2026-12-24T01:09:24Z",
+      "pushed_at": "2027-01-01T00:10:35Z",
       "created_at": "2026-04-17T07:22:47Z",
       "license": "MPL-2.0",
       "topics": [
@@ -1677,23 +1677,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 55.97,
+    "score": 54.29,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.0772,
-        "contribution": 2.32
+        "normalized": 0.0744,
+        "contribution": 2.23
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9415,
-        "contribution": 23.54
+        "normalized": 0.9951,
+        "contribution": 24.88
       },
       "maturity": {
         "weight": 0.2,
@@ -1702,13 +1702,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5414,
-        "contribution": 8.12
+        "normalized": 0.5419,
+        "contribution": 8.13
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -1719,7 +1719,7 @@
       "topics": 5,
       "org_backed": false
     },
-    "rank": 96
+    "rank": 94
   },
   {
     "id": "aster",
@@ -1730,9 +1730,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 146,
+      "stars": 148,
       "forks": 15,
-      "open_issues": 37,
+      "open_issues": 38,
       "pushed_at": "2026-12-21T03:35:03Z",
       "created_at": "2026-07-24T16:12:54Z",
       "license": "Apache-2.0",
@@ -1760,23 +1760,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.72,
+    "score": 48.46,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.1028,
-        "contribution": 3.08
+        "normalized": 0.099,
+        "contribution": 2.97
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6928,
-        "contribution": 17.32
+        "normalized": 0.6908,
+        "contribution": 17.27
       },
       "maturity": {
         "weight": 0.2,
@@ -1785,17 +1785,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4877,
+        "normalized": 0.4882,
         "contribution": 7.32
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3893,
+        "contribution": 3.89
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -1836,23 +1836,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.48,
+    "score": 46.33,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.04,
-        "contribution": 1.2
+        "normalized": 0.0388,
+        "contribution": 1.16
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.887,
-        "contribution": 22.18
+        "normalized": 0.8801,
+        "contribution": 22.0
       },
       "maturity": {
         "weight": 0.2,
@@ -1861,13 +1861,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4734,
-        "contribution": 7.1
+        "normalized": 0.474,
+        "contribution": 7.11
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -1891,7 +1891,7 @@
     "metrics": {
       "stars": 2,
       "forks": 0,
-      "open_issues": 7,
+      "open_issues": 8,
       "pushed_at": "2026-12-22T18:58:13Z",
       "created_at": "2026-09-04T17:22:18Z",
       "license": "Apache-2.0",
@@ -1927,13 +1927,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 53.02,
+    "score": 49.71,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -1942,8 +1942,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8301,
-        "contribution": 20.75
+        "normalized": 0.8157,
+        "contribution": 20.39
       },
       "maturity": {
         "weight": 0.2,
@@ -1952,13 +1952,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4647,
-        "contribution": 6.97
+        "normalized": 0.4652,
+        "contribution": 6.98
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -2012,13 +2012,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 48.71,
+    "score": 45.66,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2027,8 +2027,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7899,
-        "contribution": 19.75
+        "normalized": 0.7856,
+        "contribution": 19.64
       },
       "maturity": {
         "weight": 0.2,
@@ -2037,13 +2037,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4614,
-        "contribution": 6.92
+        "normalized": 0.4619,
+        "contribution": 6.93
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -2065,10 +2065,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 105,
-      "forks": 19,
-      "open_issues": 0,
-      "pushed_at": "2026-12-23T05:04:55Z",
+      "stars": 106,
+      "forks": 30,
+      "open_issues": 30,
+      "pushed_at": "2026-12-26T06:23:00Z",
       "created_at": "2026-11-01T17:19:30Z",
       "license": "MIT",
       "topics": [
@@ -2103,23 +2103,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 54.74,
+    "score": 48.67,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.0962,
-        "contribution": 2.88
+        "normalized": 0.1028,
+        "contribution": 3.08
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9343,
-        "contribution": 23.36
+        "normalized": 0.7409,
+        "contribution": 18.52
       },
       "maturity": {
         "weight": 0.2,
@@ -2128,17 +2128,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4329,
-        "contribution": 6.49
+        "normalized": 0.4334,
+        "contribution": 6.5
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3566,
+        "contribution": 3.57
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 1,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -2158,8 +2158,8 @@
     "metrics": {
       "stars": 63,
       "forks": 10,
-      "open_issues": 30,
-      "pushed_at": "2026-12-24T16:29:49Z",
+      "open_issues": 36,
+      "pushed_at": "2026-12-28T07:08:59Z",
       "created_at": "2026-04-10T05:11:13Z",
       "license": "Apache-2.0",
       "topics": [
@@ -2195,13 +2195,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:35+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 49.82,
+    "score": 47.11,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2210,8 +2210,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7238,
-        "contribution": 18.1
+        "normalized": 0.7335,
+        "contribution": 18.34
       },
       "maturity": {
         "weight": 0.2,
@@ -2220,13 +2220,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5452,
-        "contribution": 8.18
+        "normalized": 0.5458,
+        "contribution": 8.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -2248,10 +2248,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 632,
+      "stars": 637,
       "forks": 74,
-      "open_issues": 3,
-      "pushed_at": "2026-12-24T10:47:08Z",
+      "open_issues": 5,
+      "pushed_at": "2026-12-28T12:30:06Z",
       "created_at": "2026-09-22T11:56:05Z",
       "license": "MIT",
       "topics": [
@@ -2286,13 +2286,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 54.92,
+    "score": 54.83,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2301,8 +2301,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8837,
-        "contribution": 22.09
+        "normalized": 0.9007,
+        "contribution": 22.52
       },
       "maturity": {
         "weight": 0.2,
@@ -2311,24 +2311,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4548,
-        "contribution": 6.82
+        "normalized": 0.4553,
+        "contribution": 6.83
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4467,
+        "contribution": 4.47
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 5,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 16,
       "org_backed": false
     },
-    "rank": 100
+    "rank": 92
   },
   {
     "id": "learn-claude-code",
@@ -2339,9 +2339,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 82002,
-      "forks": 13004,
-      "open_issues": 131,
+      "stars": 82229,
+      "forks": 13033,
+      "open_issues": 164,
       "pushed_at": "2026-11-15T13:41:46Z",
       "created_at": "2025-06-29T15:34:15Z",
       "license": "MIT",
@@ -2371,23 +2371,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 79.44,
+    "score": 82.49,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.9092,
-        "contribution": 27.28
+        "normalized": 0.901,
+        "contribution": 27.03
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6658,
-        "contribution": 16.64
+        "normalized": 0.6562,
+        "contribution": 16.41
       },
       "maturity": {
         "weight": 0.2,
@@ -2396,17 +2396,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7014,
-        "contribution": 10.52
+        "normalized": 0.7019,
+        "contribution": 10.53
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8525,
+        "contribution": 8.52
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 227,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -2424,9 +2424,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 21028,
-      "forks": 2302,
-      "open_issues": 207,
+      "stars": 21061,
+      "forks": 2307,
+      "open_issues": 208,
       "pushed_at": "2026-12-21T23:24:58Z",
       "created_at": "2024-04-02T04:09:47Z",
       "license": "MIT",
@@ -2453,13 +2453,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 78.88,
+    "score": 79.44,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2468,8 +2468,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.801,
-        "contribution": 20.02
+        "normalized": 0.7965,
+        "contribution": 19.91
       },
       "maturity": {
         "weight": 0.2,
@@ -2478,24 +2478,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.9496,
-        "contribution": 14.24
+        "normalized": 0.9501,
+        "contribution": 14.25
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5656,
+        "contribution": 5.66
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 33,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 7,
       "org_backed": true
     },
-    "rank": 16
+    "rank": 20
   },
   {
     "id": "openhands",
@@ -2506,10 +2506,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 96295,
-      "forks": 12967,
-      "open_issues": 1502,
-      "pushed_at": "2026-12-25T00:07:51Z",
+      "stars": 96797,
+      "forks": 13061,
+      "open_issues": 1573,
+      "pushed_at": "2027-01-01T02:03:52Z",
       "created_at": "2024-03-13T03:33:31Z",
       "license": "MIT",
       "topics": [
@@ -2537,23 +2537,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 83.87,
+    "score": 89.26,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.9237,
-        "contribution": 27.71
+        "normalized": 0.9262,
+        "contribution": 27.79
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7901,
-        "contribution": 19.75
+        "normalized": 0.8352,
+        "contribution": 20.88
       },
       "maturity": {
         "weight": 0.2,
@@ -2562,17 +2562,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.9605,
-        "contribution": 14.41
+        "normalized": 0.9611,
+        "contribution": 14.42
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.918,
+        "contribution": 9.18
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 502,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -2590,10 +2590,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 91,
-      "forks": 11,
+      "stars": 101,
+      "forks": 15,
       "open_issues": 2,
-      "pushed_at": "2026-12-22T16:12:24Z",
+      "pushed_at": "2026-12-30T19:18:36Z",
       "created_at": "2026-09-28T14:46:28Z",
       "license": "MIT",
       "topics": [
@@ -2622,23 +2622,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 52.78,
+    "score": 54.19,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.0738,
-        "contribution": 2.21
+        "normalized": 0.0763,
+        "contribution": 2.29
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8719,
-        "contribution": 21.8
+        "normalized": 0.9281,
+        "contribution": 23.2
       },
       "maturity": {
         "weight": 0.2,
@@ -2647,24 +2647,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4515,
-        "contribution": 6.77
+        "normalized": 0.4521,
+        "contribution": 6.78
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4918,
+        "contribution": 4.92
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 10,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 10,
       "org_backed": false
     },
-    "rank": null
+    "rank": 95
   },
   {
     "id": "citadel",
@@ -2675,10 +2675,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 945,
+      "stars": 947,
       "forks": 86,
-      "open_issues": 2,
-      "pushed_at": "2026-12-24T18:03:52Z",
+      "open_issues": 1,
+      "pushed_at": "2026-12-31T18:03:38Z",
       "created_at": "2026-03-20T05:42:54Z",
       "license": "MIT",
       "topics": [
@@ -2705,13 +2705,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 57.5,
+    "score": 57.95,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2720,8 +2720,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9058,
-        "contribution": 22.65
+        "normalized": 0.9677,
+        "contribution": 24.19
       },
       "maturity": {
         "weight": 0.2,
@@ -2730,24 +2730,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5567,
-        "contribution": 8.35
+        "normalized": 0.5573,
+        "contribution": 8.36
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3893,
+        "contribution": 3.89
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 8,
       "org_backed": false
     },
-    "rank": 88
+    "rank": 82
   },
   {
     "id": "agent-afk",
@@ -2758,10 +2758,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 70,
-      "forks": 19,
-      "open_issues": 159,
-      "pushed_at": "2026-12-25T01:47:29Z",
+      "stars": 72,
+      "forks": 20,
+      "open_issues": 125,
+      "pushed_at": "2027-01-01T02:08:52Z",
       "created_at": "2026-06-05T10:42:23Z",
       "license": "Apache-2.0",
       "topics": [
@@ -2800,23 +2800,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:35+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 48.92,
+    "score": 49.03,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.082,
-        "contribution": 2.46
+        "normalized": 0.0807,
+        "contribution": 2.42
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6696,
-        "contribution": 16.74
+        "normalized": 0.7197,
+        "contribution": 17.99
       },
       "maturity": {
         "weight": 0.2,
@@ -2825,17 +2825,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5145,
-        "contribution": 7.72
+        "normalized": 0.5151,
+        "contribution": 7.73
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3893,
+        "contribution": 3.89
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -2853,10 +2853,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 3765,
-      "forks": 308,
-      "open_issues": 97,
-      "pushed_at": "2026-12-25T01:20:46Z",
+      "stars": 3780,
+      "forks": 313,
+      "open_issues": 98,
+      "pushed_at": "2027-01-01T01:20:54Z",
       "created_at": "2026-09-02T14:48:47Z",
       "license": "MIT",
       "topics": [],
@@ -2874,13 +2874,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 55.96,
+    "score": 57.53,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2889,8 +2889,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7704,
-        "contribution": 19.26
+        "normalized": 0.818,
+        "contribution": 20.45
       },
       "maturity": {
         "weight": 0.2,
@@ -2899,24 +2899,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4658,
+        "normalized": 0.4663,
         "contribution": 6.99
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5369,
+        "contribution": 5.37
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 15,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 97
+    "rank": 84
   },
   {
     "id": "cline",
@@ -2927,10 +2927,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 72344,
-      "forks": 8236,
-      "open_issues": 1920,
-      "pushed_at": "2026-12-23T21:24:18Z",
+      "stars": 72475,
+      "forks": 8304,
+      "open_issues": 1914,
+      "pushed_at": "2026-12-30T21:24:23Z",
       "created_at": "2024-07-06T07:28:10Z",
       "license": "Apache-2.0",
       "topics": [],
@@ -2948,13 +2948,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 79.81,
+    "score": 83.95,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -2963,8 +2963,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7265,
-        "contribution": 18.16
+        "normalized": 0.7805,
+        "contribution": 19.51
       },
       "maturity": {
         "weight": 0.2,
@@ -2973,24 +2973,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.8975,
-        "contribution": 13.46
+        "normalized": 0.8981,
+        "contribution": 13.47
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7787,
+        "contribution": 7.79
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 131,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 12
+    "rank": 11
   },
   {
     "id": "roo-code",
@@ -3001,8 +3001,8 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 24216,
-      "forks": 3449,
+      "stars": 24214,
+      "forks": 3454,
       "open_issues": 1024,
       "pushed_at": "2026-05-15T18:08:47Z",
       "created_at": "2024-10-31T17:56:50Z",
@@ -3022,23 +3022,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 43.84,
+    "score": 39.83,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7131,
-        "contribution": 21.39
+        "normalized": 0.6992,
+        "contribution": 20.98
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.106,
-        "contribution": 2.65
+        "normalized": 0.1054,
+        "contribution": 2.63
       },
       "maturity": {
         "weight": 0.2,
@@ -3047,19 +3047,19 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5834,
-        "contribution": 8.75
+        "normalized": 0.584,
+        "contribution": 8.76
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.041,
+        "contribution": 0.41
       }
     },
     "penalties": [
       "已归档仓库 ×0.80"
     ],
-    "star_delta": 0,
+    "star_delta": -2,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -3077,10 +3077,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 28401,
-      "forks": 3497,
-      "open_issues": 1217,
-      "pushed_at": "2026-12-24T20:42:08Z",
+      "stars": 28457,
+      "forks": 3526,
+      "open_issues": 1292,
+      "pushed_at": "2026-12-31T23:33:20Z",
       "created_at": "2025-03-10T15:34:26Z",
       "license": "MIT",
       "topics": [
@@ -3111,23 +3111,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.77,
+    "score": 78.0,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7327,
-        "contribution": 21.98
+        "normalized": 0.7245,
+        "contribution": 21.73
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6943,
-        "contribution": 17.36
+        "normalized": 0.739,
+        "contribution": 18.47
       },
       "maturity": {
         "weight": 0.2,
@@ -3136,24 +3136,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7622,
-        "contribution": 11.43
+        "normalized": 0.7627,
+        "contribution": 11.44
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6352,
+        "contribution": 6.35
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 56,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 12,
       "org_backed": true
     },
-    "rank": 22
+    "rank": 26
   },
   {
     "id": "continue",
@@ -3164,10 +3164,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 36729,
-      "forks": 5654,
-      "open_issues": 904,
-      "pushed_at": "2026-12-24T07:39:23Z",
+      "stars": 36765,
+      "forks": 5670,
+      "open_issues": 908,
+      "pushed_at": "2027-01-01T01:24:30Z",
       "created_at": "2023-05-24T03:39:39Z",
       "license": "Apache-2.0",
       "topics": [
@@ -3191,13 +3191,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 79.99,
+    "score": 82.24,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3206,8 +3206,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7534,
-        "contribution": 18.83
+        "normalized": 0.8107,
+        "contribution": 20.27
       },
       "maturity": {
         "weight": 0.2,
@@ -3221,19 +3221,19 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.582,
+        "contribution": 5.82
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 36,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 5,
       "org_backed": true
     },
-    "rank": 11
+    "rank": 15
   },
   {
     "id": "copilot-chat",
@@ -3244,8 +3244,8 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 9924,
-      "forks": 2053,
+      "stars": 9917,
+      "forks": 2054,
       "open_issues": 248,
       "pushed_at": "2026-05-20T10:23:40Z",
       "created_at": "2025-06-10T16:21:19Z",
@@ -3265,23 +3265,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 37.09,
+    "score": 33.22,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5391,
-        "contribution": 16.17
+        "normalized": 0.5366,
+        "contribution": 16.1
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.1706,
-        "contribution": 4.26
+        "normalized": 0.1699,
+        "contribution": 4.25
       },
       "maturity": {
         "weight": 0.2,
@@ -3290,19 +3290,19 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4618,
+        "normalized": 0.4623,
         "contribution": 6.93
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.0246,
+        "contribution": 0.25
       }
     },
     "penalties": [
       "已归档仓库 ×0.80"
     ],
-    "star_delta": 0,
+    "star_delta": -7,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -3320,10 +3320,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 38195,
-      "forks": 1717,
-      "open_issues": 434,
-      "pushed_at": "2026-12-24T11:36:30Z",
+      "stars": 38424,
+      "forks": 1718,
+      "open_issues": 450,
+      "pushed_at": "2026-12-31T08:09:06Z",
       "created_at": "2026-08-13T16:30:50Z",
       "license": "MIT",
       "topics": [
@@ -3350,23 +3350,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 74.17,
+    "score": 78.76,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7276,
-        "contribution": 21.83
+        "normalized": 0.7251,
+        "contribution": 21.75
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8075,
-        "contribution": 20.19
+        "normalized": 0.8496,
+        "contribution": 21.24
       },
       "maturity": {
         "weight": 0.2,
@@ -3375,24 +3375,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4767,
-        "contribution": 7.15
+        "normalized": 0.4773,
+        "contribution": 7.16
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8607,
+        "contribution": 8.61
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 229,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 8,
       "org_backed": true
     },
-    "rank": 30
+    "rank": 21
   },
   {
     "id": "dsh-desktop-alt",
@@ -3403,10 +3403,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 19031,
-      "forks": 679,
-      "open_issues": 202,
-      "pushed_at": "2026-12-24T15:13:42Z",
+      "stars": 19296,
+      "forks": 687,
+      "open_issues": 208,
+      "pushed_at": "2026-12-31T11:25:25Z",
       "created_at": "2026-08-13T13:45:50Z",
       "license": "MIT",
       "topics": [
@@ -3436,13 +3436,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 69.49,
+    "score": 74.51,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3451,8 +3451,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8173,
-        "contribution": 20.43
+        "normalized": 0.8669,
+        "contribution": 21.67
       },
       "maturity": {
         "weight": 0.2,
@@ -3461,24 +3461,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4767,
-        "contribution": 7.15
+        "normalized": 0.4773,
+        "contribution": 7.16
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.877,
+        "contribution": 8.77
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 265,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 11,
       "org_backed": true
     },
-    "rank": 44
+    "rank": 35
   },
   {
     "id": "happy",
@@ -3489,10 +3489,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 25194,
-      "forks": 2181,
-      "open_issues": 1151,
-      "pushed_at": "2026-12-24T13:47:40Z",
+      "stars": 25253,
+      "forks": 2189,
+      "open_issues": 1156,
+      "pushed_at": "2027-01-01T01:10:18Z",
       "created_at": "2025-07-18T05:53:18Z",
       "license": "MIT",
       "topics": [
@@ -3520,13 +3520,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 73.24,
+    "score": 76.06,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3535,8 +3535,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6919,
-        "contribution": 17.3
+        "normalized": 0.7418,
+        "contribution": 18.55
       },
       "maturity": {
         "weight": 0.2,
@@ -3545,24 +3545,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.691,
-        "contribution": 10.36
+        "normalized": 0.6915,
+        "contribution": 10.37
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6557,
+        "contribution": 6.56
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 59,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 9,
       "org_backed": true
     },
-    "rank": 31
+    "rank": 32
   },
   {
     "id": "aionui",
@@ -3573,9 +3573,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 35017,
-      "forks": 3680,
-      "open_issues": 925,
+      "stars": 35103,
+      "forks": 3683,
+      "open_issues": 935,
       "pushed_at": "2026-11-05T05:31:20Z",
       "created_at": "2025-08-07T10:29:51Z",
       "license": "Apache-2.0",
@@ -3615,23 +3615,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 70.0,
+    "score": 72.27,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7711,
-        "contribution": 23.13
+        "normalized": 0.7686,
+        "contribution": 23.06
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.4667,
-        "contribution": 11.67
+        "normalized": 0.4699,
+        "contribution": 11.75
       },
       "maturity": {
         "weight": 0.2,
@@ -3640,24 +3640,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.68,
-        "contribution": 10.2
+        "normalized": 0.6805,
+        "contribution": 10.21
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7254,
+        "contribution": 7.25
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 86,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 43
+    "rank": 41
   },
   {
     "id": "pi-desktop",
@@ -3668,10 +3668,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 8732,
-      "forks": 904,
-      "open_issues": 246,
-      "pushed_at": "2026-12-25T00:43:51Z",
+      "stars": 8838,
+      "forks": 923,
+      "open_issues": 312,
+      "pushed_at": "2026-12-31T19:28:26Z",
       "created_at": "2023-03-22T14:23:39Z",
       "license": "LGPL-3.0",
       "topics": [
@@ -3705,23 +3705,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 70.04,
+    "score": 73.14,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4735,
-        "contribution": 14.21
+        "normalized": 0.476,
+        "contribution": 14.28
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7532,
-        "contribution": 18.83
+        "normalized": 0.771,
+        "contribution": 19.27
       },
       "maturity": {
         "weight": 0.2,
@@ -3735,19 +3735,19 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7582,
+        "contribution": 7.58
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 106,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 15,
       "org_backed": false
     },
-    "rank": 42
+    "rank": 38
   },
   {
     "id": "looptroop",
@@ -3758,10 +3758,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 188,
-      "forks": 14,
-      "open_issues": 2,
-      "pushed_at": "2026-12-24T07:22:41Z",
+      "stars": 191,
+      "forks": 15,
+      "open_issues": 1,
+      "pushed_at": "2026-12-31T05:39:56Z",
       "created_at": "2026-03-03T13:33:49Z",
       "license": "MIT",
       "topics": [
@@ -3794,13 +3794,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 56.02,
+    "score": 57.04,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3809,8 +3809,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8886,
-        "contribution": 22.22
+        "normalized": 0.9603,
+        "contribution": 24.01
       },
       "maturity": {
         "weight": 0.2,
@@ -3819,24 +3819,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.566,
-        "contribution": 8.49
+        "normalized": 0.5666,
+        "contribution": 8.5
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4221,
+        "contribution": 4.22
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 3,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 14,
       "org_backed": false
     },
-    "rank": 95
+    "rank": 87
   },
   {
     "id": "dsh-studio",
@@ -3880,13 +3880,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 44.89,
+    "score": 41.87,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3895,8 +3895,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5318,
-        "contribution": 13.3
+        "normalized": 0.5289,
+        "contribution": 13.22
       },
       "maturity": {
         "weight": 0.2,
@@ -3905,13 +3905,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4756,
-        "contribution": 7.13
+        "normalized": 0.4762,
+        "contribution": 7.14
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -3935,8 +3935,8 @@
     "metrics": {
       "stars": 61,
       "forks": 8,
-      "open_issues": 15,
-      "pushed_at": "2026-12-24T16:02:50Z",
+      "open_issues": 24,
+      "pushed_at": "2027-01-01T01:56:17Z",
       "created_at": "2026-09-26T17:31:49Z",
       "license": "MIT",
       "topics": [
@@ -3975,13 +3975,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 52.58,
+    "score": 50.33,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -3990,8 +3990,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7878,
-        "contribution": 19.69
+        "normalized": 0.8156,
+        "contribution": 20.39
       },
       "maturity": {
         "weight": 0.2,
@@ -4000,13 +4000,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4526,
-        "contribution": 6.79
+        "normalized": 0.4532,
+        "contribution": 6.8
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -4028,10 +4028,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 15921,
-      "forks": 8599,
-      "open_issues": 252,
-      "pushed_at": "2026-12-23T11:15:24Z",
+      "stars": 15963,
+      "forks": 8593,
+      "open_issues": 257,
+      "pushed_at": "2026-12-29T09:36:09Z",
       "created_at": "2026-03-31T17:30:14Z",
       "license": "NOASSERTION",
       "topics": [
@@ -4064,13 +4064,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.26,
+    "score": 66.29,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4079,8 +4079,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7782,
-        "contribution": 19.45
+        "normalized": 0.8197,
+        "contribution": 20.49
       },
       "maturity": {
         "weight": 0.2,
@@ -4089,24 +4089,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5507,
-        "contribution": 8.26
+        "normalized": 0.5512,
+        "contribution": 8.27
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5984,
+        "contribution": 5.98
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 42,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 14,
       "org_backed": false
     },
-    "rank": 61
+    "rank": 60
   },
   {
     "id": "cowagent",
@@ -4117,10 +4117,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 48494,
-      "forks": 10500,
-      "open_issues": 101,
-      "pushed_at": "2026-12-24T12:35:07Z",
+      "stars": 48642,
+      "forks": 10552,
+      "open_issues": 105,
+      "pushed_at": "2026-12-31T14:14:21Z",
       "created_at": "2022-08-07T08:33:41Z",
       "license": "MIT",
       "topics": [
@@ -4156,13 +4156,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 84.81,
+    "score": 89.0,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4171,8 +4171,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8812,
-        "contribution": 22.03
+        "normalized": 0.9308,
+        "contribution": 23.27
       },
       "maturity": {
         "weight": 0.2,
@@ -4186,19 +4186,19 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7951,
+        "contribution": 7.95
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 148,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 17,
       "org_backed": false
     },
-    "rank": 3
+    "rank": 6
   },
   {
     "id": "nanoclaw",
@@ -4209,10 +4209,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 31351,
-      "forks": 12533,
-      "open_issues": 1081,
-      "pushed_at": "2026-12-24T18:23:26Z",
+      "stars": 31386,
+      "forks": 12518,
+      "open_issues": 1075,
+      "pushed_at": "2027-01-01T00:42:01Z",
       "created_at": "2026-01-31T15:47:22Z",
       "license": "MIT",
       "topics": [
@@ -4241,23 +4241,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.36,
+    "score": 77.53,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7963,
-        "contribution": 23.89
+        "normalized": 0.7938,
+        "contribution": 23.81
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7091,
-        "contribution": 17.73
+        "normalized": 0.7689,
+        "contribution": 19.22
       },
       "maturity": {
         "weight": 0.2,
@@ -4266,24 +4266,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.583,
+        "normalized": 0.5836,
         "contribution": 8.75
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5738,
+        "contribution": 5.74
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 35,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 10,
       "org_backed": true
     },
-    "rank": 26
+    "rank": 27
   },
   {
     "id": "qwenpaw",
@@ -4294,10 +4294,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 38726,
-      "forks": 3385,
-      "open_issues": 1313,
-      "pushed_at": "2026-12-24T11:40:43Z",
+      "stars": 38854,
+      "forks": 3403,
+      "open_issues": 1363,
+      "pushed_at": "2026-12-30T10:56:30Z",
       "created_at": "2026-02-24T03:42:56Z",
       "license": "Apache-2.0",
       "topics": [
@@ -4332,23 +4332,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 74.7,
+    "score": 78.2,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7787,
-        "contribution": 23.36
+        "normalized": 0.7762,
+        "contribution": 23.28
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7116,
-        "contribution": 17.79
+        "normalized": 0.7461,
+        "contribution": 18.65
       },
       "maturity": {
         "weight": 0.2,
@@ -4357,24 +4357,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5699,
-        "contribution": 8.55
+        "normalized": 0.5704,
+        "contribution": 8.56
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7705,
+        "contribution": 7.7
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 128,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 16,
       "org_backed": true
     },
-    "rank": 28
+    "rank": 24
   },
   {
     "id": "munder-difflin",
@@ -4385,10 +4385,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 10739,
-      "forks": 1526,
-      "open_issues": 200,
-      "pushed_at": "2026-12-24T18:27:53Z",
+      "stars": 10814,
+      "forks": 1533,
+      "open_issues": 219,
+      "pushed_at": "2026-12-31T07:47:12Z",
       "created_at": "2026-05-31T15:25:05Z",
       "license": "MIT",
       "topics": [
@@ -4427,13 +4427,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:35+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 68.13,
+    "score": 71.3,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4442,8 +4442,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7755,
-        "contribution": 19.39
+        "normalized": 0.8201,
+        "contribution": 20.5
       },
       "maturity": {
         "weight": 0.2,
@@ -4452,24 +4452,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5173,
-        "contribution": 7.76
+        "normalized": 0.5178,
+        "contribution": 7.77
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7049,
+        "contribution": 7.05
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 75,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 50
+    "rank": 42
   },
   {
     "id": "rocketride",
@@ -4480,10 +4480,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 19805,
-      "forks": 8514,
-      "open_issues": 933,
-      "pushed_at": "2026-12-24T21:30:39Z",
+      "stars": 19763,
+      "forks": 8476,
+      "open_issues": 912,
+      "pushed_at": "2026-12-31T22:59:09Z",
       "created_at": "2026-02-11T17:02:53Z",
       "license": "MIT",
       "topics": [
@@ -4522,13 +4522,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 72.38,
+    "score": 68.65,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4537,8 +4537,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6894,
-        "contribution": 17.24
+        "normalized": 0.7365,
+        "contribution": 18.41
       },
       "maturity": {
         "weight": 0.2,
@@ -4547,24 +4547,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.577,
-        "contribution": 8.65
+        "normalized": 0.5775,
+        "contribution": 8.66
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.0082,
+        "contribution": 0.08
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": -42,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 32
+    "rank": 49
   },
   {
     "id": "deer-flow",
@@ -4575,10 +4575,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 86766,
-      "forks": 12380,
-      "open_issues": 1178,
-      "pushed_at": "2026-12-25T01:47:16Z",
+      "stars": 88317,
+      "forks": 12652,
+      "open_issues": 980,
+      "pushed_at": "2027-01-01T01:48:20Z",
       "created_at": "2025-05-07T02:50:19Z",
       "license": "MIT",
       "topics": [
@@ -4615,23 +4615,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 83.41,
+    "score": 89.7,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.913,
-        "contribution": 27.39
+        "normalized": 0.9155,
+        "contribution": 27.47
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8024,
-        "contribution": 20.06
+        "normalized": 0.8672,
+        "contribution": 21.68
       },
       "maturity": {
         "weight": 0.2,
@@ -4640,24 +4640,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7304,
+        "normalized": 0.731,
         "contribution": 10.96
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.959,
+        "contribution": 9.59
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 1551,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 18,
       "org_backed": true
     },
-    "rank": 6
+    "rank": 3
   },
   {
     "id": "yao",
@@ -4668,9 +4668,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 8409,
-      "forks": 744,
-      "open_issues": 22,
+      "stars": 8421,
+      "forks": 743,
+      "open_issues": 21,
       "pushed_at": "2026-12-06T10:19:35Z",
       "created_at": "2021-09-06T09:20:27Z",
       "license": "NOASSERTION",
@@ -4707,13 +4707,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 66.54,
+    "score": 66.66,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4722,8 +4722,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7589,
-        "contribution": 18.97
+        "normalized": 0.7604,
+        "contribution": 19.01
       },
       "maturity": {
         "weight": 0.2,
@@ -4737,19 +4737,19 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5082,
+        "contribution": 5.08
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 12,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 17,
       "org_backed": true
     },
-    "rank": 53
+    "rank": 56
   },
   {
     "id": "soduwork",
@@ -4760,10 +4760,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 10361,
+      "stars": 10368,
       "forks": 1053,
-      "open_issues": 94,
-      "pushed_at": "2026-12-25T01:24:58Z",
+      "open_issues": 100,
+      "pushed_at": "2026-12-31T13:20:07Z",
       "created_at": "2026-10-29T02:43:14Z",
       "license": "NOASSERTION",
       "topics": [
@@ -4802,13 +4802,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 61.95,
+    "score": 62.54,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -4817,8 +4817,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8368,
-        "contribution": 20.92
+        "normalized": 0.8718,
+        "contribution": 21.79
       },
       "maturity": {
         "weight": 0.2,
@@ -4827,24 +4827,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4345,
-        "contribution": 6.52
+        "normalized": 0.4351,
+        "contribution": 6.53
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4713,
+        "contribution": 4.71
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 7,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 69
+    "rank": 72
   },
   {
     "id": "holaos",
@@ -4855,7 +4855,7 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 11254,
+      "stars": 11262,
       "forks": 716,
       "open_issues": 11,
       "pushed_at": "2026-11-21T09:09:49Z",
@@ -4897,23 +4897,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 60.25,
+    "score": 59.88,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5038,
-        "contribution": 15.11
+        "normalized": 0.5009,
+        "contribution": 15.03
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7119,
-        "contribution": 17.8
+        "normalized": 0.707,
+        "contribution": 17.67
       },
       "maturity": {
         "weight": 0.2,
@@ -4922,24 +4922,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5556,
-        "contribution": 8.33
+        "normalized": 0.5562,
+        "contribution": 8.34
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4836,
+        "contribution": 4.84
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 8,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 79
+    "rank": 76
   },
   {
     "id": "roubao",
@@ -4950,9 +4950,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 2434,
-      "forks": 265,
-      "open_issues": 37,
+      "stars": 2433,
+      "forks": 268,
+      "open_issues": 38,
       "pushed_at": "2026-12-23T03:39:35Z",
       "created_at": "2025-12-09T07:11:42Z",
       "license": "MIT",
@@ -4992,13 +4992,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 57.42,
+    "score": 52.72,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5007,8 +5007,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8052,
-        "contribution": 20.13
+        "normalized": 0.7957,
+        "contribution": 19.89
       },
       "maturity": {
         "weight": 0.2,
@@ -5017,24 +5017,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6121,
-        "contribution": 9.18
+        "normalized": 0.6126,
+        "contribution": 9.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.0533,
+        "contribution": 0.53
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": -1,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": false
     },
-    "rank": 89
+    "rank": 99
   },
   {
     "id": "psycheros",
@@ -5045,10 +5045,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 66,
+      "stars": 68,
       "forks": 16,
       "open_issues": 44,
-      "pushed_at": "2026-12-18T08:28:03Z",
+      "pushed_at": "2026-12-29T08:53:46Z",
       "created_at": "2026-05-11T12:44:31Z",
       "license": "NOASSERTION",
       "topics": [
@@ -5073,23 +5073,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 45.47,
+    "score": 46.08,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.0725,
-        "contribution": 2.18
+        "normalized": 0.07,
+        "contribution": 2.1
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.655,
-        "contribution": 16.38
+        "normalized": 0.7262,
+        "contribution": 18.16
       },
       "maturity": {
         "weight": 0.2,
@@ -5098,17 +5098,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5282,
-        "contribution": 7.92
+        "normalized": 0.5288,
+        "contribution": 7.93
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3893,
+        "contribution": 3.89
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2,
     "maturity_detail": {
       "license": false,
       "docs": true,
@@ -5126,10 +5126,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 11928,
-      "forks": 2048,
-      "open_issues": 2962,
-      "pushed_at": "2026-12-25T01:42:49Z",
+      "stars": 12003,
+      "forks": 2069,
+      "open_issues": 3118,
+      "pushed_at": "2027-01-01T02:12:45Z",
       "created_at": "2026-06-11T12:18:13Z",
       "license": "Apache-2.0",
       "topics": [
@@ -5164,23 +5164,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 66.39,
+    "score": 69.65,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5763,
-        "contribution": 17.29
+        "normalized": 0.5788,
+        "contribution": 17.36
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6573,
-        "contribution": 16.43
+        "normalized": 0.7025,
+        "contribution": 17.56
       },
       "maturity": {
         "weight": 0.2,
@@ -5189,24 +5189,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5112,
-        "contribution": 7.67
+        "normalized": 0.5118,
+        "contribution": 7.68
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7049,
+        "contribution": 7.05
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 75,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 16,
       "org_backed": true
     },
-    "rank": 54
+    "rank": 47
   },
   {
     "id": "qm",
@@ -5217,10 +5217,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 16710,
-      "forks": 2073,
-      "open_issues": 1455,
-      "pushed_at": "2026-12-24T23:57:43Z",
+      "stars": 16756,
+      "forks": 2084,
+      "open_issues": 1511,
+      "pushed_at": "2027-01-01T02:08:49Z",
       "created_at": "2026-07-29T20:03:08Z",
       "license": "MIT",
       "topics": [
@@ -5243,13 +5243,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.54,
+    "score": 66.92,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5258,8 +5258,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6722,
-        "contribution": 16.81
+        "normalized": 0.7246,
+        "contribution": 18.11
       },
       "maturity": {
         "weight": 0.2,
@@ -5268,24 +5268,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4849,
-        "contribution": 7.27
+        "normalized": 0.4855,
+        "contribution": 7.28
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6066,
+        "contribution": 6.07
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 46,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 4,
       "org_backed": true
     },
-    "rank": 59
+    "rank": 53
   },
   {
     "id": "trellis",
@@ -5296,9 +5296,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 15229,
-      "forks": 929,
-      "open_issues": 93,
+      "stars": 15233,
+      "forks": 931,
+      "open_issues": 95,
       "pushed_at": "2026-09-29T12:35:32Z",
       "created_at": "2026-01-26T11:49:10Z",
       "license": "AGPL-3.0",
@@ -5323,13 +5323,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 58.75,
+    "score": 58.09,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5338,8 +5338,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.4556,
-        "contribution": 11.39
+        "normalized": 0.4553,
+        "contribution": 11.38
       },
       "maturity": {
         "weight": 0.2,
@@ -5348,24 +5348,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5858,
+        "normalized": 0.5863,
         "contribution": 8.79
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4344,
+        "contribution": 4.34
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 4,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 5,
       "org_backed": true
     },
-    "rank": 83
+    "rank": 81
   },
   {
     "id": "hive",
@@ -5376,9 +5376,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 11248,
-      "forks": 5625,
-      "open_issues": 1143,
+      "stars": 11262,
+      "forks": 5621,
+      "open_issues": 1146,
       "pushed_at": "2026-12-11T20:06:10Z",
       "created_at": "2026-01-12T00:04:22Z",
       "license": "Apache-2.0",
@@ -5412,23 +5412,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.27,
+    "score": 64.45,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6267,
-        "contribution": 18.8
+        "normalized": 0.6296,
+        "contribution": 18.89
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5826,
-        "contribution": 14.57
+        "normalized": 0.5765,
+        "contribution": 14.41
       },
       "maturity": {
         "weight": 0.2,
@@ -5437,24 +5437,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5934,
-        "contribution": 8.9
+        "normalized": 0.594,
+        "contribution": 8.91
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5246,
+        "contribution": 5.25
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 14,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 14,
       "org_backed": true
     },
-    "rank": 60
+    "rank": 66
   },
   {
     "id": "raven",
@@ -5465,10 +5465,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 6485,
-      "forks": 313,
-      "open_issues": 45,
-      "pushed_at": "2026-12-25T01:46:45Z",
+      "stars": 6524,
+      "forks": 321,
+      "open_issues": 51,
+      "pushed_at": "2026-12-31T14:45:23Z",
       "created_at": "2026-05-21T08:45:07Z",
       "license": "Apache-2.0",
       "topics": [
@@ -5507,13 +5507,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 64.94,
+    "score": 66.79,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5522,8 +5522,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8565,
-        "contribution": 21.41
+        "normalized": 0.8939,
+        "contribution": 22.35
       },
       "maturity": {
         "weight": 0.2,
@@ -5532,24 +5532,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5227,
-        "contribution": 7.84
+        "normalized": 0.5233,
+        "contribution": 7.85
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5902,
+        "contribution": 5.9
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 39,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 57
+    "rank": 54
   },
   {
     "id": "agentlas-os",
@@ -5560,7 +5560,7 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 1419,
+      "stars": 1422,
       "forks": 110,
       "open_issues": 2,
       "pushed_at": "2026-12-07T01:30:18Z",
@@ -5602,13 +5602,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 57.99,
+    "score": 57.14,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5617,8 +5617,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8042,
-        "contribution": 20.1
+        "normalized": 0.8007,
+        "contribution": 20.02
       },
       "maturity": {
         "weight": 0.2,
@@ -5627,24 +5627,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5151,
+        "normalized": 0.5156,
         "contribution": 7.73
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4221,
+        "contribution": 4.22
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 3,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 86
+    "rank": 85
   },
   {
     "id": "openrig",
@@ -5655,10 +5655,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 9175,
-      "forks": 821,
-      "open_issues": 533,
-      "pushed_at": "2026-12-25T01:47:14Z",
+      "stars": 9224,
+      "forks": 833,
+      "open_issues": 487,
+      "pushed_at": "2026-12-31T20:07:05Z",
       "created_at": "2026-04-01T06:22:40Z",
       "license": "Apache-2.0",
       "topics": [
@@ -5688,13 +5688,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 61.85,
+    "score": 64.0,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5703,8 +5703,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6917,
-        "contribution": 17.29
+        "normalized": 0.7316,
+        "contribution": 18.29
       },
       "maturity": {
         "weight": 0.2,
@@ -5713,24 +5713,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5501,
-        "contribution": 8.25
+        "normalized": 0.5507,
+        "contribution": 8.26
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6148,
+        "contribution": 6.15
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 49,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 11,
       "org_backed": false
     },
-    "rank": 73
+    "rank": 67
   },
   {
     "id": "squadron",
@@ -5778,23 +5778,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 50.82,
+    "score": 47.73,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.0259,
-        "contribution": 0.78
+        "normalized": 0.0246,
+        "contribution": 0.74
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.769,
-        "contribution": 19.23
+        "normalized": 0.7645,
+        "contribution": 19.11
       },
       "maturity": {
         "weight": 0.2,
@@ -5803,13 +5803,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5879,
-        "contribution": 8.82
+        "normalized": 0.5885,
+        "contribution": 8.83
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -5831,10 +5831,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 4814,
-      "forks": 545,
-      "open_issues": 65,
-      "pushed_at": "2026-12-25T00:38:15Z",
+      "stars": 4884,
+      "forks": 566,
+      "open_issues": 66,
+      "pushed_at": "2027-01-01T01:37:08Z",
       "created_at": "2026-08-09T20:19:14Z",
       "license": "Apache-2.0",
       "topics": [
@@ -5873,13 +5873,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:35+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 62.66,
+    "score": 65.81,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5888,8 +5888,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8098,
-        "contribution": 20.24
+        "normalized": 0.8598,
+        "contribution": 21.5
       },
       "maturity": {
         "weight": 0.2,
@@ -5898,24 +5898,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4789,
-        "contribution": 7.18
+        "normalized": 0.4795,
+        "contribution": 7.19
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6885,
+        "contribution": 6.89
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 70,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 66
+    "rank": 63
   },
   {
     "id": "orkas",
@@ -5926,10 +5926,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 5443,
-      "forks": 385,
-      "open_issues": 28,
-      "pushed_at": "2026-12-24T22:29:08Z",
+      "stars": 5579,
+      "forks": 398,
+      "open_issues": 31,
+      "pushed_at": "2026-12-31T22:35:17Z",
       "created_at": "2026-04-29T12:19:08Z",
       "license": "MIT",
       "topics": [
@@ -5968,13 +5968,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 61.95,
+    "score": 65.94,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -5983,8 +5983,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8616,
-        "contribution": 21.54
+        "normalized": 0.9062,
+        "contribution": 22.65
       },
       "maturity": {
         "weight": 0.2,
@@ -5993,24 +5993,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5348,
-        "contribution": 8.02
+        "normalized": 0.5353,
+        "contribution": 8.03
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7869,
+        "contribution": 7.87
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 136,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": false
     },
-    "rank": 71
+    "rank": 62
   },
   {
     "id": "5dive",
@@ -6021,10 +6021,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 148,
-      "forks": 15,
+      "stars": 155,
+      "forks": 17,
       "open_issues": 4,
-      "pushed_at": "2026-12-25T00:11:23Z",
+      "pushed_at": "2027-01-01T02:10:16Z",
       "created_at": "2026-05-15T08:12:36Z",
       "license": "MIT",
       "topics": [
@@ -6063,23 +6063,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:13+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:56+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 57.93,
+    "score": 59.07,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.1084,
-        "contribution": 3.25
+        "normalized": 0.1122,
+        "contribution": 3.37
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8712,
-        "contribution": 21.78
+        "normalized": 0.9238,
+        "contribution": 23.09
       },
       "maturity": {
         "weight": 0.2,
@@ -6088,24 +6088,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.526,
-        "contribution": 7.89
+        "normalized": 0.5266,
+        "contribution": 7.9
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4713,
+        "contribution": 4.71
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 7,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 87
+    "rank": 78
   },
   {
     "id": "deepagents",
@@ -6116,10 +6116,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 32230,
-      "forks": 4593,
-      "open_issues": 266,
-      "pushed_at": "2026-12-24T22:05:47Z",
+      "stars": 32336,
+      "forks": 4609,
+      "open_issues": 263,
+      "pushed_at": "2026-12-31T10:47:08Z",
       "created_at": "2025-07-27T23:07:53Z",
       "license": "MIT",
       "topics": [
@@ -6146,13 +6146,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 76.4,
+    "score": 80.23,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6161,8 +6161,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.837,
-        "contribution": 20.92
+        "normalized": 0.8865,
+        "contribution": 22.16
       },
       "maturity": {
         "weight": 0.2,
@@ -6171,24 +6171,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.686,
-        "contribution": 10.29
+        "normalized": 0.6866,
+        "contribution": 10.3
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7582,
+        "contribution": 7.58
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 106,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 8,
       "org_backed": true
     },
-    "rank": 20
+    "rank": 17
   },
   {
     "id": "langgraph",
@@ -6199,10 +6199,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 46756,
-      "forks": 8159,
-      "open_issues": 558,
-      "pushed_at": "2026-12-22T18:54:43Z",
+      "stars": 47072,
+      "forks": 8222,
+      "open_issues": 573,
+      "pushed_at": "2027-01-01T00:47:28Z",
       "created_at": "2023-08-09T18:33:12Z",
       "license": "MIT",
       "topics": [
@@ -6239,13 +6239,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 81.73,
+    "score": 87.33,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6254,8 +6254,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7858,
-        "contribution": 19.65
+        "normalized": 0.8525,
+        "contribution": 21.31
       },
       "maturity": {
         "weight": 0.2,
@@ -6269,12 +6269,12 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8934,
+        "contribution": 8.93
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 316,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -6292,10 +6292,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 62227,
-      "forks": 9641,
-      "open_issues": 1751,
-      "pushed_at": "2026-12-25T01:01:43Z",
+      "stars": 62443,
+      "forks": 9727,
+      "open_issues": 2048,
+      "pushed_at": "2026-12-31T16:48:46Z",
       "created_at": "2023-10-27T03:26:59Z",
       "license": "MIT",
       "topics": [
@@ -6319,13 +6319,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 84.65,
+    "score": 88.9,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6334,8 +6334,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7335,
-        "contribution": 18.34
+        "normalized": 0.766,
+        "contribution": 19.15
       },
       "maturity": {
         "weight": 0.2,
@@ -6349,19 +6349,19 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8443,
+        "contribution": 8.44
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 216,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 5,
       "org_backed": true
     },
-    "rank": 4
+    "rank": 7
   },
   {
     "id": "autogen",
@@ -6372,9 +6372,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 62037,
-      "forks": 9476,
-      "open_issues": 1168,
+      "stars": 62031,
+      "forks": 9488,
+      "open_issues": 1167,
       "pushed_at": "2026-11-12T10:19:36Z",
       "created_at": "2023-08-18T11:43:45Z",
       "license": "CC-BY-4.0",
@@ -6404,13 +6404,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:50+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 58.08,
+    "score": 54.35,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6419,8 +6419,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5315,
-        "contribution": 13.29
+        "normalized": 0.532,
+        "contribution": 13.3
       },
       "maturity": {
         "weight": 0.2,
@@ -6434,21 +6434,21 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.0328,
+        "contribution": 0.33
       }
     },
     "penalties": [
       "已归档仓库 ×0.80"
     ],
-    "star_delta": 0,
+    "star_delta": -6,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 10,
       "org_backed": true
     },
-    "rank": 85
+    "rank": 93
   },
   {
     "id": "openai-agents",
@@ -6459,10 +6459,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 31539,
-      "forks": 5304,
-      "open_issues": 12,
-      "pushed_at": "2026-12-25T01:34:27Z",
+      "stars": 31719,
+      "forks": 5350,
+      "open_issues": 7,
+      "pushed_at": "2027-01-01T01:32:27Z",
       "created_at": "2025-03-11T03:42:36Z",
       "license": "MIT",
       "topics": [
@@ -6488,23 +6488,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 82.88,
+    "score": 87.64,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7692,
-        "contribution": 23.08
+        "normalized": 0.7718,
+        "contribution": 23.15
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9352,
-        "contribution": 23.38
+        "normalized": 0.9877,
+        "contribution": 24.69
       },
       "maturity": {
         "weight": 0.2,
@@ -6513,17 +6513,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7616,
-        "contribution": 11.42
+        "normalized": 0.7622,
+        "contribution": 11.43
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8361,
+        "contribution": 8.36
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 180,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -6541,10 +6541,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 22813,
-      "forks": 4616,
-      "open_issues": 742,
-      "pushed_at": "2026-12-24T03:17:39Z",
+      "stars": 22899,
+      "forks": 4676,
+      "open_issues": 907,
+      "pushed_at": "2026-12-31T13:51:45Z",
       "created_at": "2025-04-01T20:44:40Z",
       "license": "Apache-2.0",
       "topics": [
@@ -6579,23 +6579,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:35+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 75.62,
+    "score": 78.46,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7131,
-        "contribution": 21.39
+        "normalized": 0.7074,
+        "contribution": 21.22
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7189,
-        "contribution": 17.97
+        "normalized": 0.7488,
+        "contribution": 18.72
       },
       "maturity": {
         "weight": 0.2,
@@ -6604,24 +6604,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7501,
-        "contribution": 11.25
+        "normalized": 0.7507,
+        "contribution": 11.26
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7254,
+        "contribution": 7.25
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 86,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 16,
       "org_backed": true
     },
-    "rank": 24
+    "rank": 22
   },
   {
     "id": "agent-kit",
@@ -6632,7 +6632,7 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 980,
+      "stars": 985,
       "forks": 153,
       "open_issues": 63,
       "pushed_at": "2026-04-29T18:37:00Z",
@@ -6659,13 +6659,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:49+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:36+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 45.11,
+    "score": 44.76,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6674,8 +6674,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.1144,
-        "contribution": 2.86
+        "normalized": 0.1212,
+        "contribution": 3.03
       },
       "maturity": {
         "weight": 0.2,
@@ -6684,17 +6684,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.8236,
-        "contribution": 12.35
+        "normalized": 0.8241,
+        "contribution": 12.36
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.4467,
+        "contribution": 4.47
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 5,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -6712,9 +6712,9 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 643,
-      "forks": 81,
-      "open_issues": 21,
+      "stars": 644,
+      "forks": 83,
+      "open_issues": 22,
       "pushed_at": "2026-11-29T14:12:59Z",
       "created_at": "2026-07-11T08:48:07Z",
       "license": "Apache-2.0",
@@ -6742,7 +6742,7 @@
       ],
       "language": "TypeScript",
       "homepage": "https://github.com/sandbaseai/sandbase-harness/blob/main/docs/installation.md",
-      "description": "Local-first, self-hosted AI agent runtime and MCP bridge with sandboxed sessions, memory, credentials, audit/replay, and a local Console.",
+      "description": "Run agents locally with sandboxed sessions, memory, and a web console.",
       "owner": "sandbaseai",
       "owner_type": "Organization",
       "archived": false,
@@ -6754,13 +6754,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:52+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:38+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 52.69,
+    "score": 51.07,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6769,8 +6769,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6405,
-        "contribution": 16.01
+        "normalized": 0.6327,
+        "contribution": 15.82
       },
       "maturity": {
         "weight": 0.2,
@@ -6779,17 +6779,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4948,
-        "contribution": 7.42
+        "normalized": 0.4953,
+        "contribution": 7.43
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3566,
+        "contribution": 3.57
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 1,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -6807,10 +6807,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 124286,
-      "forks": 13954,
-      "open_issues": 628,
-      "pushed_at": "2026-12-21T11:25:57Z",
+      "stars": 124780,
+      "forks": 14049,
+      "open_issues": 546,
+      "pushed_at": "2026-12-28T19:28:53Z",
       "created_at": "2024-10-31T16:00:56Z",
       "license": "MIT",
       "topics": [
@@ -6835,7 +6835,7 @@
       ],
       "language": "Python",
       "homepage": "https://browser-use.com",
-      "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "description": "Stealth browser infrastructure for AI agents.",
       "owner": "browser-use",
       "owner_type": "Organization",
       "archived": false,
@@ -6847,13 +6847,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:47+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 86.59,
+    "score": 91.96,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -6862,8 +6862,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8354,
-        "contribution": 20.89
+        "normalized": 0.886,
+        "contribution": 22.15
       },
       "maturity": {
         "weight": 0.2,
@@ -6872,17 +6872,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.8334,
-        "contribution": 12.5
+        "normalized": 0.834,
+        "contribution": 12.51
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9098,
+        "contribution": 9.1
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 494,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -6901,8 +6901,8 @@
     "npm": null,
     "metrics": {
       "stars": 2,
-      "forks": 1,
-      "open_issues": 5,
+      "forks": 2,
+      "open_issues": 6,
       "pushed_at": "2026-12-12T10:05:50Z",
       "created_at": "2026-10-12T14:09:42Z",
       "license": "Apache-2.0",
@@ -6938,23 +6938,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 48.52,
+    "score": 45.37,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.0136,
-        "contribution": 0.41
+        "normalized": 0.0161,
+        "contribution": 0.48
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7783,
-        "contribution": 19.46
+        "normalized": 0.7671,
+        "contribution": 19.18
       },
       "maturity": {
         "weight": 0.2,
@@ -6963,13 +6963,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4438,
-        "contribution": 6.66
+        "normalized": 0.4444,
+        "contribution": 6.67
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -6993,8 +6993,8 @@
     "metrics": {
       "stars": 1222,
       "forks": 225,
-      "open_issues": 316,
-      "pushed_at": "2026-12-24T20:20:42Z",
+      "open_issues": 337,
+      "pushed_at": "2026-12-31T22:35:00Z",
       "created_at": "2025-09-11T11:58:55Z",
       "license": "Apache-2.0",
       "topics": [
@@ -7033,13 +7033,13 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:48+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:34+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 56.91,
+    "score": 55.02,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7048,8 +7048,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6648,
-        "contribution": 16.62
+        "normalized": 0.707,
+        "contribution": 17.68
       },
       "maturity": {
         "weight": 0.2,
@@ -7058,13 +7058,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6608,
-        "contribution": 9.91
+        "normalized": 0.6614,
+        "contribution": 9.92
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7075,7 +7075,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 90
+    "rank": 91
   },
   {
     "id": "openhands-sdk",
@@ -7086,10 +7086,10 @@
     "confidence": "high",
     "npm": null,
     "metrics": {
-      "stars": 1555,
-      "forks": 933,
-      "open_issues": 1004,
-      "pushed_at": "2026-12-25T00:07:41Z",
+      "stars": 1578,
+      "forks": 958,
+      "open_issues": 1070,
+      "pushed_at": "2026-12-31T13:04:41Z",
       "created_at": "2025-08-23T20:34:39Z",
       "license": "MIT",
       "topics": [
@@ -7110,23 +7110,23 @@
     },
     "evidence": {
       "repo_source": "search",
-      "repo_fetched_at": "2026-12-25T01:52:51+00:00",
+      "repo_fetched_at": "2027-01-01T02:17:37+00:00",
       "repo_note": null,
       "discovered_by": null,
       "query_fetched_at": null,
       "npm_fetched_at": null
     },
-    "score": 56.57,
+    "score": 58.16,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2711,
-        "contribution": 8.13
+        "normalized": 0.2762,
+        "contribution": 8.28
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6549,
-        "contribution": 16.37
+        "normalized": 0.6923,
+        "contribution": 17.31
       },
       "maturity": {
         "weight": 0.2,
@@ -7135,24 +7135,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6712,
-        "contribution": 10.07
+        "normalized": 0.6718,
+        "contribution": 10.08
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5492,
+        "contribution": 5.49
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 23,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 2,
       "org_backed": true
     },
-    "rank": 91
+    "rank": 80
   },
   {
     "id": "peteromallet--desloppify",
@@ -7189,10 +7189,10 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-31T02:17:17+00:00",
+      "query_fetched_at": "2027-01-01T02:16:45+00:00",
       "npm_fetched_at": null
     },
-    "score": 39.56,
+    "score": 36.59,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7201,8 +7201,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.3744,
-        "contribution": 9.36
+        "normalized": 0.3731,
+        "contribution": 9.33
       },
       "maturity": {
         "weight": 0.2,
@@ -7211,13 +7211,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.577,
-        "contribution": 8.65
+        "normalized": 0.5775,
+        "contribution": 8.66
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7278,10 +7278,10 @@
       "repo_fetched_at": "2026-12-27T04:55:53+00:00",
       "repo_note": null,
       "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-31T02:17:17+00:00",
+      "query_fetched_at": "2027-01-01T02:16:45+00:00",
       "npm_fetched_at": null
     },
-    "score": 61.85,
+    "score": 58.94,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7290,8 +7290,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8737,
-        "contribution": 21.84
+        "normalized": 0.8751,
+        "contribution": 21.88
       },
       "maturity": {
         "weight": 0.2,
@@ -7300,13 +7300,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6044,
+        "normalized": 0.6049,
         "contribution": 9.07
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7317,7 +7317,7 @@
       "topics": 14,
       "org_backed": true
     },
-    "rank": 72
+    "rank": 79
   },
   {
     "id": "the-open-engine--zeroshot",
@@ -7373,10 +7373,10 @@
       "repo_fetched_at": "2026-12-28T01:55:59+00:00",
       "repo_note": null,
       "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-31T02:17:17+00:00",
+      "query_fetched_at": "2027-01-01T02:16:45+00:00",
       "npm_fetched_at": null
     },
-    "score": 60.16,
+    "score": 57.1,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7385,8 +7385,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7925,
-        "contribution": 19.81
+        "normalized": 0.7876,
+        "contribution": 19.69
       },
       "maturity": {
         "weight": 0.2,
@@ -7395,13 +7395,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6033,
-        "contribution": 9.05
+        "normalized": 0.6038,
+        "contribution": 9.06
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7412,7 +7412,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 80
+    "rank": 86
   },
   {
     "id": "can4hou6joeng4--boss-agent-cli",
@@ -7462,10 +7462,10 @@
       "repo_fetched_at": "2026-12-30T01:59:15+00:00",
       "repo_note": null,
       "discovered_by": "topic:agent-harness",
-      "query_fetched_at": "2026-12-31T02:17:17+00:00",
+      "query_fetched_at": "2027-01-01T02:16:45+00:00",
       "npm_fetched_at": null
     },
-    "score": 60.7,
+    "score": 57.57,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7474,8 +7474,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9751,
-        "contribution": 24.38
+        "normalized": 0.9674,
+        "contribution": 24.19
       },
       "maturity": {
         "weight": 0.2,
@@ -7484,13 +7484,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5567,
-        "contribution": 8.35
+        "normalized": 0.5573,
+        "contribution": 8.36
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7501,7 +7501,7 @@
       "topics": 14,
       "org_backed": false
     },
-    "rank": 77
+    "rank": 83
   },
   {
     "id": "ccch1mneyyy--dsh-go",
@@ -7512,10 +7512,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 75460,
-      "forks": 3104,
-      "open_issues": 2068,
-      "pushed_at": "2026-12-24T19:10:15Z",
+      "stars": 87422,
+      "forks": 3601,
+      "open_issues": 2309,
+      "pushed_at": "2026-12-31T17:01:22Z",
       "created_at": "2026-10-25T08:09:52Z",
       "license": "AGPL-3.0",
       "topics": [
@@ -7545,23 +7545,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 71.68,
+    "score": 70.91,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.8304,
-        "contribution": 24.91
+        "normalized": 0.8544,
+        "contribution": 25.63
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7288,
-        "contribution": 18.22
+        "normalized": 0.7857,
+        "contribution": 19.64
       },
       "maturity": {
         "weight": 0.2,
@@ -7570,24 +7570,26 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4367,
-        "contribution": 6.55
+        "normalized": 0.4373,
+        "contribution": 6.56
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9959,
+        "contribution": 9.96
       }
     },
-    "penalties": [],
-    "star_delta": 0,
+    "penalties": [
+      "单日 stars 异常增长 ×0.90（待观察）"
+    ],
+    "star_delta": 11962,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 11,
       "org_backed": false
     },
-    "rank": 36
+    "rank": 43
   },
   {
     "id": "codebuffai--freebuff",
@@ -7643,10 +7645,10 @@
       "repo_fetched_at": "2026-12-30T01:59:15+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 75.69,
+    "score": 72.68,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7655,8 +7657,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7931,
-        "contribution": 19.83
+        "normalized": 0.7904,
+        "contribution": 19.76
       },
       "maturity": {
         "weight": 0.2,
@@ -7665,13 +7667,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.8959,
-        "contribution": 13.44
+        "normalized": 0.8964,
+        "contribution": 13.45
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7682,7 +7684,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 23
+    "rank": 39
   },
   {
     "id": "algorithmicsuperintelligence--openevolve",
@@ -7738,10 +7740,10 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 70.67,
+    "score": 67.6,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7750,8 +7752,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8221,
-        "contribution": 20.55
+        "normalized": 0.8173,
+        "contribution": 20.43
       },
       "maturity": {
         "weight": 0.2,
@@ -7760,13 +7762,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.726,
-        "contribution": 10.89
+        "normalized": 0.7266,
+        "contribution": 10.9
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7777,7 +7779,7 @@
       "topics": 20,
       "org_backed": true
     },
-    "rank": 40
+    "rank": 51
   },
   {
     "id": "janus-sh--janus",
@@ -7822,20 +7824,20 @@
       "repo_fetched_at": "2026-12-27T04:55:53+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 71.96,
+    "score": 68.83,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.425,
-        "contribution": 12.75
+        "normalized": 0.4224,
+        "contribution": 12.67
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.911,
-        "contribution": 22.77
+        "normalized": 0.9063,
+        "contribution": 22.66
       },
       "maturity": {
         "weight": 0.2,
@@ -7844,13 +7846,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7627,
-        "contribution": 11.44
+        "normalized": 0.7633,
+        "contribution": 11.45
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7861,7 +7863,7 @@
       "topics": 9,
       "org_backed": true
     },
-    "rank": 35
+    "rank": 48
   },
   {
     "id": "bytepioneer-ai--codex-host",
@@ -7909,10 +7911,10 @@
       "repo_fetched_at": "2026-12-30T01:59:15+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 59.62,
+    "score": 56.55,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -7921,8 +7923,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8128,
-        "contribution": 20.32
+        "normalized": 0.8076,
+        "contribution": 20.19
       },
       "maturity": {
         "weight": 0.2,
@@ -7931,13 +7933,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4877,
+        "normalized": 0.4882,
         "contribution": 7.32
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -7948,7 +7950,7 @@
       "topics": 12,
       "org_backed": false
     },
-    "rank": 81
+    "rank": 89
   },
   {
     "id": "commandcodeai--command-code",
@@ -7997,20 +7999,20 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 55.74,
+    "score": 52.58,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.2982,
-        "contribution": 8.95
+        "normalized": 0.2957,
+        "contribution": 8.87
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.5117,
-        "contribution": 12.79
+        "normalized": 0.5064,
+        "contribution": 12.66
       },
       "maturity": {
         "weight": 0.2,
@@ -8024,8 +8026,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -8036,7 +8038,7 @@
       "topics": 13,
       "org_backed": true
     },
-    "rank": 98
+    "rank": 100
   },
   {
     "id": "dsh-app--dsha",
@@ -8082,10 +8084,10 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 49.46,
+    "score": 46.5,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -8094,8 +8096,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.583,
-        "contribution": 14.58
+        "normalized": 0.5827,
+        "contribution": 14.57
       },
       "maturity": {
         "weight": 0.2,
@@ -8104,13 +8106,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4762,
-        "contribution": 7.14
+        "normalized": 0.4767,
+        "contribution": 7.15
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -8161,13 +8163,13 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 50.77,
+    "score": 47.8,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -8176,8 +8178,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.2887,
-        "contribution": 7.22
+        "normalized": 0.2876,
+        "contribution": 7.19
       },
       "maturity": {
         "weight": 0.2,
@@ -8186,13 +8188,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.6932,
-        "contribution": 10.4
+        "normalized": 0.6937,
+        "contribution": 10.41
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -8257,20 +8259,20 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 71.64,
+    "score": 68.43,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3077,
-        "contribution": 9.23
+        "normalized": 0.3052,
+        "contribution": 9.16
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8962,
-        "contribution": 22.41
+        "normalized": 0.8891,
+        "contribution": 22.23
       },
       "maturity": {
         "weight": 0.2,
@@ -8284,8 +8286,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -8296,7 +8298,7 @@
       "topics": 18,
       "org_backed": true
     },
-    "rank": 37
+    "rank": 50
   },
   {
     "id": "itayinbarr--little-coder",
@@ -8344,10 +8346,10 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "topic:coding-agent",
-      "query_fetched_at": "2026-12-31T02:17:22+00:00",
+      "query_fetched_at": "2027-01-01T02:16:50+00:00",
       "npm_fetched_at": null
     },
-    "score": 56.15,
+    "score": 53.02,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -8356,8 +8358,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9057,
-        "contribution": 22.64
+        "normalized": 0.8984,
+        "contribution": 22.46
       },
       "maturity": {
         "weight": 0.2,
@@ -8366,13 +8368,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5447,
-        "contribution": 8.17
+        "normalized": 0.5452,
+        "contribution": 8.18
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -8383,7 +8385,7 @@
       "topics": 12,
       "org_backed": false
     },
-    "rank": 93
+    "rank": 98
   },
   {
     "id": "coleam00--archon",
@@ -8394,10 +8396,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 24195,
-      "forks": 3543,
-      "open_issues": 241,
-      "pushed_at": "2026-12-23T15:53:27Z",
+      "stars": 24251,
+      "forks": 3554,
+      "open_issues": 259,
+      "pushed_at": "2027-01-01T02:15:04Z",
       "created_at": "2025-02-07T21:04:12Z",
       "license": "MIT",
       "topics": [
@@ -8426,23 +8428,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 75.38,
+    "score": 78.15,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.7125,
-        "contribution": 21.37
+        "normalized": 0.71,
+        "contribution": 21.3
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8126,
-        "contribution": 20.31
+        "normalized": 0.8721,
+        "contribution": 21.8
       },
       "maturity": {
         "weight": 0.2,
@@ -8451,17 +8453,17 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7792,
-        "contribution": 11.69
+        "normalized": 0.7797,
+        "contribution": 11.7
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6352,
+        "contribution": 6.35
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 56,
     "maturity_detail": {
       "license": true,
       "docs": true,
@@ -8507,10 +8509,10 @@
       "repo_fetched_at": "2026-12-31T02:18:04+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 79.64,
+    "score": 81.5,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -8519,8 +8521,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9775,
-        "contribution": 24.44
+        "normalized": 0.9699,
+        "contribution": 24.25
       },
       "maturity": {
         "weight": 0.2,
@@ -8534,19 +8536,19 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.0,
-        "contribution": 0.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
-    "star_delta": -1,
+    "star_delta": 0,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 3,
       "org_backed": true
     },
-    "rank": 13
+    "rank": 16
   },
   {
     "id": "browser-use--browser-harness",
@@ -8557,10 +8559,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 19575,
-      "forks": 1943,
-      "open_issues": 482,
-      "pushed_at": "2026-12-14T13:12:22Z",
+      "stars": 19650,
+      "forks": 1947,
+      "open_issues": 331,
+      "pushed_at": "2026-12-28T19:22:02Z",
       "created_at": "2026-04-17T01:56:15Z",
       "license": "MIT",
       "topics": [
@@ -8599,13 +8601,13 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 69.04,
+    "score": 74.03,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -8614,8 +8616,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6902,
-        "contribution": 17.25
+        "normalized": 0.8073,
+        "contribution": 20.18
       },
       "maturity": {
         "weight": 0.2,
@@ -8624,24 +8626,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5414,
-        "contribution": 8.12
+        "normalized": 0.5419,
+        "contribution": 8.13
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.7049,
+        "contribution": 7.05
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 75,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 46
+    "rank": 37
   },
   {
     "id": "strands-agents--harness-sdk",
@@ -8652,10 +8654,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 9562,
-      "forks": 1708,
-      "open_issues": 1253,
-      "pushed_at": "2026-12-24T16:39:47Z",
+      "stars": 9591,
+      "forks": 1768,
+      "open_issues": 1346,
+      "pushed_at": "2026-12-31T15:16:03Z",
       "created_at": "2025-05-14T19:59:51Z",
       "license": "Apache-2.0",
       "topics": [
@@ -8694,23 +8696,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 68.21,
+    "score": 69.92,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5208,
-        "contribution": 15.62
+        "normalized": 0.5233,
+        "contribution": 15.7
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6673,
-        "contribution": 16.68
+        "normalized": 0.7095,
+        "contribution": 17.74
       },
       "maturity": {
         "weight": 0.2,
@@ -8719,24 +8721,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.7266,
-        "contribution": 10.9
+        "normalized": 0.7271,
+        "contribution": 10.91
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5574,
+        "contribution": 5.57
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 29,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 20,
       "org_backed": true
     },
-    "rank": 49
+    "rank": 45
   },
   {
     "id": "zai-org--zcode",
@@ -8747,8 +8749,8 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 9281,
-      "forks": 2902,
+      "stars": 9343,
+      "forks": 2911,
       "open_issues": 11,
       "pushed_at": "2026-12-07T11:13:55Z",
       "created_at": "2026-09-20T12:01:16Z",
@@ -8768,13 +8770,13 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 65.24,
+    "score": 66.74,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -8783,8 +8785,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7894,
-        "contribution": 19.74
+        "normalized": 0.7835,
+        "contribution": 19.59
       },
       "maturity": {
         "weight": 0.2,
@@ -8793,24 +8795,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4559,
-        "contribution": 6.84
+        "normalized": 0.4564,
+        "contribution": 6.85
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6639,
+        "contribution": 6.64
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 62,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 56
+    "rank": 55
   },
   {
     "id": "yetone--alma",
@@ -8845,15 +8847,15 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 46.11,
+    "score": 43.55,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.372,
-        "contribution": 11.16
+        "normalized": 0.3695,
+        "contribution": 11.08
       },
       "activity": {
         "weight": 0.25,
@@ -8867,13 +8869,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4038,
-        "contribution": 6.06
+        "normalized": 0.4044,
+        "contribution": 6.07
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [
@@ -8897,10 +8899,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 7843,
-      "forks": 802,
-      "open_issues": 146,
-      "pushed_at": "2026-12-24T01:55:05Z",
+      "stars": 8002,
+      "forks": 825,
+      "open_issues": 164,
+      "pushed_at": "2026-12-31T03:46:34Z",
       "created_at": "2026-08-07T22:28:53Z",
       "license": "MIT",
       "topics": [
@@ -8925,23 +8927,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.01,
+    "score": 66.24,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4433,
-        "contribution": 13.3
+        "normalized": 0.4458,
+        "contribution": 13.37
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7804,
-        "contribution": 19.51
+        "normalized": 0.8251,
+        "contribution": 20.63
       },
       "maturity": {
         "weight": 0.2,
@@ -8950,24 +8952,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.48,
-        "contribution": 7.2
+        "normalized": 0.4805,
+        "contribution": 7.21
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8033,
+        "contribution": 8.03
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 159,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 6,
       "org_backed": true
     },
-    "rank": 68
+    "rank": 61
   },
   {
     "id": "minglink--dsh-infinite-gen-n",
@@ -9002,10 +9004,10 @@
       "repo_fetched_at": "2026-12-27T04:55:53+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 56.52,
+    "score": 53.46,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -9014,8 +9016,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9474,
-        "contribution": 23.69
+        "normalized": 0.9425,
+        "contribution": 23.56
       },
       "maturity": {
         "weight": 0.2,
@@ -9024,13 +9026,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4258,
+        "normalized": 0.4263,
         "contribution": 6.39
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9041,7 +9043,7 @@
       "topics": 0,
       "org_backed": false
     },
-    "rank": 92
+    "rank": 96
   },
   {
     "id": "simplexai-labs--linger",
@@ -9091,19 +9093,19 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 56.15,
+    "score": 53.13,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4111,
-        "contribution": 12.33
+        "normalized": 0.4086,
+        "contribution": 12.26
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7359,
+        "normalized": 0.736,
         "contribution": 18.4
       },
       "maturity": {
@@ -9113,13 +9115,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4279,
-        "contribution": 6.42
+        "normalized": 0.4285,
+        "contribution": 6.43
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9130,7 +9132,7 @@
       "topics": 14,
       "org_backed": true
     },
-    "rank": 94
+    "rank": 97
   },
   {
     "id": "truefoundry--trueforge",
@@ -9141,10 +9143,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 7366,
-      "forks": 635,
-      "open_issues": 199,
-      "pushed_at": "2026-12-25T00:47:49Z",
+      "stars": 7368,
+      "forks": 641,
+      "open_issues": 219,
+      "pushed_at": "2026-12-31T20:43:39Z",
       "created_at": "2026-07-23T09:16:13Z",
       "license": "MIT",
       "topics": [
@@ -9169,23 +9171,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 64.0,
+    "score": 63.52,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.4199,
-        "contribution": 12.6
+        "normalized": 0.4237,
+        "contribution": 12.71
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7631,
-        "contribution": 19.08
+        "normalized": 0.7832,
+        "contribution": 19.58
       },
       "maturity": {
         "weight": 0.2,
@@ -9194,24 +9196,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4882,
-        "contribution": 7.32
+        "normalized": 0.4888,
+        "contribution": 7.33
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3893,
+        "contribution": 3.89
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 6,
       "org_backed": true
     },
-    "rank": 63
+    "rank": 68
   },
   {
     "id": "agnesai-labs--agnes-harness",
@@ -9246,10 +9248,10 @@
       "repo_fetched_at": "2026-12-30T01:59:15+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 58.64,
+    "score": 55.57,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -9258,8 +9260,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9281,
-        "contribution": 23.2
+        "normalized": 0.923,
+        "contribution": 23.07
       },
       "maturity": {
         "weight": 0.2,
@@ -9268,13 +9270,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4548,
-        "contribution": 6.82
+        "normalized": 0.4553,
+        "contribution": 6.83
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9285,7 +9287,7 @@
       "topics": 0,
       "org_backed": true
     },
-    "rank": 84
+    "rank": 90
   },
   {
     "id": "waishnav--devspace",
@@ -9296,10 +9298,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 5620,
-      "forks": 642,
-      "open_issues": 55,
-      "pushed_at": "2026-12-22T01:13:34Z",
+      "stars": 5622,
+      "forks": 641,
+      "open_issues": 56,
+      "pushed_at": "2026-12-28T19:35:49Z",
       "created_at": "2026-06-14T16:57:27Z",
       "license": "MIT",
       "topics": [
@@ -9325,23 +9327,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 61.69,
+    "score": 61.59,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3909,
-        "contribution": 11.73
+        "normalized": 0.3897,
+        "contribution": 11.69
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8129,
-        "contribution": 20.32
+        "normalized": 0.854,
+        "contribution": 21.35
       },
       "maturity": {
         "weight": 0.2,
@@ -9350,24 +9352,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5096,
-        "contribution": 7.64
+        "normalized": 0.5101,
+        "contribution": 7.65
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.3893,
+        "contribution": 3.89
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 2,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 7,
       "org_backed": false
     },
-    "rank": 74
+    "rank": 73
   },
   {
     "id": "omdsh-dev--dsh-better-sidebar",
@@ -9410,10 +9412,10 @@
       "repo_fetched_at": "2026-12-30T01:59:15+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 62.36,
+    "score": 59.36,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -9422,8 +9424,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7532,
-        "contribution": 18.83
+        "normalized": 0.7507,
+        "contribution": 18.77
       },
       "maturity": {
         "weight": 0.2,
@@ -9432,13 +9434,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.48,
-        "contribution": 7.2
+        "normalized": 0.4805,
+        "contribution": 7.21
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9449,7 +9451,7 @@
       "topics": 7,
       "org_backed": true
     },
-    "rank": 67
+    "rank": 77
   },
   {
     "id": "evoscientist--evoscientist",
@@ -9460,10 +9462,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 5074,
-      "forks": 400,
-      "open_issues": 83,
-      "pushed_at": "2026-12-25T01:38:13Z",
+      "stars": 5080,
+      "forks": 402,
+      "open_issues": 49,
+      "pushed_at": "2026-12-31T23:32:00Z",
       "created_at": "2026-01-26T11:19:26Z",
       "license": "Apache-2.0",
       "topics": [
@@ -9486,23 +9488,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 64.07,
+    "score": 65.48,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.343,
-        "contribution": 10.29
+        "normalized": 0.3373,
+        "contribution": 10.12
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7999,
-        "contribution": 20.0
+        "normalized": 0.8792,
+        "contribution": 21.98
       },
       "maturity": {
         "weight": 0.2,
@@ -9511,24 +9513,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5858,
+        "normalized": 0.5863,
         "contribution": 8.79
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.459,
+        "contribution": 4.59
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 6,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 4,
       "org_backed": true
     },
-    "rank": 62
+    "rank": 65
   },
   {
     "id": "thirdlayerinc--autoagent",
@@ -9563,10 +9565,10 @@
       "repo_fetched_at": "2026-12-27T04:55:53+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 48.92,
+    "score": 45.85,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -9575,8 +9577,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7176,
-        "contribution": 17.94
+        "normalized": 0.7124,
+        "contribution": 17.81
       },
       "maturity": {
         "weight": 0.2,
@@ -9585,13 +9587,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5496,
-        "contribution": 8.24
+        "normalized": 0.5501,
+        "contribution": 8.25
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9646,20 +9648,20 @@
       "repo_fetched_at": "2026-12-30T01:59:15+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 55.25,
+    "score": 52.08,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.256,
-        "contribution": 7.68
+        "normalized": 0.2535,
+        "contribution": 7.6
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.956,
-        "contribution": 23.9
+        "normalized": 0.9499,
+        "contribution": 23.75
       },
       "maturity": {
         "weight": 0.2,
@@ -9668,13 +9670,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4444,
+        "normalized": 0.4449,
         "contribution": 6.67
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9685,7 +9687,7 @@
       "topics": 8,
       "org_backed": false
     },
-    "rank": 99
+    "rank": null
   },
   {
     "id": "uumit-ai--dsh-uumit-remote",
@@ -9724,10 +9726,10 @@
       "repo_fetched_at": "2026-12-29T01:50:39+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 63.02,
+    "score": 59.95,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -9736,8 +9738,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9525,
-        "contribution": 23.81
+        "normalized": 0.9474,
+        "contribution": 23.69
       },
       "maturity": {
         "weight": 0.2,
@@ -9746,13 +9748,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.44,
-        "contribution": 6.6
+        "normalized": 0.4405,
+        "contribution": 6.61
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9763,7 +9765,7 @@
       "topics": 3,
       "org_backed": true
     },
-    "rank": 65
+    "rank": 75
   },
   {
     "id": "langroid--langroid",
@@ -9817,10 +9819,10 @@
       "repo_fetched_at": "2026-12-26T01:49:17+00:00",
       "repo_note": null,
       "discovered_by": "harness in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:17:24+00:00",
+      "query_fetched_at": "2027-01-01T02:16:52+00:00",
       "npm_fetched_at": null
     },
-    "score": 69.41,
+    "score": 66.34,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -9829,8 +9831,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8171,
-        "contribution": 20.43
+        "normalized": 0.8124,
+        "contribution": 20.31
       },
       "maturity": {
         "weight": 0.2,
@@ -9844,8 +9846,8 @@
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -9856,7 +9858,7 @@
       "topics": 18,
       "org_backed": true
     },
-    "rank": 45
+    "rank": 58
   },
   {
     "id": "herdrdev--herdr",
@@ -9867,9 +9869,9 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 56369,
-      "forks": 4537,
-      "open_issues": 640,
+      "stars": 57070,
+      "forks": 4583,
+      "open_issues": 664,
       "pushed_at": "2026-12-05T21:06:12Z",
       "created_at": "2026-03-27T17:54:33Z",
       "license": "Apache-2.0",
@@ -9907,13 +9909,13 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 72.32,
+    "score": 76.39,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -9922,8 +9924,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.6817,
-        "contribution": 17.04
+        "normalized": 0.6735,
+        "contribution": 16.84
       },
       "maturity": {
         "weight": 0.2,
@@ -9932,24 +9934,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5529,
-        "contribution": 8.29
+        "normalized": 0.5534,
+        "contribution": 8.3
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.9262,
+        "contribution": 9.26
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 701,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 18,
       "org_backed": true
     },
-    "rank": 34
+    "rank": 30
   },
   {
     "id": "ai-openshell--openshell",
@@ -9960,10 +9962,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 22740,
-      "forks": 2209,
-      "open_issues": 935,
-      "pushed_at": "2026-12-24T20:08:06Z",
+      "stars": 22907,
+      "forks": 2225,
+      "open_issues": 845,
+      "pushed_at": "2027-01-01T01:19:54Z",
       "created_at": "2026-02-24T22:52:22Z",
       "license": "Apache-2.0",
       "topics": [],
@@ -9981,23 +9983,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 67.79,
+    "score": 72.45,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6545,
-        "contribution": 19.63
+        "normalized": 0.6602,
+        "contribution": 19.8
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7042,
-        "contribution": 17.6
+        "normalized": 0.759,
+        "contribution": 18.98
       },
       "maturity": {
         "weight": 0.2,
@@ -10006,24 +10008,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5699,
-        "contribution": 8.55
+        "normalized": 0.5704,
+        "contribution": 8.56
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8115,
+        "contribution": 8.11
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 167,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 0,
       "org_backed": true
     },
-    "rank": 52
+    "rank": 40
   },
   {
     "id": "open-gsd--gsd-core",
@@ -10063,20 +10065,20 @@
       "repo_fetched_at": "2026-12-31T02:18:04+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 74.3,
+    "score": 66.33,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.5542,
-        "contribution": 16.63
+        "normalized": 0.5517,
+        "contribution": 16.55
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7934,
-        "contribution": 19.84
+        "normalized": 0.7955,
+        "contribution": 19.89
       },
       "maturity": {
         "weight": 0.2,
@@ -10085,24 +10087,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5222,
-        "contribution": 7.83
+        "normalized": 0.5227,
+        "contribution": 7.84
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 1.0,
-        "contribution": 10.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
-    "star_delta": 207,
+    "star_delta": 0,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 4,
       "org_backed": true
     },
-    "rank": 29
+    "rank": 59
   },
   {
     "id": "nasiko-labs--nasiko",
@@ -10113,10 +10115,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 11840,
-      "forks": 3191,
-      "open_issues": 117,
-      "pushed_at": "2026-12-23T14:15:39Z",
+      "stars": 11814,
+      "forks": 3179,
+      "open_issues": 43,
+      "pushed_at": "2026-12-31T16:47:14Z",
       "created_at": "2026-02-12T10:45:29Z",
       "license": "NOASSERTION",
       "topics": [
@@ -10146,23 +10148,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 63.26,
+    "score": 60.91,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.6059,
-        "contribution": 18.18
+        "normalized": 0.6034,
+        "contribution": 18.1
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8175,
-        "contribution": 20.44
+        "normalized": 0.9197,
+        "contribution": 22.99
       },
       "maturity": {
         "weight": 0.2,
@@ -10171,24 +10173,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5764,
+        "normalized": 0.577,
         "contribution": 8.65
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.0164,
+        "contribution": 0.16
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": -26,
     "maturity_detail": {
       "license": false,
       "docs": true,
       "topics": 11,
       "org_backed": true
     },
-    "rank": 64
+    "rank": 74
   },
   {
     "id": "open-multi-agent--open-multi-agent",
@@ -10199,9 +10201,9 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 7196,
-      "forks": 2453,
-      "open_issues": 18,
+      "stars": 7211,
+      "forks": 2456,
+      "open_issues": 35,
       "pushed_at": "2026-12-24T09:19:52Z",
       "created_at": "2026-03-31T19:07:34Z",
       "license": "MIT",
@@ -10240,13 +10242,13 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 70.23,
+    "score": 70.12,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -10255,8 +10257,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8788,
-        "contribution": 21.97
+        "normalized": 0.8593,
+        "contribution": 21.48
       },
       "maturity": {
         "weight": 0.2,
@@ -10265,24 +10267,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5507,
-        "contribution": 8.26
+        "normalized": 0.5512,
+        "contribution": 8.27
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.5369,
+        "contribution": 5.37
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 15,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 19,
       "org_backed": true
     },
-    "rank": 41
+    "rank": 44
   },
   {
     "id": "openbitfun--openbitfun",
@@ -10293,10 +10295,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 5024,
-      "forks": 344,
-      "open_issues": 157,
-      "pushed_at": "2026-12-24T14:04:50Z",
+      "stars": 5200,
+      "forks": 353,
+      "open_issues": 172,
+      "pushed_at": "2026-12-31T09:35:32Z",
       "created_at": "2026-02-02T09:52:10Z",
       "license": "MIT",
       "topics": [
@@ -10328,23 +10330,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 61.95,
+    "score": 66.4,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.3272,
-        "contribution": 9.82
+        "normalized": 0.3329,
+        "contribution": 9.99
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.7361,
-        "contribution": 18.4
+        "normalized": 0.7759,
+        "contribution": 19.4
       },
       "maturity": {
         "weight": 0.2,
@@ -10353,24 +10355,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.5819,
-        "contribution": 8.73
+        "normalized": 0.5825,
+        "contribution": 8.74
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.8279,
+        "contribution": 8.28
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 176,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 13,
       "org_backed": true
     },
-    "rank": 70
+    "rank": 57
   },
   {
     "id": "qwenaudio--qwen-audio-agent",
@@ -10381,10 +10383,10 @@
     "confidence": "medium",
     "npm": null,
     "metrics": {
-      "stars": 3429,
-      "forks": 383,
-      "open_issues": 13,
-      "pushed_at": "2026-12-23T10:26:01Z",
+      "stars": 3493,
+      "forks": 396,
+      "open_issues": 55,
+      "pushed_at": "2026-12-31T08:11:12Z",
       "created_at": "2026-07-27T05:04:26Z",
       "license": "Apache-2.0",
       "topics": [
@@ -10416,23 +10418,23 @@
     },
     "evidence": {
       "repo_source": "discovery-search",
-      "repo_fetched_at": "2026-12-25T01:52:12+00:00",
+      "repo_fetched_at": "2027-01-01T02:16:55+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 61.58,
+    "score": 62.83,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
-        "normalized": 0.256,
-        "contribution": 7.68
+        "normalized": 0.2585,
+        "contribution": 7.76
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.8642,
-        "contribution": 21.61
+        "normalized": 0.8423,
+        "contribution": 21.06
       },
       "maturity": {
         "weight": 0.2,
@@ -10441,24 +10443,24 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.486,
-        "contribution": 7.29
+        "normalized": 0.4866,
+        "contribution": 7.3
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.6721,
+        "contribution": 6.72
       }
     },
     "penalties": [],
-    "star_delta": 0,
+    "star_delta": 64,
     "maturity_detail": {
       "license": true,
       "docs": true,
       "topics": 13,
       "org_backed": true
     },
-    "rank": 75
+    "rank": 71
   },
   {
     "id": "yushui2022--moltskin-browser",
@@ -10502,10 +10504,10 @@
       "repo_fetched_at": "2026-12-31T02:18:04+00:00",
       "repo_note": null,
       "discovered_by": "agent runtime in:name,description stars:>500 pushed:>2026-08-01",
-      "query_fetched_at": "2026-12-31T02:18:03+00:00",
+      "query_fetched_at": "2027-01-01T02:16:55+00:00",
       "npm_fetched_at": null
     },
-    "score": 59.59,
+    "score": 56.64,
     "score_breakdown": {
       "reach": {
         "weight": 0.3,
@@ -10514,8 +10516,8 @@
       },
       "activity": {
         "weight": 0.25,
-        "normalized": 0.9262,
-        "contribution": 23.16
+        "normalized": 0.9259,
+        "contribution": 23.15
       },
       "maturity": {
         "weight": 0.2,
@@ -10524,13 +10526,13 @@
       },
       "longevity": {
         "weight": 0.15,
-        "normalized": 0.4367,
-        "contribution": 6.55
+        "normalized": 0.4373,
+        "contribution": 6.56
       },
       "momentum": {
         "weight": 0.1,
-        "normalized": 0.5,
-        "contribution": 5.0
+        "normalized": 0.2049,
+        "contribution": 2.05
       }
     },
     "penalties": [],
@@ -10541,6 +10543,6 @@
       "topics": 8,
       "org_backed": false
     },
-    "rank": 82
+    "rank": 88
   }
 ]
