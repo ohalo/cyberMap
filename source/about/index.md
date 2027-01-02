@@ -37,6 +37,8 @@ custom:
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"AboutPage","name":"关于 cyberMap","url":"https://cybermap.halo26812.eu.org/about/","inLanguage":"zh-CN"}
     </script>
+    <!-- Vercel Web Analytics -->
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
   body: |-
     <script src="/js/cybermap.js"></script>
     <script src="/js/cm-unified-header.js"></script>
