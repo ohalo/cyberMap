@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:15:21+08:00",
+  "generated_at": "2027-01-02T09:29:51+08:00",
   "note": "只归档采集器真实观测到的 stars（changes 中的 star 点与最近一次探测值）；同一天去重取最后观测值；单点项目仅建基线不进涨星榜；不伪造任何历史。",
   "ranking": [
     "github.com/jesdga95/basalt",
@@ -104,15 +104,11 @@
     },
     "github.com/algorithmicsuperintelligence/optillm": {
       "category": "aiFrameworks",
-      "days": 3,
-      "delta": 1,
+      "days": 2,
+      "delta": 0,
       "latest": 4350,
       "name": "algorithmicsuperintelligence/optillm",
       "points": [
-        {
-          "date": "2026-12-02",
-          "stars": 4349
-        },
         {
           "date": "2026-12-04",
           "stars": 4350
@@ -123,7 +119,7 @@
         }
       ],
       "span": [
-        "2026-12-02",
+        "2026-12-04",
         "2026-12-10"
       ],
       "url": "https://github.com/algorithmicsuperintelligence/optillm"
@@ -226,15 +222,11 @@
     },
     "github.com/cactus-compute/cactus": {
       "category": "aiFrameworks",
-      "days": 4,
-      "delta": 299,
+      "days": 3,
+      "delta": 276,
       "latest": 15334,
       "name": "cactus-compute/cactus",
       "points": [
-        {
-          "date": "2026-12-02",
-          "stars": 15035
-        },
         {
           "date": "2026-12-04",
           "stars": 15058
@@ -249,7 +241,7 @@
         }
       ],
       "span": [
-        "2026-12-02",
+        "2026-12-04",
         "2026-12-10"
       ],
       "url": "https://github.com/cactus-compute/cactus"
@@ -572,15 +564,11 @@
     },
     "github.com/huawei-csl/macaq": {
       "category": "aiFrameworks",
-      "days": 5,
-      "delta": 34,
+      "days": 4,
+      "delta": 22,
       "latest": 437,
       "name": "huawei-csl/MACaQ",
       "points": [
-        {
-          "date": "2026-12-02",
-          "stars": 403
-        },
         {
           "date": "2026-12-04",
           "stars": 415
@@ -599,22 +587,18 @@
         }
       ],
       "span": [
-        "2026-12-02",
+        "2026-12-04",
         "2026-12-10"
       ],
       "url": "https://github.com/huawei-csl/MACaQ"
     },
     "github.com/interactive-active-ai/nexttransformer": {
       "category": "aiFrameworks",
-      "days": 3,
-      "delta": 7,
+      "days": 2,
+      "delta": 3,
       "latest": 519,
       "name": "Interactive-Active-AI/NextTransformer",
       "points": [
-        {
-          "date": "2026-12-02",
-          "stars": 512
-        },
         {
           "date": "2026-12-04",
           "stars": 516
@@ -625,7 +609,7 @@
         }
       ],
       "span": [
-        "2026-12-02",
+        "2026-12-04",
         "2026-12-10"
       ],
       "url": "https://github.com/Interactive-Active-AI/NextTransformer"
@@ -685,24 +669,6 @@
         "2027-01-01"
       ],
       "url": "https://github.com/JosssphZhou/poki"
-    },
-    "github.com/jundot/omlx": {
-      "category": "aiFrameworks",
-      "days": 1,
-      "delta": 0,
-      "latest": 24148,
-      "name": "jundot/omlx",
-      "points": [
-        {
-          "date": "2026-12-02",
-          "stars": 24148
-        }
-      ],
-      "span": [
-        "2026-12-02",
-        "2026-12-02"
-      ],
-      "url": "https://github.com/jundot/omlx"
     },
     "github.com/juneo-lab/decision-forge": {
       "category": "githubGPT",
@@ -1817,12 +1783,12 @@
   "site": "https://cybermap.halo26812.eu.org",
   "source": "source/daily/updates.json :: repos[*].changes(kind=star) + last_checked/stars",
   "summary": {
-    "baseline_only": 15,
-    "observed_dates": 19,
-    "repos": 68,
-    "total_points": 211,
+    "baseline_only": 14,
+    "observed_dates": 18,
+    "repos": 67,
+    "total_points": 206,
     "window_days": 30,
-    "with_trend": 53
+    "with_trend": 52
   },
   "warnings": []
 }

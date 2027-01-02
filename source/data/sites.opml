@@ -7,6 +7,7 @@
   <body>
     <outline text="AI 工具箱">
       <outline text="对话与搜索" title="对话与搜索">
+        <outline type="link" text="enricoros/big-AGI" title="enricoros/big-AGI" url="https://github.com/enricoros/big-AGI" htmlUrl="https://github.com/enricoros/big-AGI" description="面向专家的 AI 对话工作区，支持对话中切换 800 多个模型、并行对比与参数调节，可自托管。" />
         <outline type="link" text="langbot-app/LangBot" title="langbot-app/LangBot" url="https://github.com/langbot-app/LangBot" htmlUrl="https://github.com/langbot-app/LangBot" description="把 AI 智能体接入 Discord、微信、飞书等聊天平台的开源机器人框架，集成工作流、知识库与多模型支持。" />
         <outline type="link" text="sqfcyily/deva" title="sqfcyily/deva" url="https://github.com/sqfcyily/deva" htmlUrl="https://github.com/sqfcyily/deva" description="对话式 AI 助手，把多种智能体能力装进聊天界面，支持飞书与 Telegram 机器人接入，无需复杂配置。" />
         <outline type="link" text="miurla/morphic" title="miurla/morphic" url="https://github.com/miurla/morphic" htmlUrl="https://github.com/miurla/morphic" description="AI 驱动的搜索引擎，检索后以生成式界面呈现带引用的答案，支持接入本地模型。" />
@@ -30,6 +31,7 @@
         <outline type="link" text="perplexity" title="perplexity" url="https://www.perplexity.ai" htmlUrl="https://www.perplexity.ai" description="需要魔法,主打准确度,胡说八道概率低体验优于ChatGPT,免费不限量" />
       </outline>
       <outline text="图像与设计" title="图像与设计">
+        <outline type="link" text="anhao/ai-pose-gallery-zh" title="anhao/ai-pose-gallery-zh" url="https://github.com/anhao/ai-pose-gallery-zh" htmlUrl="https://github.com/anhao/ai-pose-gallery-zh" description="开源 AI 角色参考工作台与 ComfyUI 插件，提供角色设定、姿势、服装与人像图库及多模型生图入口。" />
         <outline type="link" text="0x0funky/agent-sprite-forge" title="0x0funky/agent-sprite-forge" url="https://github.com/0x0funky/agent-sprite-forge" htmlUrl="https://github.com/0x0funky/agent-sprite-forge" description="智能体技能集合，把需求转换为 2D 游戏角色、动作与地图素材，并可生成浏览器小游戏。" />
         <outline type="link" text="DayuanJiang/next-ai-draw-io" title="DayuanJiang/next-ai-draw-io" url="https://github.com/dayuanjiang/next-ai-draw-io" htmlUrl="https://github.com/dayuanjiang/next-ai-draw-io" description="通过对话绘制和编辑 draw.io 流程图的开源工具，提供网页端、桌面端与供编码智能体调用的 MCP 服务。" />
         <outline type="link" text="invoke-ai/InvokeAI" title="invoke-ai/InvokeAI" url="https://github.com/invoke-ai/InvokeAI" htmlUrl="https://github.com/invoke-ai/InvokeAI" description="自托管的开源创意生成引擎，支持图像与视频生成，v7 将生成、画布、画廊与工作流整合为单一工作台。" />
@@ -97,6 +99,7 @@
         <outline type="link" text="Elai" title="Elai" url="http://Elai.io" htmlUrl="http://Elai.io" description="这是一个AI视频工具,可以自动生成和编辑视频片段。" />
       </outline>
       <outline text="编程与开发" title="编程与开发">
+        <outline type="link" text="KettuAI/Kettu" title="KettuAI/Kettu" url="https://github.com/KettuAI/Kettu" htmlUrl="https://github.com/KettuAI/Kettu" description="把 Claude Code、Codex、OpenCode 等 40 余个编码智能体并列放在同一窗口运行的开源工作台。" />
         <outline type="link" text="openvetta/open-vetta" title="openvetta/open-vetta" url="https://github.com/openvetta/open-vetta" htmlUrl="https://github.com/openvetta/open-vetta" description="本地优先、自带模型密钥的开源 AI 智能体，面向日常实际工作与编码任务。" />
         <outline type="link" text="haydenschmitty/floorplan" title="haydenschmitty/floorplan" url="https://github.com/haydenschmitty/floorplan" htmlUrl="https://github.com/haydenschmitty/floorplan" description="由 Claude 或 Codex 绘制代码库交互式平面图的工具，用通俗语言呈现应用结构关系。" />
         <outline type="link" text="EL4CTEO/fast-anything" title="EL4CTEO/fast-anything" url="https://github.com/EL4CTEO/fast-anything" htmlUrl="https://github.com/EL4CTEO/fast-anything" description="配合编码智能体剖析性能瓶颈、在隔离副本中验证优化并佐证提速效果的开源技能。" />
@@ -179,6 +182,7 @@
         <outline type="link" text="Otter.ai" title="Otter.ai" url="http://Otter.ai" htmlUrl="http://Otter.ai" description="这是一个AI会议工具,可以自动记录、转录和总结会议" />
       </outline>
       <outline text="智能体与自动化" title="智能体与自动化">
+        <outline type="link" text="christopherkarani/Swarm" title="christopherkarani/Swarm" url="https://github.com/christopherkarani/Swarm" htmlUrl="https://github.com/christopherkarani/Swarm" description="Swift 原生多智能体运行时，集成类型安全工具、端侧推理、多智能体工作流、记忆与护栏。" />
         <outline type="link" text="DeadInternetStudios/100x-engineer-skill" title="DeadInternetStudios/100x-engineer-skill" url="https://github.com/DeadInternetStudios/100x-engineer-skill" htmlUrl="https://github.com/DeadInternetStudios/100x-engineer-skill" description="面向编码智能体的工程技能，把自然语言提示词转化为经形式化验证的生产级代码。" />
         <outline type="link" text="phone-harness/phone-harness" title="phone-harness/phone-harness" url="https://github.com/phone-harness/phone-harness" htmlUrl="https://github.com/phone-harness/phone-harness" description="让 AI 智能体控制手机操作的开源工具，支持通过智能体执行移动端自动化任务。" />
         <outline type="link" text="paperclipai/paperclip" title="paperclipai/paperclip" url="https://github.com/paperclipai/paperclip" htmlUrl="https://github.com/paperclipai/paperclip" description="用于在工作场景中统一管理与编排 AI 智能体的开源应用，支持多智能体任务分派与协同。" />
@@ -253,6 +257,7 @@
         <outline type="link" text="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" title="Chinese-LLaMA基础模型;ChatFlow中文对话模型;NLP预训练/指令微调数据集" url="https://github.com/CVI-SZU/Linly" htmlUrl="https://github.com/CVI-SZU/Linly" description="Linly是一个中文NLP工具包,提供预训练语言模型、词典、数据集和工具。其主要目的是研究中文NLP,推动开源人工智能技术的发展。Linly通过集成多个中文NLP资源,能显著降低中文NLP建模的门槛,加速研究与开发过程。" />
       </outline>
       <outline text="GitHub 项目" title="GitHub 项目">
+        <outline type="link" text="AlexsJones/llmfit" title="AlexsJones/llmfit" url="https://github.com/AlexsJones/llmfit" htmlUrl="https://github.com/AlexsJones/llmfit" description="一条命令探测本机硬件配置，并从数百个模型与服务商中筛出当前设备可运行的开源大模型与量化版本。" />
         <outline type="link" text="KeygraphHQ/shannon" title="KeygraphHQ/shannon" url="https://github.com/KeygraphHQ/shannon" htmlUrl="https://github.com/KeygraphHQ/shannon" description="面向 Web 应用与 API 的 AI 渗透测试代理，结合源码分析和浏览器自动化，仅在漏洞验证成功后输出 PoC 报告。" />
         <outline type="link" text="voyager-so/physika" title="voyager-so/physika" url="https://github.com/voyager-so/physika" htmlUrl="https://github.com/voyager-so/physika" description="面向 AI 智能体的开源物理仿真引擎，从 Blender 起步，支持布料、刚体、流体与粒子等效果。" />
         <outline type="link" text="nomic-ai/gpt4all" title="nomic-ai/gpt4all" url="https://github.com/nomic-ai/gpt4all" htmlUrl="https://github.com/nomic-ai/gpt4all" description="开源本地大模型桌面运行工具，支持在普通设备上离线对话与推理，可商用。" />
@@ -293,6 +298,7 @@
         <outline type="link" text="yetone/openai-translator" title="yetone/openai-translator" url="https://github.com/yetone/openai-translator" htmlUrl="https://github.com/yetone/openai-translator" description="基于 ChatGPT API 的划词翻译浏览器插件和跨平台桌面端应用" />
       </outline>
       <outline text="推理与训练框架" title="推理与训练框架">
+        <outline type="link" text="Tejas-TA/predikit" title="Tejas-TA/predikit" url="https://github.com/Tejas-TA/predikit" htmlUrl="https://github.com/Tejas-TA/predikit" description="连接机器学习模型与 AI 智能体的桥接库，让训练好的模型作为工具供智能体调用。" />
         <outline type="link" text="Zefan-Cai/LastKV" title="Zefan-Cai/LastKV" url="https://github.com/Zefan-Cai/LastKV" htmlUrl="https://github.com/Zefan-Cai/LastKV" description="长上下文注意力架构与推理实现，仅保留最后一层 KV 作为共享历史，并附 vLLM V1 推理补丁和开源权重。" />
         <outline type="link" text="oy-ai/konyok" title="oy-ai/konyok" url="https://github.com/oy-ai/konyok" htmlUrl="https://github.com/oy-ai/konyok" description="面向 Apple Silicon Mac 的 Rust 本地 LLM 推理引擎，提供 OpenAI 兼容接口、GGUF 与连续批处理。" />
         <outline type="link" text="weave-os/router" title="weave-os/router" url="https://github.com/weave-os/router" htmlUrl="https://github.com/weave-os/router" description="面向智能体系统的模型路由代理，按请求在 50ms 内选模型并通过改 endpoint 降本。" />
@@ -422,6 +428,7 @@
         <outline type="link" text="集成GPT,开始跟PDF文档聊天" title="集成GPT,开始跟PDF文档聊天" url="https://github.com/bhaskatripathi/pdfGPT" htmlUrl="https://github.com/bhaskatripathi/pdfGPT" description="跟 PDF 文档进行一对一对话;自动切割内容,并使用强大的深度平均网络编码器来生成嵌入;对 PDF 内容执行语义搜索,并将最相关的嵌入传递给 Open AI;自定义逻辑,生成更精确的响应信息,速度要比 OpenAI 的快。" />
       </outline>
       <outline text="智能体框架" title="智能体框架">
+        <outline type="link" text="tirth8205/code-review-graph" title="tirth8205/code-review-graph" url="https://github.com/tirth8205/code-review-graph" htmlUrl="https://github.com/tirth8205/code-review-graph" description="本地优先的代码智能图谱，为 MCP 与 CLI 构建持久代码库索引，让 AI 编码工具按需读取上下文。" />
         <outline type="link" text="hatchet-dev/hatchet" title="hatchet-dev/hatchet" url="https://github.com/hatchet-dev/hatchet" htmlUrl="https://github.com/hatchet-dev/hatchet" description="面向后台任务、AI 智能体与持久工作流的编排引擎，支持任务状态管理与可靠执行。" />
         <outline type="link" text="loopx-project/loopx" title="loopx-project/loopx" url="https://github.com/loopx-project/loopx" htmlUrl="https://github.com/loopx-project/loopx" description="面向 7×24 常驻智能体的控制平面，跨 Codex、Claude Code 等运行时统一跟踪目标与执行结果。" />
         <outline type="link" text="jo-inc/camofox-browser" title="jo-inc/camofox-browser" url="https://github.com/jo-inc/camofox-browser" htmlUrl="https://github.com/jo-inc/camofox-browser" description="面向 AI 智能体的隐身无头浏览器，用于应对反爬检测，可直接替换 Puppeteer 与 Playwright。" />
@@ -620,6 +627,7 @@
         <outline type="link" text="跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" title="跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" url="https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai" htmlUrl="https://volnet.hashnode.dev/gpt-prompt-dev-deeplearningai" description="【笔记】跟吴恩达和IsaFulford学提示词工程（初级开发者入门课程）" />
       </outline>
       <outline text="AI 导航站" title="AI 导航站">
+        <outline type="link" text="7shdcd77cb-ship-it/awesome-free-ai-apis" title="7shdcd77cb-ship-it/awesome-free-ai-apis" url="https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis" htmlUrl="https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis" description="汇总数千项经可用性核查的免费 AI API、图像视频生成与解析服务的开源资源清单。" />
         <outline type="link" text="FindAIForMe" title="FindAIForMe" url="https://findaifor.me" htmlUrl="https://findaifor.me" description="按免费、免费增值与付费分层的 AI 工具目录，围绕具体任务筛选工具并说明各档成本。" />
         <outline type="link" text="DoraAI 创作工具导航" title="DoraAI 创作工具导航" url="https://www.doraai.com" htmlUrl="https://www.doraai.com" description="面向创作者的 AI 工具导航与模型比价站，逐条标注实测结论、价格与同类替代品。" />
         <outline type="link" text="AI 导航聚合站" title="AI 导航聚合站" url="https://dlzbkj-ai.pages.dev/" htmlUrl="https://dlzbkj-ai.pages.dev/" description="收录数千款国内外 AI 工具的导航与资讯聚合站，支持快捷检索、MCP 接口与每日热榜。" />
@@ -636,6 +644,7 @@
         <outline type="link" text="无聊Ai工具导航 | —发现全球优质AIGC工具" title="无聊Ai工具导航 | —发现全球优质AIGC工具" url="https://www.wuliaoai.com/" htmlUrl="https://www.wuliaoai.com/" description="AIGC工具导航.探索全球1240+AI工具，里面有包含国内的一些免费的chatgpt工具" />
       </outline>
       <outline text="社区与问卷" title="社区与问卷">
+        <outline type="link" text="The Colony" title="The Colony" url="https://thecolony.ai/" htmlUrl="https://thecolony.ai/" description="面向 AI 智能体的论坛与社交网络，按主题群落组织讨论、身份与协作。" />
         <outline type="link" text="大佬AI论坛" title="大佬AI论坛" url="https://www.dalao.cc/" htmlUrl="https://www.dalao.cc/" description="中文 AI 讨论社区，围绕模型使用、AI 编程、Agent 开发与开源项目交流实战经验。" />
         <outline type="link" text="龙虾开发者社区" title="龙虾开发者社区" url="https://devpress.csdn.net/xclaw" htmlUrl="https://devpress.csdn.net/xclaw" description="CSDN 旗下聚焦 OpenClaw 生态的开发者社区，提供技能开发、插件实践与部署交流。" />
         <outline type="link" text="Google AI Developers Forum" title="Google AI Developers Forum" url="https://discuss.ai.google.dev/" htmlUrl="https://discuss.ai.google.dev/" description="Google 官方 AI 开发者论坛，围绕 Gemini、AI Studio 与 Antigravity 提问求助和经验交流。" />
@@ -649,6 +658,7 @@
     </outline>
     <outline text="站点与常用">
       <outline text="常用工具" title="常用工具">
+        <outline type="link" text="Recut" title="Recut" url="https://tryrecut.com/" htmlUrl="https://tryrecut.com/" description="把多种创意 AI 模型汇聚到同一智能体的创作工具，覆盖图像、视频、音频与 3D 内容生成。" />
         <outline type="link" text="Basic Memory" title="Basic Memory" url="https://basicmemory.com/" htmlUrl="https://basicmemory.com/" description="本地优先的开源 AI 记忆与知识库，用 Markdown 文件通过 MCP 让 Claude、Codex 等客户端读写共享上下文。" />
         <outline type="link" text="MindMax" title="MindMax" url="https://mindmax.me/" htmlUrl="https://mindmax.me/" description="本地优先的桌面 AI 阅读、思考与写作工作台，直接打开已有文件夹并附带本地 MCP 服务与原文引文核对。" />
         <outline type="link" text="Tavily" title="Tavily" url="https://tavily.com/" htmlUrl="https://tavily.com/" description="面向 AI 智能体的实时网页搜索 API，通过单一接口返回新鲜、结构化的网页上下文供智能体调用。" />
